@@ -3,6 +3,7 @@
 Input JSON (list of matches):
  {"match": "A – B", "elo_h": 1723, "elo_a": 1653,          # ClubElo (null = derive from market)
   "tot_h": 2.9, "tot_a": 2.4,                              # each team's goals per match (for+against), xG-blended
+  "form_h": 4, "form_a": 38,                               # optional: form_adj(last 8 GD/game, season GD/game)
   "odds": {"1":1.45,"X":5.0,"2":5.75,"O25":1.44,"U25":2.7,"BY":1.61,"BN":2.2}}
 Output: per match model probs, market (no-vig) probs, blended probs and value.
 Method: Elo -> expected result; total goals from team stats blended 50/50 with the market total;
@@ -46,6 +47,10 @@ def solve_total(target_o25, sup):
         lo, hi = (mid, hi) if o < target_o25 else (lo, mid)
     return (lo + hi) / 2
 
+def form_adj(last_gd_per_game, season_gd_per_game, k=30, cap=60):
+    """Recent form (last ~8 games goal difference per game) vs season average, in Elo points."""
+    return max(-cap, min(cap, k * (last_gd_per_game - season_gd_per_game)))
+
 def novig(*o):
     s = sum(1 / x for x in o); return [1 / x / s for x in o]
 
@@ -53,7 +58,9 @@ def run(m):
     od = m["odds"]; m1, mx, m2 = novig(od["1"], od["X"], od["2"])
     mkt_we = m1 + 0.5 * mx
     if m.get("elo_h") and m.get("elo_a"):
-        we = 1 / (1 + 10 ** (-(m["elo_h"] - m["elo_a"] + HFA) / 400))
+        # form: Elo points from recent form vs season (form_h/form_a, see form_adj), added to ClubElo
+        eh = m["elo_h"] + m.get("form_h", 0); ea = m["elo_a"] + m.get("form_a", 0)
+        we = 1 / (1 + 10 ** (-(eh - ea + HFA) / 400))
     else:
         we = mkt_we   # missing Elo: follow the market
     model_total = (m["tot_h"] + m["tot_a"]) / 2
