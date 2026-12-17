@@ -44,12 +44,10 @@ def nb_pmf(mean, var, kmax=25):
 def p_over(mean, line, var):
     return sum(x for k, x in enumerate(nb_pmf(mean, var)) if k > line)
 
-def player_prob(yellows, apps, team_lam, team_avg, ref_avg=None):
-    """Player yellow: v1 rate scaled by how many cards the model expects his team to get vs. its normal."""
-    rate = (yellows + 0.45) / (apps + 3)
-    scale = (team_lam / team_avg) if team_avg else 1.0
-    scale = max(0.7, min(1.4, scale))
-    return 1 - math.exp(-rate * 0.95 * scale)
+def player_prob(yellows, apps, team_lam=None, team_avg=None, ref_avg=None, fouls_per90=None):
+    """Player yellow v2 (backtested, see tools/props.py). Team scaling did not help, so it is not used."""
+    from props import yellow_prob
+    return yellow_prob(yellows, apps, fouls_per90 if fouls_per90 is not None else 1.2)
 
 def run(m):
     lh, la, vt, vm, key = lambdas(m)
