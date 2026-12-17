@@ -264,7 +264,8 @@ const dk=(x,d=2)=>Number(x).toFixed(d).replace('.',',');
 const sgn=(x,d=1)=>(x>=0?'+':'')+dk(x*100,d)+' %';
 const ymd=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 const day=o=>{const d=new Date();d.setDate(d.getDate()+o);return ymd(d)};
-const TODAY=day(0);
+const TODAY=day(0);let SHOW=TODAY;
+const showDate=()=>{const d=new Date();if(SHOW!=TODAY)d.setDate(d.getDate()+1);const e=document.getElementById('today');if(e)e.textContent=d.toLocaleDateString('da-DK',{weekday:'long',day:'numeric',month:'long'}).replace(/^./,c=>c.toUpperCase())};
 const LEAGUES=['Premier League','La Liga','Serie A','Bundesliga','Ligue 1','Champions League','Europa League','Conference League'];
 const BOTS=[
  {id:'hjorne',name:'Hjørne-Henning',e:'🚩',c:'#8fd3ff',mk:['Hjørnespark'],d:'Tæller hjørnespark som andre tæller får. Tjekker hvor mange hvert hold tager og giver væk, og finder de linjer hvor bookmakeren har sat tallet forkert.'},
@@ -319,7 +320,8 @@ function kupon(title,legs,txt){
   <div class="tot"><div class="odds"><small>Samlet odds</small>${dk(o)}</div><div style="text-align:right"><small style="color:var(--mute)">Chance for at alle går hjem</small><br><b>${dk(pr*100,0)} %</b></div></div></div>`;
 }
 function render(){
-  let today=all.filter(p=>p.date==TODAY&&LEAGUES.includes(p.league));
+  SHOW=(!all.some(p=>p.date==TODAY&&p.status=='open')&&all.some(p=>p.date==day(1)))?day(1):TODAY;showDate();
+  let today=all.filter(p=>p.date==SHOW&&LEAGUES.includes(p.league));
   isEx=!today.length;if(isEx)today=EX;
   const flagged=today.filter(p=>p.pick);
   let top=(flagged.length?flagged:today.filter(p=>p.odds>=1.2&&p.odds<=1.6&&edge(p)>=-0.01)).slice().sort((a,b)=>b.prob-a.prob).slice(0,3);
@@ -339,7 +341,7 @@ function render(){
     <span class="o">${dk(p.odds)}</span><span class="val ${valCls(e)}">${sgn(e)}</span></summary>
     <div class="body"><p>${esc(p.why)}</p><div><div class="meter"><div class="l"><span>Chance <b>${dk(p.prob,0)} %</b></span><span>Sikkerhed <b>${conf(p)}</b></span></div><div class="t"><i style="width:${Math.min(100,+p.prob)}%"></i></div></div>${facts(p)}</div></div></details>`}).join('')
     :'<div class="empty">Ingen flere odds i dag.</div>';
-  const yc=cards.filter(c=>c.date==TODAY).sort((a,b)=>b.prob-a.prob).slice(0,10);
+  const yc=cards.filter(c=>c.date==SHOW).sort((a,b)=>b.prob-a.prob).slice(0,10);
   $('yellowMore').hidden=yc.length<=3;$('yellowMore').textContent=showAll.yellow?'Vis færre':`Vis flere (${yc.length-3})`;
   $('yellow').innerHTML=yc.length?yc.slice(0,nY).map((c,i)=>`<details class="item"><summary>
     <span class="m"><span class="rk">${i+1}</span>${esc(c.player)} ${resB(c)}<small>${c.warn?'⚠ '+esc(c.warn):esc(c.team)}</small></span><span class="s">${esc(c.match)}<small>${esc(c.time||'')} · ${esc(c.league)}</small></span>
@@ -357,7 +359,7 @@ function render(){
 }
 function renderBots(){
   const st=all.filter(p=>p.status=='won'||p.status=='lost');
-  $('botList').innerHTML=BOTS.map(b=>{const d=st.filter(p=>botOf(p)==b),w=d.filter(p=>p.status=='won').length,t=all.filter(p=>p.date==TODAY&&botOf(p)==b).length;
+  $('botList').innerHTML=BOTS.map(b=>{const d=st.filter(p=>botOf(p)==b),w=d.filter(p=>p.status=='won').length,t=all.filter(p=>p.date==SHOW&&botOf(p)==b).length;
   return`<div class="bot${b.id=='chef'?' chef':''}" style="--c:${b.c}"><div class="hd"><span class="face" aria-hidden="true">${b.e}</span><div><h3>${b.name}</h3><span class="tag">${b.id=='chef'?'Vælger dagens spil':(t?t+' spil i dag':'Ingen spil i dag')}</span></div></div><p>${b.d}</p><div class="rec">${d.length?`Ramt <b>${w} af ${d.length}</b> · forventet ${dk(d.reduce((a,p)=>a+p.prob/100,0),1)}`:'Ingen afgjorte spil endnu'}</div></div>`}).join('');
 }
 ['listMore','yellowMore'].forEach(id=>$(id).addEventListener('click',e=>{const k=e.currentTarget.dataset.k;showAll[k]=!showAll[k];render()}));
