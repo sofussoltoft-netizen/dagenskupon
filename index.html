@@ -356,7 +356,7 @@ function render(){
   $('value3').innerHTML=val.length?val.map(betCard).join(''):'<div class="empty">Ingen spil med værdi i dag.</div>';
   const cw=p=>p.conf=='Høj'?1:p.conf=='Lav'?0.4:0.8;
   const mixS=p=>p.prob/100+3*cw(p)*Math.min(edge(p),0.15);
-  const mix=[];for(const p of today.filter(p=>edge(p)>=-0.06&&p.odds>=1.15&&!top.some(t=>t.id==p.id)&&!val.includes(p)).sort((a,b)=>mixS(b)-mixS(a))){if(mix.length>=3)break;if(!sameMatch(mix,p))mix.push(p)}
+  const mix=[];for(const p of today.filter(p=>p.value&&edge(p)>0&&p.odds>=1.15&&!top.some(t=>t.id==p.id)&&!val.includes(p)).sort((a,b)=>mixS(b)-mixS(a))){if(mix.length>=3)break;if(!sameMatch(mix,p))mix.push(p)}
   $('mix3').innerHTML=mix.length?mix.map(betCard).join(''):'<div class="empty">Ingen spil i dag.</div>';
   $('trackSafe').innerHTML=trackRows(p=>p.pick===true||p.pick===1);
   $('trackVal').innerHTML=trackRows(p=>p.value===true);
