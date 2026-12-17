@@ -110,7 +110,8 @@
   "apps": 14,
   "ref": 5.55,
   "prob": 28.8,
-  "why": "Stefan Savić har fået 5 gule kort i 14 kampe denne sæson (liga + Conference League). Dommeren giver i snit 5,55 kort pr. kamp. Står i den forventede startopstilling."
+  "why": "Stefan Savić har fået 5 gule kort i 14 kampe denne sæson (liga + Conference League). Dommeren giver i snit 5,55 kort pr. kamp. Starter IKKE i den bekræftede startopstilling.",
+  "warn": "Starter ikke i dag"
  },
  {
   "id": "y2026121709",
@@ -138,6 +139,7 @@
   "apps": 8,
   "ref": 5.47,
   "prob": 28.1,
-  "why": "Anton Gaaei har fået 3 gule kort i 8 kampe denne sæson (liga + Conference League). Dommeren giver i snit 5,47 kort pr. kamp. Står i den forventede startopstilling."
+  "why": "Anton Gaaei har fået 3 gule kort i 8 kampe denne sæson (liga + Conference League). Dommeren giver i snit 5,47 kort pr. kamp. Starter IKKE i den bekræftede startopstilling.",
+  "warn": "Starter ikke i dag"
  }
 ]
