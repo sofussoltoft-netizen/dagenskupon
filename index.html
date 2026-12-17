@@ -72,6 +72,8 @@ nav .l a:hover{color:#fff;background:#ffffff14}
 .why p{margin:4px 0 6px;font-size:14px;color:var(--mute)}
 .why dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:13px;margin:6px 0}
 .why dt{color:var(--mute)}.why dd{margin:0;font-weight:600}
+.fill{display:inline-block;background:#fff3cd;color:#7a5200;border:1px solid #f0d27a;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;justify-self:start}
+.fillwhy{font-size:13px;color:#7a5200;margin:-4px 0 0}
 .ex{position:absolute;top:-9px;right:14px;background:#111;color:#fff;font-size:11px;font-weight:700;padding:2px 8px;border-radius:6px}
 
 .track{background:var(--pitch2);border-radius:18px;padding:20px;display:grid;gap:4px}
@@ -152,7 +154,7 @@ footer .logo{font-size:22px}
     <aside class="track" aria-label="Træfsikkerhed">
       <h2>Vores træfsikkerhed</h2>
       <div id="track"></div>
-      <p>Kun dagens 3 sikreste bets tæller. Alle afgjorte spil er med, også de tabte.</p>
+      <p>Kun de sikre spil til fair odds tæller (ikke dem med gult skilt). Alle afgjorte spil er med, også de tabte.</p>
     </aside>
   </div>
 </section>
@@ -256,6 +258,7 @@ function betCard(p){
   const e=edge(p),b=botOf(p);
   return`<article class="bet">${p.ex?'<span class="ex">Eksempel</span>':''}
   <div class="meta"><span>${esc(p.league)} · ${esc(p.time||'')}</span><span>${esc(b.name)}</span></div>
+  ${p.fill?`<span class="fill">Under fair odds</span><p class="fillwhy">${esc(p.fillWhy||'Der var ikke 3 sikre spil til fair odds i dag. Det her er det næstbedste, men oddsen er lidt for lav.')}</p>`:''}
   <h3>${esc(p.match)}</h3><div class="sel">${esc(p.sel)}</div>
   <div class="row"><div class="odds"><small>Odds hos ${esc(p.book)}</small>${dk(p.odds)}</div><span class="val ${valCls(e)}">Værdi ${sgn(e)}</span></div>
   <div class="meter"><div class="l"><span>Chance for at vinde <b>${dk(p.prob,0)} %</b></span><span>Sikkerhed <b>${conf(p)}</b></span></div><div class="t"><i style="width:${Math.min(100,+p.prob)}%"></i></div></div>
@@ -268,12 +271,13 @@ function render(){
   let today=all.filter(p=>p.date==TODAY&&LEAGUES.includes(p.league));
   isEx=!today.length;if(isEx)today=EX;
   const flagged=today.filter(p=>p.pick);
-  const top=(flagged.length?flagged:today.filter(p=>p.odds>=1.2&&p.odds<=1.6&&edge(p)>=-0.01)).slice().sort((a,b)=>b.prob-a.prob).slice(0,3);
+  let top=(flagged.length?flagged:today.filter(p=>p.odds>=1.2&&p.odds<=1.6&&edge(p)>=-0.01)).slice().sort((a,b)=>b.prob-a.prob).slice(0,3);
+  if(top.length<3){const fl=today.filter(p=>!top.includes(p)&&(p.fill||(!flagged.length&&p.odds>=1.2&&p.odds<=1.6))).sort((a,b)=>(b.fill?1:0)-(a.fill?1:0)||b.prob-a.prob).slice(0,3-top.length).map(p=>p.fill?p:Object.assign({},p,{fill:true}));top=top.concat(fl)}
   $('top3').innerHTML=top.length?top.map(betCard).join(''):'<div class="empty">Ingen sikre spil til fair odds i dag.</div>';
   const vf=today.filter(p=>p.value&&!top.includes(p));
   const val=(vf.length?vf:today.filter(p=>!top.includes(p)&&edge(p)>0)).slice().sort((a,b)=>edge(b)-edge(a)).slice(0,3);
   $('value3').innerHTML=val.length?val.map(betCard).join(''):'<div class="empty">Ingen spil med værdi i dag.</div>';
-  const rest=today.filter(p=>!top.includes(p)&&!val.includes(p)&&(lg=='Alle'||p.league==lg)).sort((a,b)=>edge(b)-edge(a));
+  const rest=today.filter(p=>!top.some(t=>t.id==p.id)&&!val.includes(p)&&(lg=='Alle'||p.league==lg)).sort((a,b)=>edge(b)-edge(a));
   $('chips').innerHTML=['Alle',...LEAGUES].map(l=>`<button aria-pressed="${l==lg}" data-l="${l}">${l}</button>`).join('');
   $('list').innerHTML=rest.length?rest.map(p=>{const e=edge(p);return`<details class="item"><summary>
     <span class="tm">${esc(p.time||'')}<small>${esc(p.league)}</small></span>
