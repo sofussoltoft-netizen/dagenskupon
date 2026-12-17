@@ -284,11 +284,11 @@ const BOTS=[
  {id:'chef',name:'Chef-Bent',e:'🧠',c:'#ffffff',mk:['Andet'],d:'Chefen. Sammenligner alle de andre bots, tjekker hvem der har ramt bedst, og vælger dagens sikreste, bedste værdi og kuponer.'}];
 const botOf=p=>BOTS.find(b=>b.id==p.bot)||BOTS.find(b=>b.mk.includes(p.mkt))||BOTS[8];
 const edge=p=>p.prob/100*p.odds-1;
-function dayScore(today,top){const vb=today.filter(p=>p.value&&edge(p)>0);const w=p=>p.conf=='Lav'?0.5:1;const nW=vb.reduce((a,p)=>a+w(p),0);const avg=vb.length?vb.reduce((a,p)=>a+edge(p)*w(p),0)/nW:0;
- const fair=top.filter(p=>!p.fill).length;let sc=1+2*Math.min(3,nW)+Math.min(2,avg*20)+(fair==3?1:fair/3);sc=Math.max(1,Math.min(10,Math.round(sc)));
+function dayScore(today,top){const vb=today.filter(p=>p.value&&edge(p)>0);const w=p=>p.conf=='Høj'?1:p.conf=='Lav'?0.1:0.6;const pts=vb.reduce((a,p)=>a+w(p)*Math.min(edge(p),0.15)*20,0);const avg=vb.length?vb.reduce((a,p)=>a+edge(p),0)/vb.length:0;
+ const fair=top.filter(p=>!p.fill).length;let sc=1+Math.min(7,pts)+2*fair/3;sc=Math.max(1,Math.min(10,Math.round(sc)));
  const [t,c]=sc<=3?['Svag dag','#e5383b']:sc<=6?['Middel dag','#ffd60a']:sc<=8?['God dag','#3ddc84']:['Topdag','#3ddc84'];
  const f=x=>(x*100).toFixed(1).replace('.',',');
- const why=`${vb.length} spil med værdi${vb.length?` (snit +${f(avg)} %)`:''}${vb.some(p=>p.conf=='Lav')?', spillerspil med lav sikkerhed tæller halvt':''} · ${fair} af 3 sikre bets til fair odds. Højere tal betyder flere spil med værdi, ikke en garanti for gevinst.`;
+ const why=`${vb.length} spil med værdi${vb.length?` (snit +${f(avg)} %)`:''}${vb.some(p=>p.conf=='Lav')?', spil med lav sikkerhed tæller kun lidt':''} · ${fair} af 3 sikre bets til fair odds. Højere tal betyder flere spil med værdi, ikke en garanti for gevinst.`;
  const e=$('dscore');e.hidden=false;e.style.setProperty('--c',c);
  e.innerHTML=`<div class="num">${sc}<small>/10</small></div><div style="flex:1"><b>Dagens score: ${t}</b><div class="bar">${Array.from({length:10},(_,i)=>`<i class="${i<sc?'on':''}"></i>`).join('')}</div><p>${why}</p></div>`;}
 
