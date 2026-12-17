@@ -213,11 +213,16 @@ const day=o=>{const d=new Date();d.setDate(d.getDate()+o);return ymd(d)};
 const TODAY=day(0);
 const LEAGUES=['Premier League','La Liga','Serie A','Bundesliga','Ligue 1','Champions League','Europa League','Conference League'];
 const BOTS=[
- {id:'skud',name:'Skudbot',c:'#ffd60a',ink:'#111',mk:['Skud på mål','Skud'],d:'Skud og skud på mål pr. spiller.',ic:'<circle cx="14" cy="14" r="10" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M14 7.5l4 3-1.6 5h-4.8L10 10.5z" fill="currentColor"/>'},
- {id:'tackle',name:'Tacklebot',c:'#3ddc84',ink:'#0b2a1a',mk:['Tacklinger'],d:'Tacklinger pr. spiller.',ic:'<path d="M4 21l8-5 3.5 3.5 8-2.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22" cy="10" r="3.4" fill="currentColor"/>'},
- {id:'dommer',name:'Dommerbot',c:'#e5383b',ink:'#fff',mk:['Kort'],d:'Kort ud fra dommer og hold.',ic:'<rect x="5" y="5" width="10" height="15" rx="2" fill="currentColor" transform="rotate(-12 10 12)"/><rect x="13" y="8" width="10" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2.4" transform="rotate(10 18 15)"/>'},
- {id:'kamp',name:'Kampbot',c:'#8fd3ff',ink:'#0b1f2e',mk:['Mål','Kampresultat','Hjørnespark','Andet'],d:'Mål, resultat og hjørnespark.',ic:'<rect x="3" y="6" width="22" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M14 6v16" stroke="currentColor" stroke-width="2.4"/><circle cx="14" cy="14" r="3.4" fill="none" stroke="currentColor" stroke-width="2.4"/>'}];
-const botOf=p=>BOTS.find(b=>b.id==p.bot)||BOTS.find(b=>b.mk.includes(p.mkt))||BOTS[3];
+ {id:'hjorne',name:'Hjørnebot',mk:['Hjørnespark']},
+ {id:'resultat',name:'Resultatbot',mk:['Kampresultat','Dobbeltchance','Vindermargin','Halvleg/fuldtid']},
+ {id:'mal',name:'Målbot',mk:['Mål','Begge hold scorer','Målscorer','Scorer/assist']},
+ {id:'skud',name:'Skudbot',mk:['Skud på mål','Skud']},
+ {id:'kort',name:'Kortbot',mk:['Kort','Spillerkort']},
+ {id:'tackle',name:'Tacklebot',mk:['Tacklinger']},
+ {id:'offside',name:'Offsidebot',mk:['Offside']},
+ {id:'longshot',name:'Longshotbot',mk:[]},
+ {id:'chef',name:'Chefbot',mk:['Andet']}];
+const botOf=p=>BOTS.find(b=>b.id==p.bot)||BOTS.find(b=>b.mk.includes(p.mkt))||BOTS[8];
 const edge=p=>p.prob/100*p.odds-1;
 const conf=p=>{if(p.conf)return p.conf;const n=+p.n||0,e=edge(p);let s=1;if(n>=10||(!n&&p.mkt=='Kort'))s++;if(e>=0.06)s++;if(p.prob>=60)s++;return['','Lav','Mellem','Høj'][Math.min(3,Math.max(1,s-(n&&n<5?1:0)))]};
 const valCls=e=>e>=0.03?'':e>=0?'lo':'neg';
