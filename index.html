@@ -310,7 +310,7 @@ function render(){
 function renderBots(){
   const st=all.filter(p=>p.status=='won'||p.status=='lost');
   $('botList').innerHTML=BOTS.map(b=>{const d=st.filter(p=>botOf(p)==b),w=d.filter(p=>p.status=='won').length,t=all.filter(p=>p.date==TODAY&&botOf(p)==b).length;
-  return`<div class="bot${b.id=='chef'?' chef':''}" style="--c:${b.c}"><div class="hd"><span class="face" aria-hidden="true">${b.e}</span><div><h3>${b.name}</h3><span class="tag">${b.id=='chef'?'Vælger dagens spil':(t?t+' spil i dag':'Ingen spil i dag')}</span></div></div><p>${b.d}</p><div class="rec">${d.length?`Ramt <b>${w} af ${d.length}</b>`:'Ingen afgjorte spil endnu'}</div></div>`}).join('');
+  return`<div class="bot${b.id=='chef'?' chef':''}" style="--c:${b.c}"><div class="hd"><span class="face" aria-hidden="true">${b.e}</span><div><h3>${b.name}</h3><span class="tag">${b.id=='chef'?'Vælger dagens spil':(t?t+' spil i dag':'Ingen spil i dag')}</span></div></div><p>${b.d}</p><div class="rec">${d.length?`Ramt <b>${w} af ${d.length}</b> · forventet ${dk(d.reduce((a,p)=>a+p.prob/100,0),1)}`:'Ingen afgjorte spil endnu'}</div></div>`}).join('');
 }
 $('sort').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sortBy=b.dataset.s;[...$('sort').children].forEach(x=>x.setAttribute('aria-pressed',x==b));render()});
 $('today').textContent=new Date().toLocaleDateString('da-DK',{weekday:'long',day:'numeric',month:'long'}).replace(/^./,c=>c.toUpperCase());
