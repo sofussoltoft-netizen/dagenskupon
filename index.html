@@ -27,7 +27,7 @@ button{font:inherit}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
 /* nav */
-nav{position:sticky;top:0;z-index:5;background:var(--pitch);color:#fff;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding:12px max(5vw,16px);border-bottom:1px solid #ffffff14}
+nav{position:sticky;top:0;z-index:5;background:#06180e;color:#fff;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding:12px max(5vw,16px);border-bottom:2px solid var(--yel)}
 nav .l,nav .r{display:flex;gap:4px;align-items:center}
 nav .r{justify-content:flex-end;grid-column:3}
 nav .l a{text-decoration:none;font-size:14px;font-weight:600;padding:10px 10px;border-radius:8px;color:#d8e6dd}
@@ -39,8 +39,14 @@ nav .l a:hover{color:#fff;background:#ffffff14}
 
 
 /* hero */
-.hero{background:var(--pitch);color:#fff}
-.hero .wrap{display:grid;gap:40px}
+.hero{color:#fff;background:radial-gradient(900px 420px at 88% -8%,#2a7a4e88,transparent 65%),radial-gradient(700px 380px at 0% 100%,#ffd60a14,transparent 60%),linear-gradient(180deg,#0f3b25 0%,#0a2817 100%)}
+.panel{border-radius:24px;padding:clamp(16px,2.4vw,28px)}
+.panel.safe{background:linear-gradient(135deg,#ffffff10,#ffffff04);border:1px solid #ffffff1f}
+.panel.vv{background:linear-gradient(135deg,#ffd60a26,#ffd60a08);border:1px solid #ffd60a55}
+.eyebrow{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.safe .eyebrow{background:#3ddc8426;color:#7ef0b0}
+.vv .eyebrow{background:var(--yel);color:#111}
+.hero .wrap{display:grid;gap:24px}
 .hhead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}
 .hhead h1{font-size:clamp(30px,4vw,44px);font-weight:800;letter-spacing:-.02em}
 .hhead span{color:#b9cfc2;font-size:15px}
@@ -139,12 +145,14 @@ footer b{color:#fff}
 
 <section class="band hero" id="top">
   <div class="wrap">
-    <div>
+    <div class="panel safe">
+      <span class="eyebrow">Højeste chance</span>
       <div class="hhead"><h1>Dagens 3 sikreste bets</h1><span id="today"></span></div>
       <p class="sub">Lave odds (1,20-1,60) med størst chance for at vinde.</p>
       <div class="top3" id="top3"></div>
     </div>
-    <div>
+    <div class="panel vv">
+      <span class="eyebrow">Mest værdi</span>
       <div class="hhead"><h1>Dagens bedste værdi</h1></div>
       <p class="sub">Her er oddsen højest i forhold til chancen. Større gevinst, men oftere tab.</p>
       <div class="top3" id="value3"></div>
