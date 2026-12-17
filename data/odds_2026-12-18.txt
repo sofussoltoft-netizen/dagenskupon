@@ -1,0 +1,22 @@
+# bet365-odds læst 17/12 ca. 23:25 (Frosinone-Lazio, Lecce-Inter, Bayern-Werder)
+Corners 2-Way 11.5 O2.00 U1.72; Corners 11 O2.00 Ex8.50 U2.10; Total Corners: <6 19.0, 6-8 4.75, 9-11 2.75, 12-14 3.25, >14 5.00
+Team: Frosinone O5.5 1.66 U5.5 2.10; Lazio O4.5 1.72 U4.5 2.00
+Goals O/U2.5 1.33/3.40; extra O0.5 1.015 O1.5 1.10 O3.5 1.80/U2.00 O4.5 2.75/U1.44 O5.5 4.50/U1.20; BTTS Ja1.33 Nej3.25; O2.5&Ja 1.50
+Team goals 2-4 interval: Fros Ja2.00 Nej1.72; Lazio Ja1.66 Nej2.10
+Cards: total 4.5 O1.72 U2.00; begge hold kort Ja1.14 Nej5.50; begge 2+ Ja1.72 Nej2.00; rødt Ja41
+Shots(total) Pinamonti last5 1,0,0,2,0: 1+1.015 2+1.10 3+1.33 4+1.80 5+2.75; Birligea 0,3,2,9,0: 1.015/1.11/1.36/1.83/2.75; Isaksen 4,0,2,3,1: 1.01/1.083/1.28/1.66/2.37; Bobcek 3,0,6,2,0: 1.015/1.11/1.36/1.83/2.75; Cancellieri 1,0,0,0,0: 1.025/1.16/1.50/2.10/3.50; Noslin 3,3,1,5,2: 1.03/1.20/1.61/2.50/4.00
+1X2 9.00/6.00/1.28; DNB Inter 1.083; O/U2.5 1.40/3.00; O3.5 2.00/U1.80; O4.5 3.40/U1.33; O1.5 1.12; BTTS Ja1.70 Nej2.05; Goals 2-4 Ja1.61 Nej2.20
+Corners 9: O1.83 Ex8.00 U2.37; alt O5 1.071 O6 1.14 O7 1.30 / U7 5.50
+Begge hold kort Ja1.53 Nej2.37; begge 2+ Ja3.50 Nej1.28
+Scorer/assist: Lautaro sc1.61 as3.25 s/a1.33 (L5 g/a 0,0,1,0,2); Thuram 1.66/3.40/1.36; Esposito 1.83/3.75/1.50; Dimarco 4.00/2.62/1.72; Barella 4.75/4.00/2.37; Geubbels 4.75/8.00/3.25
+Shots total: Lautaro L5 3,0,2,4,6: 1+1.01 2+1.083 3+1.28 4+1.66 5+2.50; Thuram 1,5,2,4,3: 1.01/1.083/1.25/1.66/2.37; Esposito 1,5,1,2,3: 1.025/1.16/1.50/2.10/3.50; Calhanoglu 2,1,1,0,1: 1.04/1.25/1.72/2.62/4.50; Diouf 2,0,1,2,0: 1.071/1.36/2.10/3.75/7.00; Mkhitaryan 3,1,0,0,2: 1.071/1.33/2.00/3.40/6.50
+Thuram SOT O2.5 3.75
+Corners 2-way 9.5 O1.83 U1.83; Team: Lecce O3.5 2.25 U3.5 1.57; Inter O6.5 2.10 U6.5 1.66; Antal: <6 9.0, 6-8 3.10, 9-11 2.62, 12-14 4.50, >14 10
+Cards total 2.5 O1.66 U2.10; begge kort Ja1.66 Nej2.10; begge 2+ Ja4.33 Nej1.20
+1X2 1.33/6.00/7.50; DNB Bay 1.14; O/U2.5 1.30/3.50; O3.5 1.72/U2.10; O4.5 2.75/U1.44; BTTS Ja1.50 Nej2.50; Goals 2-4 Ja1.66 Nej2.10
+Corners 11: O2.20 Ex8.50 U2.00
+Begge hold kort Ja1.40 Nej2.75; begge 2+ Ja3.00 Nej1.36
+Scorer/assist: Olise sc2.00 as2.25 s/a1.33; Diaz 1.90/3.25/1.44; Karl 2.10/3.50/1.57; N.Brown 2.40/4.33/1.83; Fullkrug 2.75/6.50/2.20; Grull 4.33/6.50/2.87
+Shots total (L5; cols 1+..): Musiala 1,2,2,2 (4 games); Olise 3,5,5,1,4; Karl 4,3,1,5,1; Diaz 0,6,1,1,3; Laimer 0,5,0,2,0; Fullkrug 5,5,5,1,4. 1+ only 4 values (1.01,1.015,1.025,1.04 for top4?), 2+ 1.062/1.062/1.071/1.11/1.16/1.22; 3+ 1.22/1.22/1.25/1.36/1.50/1.66; 4+ 1.53/1.53/1.61/1.83/2.20/2.50; 5+ 2.10/2.10/2.25/2.75/3.75/4.33
+Corners 2-way 10.5 O1.72 U2.00; Team: Bayern O7.5 1.83 U1.83; Werder O2.5 1.61 U2.20; Antal <6 17, 6-8 4.33, 9-11 2.75, 12-14 3.40, >14 5.50
+Cards total 3.5 O2.10 U1.66; begge kort Ja1.44 Nej2.62; begge 2+ Ja3.40 Nej1.30
