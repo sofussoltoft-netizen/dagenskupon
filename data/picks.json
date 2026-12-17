@@ -16,7 +16,8 @@
   "status": "open",
   "pick": false,
   "createdAt": 1797520764132,
-  "bot": "skud"
+  "bot": "skud",
+  "warn": "Starter ikke i dag"
  },
  {
   "id": "p20261217c02",
@@ -206,7 +207,8 @@
   "status": "open",
   "pick": false,
   "createdAt": 1797520764132,
-  "bot": "skud"
+  "bot": "skud",
+  "warn": "Starter ikke i dag"
  },
  {
   "id": "p20261217c13",
@@ -244,7 +246,8 @@
   "status": "open",
   "pick": false,
   "createdAt": 1797520764132,
-  "bot": "skud"
+  "bot": "skud",
+  "warn": "Starter ikke i dag"
  },
  {
   "id": "p20261217c15",
@@ -263,7 +266,8 @@
   "status": "open",
   "pick": false,
   "createdAt": 1797520764132,
-  "bot": "skud"
+  "bot": "skud",
+  "warn": "På bænken"
  },
  {
   "id": "p20261217c16",
@@ -282,7 +286,8 @@
   "status": "open",
   "pick": false,
   "createdAt": 1797520764132,
-  "bot": "skud"
+  "bot": "skud",
+  "warn": "Starter ikke i dag"
  },
  {
   "id": "p20261217c17",
@@ -398,7 +403,9 @@
   "createdAt": 1797523221781,
   "conf": "Mellem",
   "value": true,
-  "bot": "hjorne"
+  "bot": "hjorne",
+  "closeOdds": 2.37,
+  "closeAt": 1797533777080
  },
  {
   "id": "p20261217h06",
@@ -551,7 +558,9 @@
   "createdAt": 1797523221781,
   "conf": "Mellem",
   "value": true,
-  "bot": "hjorne"
+  "bot": "hjorne",
+  "closeOdds": 2.1,
+  "closeAt": 1797533777080
  },
  {
   "id": "p20261217h14",
@@ -685,7 +694,9 @@
   "createdAt": 1797523221781,
   "conf": "Mellem",
   "value": false,
-  "bot": "kort"
+  "bot": "kort",
+  "closeOdds": 2.1,
+  "closeAt": 1797533777080
  },
  {
   "id": "p20261217s02",
@@ -704,7 +715,9 @@
   "pick": true,
   "createdAt": 1797523800457,
   "conf": "Høj",
-  "bot": "hjorne"
+  "bot": "hjorne",
+  "closeOdds": 1.25,
+  "closeAt": 1797533777080
  },
  {
   "id": "p20261217s01",
@@ -725,7 +738,9 @@
   "fillWhy": "Kun 1 spil havde fair odds i dag. Det her er blandt dagens sikreste: 77 % chance, men oddsen 1,22 svarer til 82 %, så den er ca. 7 % for lav. Vi tager det med, fordi det er et af dagens sikreste spil.",
   "createdAt": 1797523908010,
   "conf": "Mellem",
-  "bot": "kort"
+  "bot": "kort",
+  "closeOdds": 1.22,
+  "closeAt": 1797533777080
  },
  {
   "id": "p20261217s03",
@@ -746,7 +761,9 @@
   "fillWhy": "Kun 1 spil havde fair odds i dag. 72 % chance, men oddsen 1,30 svarer til 77 %, så den er ca. 6 % for lav. Vi tager det med, fordi det er et af dagens sikreste spil.",
   "createdAt": 1797523908010,
   "conf": "Mellem",
-  "bot": "hjorne"
+  "bot": "hjorne",
+  "closeOdds": 1.25,
+  "closeAt": 1797533777080
  },
  {
   "id": "p20261217r01",
@@ -766,7 +783,9 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797528001267
+  "createdAt": 1797528001267,
+  "closeOdds": 2.75,
+  "closeAt": 1797533777080
  },
  {
   "id": "p20261217r02",
@@ -786,7 +805,9 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797528001267
+  "createdAt": 1797528001267,
+  "closeOdds": 1.85,
+  "closeAt": 1797533777080
  },
  {
   "id": "p20261217r03",
@@ -806,7 +827,9 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797528001267
+  "createdAt": 1797528001267,
+  "closeOdds": 2.2,
+  "closeAt": 1797533777080
  },
  {
   "id": "p20261217g01",
@@ -826,7 +849,9 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797528001267
+  "createdAt": 1797528001267,
+  "closeOdds": 3.5,
+  "closeAt": 1797533777080
  },
  {
   "id": "p20261217g02",
@@ -846,7 +871,9 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797528001267
+  "createdAt": 1797528001267,
+  "closeOdds": 3.6,
+  "closeAt": 1797533777080
  },
  {
   "id": "p20261217g03",
@@ -866,7 +893,9 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797528001267
+  "createdAt": 1797528001267,
+  "closeOdds": 2.6,
+  "closeAt": 1797533777080
  },
  {
   "id": "p20261217l01",
@@ -886,7 +915,9 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797528001267
+  "createdAt": 1797528001267,
+  "closeOdds": 4.75,
+  "closeAt": 1797533777080
  },
  {
   "id": "p20261217l02",
@@ -906,7 +937,9 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797528001267
+  "createdAt": 1797528001267,
+  "closeOdds": 5.5,
+  "closeAt": 1797533777080
  },
  {
   "id": "p20261217l03",
@@ -926,6 +959,8 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797528001267
+  "createdAt": 1797528001267,
+  "closeOdds": 8.5,
+  "closeAt": 1797533777080
  }
 ]
