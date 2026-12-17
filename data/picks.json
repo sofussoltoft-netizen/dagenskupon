@@ -13,11 +13,12 @@
   "n": 5,
   "stake": 1,
   "why": "Albian Ajeti har haft 2+ skud på mål i 3 af de seneste 5 kampe (2, 3, 0, 2, 0). Over hele sæsonen (liga + Europa) har han 1,74 skud på mål pr. 90 min, og vi regner med ca. 65 minutter. Sint-Truidense giver 3,9 skud på mål væk pr. kamp (snit 4,6). Samlet 38 %, fair odds 2,63.",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "createdAt": 1797520764132,
   "bot": "skud",
-  "warn": "Starter ikke i dag"
+  "warn": "Starter ikke i dag",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217c02",
@@ -33,10 +34,11 @@
   "n": 4,
   "stake": 1,
   "why": "Jonathan Rowe har haft 2+ skud på mål i 3 af de seneste 4 kampe (1, 2, 2, 3). Over hele sæsonen (liga + Europa) har han 1,36 skud på mål pr. 90 min, og vi regner med ca. 70 minutter. Mjällby giver 4,4 skud på mål væk pr. kamp (snit 4,6). Samlet 42 %, fair odds 2,39.",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "createdAt": 1797520764132,
-  "bot": "skud"
+  "bot": "skud",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217c03",
@@ -52,10 +54,11 @@
   "n": 5,
   "stake": 1,
   "why": "Elmin Rastoder har haft 1+ skud på mål i 4 af de seneste 5 kampe (0, 1, 1, 2, 1). Over hele sæsonen (liga + Europa) har han 1,25 skud på mål pr. 90 min, og vi regner med ca. 80 minutter. Brighton giver 2,9 skud på mål væk pr. kamp (snit 4,6). Samlet 60 %, fair odds 1,65.",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "createdAt": 1797520764132,
-  "bot": "skud"
+  "bot": "skud",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217c04",
@@ -71,10 +74,11 @@
   "n": 5,
   "stake": 1,
   "why": "Georginio Rutter har haft 2+ skud på mål i 2 af de seneste 5 kampe (1, 2, 3, 0, 1). Over hele sæsonen (liga + Europa) har han 1,74 skud på mål pr. 90 min, og vi regner med ca. 80 minutter. Panathinaikos giver 2,3 skud på mål væk pr. kamp (snit 4,6). Samlet 27 %, fair odds 3,72.",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "createdAt": 1797520764132,
-  "bot": "skud"
+  "bot": "skud",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217c05",
@@ -90,10 +94,11 @@
   "n": 5,
   "stake": 1,
   "why": "Georginio Rutter har haft 1+ skud på mål i 4 af de seneste 5 kampe (1, 2, 3, 0, 1). Over hele sæsonen (liga + Europa) har han 1,74 skud på mål pr. 90 min, og vi regner med ca. 80 minutter. Panathinaikos giver 2,3 skud på mål væk pr. kamp (snit 4,6). Samlet 65 %, fair odds 1,54.",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "createdAt": 1797520764132,
-  "bot": "skud"
+  "bot": "skud",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217c06",
@@ -109,10 +114,11 @@
   "n": 4,
   "stake": 1,
   "why": "Jonathan Rowe har haft 1+ skud på mål i 4 af de seneste 4 kampe (1, 2, 2, 3). Over hele sæsonen (liga + Europa) har han 1,36 skud på mål pr. 90 min, og vi regner med ca. 70 minutter. Mjällby giver 4,4 skud på mål væk pr. kamp (snit 4,6). Samlet 75 %, fair odds 1,33.",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "createdAt": 1797520764132,
-  "bot": "skud"
+  "bot": "skud",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217c08",
@@ -128,10 +134,11 @@
   "n": 5,
   "stake": 1,
   "why": "Julian Brandt har haft 1+ skud på mål i 4 af de seneste 5 kampe (1, 0, 1, 1, 1). Over hele sæsonen (liga + Europa) har han 1,15 skud på mål pr. 90 min, og vi regner med ca. 80 minutter. Getafe giver 4,8 skud på mål væk pr. kamp (snit 4,6). Samlet 69 %, fair odds 1,44.",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "createdAt": 1797520764132,
-  "bot": "skud"
+  "bot": "skud",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217c09",
@@ -147,10 +154,11 @@
   "n": 4,
   "stake": 1,
   "why": "Ebere Paul Onuachu har haft 1+ skud på mål i 3 af de seneste 4 kampe (1, 0, 2, 4). Crvena Zvezda giver 2,6 skud på mål væk pr. kamp (snit 4,6). Samlet 63 %, fair odds 1,58.",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "createdAt": 1797520764132,
-  "bot": "skud"
+  "bot": "skud",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217c10",
@@ -166,10 +174,11 @@
   "n": 5,
   "stake": 1,
   "why": "Friday Etim har haft 1+ skud på mål i 4 af de seneste 5 kampe (0, 1, 1, 1, 1). Over hele sæsonen (liga + Europa) har han 1,36 skud på mål pr. 90 min, og vi regner med ca. 80 minutter. Hajduk Split giver 3,1 skud på mål væk pr. kamp (snit 4,6). Samlet 68 %, fair odds 1,48.",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "createdAt": 1797520764132,
-  "bot": "skud"
+  "bot": "skud",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217c11",
@@ -185,10 +194,11 @@
   "n": 5,
   "stake": 1,
   "why": "Toluwalase Arokodare har haft 1+ skud på mål i 4 af de seneste 5 kampe (3, 1, 1, 3, 0). Over hele sæsonen (liga + Europa) har han 1,83 skud på mål pr. 90 min, og vi regner med ca. 85 minutter. Getafe giver 4,8 skud på mål væk pr. kamp (snit 4,6). Samlet 83 %, fair odds 1,20.",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "createdAt": 1797520764132,
-  "bot": "skud"
+  "bot": "skud",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217c12",
@@ -204,11 +214,12 @@
   "n": 4,
   "stake": 1,
   "why": "Giacomo Raspadori har haft 1+ skud på mål i 3 af de seneste 4 kampe (2, 0, 2, 1). Over hele sæsonen (liga + Europa) har han 1,31 skud på mål pr. 90 min, og vi regner med ca. 60 minutter. Mjällby giver 4,4 skud på mål væk pr. kamp (snit 4,6). Samlet 66 %, fair odds 1,51.",
-  "status": "open",
+  "status": "void",
   "pick": false,
   "createdAt": 1797520764132,
   "bot": "skud",
-  "warn": "Starter ikke i dag"
+  "warn": "Starter ikke i dag",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217c13",
@@ -224,10 +235,11 @@
   "n": 4,
   "stake": 1,
   "why": "Assad Al Hamlawi har haft 1+ skud på mål i 3 af de seneste 4 kampe (2, 1, 2, 0). Over hele sæsonen (liga + Europa) har han 2,06 skud på mål pr. 90 min, og vi regner med ca. 80 minutter. FC København giver 2,8 skud på mål væk pr. kamp (snit 4,6). Samlet 75 %, fair odds 1,33.",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "createdAt": 1797520764132,
-  "bot": "skud"
+  "bot": "skud",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217c14",
@@ -243,11 +255,12 @@
   "n": 5,
   "stake": 1,
   "why": "Albian Ajeti har haft 1+ skud på mål i 3 af de seneste 5 kampe (2, 3, 0, 2, 0). Over hele sæsonen (liga + Europa) har han 1,74 skud på mål pr. 90 min, og vi regner med ca. 65 minutter. Sint-Truidense giver 3,9 skud på mål væk pr. kamp (snit 4,6). Samlet 69 %, fair odds 1,45.",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "createdAt": 1797520764132,
   "bot": "skud",
-  "warn": "Starter ikke i dag"
+  "warn": "Starter ikke i dag",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217c15",
@@ -263,11 +276,12 @@
   "n": 5,
   "stake": 1,
   "why": "Cyriel Dessers har haft 1+ skud på mål i 3 af de seneste 5 kampe (1, 2, 0, 1, 0). Over hele sæsonen (liga + Europa) har han 2,08 skud på mål pr. 90 min, og vi regner med ca. 30 minutter. Brighton giver 2,9 skud på mål væk pr. kamp (snit 4,6). Samlet 50 %, fair odds 2,01.",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "createdAt": 1797520764132,
   "bot": "skud",
-  "warn": "På bænken"
+  "warn": "På bænken",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217c16",
@@ -283,11 +297,12 @@
   "n": 4,
   "stake": 1,
   "why": "Mileta Rajovic har haft 1+ skud på mål i 3 af de seneste 4 kampe (2, 0, 4, 3). Over hele sæsonen (liga + Europa) har han 1,86 skud på mål pr. 90 min, og vi regner med ca. 75 minutter. Hajduk Split giver 3,1 skud på mål væk pr. kamp (snit 4,6). Samlet 74 %, fair odds 1,35.",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "createdAt": 1797520764132,
   "bot": "skud",
-  "warn": "Starter ikke i dag"
+  "warn": "Starter ikke i dag",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217c17",
@@ -303,10 +318,11 @@
   "n": 5,
   "stake": 1,
   "why": "Mohamed Elyounoussi har haft 1+ skud på mål i 3 af de seneste 5 kampe (1, 0, 1, 0, 1). Over hele sæsonen (liga + Europa) har han 1,02 skud på mål pr. 90 min, og vi regner med ca. 85 minutter. Craiova giver 3,3 skud på mål væk pr. kamp (snit 4,6). Samlet 58 %, fair odds 1,73.",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "createdAt": 1797520764132,
-  "bot": "skud"
+  "bot": "skud",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217h01",
@@ -321,11 +337,12 @@
   "prob": 51.2,
   "stake": 1,
   "why": "I ligaen tager Atalanta 3,9 og giver 6,0 væk, Mjällby AIF tager 4,5 og giver 5,1 væk pr. kamp. I Conference League er tallene 7,0/3,8 og 5,4/4,0. Kombineret forventer vi 4,9 + 5,0 = ca. 9,9 hjørnespark. Blandet halvt med bet365's odds: 51 %, fair odds 1,95. Præcis 9 er et eget marked.",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "createdAt": 1797523221781,
   "conf": "Lav",
-  "bot": "hjorne"
+  "bot": "hjorne",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217h02",
@@ -340,11 +357,12 @@
   "prob": 45.9,
   "stake": 1,
   "why": "I ligaen tager Braga 5,5 hjørnespark pr. kamp og giver 2,9 væk. KF Egnatia tager 4,8 pr. kamp (ligaen har ingen tal for, hvor mange de giver væk, så der bruger vi Conference League-tallet). I Conference League (taget/givet væk) er tallene 6,2/2,8 og 5,4/4,0. Kombineret forventer vi 4,9 + 4,1 = ca. 9,0 hjørnespark. Blandet halvt med bet365's odds: 46 %, fair odds 2,18. Præcis 9 er et eget marked. Ligatal fra en svag liga vægter kun 25 %.",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "createdAt": 1797523221781,
   "conf": "Lav",
-  "bot": "hjorne"
+  "bot": "hjorne",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217h03",
@@ -359,11 +377,12 @@
   "prob": 49.4,
   "stake": 1,
   "why": "I ligaen tager Ajax 5,9 og giver 4,1 væk, Getafe tager 3,9 og giver 5,6 væk pr. kamp. I Conference League er tallene 5,8/4,0 og 7,4/3,4. Kombineret forventer vi 5,3 + 4,7 = ca. 10,0 hjørnespark. Blandet halvt med bet365's odds: 49 %, fair odds 2,03. Præcis 10 er et eget marked.",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "createdAt": 1797523221781,
   "conf": "Lav",
-  "bot": "hjorne"
+  "bot": "hjorne",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217h04",
@@ -378,12 +397,13 @@
   "prob": 47.7,
   "stake": 1,
   "why": "I ligaen tager Monaco 4,2 hjørnespark pr. kamp og giver 4,6 væk. Lincoln Red Imps tager 8,0 pr. kamp (ligaen har ingen tal for, hvor mange de giver væk, så der bruger vi Conference League-tallet). I Conference League (taget/givet væk) er tallene 4,0/7,0 og 0,8/9,8. Kombineret forventer vi 7,0 + 4,1 = ca. 11,1 hjørnespark. Blandet halvt med bet365's odds: 48 %, fair odds 2,10. Præcis 10 er et eget marked. Ligatal fra en svag liga vægter kun 25 %.",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "createdAt": 1797523221781,
   "conf": "Lav",
   "value": false,
-  "bot": "hjorne"
+  "bot": "hjorne",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217h05",
@@ -398,14 +418,15 @@
   "prob": 46.9,
   "stake": 1,
   "why": "I ligaen tager FC Midtjylland 4,9 og giver 4,3 væk, Hajduk Split tager 5,4 og giver 2,6 væk pr. kamp. I Conference League er tallene 5,2/4,6 og 4,4/2,4. Kombineret forventer vi 3,8 + 4,7 = ca. 8,5 hjørnespark. Blandet halvt med bet365's odds: 47 %, fair odds 2,13. Præcis 9 er et eget marked.",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "createdAt": 1797523221781,
   "conf": "Mellem",
   "value": true,
   "bot": "hjorne",
   "closeOdds": 2.37,
-  "closeAt": 1797533777080
+  "closeAt": 1797533777080,
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217h06",
@@ -420,11 +441,12 @@
   "prob": 41.9,
   "stake": 1,
   "why": "I ligaen tager Crvena Zvezda 5,4 og giver 3,2 væk, Trabzonspor tager 5,3 og giver 4,2 væk pr. kamp. I Conference League er tallene 6,2/3,6 og 6,0/4,2. Kombineret forventer vi 5,0 + 4,5 = ca. 9,4 hjørnespark. Blandet halvt med bet365's odds: 42 %, fair odds 2,39. Præcis 9 er et eget marked.",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "createdAt": 1797523221781,
   "conf": "Lav",
-  "bot": "hjorne"
+  "bot": "hjorne",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217h07",
@@ -439,11 +461,12 @@
   "prob": 43.3,
   "stake": 1,
   "why": "I ligaen tager Gent 4,7 og giver 4,5 væk, SK Brann tager 6,9 og giver 4,7 væk pr. kamp. I Conference League er tallene 5,4/5,0 og 6,8/4,0. Kombineret forventer vi 4,7 + 5,8 = ca. 10,5 hjørnespark. Blandet halvt med bet365's odds: 43 %, fair odds 2,31. Præcis 10 er et eget marked.",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "createdAt": 1797523221781,
   "conf": "Lav",
-  "bot": "hjorne"
+  "bot": "hjorne",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217h08",
@@ -458,11 +481,12 @@
   "prob": 41.3,
   "stake": 1,
   "why": "I ligaen tager Panathinaikos 6,9 og giver 2,6 væk, Brighton tager 4,7 og giver 4,7 væk pr. kamp. I Conference League er tallene 6,8/3,0 og 7,8/1,8. Kombineret forventer vi 5,2 + 4,4 = ca. 9,5 hjørnespark. Blandet halvt med bet365's odds: 41 %, fair odds 2,42. Præcis 9 er et eget marked.",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "createdAt": 1797523221781,
   "conf": "Lav",
-  "bot": "hjorne"
+  "bot": "hjorne",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217h09",
@@ -477,11 +501,12 @@
   "prob": 56.4,
   "stake": 1,
   "why": "I ligaen tager Pafos FC 5,4 hjørnespark pr. kamp (ligaen har ingen tal for, hvor mange de giver væk, så der bruger vi Conference League-tallet). Hearts tager 6,2 og giver 4,0 væk. I Conference League (taget/givet væk) er tallene 4,8/6,4 og 4,5/5,8. Kombineret forventer vi 4,9 + 6,0 = ca. 10,9 hjørnespark. Blandet halvt med bet365's odds: 56 %, fair odds 1,77. Præcis 9 er et eget marked.",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "createdAt": 1797523221781,
   "conf": "Lav",
-  "bot": "hjorne"
+  "bot": "hjorne",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217h10",
@@ -496,11 +521,12 @@
   "prob": 50.2,
   "stake": 1,
   "why": "I ligaen tager Lugano 5,7 og giver 4,7 væk, Sint-Truidense tager 6,1 og giver 4,0 væk pr. kamp. I Conference League er tallene 3,4/5,8 og 3,6/4,2. Kombineret forventer vi 4,4 + 5,1 = ca. 9,6 hjørnespark. Blandet halvt med bet365's odds: 50 %, fair odds 1,99. Præcis 10 er et eget marked.",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "createdAt": 1797523221781,
   "conf": "Lav",
-  "bot": "hjorne"
+  "bot": "hjorne",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217h11",
@@ -515,11 +541,12 @@
   "prob": 56.2,
   "stake": 1,
   "why": "I ligaen tager FC Twente 6,7 hjørnespark pr. kamp og giver 3,4 væk. Kairat Almaty tager 5,4 pr. kamp (ligaen har ingen tal for, hvor mange de giver væk, så der bruger vi Conference League-tallet). I Conference League (taget/givet væk) er tallene 6,2/1,6 og 3,4/4,6. Kombineret forventer vi 5,6 + 3,3 = ca. 8,9 hjørnespark. Blandet halvt med bet365's odds: 56 %, fair odds 1,78. Præcis 10 er et eget marked. Ligatal fra en svag liga vægter kun 25 %.",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "createdAt": 1797523221781,
   "conf": "Lav",
-  "bot": "hjorne"
+  "bot": "hjorne",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217h12",
@@ -534,11 +561,12 @@
   "prob": 49.6,
   "stake": 1,
   "why": "I ligaen tager Borac Banja Luka 5,9 hjørnespark pr. kamp (ligaen har ingen tal for, hvor mange de giver væk, så der bruger vi Conference League-tallet). Riga FC tager 6,0 og giver 2,6 væk. I Conference League (taget/givet væk) er tallene 4,6/6,0 og 3,8/5,4. Kombineret forventer vi 4,8 + 5,2 = ca. 10,0 hjørnespark. Blandet halvt med bet365's odds: 50 %, fair odds 2,02. Præcis 9 er et eget marked. Ligatal fra en svag liga vægter kun 25 %.",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "createdAt": 1797523221781,
   "conf": "Lav",
-  "bot": "hjorne"
+  "bot": "hjorne",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217h13",
@@ -553,14 +581,15 @@
   "prob": 54.1,
   "stake": 1,
   "why": "I ligaen tager CS U Craiova 4,2 og giver 3,1 væk, FC København tager 4,8 og giver 3,1 væk pr. kamp. I Conference League er tallene 3,6/5,2 og 4,2/2,6. Kombineret forventer vi 3,4 + 4,2 = ca. 7,7 hjørnespark. Blandet halvt med bet365's odds: 54 %, fair odds 1,85. Præcis 9 er et eget marked.",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "createdAt": 1797523221781,
   "conf": "Mellem",
   "value": true,
   "bot": "hjorne",
   "closeOdds": 2.1,
-  "closeAt": 1797533777080
+  "closeAt": 1797533777080,
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217h14",
@@ -575,11 +604,12 @@
   "prob": 49.5,
   "stake": 1,
   "why": "I ligaen tager FK Jablonec 5,1 hjørnespark pr. kamp og giver 4,3 væk. FC Iberia 1999 tager 4,2 pr. kamp (ligaen har ingen tal for, hvor mange de giver væk, så der bruger vi Conference League-tallet). I Conference League (taget/givet væk) er tallene 3,2/6,0 og 1,6/5,4. Kombineret forventer vi 4,9 + 3,6 = ca. 8,5 hjørnespark. Blandet halvt med bet365's odds: 50 %, fair odds 2,02. Præcis 9 er et eget marked. Ligatal fra en svag liga vægter kun 25 %.",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "createdAt": 1797523221781,
   "conf": "Lav",
-  "bot": "hjorne"
+  "bot": "hjorne",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217h15",
@@ -594,11 +624,12 @@
   "prob": 48.8,
   "stake": 1,
   "why": "I ligaen tager FC Nordsjælland 5,7 og giver 3,2 væk, KuPS tager 6,3 og giver 4,1 væk pr. kamp. I Conference League er tallene 4,6/3,2 og 3,8/7,6. Kombineret forventer vi 6,0 + 3,8 = ca. 9,8 hjørnespark. Blandet halvt med bet365's odds: 49 %, fair odds 2,05. Præcis 10 er et eget marked. Ligatal fra en svag liga vægter kun 25 %.",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "createdAt": 1797523221781,
   "conf": "Lav",
-  "bot": "hjorne"
+  "bot": "hjorne",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217h16",
@@ -613,11 +644,12 @@
   "prob": 49.6,
   "stake": 1,
   "why": "I ligaen tager Inter Club d'Escaldes 7,4 hjørnespark pr. kamp (ligaen har ingen tal for, hvor mange de giver væk, så der bruger vi Conference League-tallet). AGF tager 6,4 og giver 4,0 væk. I Conference League (taget/givet væk) er tallene 2,6/6,2 og 3,4/6,0. Kombineret forventer vi 4,3 + 5,7 = ca. 10,0 hjørnespark. Blandet halvt med bet365's odds: 50 %, fair odds 2,01. Præcis 9 er et eget marked. Ligatal fra en svag liga vægter kun 25 %.",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "createdAt": 1797523221781,
   "conf": "Lav",
-  "bot": "hjorne"
+  "bot": "hjorne",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217h17",
@@ -632,11 +664,12 @@
   "prob": 40.7,
   "stake": 1,
   "why": "I ligaen tager CSKA Sofia 7,1 hjørnespark pr. kamp (ligaen har ingen tal for, hvor mange de giver væk, så der bruger vi Conference League-tallet). FC Thun tager 5,5 og giver 5,3 væk. I Conference League (taget/givet væk) er tallene 6,0/4,2 og 3,0/4,5. Kombineret forventer vi 5,6 + 4,3 = ca. 10,0 hjørnespark. Blandet halvt med bet365's odds: 41 %, fair odds 2,45. Præcis 10 er et eget marked. Ligatal fra en svag liga vægter kun 25 %.",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "createdAt": 1797523221781,
   "conf": "Lav",
-  "bot": "hjorne"
+  "bot": "hjorne",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217h18",
@@ -651,11 +684,12 @@
   "prob": 49.0,
   "stake": 1,
   "why": "I ligaen tager FK Kauno Zalgiris 5,7 hjørnespark pr. kamp (ligaen har ingen tal for, hvor mange de giver væk, så der bruger vi Conference League-tallet). SC Freiburg tager 4,3 og giver 3,8 væk. I Conference League (taget/givet væk) er tallene 2,2/6,2 og 4,6/4,0. Kombineret forventer vi 3,5 + 5,3 = ca. 8,8 hjørnespark. Blandet halvt med bet365's odds: 49 %, fair odds 2,04. Præcis 9 er et eget marked. Ligatal fra en svag liga vægter kun 25 %.",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "createdAt": 1797523221781,
   "conf": "Lav",
-  "bot": "hjorne"
+  "bot": "hjorne",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217k19",
@@ -670,11 +704,12 @@
   "prob": 56.4,
   "stake": 1,
   "why": "Dommer Antoni Bandić har givet 5,5 kort pr. kamp i karrieren (32 kampe) og 4,7 i UEFA i år. Holdenes kampe (liga + Europa) har i snit 5,0 kort. Forventet 5,3 kort (+5 % fordi Getafe skal vinde). Chance 56 %, fair odds 1,77.",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "createdAt": 1797523221781,
   "conf": "Lav",
-  "bot": "kort"
+  "bot": "kort",
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217k20",
@@ -689,14 +724,15 @@
   "prob": 50.0,
   "stake": 1,
   "why": "Dommer Miloš Milanović har givet 5,5 kort pr. kamp i karrieren (124 kampe) og 5,3 i UEFA i år. Holdenes kampe (liga + Europa) har i snit 4,3 kort. Forventet 4,8 kort. Chance 50 %, fair odds 2,00.",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "createdAt": 1797523221781,
   "conf": "Mellem",
   "value": false,
   "bot": "kort",
   "closeOdds": 2.1,
-  "closeAt": 1797533777080
+  "closeAt": 1797533777080,
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217s02",
@@ -711,13 +747,14 @@
   "prob": 76.3,
   "stake": 1,
   "why": "Vi forventer ca. 10,9 hjørnespark (Hearts tager 6,2 i ligaen, Pafos giver 6,4 væk i Conference League). Chancen for mindst 8 er 76 %, blandet halvt med bet365's odds. Oddsen 1,30 er fair: vores 76 % svarer til fair odds 1,31.",
-  "status": "open",
+  "status": "won",
   "pick": true,
   "createdAt": 1797523800457,
   "conf": "Høj",
   "bot": "hjorne",
   "closeOdds": 1.25,
-  "closeAt": 1797533777080
+  "closeAt": 1797533777080,
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217s01",
@@ -732,7 +769,7 @@
   "prob": 76.6,
   "stake": 1,
   "why": "Panathinaikos får 2,2 og Brighton 2,5 kort i forventning (liga + Europa, justeret for dommer Milanović, der giver 5,5 kort pr. kamp i karrieren). Chancen for mindst ét kort til hvert hold er 77 %.",
-  "status": "open",
+  "status": "won",
   "pick": true,
   "fill": true,
   "fillWhy": "Kun 1 spil havde fair odds i dag. Det her er blandt dagens sikreste: 77 % chance, men oddsen 1,22 svarer til 82 %, så den er ca. 7 % for lav. Vi tager det med, fordi det er et af dagens sikreste spil.",
@@ -740,7 +777,8 @@
   "conf": "Mellem",
   "bot": "kort",
   "closeOdds": 1.22,
-  "closeAt": 1797533777080
+  "closeAt": 1797533777080,
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217s03",
@@ -755,7 +793,7 @@
   "prob": 72.2,
   "stake": 1,
   "why": "Vi forventer ca. 9,9 hjørnespark (Atalanta tager 7,0 i Conference League, Mjällby giver 5,1 væk i ligaen). Chancen for mindst 8 er 72 %.",
-  "status": "open",
+  "status": "won",
   "pick": true,
   "fill": true,
   "fillWhy": "Kun 1 spil havde fair odds i dag. 72 % chance, men oddsen 1,30 svarer til 77 %, så den er ca. 6 % for lav. Vi tager det med, fordi det er et af dagens sikreste spil.",
@@ -763,7 +801,8 @@
   "conf": "Mellem",
   "bot": "hjorne",
   "closeOdds": 1.25,
-  "closeAt": 1797533777080
+  "closeAt": 1797533777080,
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217r01",
@@ -780,12 +819,13 @@
   "bot": "resultat",
   "why": "ClubElo rater holdene næsten ens (1573 mod 1571). Formen er også med: Pafos har 6 sejre i de seneste 8 (16-7 i mål), Hearts 6 af 8 (28-10, bl.a. 3-1 mod Celtic). Hearts får mere ekstra styrke for formen, men modellen giver stadig Pafos 43 %, bet365 32 %. Samlet 36 %, fair odds 2,75. Ingen tidligere indbyrdes opgør.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
   "createdAt": 1797528001267,
   "closeOdds": 2.75,
-  "closeAt": 1797533777080
+  "closeAt": 1797533777080,
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217r02",
@@ -802,12 +842,13 @@
   "bot": "resultat",
   "why": "Gent har Elo 1641 mod Branns 1566, men begge er i dårlig form (Gent 2 sejre i 8, Brann 3 i 8). Modellen giver Gent 55 %, bet365 46 %. Samlet 49 %, fair odds 2,02. Ingen reel værdi.",
   "conf": "Lav",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
   "createdAt": 1797528001267,
   "closeOdds": 1.85,
-  "closeAt": 1797533777080
+  "closeAt": 1797533777080,
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217r03",
@@ -824,12 +865,13 @@
   "bot": "resultat",
   "why": "Lugano har Elo 1662 mod 1635, men kun 2 sejre i de seneste 8 kampe (10-14 i mål), mens Sint-Truiden har 17-11. Med formen giver modellen Lugano 42 %, bet365 41 %. Samlet 41 %, fair odds 2,43. Ingen værdi.",
   "conf": "Lav",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
   "createdAt": 1797528001267,
   "closeOdds": 2.2,
-  "closeAt": 1797533777080
+  "closeAt": 1797533777080,
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217g01",
@@ -846,12 +888,13 @@
   "bot": "mal",
   "why": "Kairat scorer kun 0,8 mål pr. kamp i Conference League, og holdene har tilsammen et lavere målsnit end bet365 regner med. Modellen giver under 2,5 mål 34 %, bet365 27 %. Samlet 30 %, fair odds 3,33.",
   "conf": "Lav",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
   "createdAt": 1797528001267,
   "closeOdds": 3.5,
-  "closeAt": 1797533777080
+  "closeAt": 1797533777080,
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217g02",
@@ -868,12 +911,13 @@
   "bot": "mal",
   "why": "Mjällby har kun lukket 3 mål ind i 5 Conference League-kampe. Modellen forventer 2,8 + 0,6 mål og giver under 2,5 mål 34 %, bet365 26 %. Samlet 29 %, fair odds 3,42.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
   "createdAt": 1797528001267,
   "closeOdds": 3.6,
-  "closeAt": 1797533777080
+  "closeAt": 1797533777080,
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217g03",
@@ -890,12 +934,13 @@
   "bot": "mal",
   "why": "Braga scorer kun 1,2 mål pr. kamp i Conference League og ligaen. Modellen giver under 2,5 mål 42 %, bet365 33 %. Samlet 36 %, fair odds 2,75.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
   "createdAt": 1797528001267,
   "closeOdds": 2.6,
-  "closeAt": 1797533777080
+  "closeAt": 1797533777080,
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217l01",
@@ -912,12 +957,13 @@
   "bot": "longshot",
   "why": "ClubElo har holdene næsten lige stærke (1529 mod 1540). Thun er i svag form (2 sejre i 8, 16-20 i mål), men bet365 giver dem kun 18 %. Modellen siger 31 %. Samlet 23 %, fair odds 4,27. Lucky Lotte-spil: tabes oftest.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
   "createdAt": 1797528001267,
   "closeOdds": 4.75,
-  "closeAt": 1797533777080
+  "closeAt": 1797533777080,
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217l02",
@@ -934,12 +980,13 @@
   "bot": "longshot",
   "why": "Bet365 regner med mange mål, men Monaco har kun 1,4 mål pr. ligakamp, og storfavoritter slapper ofte af efter 2-0. Modellen giver under 2,5 mål 28 %, bet365 17 %. Samlet 21 %, fair odds 4,67.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
   "createdAt": 1797528001267,
   "closeOdds": 5.5,
-  "closeAt": 1797533777080
+  "closeAt": 1797533777080,
+  "settledAt": 1797544822732
  },
  {
   "id": "p20261217l03",
@@ -956,11 +1003,12 @@
   "bot": "longshot",
   "why": "Twente er i dårlig form (tabt 3 af de seneste 4, 11-11 i mål de sidste 8), og Kairat har spillet 4 uafgjorte i 8. Modellen giver uafgjort 17 %, bet365 11 %. Samlet 13,5 %, fair odds 7,4. Et rent langskud.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
   "createdAt": 1797528001267,
   "closeOdds": 8.5,
-  "closeAt": 1797533777080
+  "closeAt": 1797533777080,
+  "settledAt": 1797544822732
  }
 ]

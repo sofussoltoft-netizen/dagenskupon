@@ -11,7 +11,9 @@
   "apps": 13,
   "ref": 4.58,
   "prob": 36,
-  "why": "Jilmar Torres har fået 7 gule kort i 13 kampe denne sæson (liga + Conference League). Dommeren giver i snit 4,58 kort pr. kamp. Står i den forventede startopstilling."
+  "why": "Jilmar Torres har fået 7 gule kort i 13 kampe denne sæson (liga + Conference League). Dommeren giver i snit 4,58 kort pr. kamp. Står i den forventede startopstilling.",
+  "status": "lost",
+  "settledAt": 1797544822732
  },
  {
   "id": "y2026121702",
@@ -26,7 +28,9 @@
   "ref": 5.48,
   "prob": 33.6,
   "why": "Chema Andrés har fået 5 gule kort i 11 kampe denne sæson (liga + Conference League). Dommeren giver i snit 5,48 kort pr. kamp. Står i den forventede startopstilling.",
-  "odds": 3.1
+  "odds": 3.1,
+  "status": "won",
+  "settledAt": 1797544822732
  },
  {
   "id": "y2026121703",
@@ -40,7 +44,9 @@
   "apps": 19,
   "ref": 5.55,
   "prob": 33.5,
-  "why": "Stefan Gudelj har fået 8 gule kort i 19 kampe denne sæson (liga + Conference League). Dommeren giver i snit 5,55 kort pr. kamp. Står i den forventede startopstilling."
+  "why": "Stefan Gudelj har fået 8 gule kort i 19 kampe denne sæson (liga + Conference League). Dommeren giver i snit 5,55 kort pr. kamp. Står i den forventede startopstilling.",
+  "status": "lost",
+  "settledAt": 1797544822732
  },
  {
   "id": "y2026121704",
@@ -54,7 +60,9 @@
   "apps": 17,
   "ref": 4.96,
   "prob": 31.1,
-  "why": "Nelson Ishiwatari har fået 7 gule kort i 17 kampe denne sæson (liga + Conference League). Dommeren giver i snit 4,96 kort pr. kamp. Står i den forventede startopstilling."
+  "why": "Nelson Ishiwatari har fået 7 gule kort i 17 kampe denne sæson (liga + Conference League). Dommeren giver i snit 4,96 kort pr. kamp. Står i den forventede startopstilling.",
+  "status": "won",
+  "settledAt": 1797544822732
  },
  {
   "id": "y2026121705",
@@ -68,7 +76,9 @@
   "apps": 9,
   "ref": 4.6,
   "prob": 30,
-  "why": "Sergio Barcia har fået 4 gule kort i 9 kampe denne sæson (liga + Conference League). Dommeren giver i snit 4,6 kort pr. kamp. Står i den forventede startopstilling."
+  "why": "Sergio Barcia har fået 4 gule kort i 9 kampe denne sæson (liga + Conference League). Dommeren giver i snit 4,6 kort pr. kamp. Står i den forventede startopstilling.",
+  "status": "lost",
+  "settledAt": 1797544822732
  },
  {
   "id": "y2026121706",
@@ -82,7 +92,9 @@
   "apps": 32,
   "ref": 4.12,
   "prob": 29.5,
-  "why": "Vahid Selimović har fået 13 gule kort i 32 kampe denne sæson (liga + Conference League). Dommeren giver i snit 4,12 kort pr. kamp. Står i den forventede startopstilling."
+  "why": "Vahid Selimović har fået 13 gule kort i 32 kampe denne sæson (liga + Conference League). Dommeren giver i snit 4,12 kort pr. kamp. Står i den forventede startopstilling.",
+  "status": "lost",
+  "settledAt": 1797544822732
  },
  {
   "id": "y2026121707",
@@ -96,7 +108,9 @@
   "apps": 17,
   "ref": 5.48,
   "prob": 28.8,
-  "why": "Olivier Boscagli har fået 6 gule kort i 17 kampe denne sæson (liga + Conference League). Dommeren giver i snit 5,48 kort pr. kamp. Står i den forventede startopstilling."
+  "why": "Olivier Boscagli har fået 6 gule kort i 17 kampe denne sæson (liga + Conference League). Dommeren giver i snit 5,48 kort pr. kamp. Står i den forventede startopstilling.",
+  "status": "lost",
+  "settledAt": 1797544822732
  },
  {
   "id": "y2026121708",
@@ -111,7 +125,9 @@
   "ref": 5.55,
   "prob": 28.8,
   "why": "Stefan Savić har fået 5 gule kort i 14 kampe denne sæson (liga + Conference League). Dommeren giver i snit 5,55 kort pr. kamp. Starter IKKE i den bekræftede startopstilling.",
-  "warn": "Starter ikke i dag"
+  "warn": "Starter ikke i dag",
+  "status": "void",
+  "settledAt": 1797544822732
  },
  {
   "id": "y2026121709",
@@ -125,7 +141,9 @@
   "apps": 7,
   "ref": 4.58,
   "prob": 28.2,
-  "why": "Anwar Hernandez har fået 3 gule kort i 7 kampe denne sæson (liga + Conference League). Dommeren giver i snit 4,58 kort pr. kamp. Står i den forventede startopstilling."
+  "why": "Anwar Hernandez har fået 3 gule kort i 7 kampe denne sæson (liga + Conference League). Dommeren giver i snit 4,58 kort pr. kamp. Står i den forventede startopstilling.",
+  "status": "lost",
+  "settledAt": 1797544822732
  },
  {
   "id": "y2026121710",
@@ -140,6 +158,8 @@
   "ref": 5.47,
   "prob": 28.1,
   "why": "Anton Gaaei har fået 3 gule kort i 8 kampe denne sæson (liga + Conference League). Dommeren giver i snit 5,47 kort pr. kamp. Starter IKKE i den bekræftede startopstilling.",
-  "warn": "Starter ikke i dag"
+  "warn": "Starter ikke i dag",
+  "status": "lost",
+  "settledAt": 1797544822732
  }
 ]

@@ -1,1 +1,56 @@
-{}
+{
+ "skud": {
+  "n": 15,
+  "won": 5,
+  "expected": 9.2,
+  "brier": 0.286,
+  "roi": -56.9,
+  "clv": null,
+  "weight": 0.71
+ },
+ "hjorne": {
+  "n": 20,
+  "won": 9,
+  "expected": 10.2,
+  "brier": 0.219,
+  "roi": -15.8,
+  "clv": 2.0,
+  "weight": 0.96
+ },
+ "kort": {
+  "n": 3,
+  "won": 1,
+  "expected": 1.8,
+  "brier": 0.208,
+  "roi": -59.3,
+  "clv": 0.0,
+  "weight": 0.88
+ },
+ "resultat": {
+  "n": 3,
+  "won": 2,
+  "expected": 1.3,
+  "brier": 0.245,
+  "roi": 45.0,
+  "clv": 6.9,
+  "weight": 1.27
+ },
+ "mal": {
+  "n": 3,
+  "won": 1,
+  "expected": 1.0,
+  "brier": 0.236,
+  "roi": 16.7,
+  "clv": 3.5,
+  "weight": 1.08
+ },
+ "longshot": {
+  "n": 3,
+  "won": 0,
+  "expected": 0.6,
+  "brier": 0.04,
+  "roi": -100.0,
+  "clv": 3.5,
+  "weight": 0.96
+ }
+}
