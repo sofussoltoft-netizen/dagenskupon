@@ -47,6 +47,7 @@ nav .l a:hover{color:#fff;background:#ffffff14}
 .panel{border-radius:24px;padding:clamp(16px,2.4vw,28px)}
 .panel.safe{background:linear-gradient(135deg,#ffffff10,#ffffff04);border:1px solid #ffffff1f}
 .panel.vv{background:linear-gradient(135deg,#ffd60a26,#ffd60a08);border:1px solid #ffd60a55}
+.bet.none{display:grid;place-content:center;text-align:center;gap:6px;min-height:220px;background:#ffffff0d;border:1px dashed #ffffff40;color:#ffffffcc;box-shadow:none}.bet.none p{margin:0;font-size:14px;opacity:.8}
 .panel.mix,.panel.kups{background:linear-gradient(135deg,#ffffff10,#ffffff04);border:1px solid #ffffff1f}
 .eyebrow{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:10px}
 .safe .eyebrow{background:#3ddc8426;color:#7ef0b0}
@@ -356,8 +357,8 @@ function render(){
   $('value3').innerHTML=val.length?val.map(betCard).join(''):'<div class="empty">Ingen spil med værdi i dag.</div>';
   const cw=p=>p.conf=='Høj'?1:p.conf=='Lav'?0.4:0.8;
   const mixS=p=>p.prob/100+3*cw(p)*Math.min(edge(p),0.15);
-  const mix=[];for(const p of today.filter(p=>p.value&&edge(p)>0&&p.odds>=1.15&&!top.some(t=>t.id==p.id)&&!val.includes(p)).sort((a,b)=>mixS(b)-mixS(a))){if(mix.length>=3)break;if(!sameMatch(mix,p))mix.push(p)}
-  $('mix3').innerHTML=mix.length?mix.map(betCard).join(''):'<div class="empty">Ingen spil i dag.</div>';
+  const mix=[];for(const p of today.filter(p=>p.value&&edge(p)>0&&p.conf!='Lav'&&p.odds>=1.15&&!top.some(t=>t.id==p.id)&&!val.includes(p)).sort((a,b)=>mixS(b)-mixS(a))){if(mix.length>=3)break;if(!sameMatch(mix,p))mix.push(p)}
+  $('mix3').innerHTML=mix.map(betCard).join('')+'<div class="bet none"><b>Der er ikke flere i dag</b><p>Ingen andre spil har både god chance og plus i værdi i dag. Vi viser hellere færre spil end dårlige spil.</p></div>'.repeat(3-mix.length);
   $('trackSafe').innerHTML=trackRows(p=>p.pick===true||p.pick===1);
   $('trackVal').innerHTML=trackRows(p=>p.value===true);
   const rest=today.filter(p=>!top.some(t=>t.id==p.id)&&!val.includes(p)).sort(sortBy=='val'?(a,b)=>edge(b)-edge(a):(a,b)=>b.prob-a.prob).slice(0,10);
