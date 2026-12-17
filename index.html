@@ -301,7 +301,7 @@ function render(){
   const yc=cards.filter(c=>c.date==TODAY).sort((a,b)=>b.prob-a.prob).slice(0,10);
   $('yellow').innerHTML=yc.length?yc.map((c,i)=>`<details class="item"><summary style="grid-template-columns:28px minmax(0,1.4fr) minmax(0,1.4fr) 70px 96px 20px">
     <span class="tm">${i+1}</span><span class="m">${esc(c.player)}<small>${esc(c.team)}</small></span><span class="s">${esc(c.match)}<small>${esc(c.time||'')} · ${esc(c.league)}</small></span>
-    <span class="o">${dk(c.prob,0)} %</span><span class="val lo">Fair ${dk(100/c.prob)}</span></summary><div class="body"><p>${esc(c.why)}</p><div><p>Spil kun, hvis oddsen hos bookmakeren er højere end fair odds (${dk(100/c.prob)}).</p></div></div></details>`).join('')
+    <span class="o">${dk(c.prob,0)} %</span>${c.odds?`<span class="val ${valCls(c.prob/100*c.odds-1)}">bet365 ${dk(c.odds)}</span>`:`<span class="val lo">Fair ${dk(100/c.prob)}</span>`}</summary><div class="body"><p>${esc(c.why)}</p><div><p>Fair odds ${dk(100/c.prob)}.${c.odds?` bet365 giver ${dk(c.odds)} (værdi ${sgn(c.prob/100*c.odds-1)}).`:' bet365 har ingen odds på ham i dag. Spil kun, hvis du finder en odds over fair odds.'}</p></div></div></details>`).join('')
     :'<div class="empty">Ingen kortdata for spillere i dag.</div>';
   const pickLegs=(src)=>{const l=[];for(const p of src){if(!sameMatch(l,p))l.push(p)}return l.slice(0,3)};
   renderBots();
