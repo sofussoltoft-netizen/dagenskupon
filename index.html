@@ -103,7 +103,7 @@ nav .l a:hover{color:#fff;background:#ffffff14}
 .why p{margin:4px 0 6px;font-size:14px;color:var(--mute)}
 .why dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:13px;margin:6px 0}
 .why dt{color:var(--mute)}.why dd{margin:0;font-weight:600}
-.res{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px;width:fit-content}.res.won{background:#1fa463;color:#fff}.res.lost{background:#c62828;color:#fff}.res.void{background:#8a8a8a;color:#fff}
+.rb{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px;width:fit-content}.rb.won{background:#1fa463;color:#fff}.rb.lost{background:#c62828;color:#fff}.rb.void{background:#8a8a8a;color:#fff}
 .warn{font-size:13px;font-weight:700;color:light-dark(#8a1416,#ffb3b4);margin-top:-6px}
 .fill{display:inline-block;background:#fff3cd;color:#7a5200;border:1px solid #f0d27a;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;justify-self:start}
 .fillwhy{font-size:13px;color:#7a5200;margin:6px 0 0}
@@ -305,7 +305,7 @@ const EX=[
 let all=[],lg='Alle',isEx=false;
 
 const RES={won:'✓ Gik hjem',lost:'✗ Tabt',void:'Annulleret'};
-function resB(p){return p&&RES[p.status]?`<span class="res ${p.status}">${RES[p.status]}</span>`:''}
+function resB(p){return p&&RES[p.status]?`<span class="rb ${p.status}">${RES[p.status]}</span>`:''}
 function betCard(p){
   const e=edge(p),b=botOf(p);
   return`<article class="bet">${p.ex?'<span class="ex">Eksempel</span>':''}
@@ -323,13 +323,13 @@ const sameMatch=(l,p)=>l.some(x=>x.match==p.match);
 function rec(list){let w=0,u=0;list.forEach(p=>{const st=+p.stake||1;if(p.status=='won'){w++;u+=st*(p.odds-1)}else u-=st});return{n:list.length,w,u}}
 function trackRows(f){
   const s=all.filter(p=>f(p)&&(p.status=='won'||p.status=='lost'));
-  return[['I går',p=>p.date==day(-1)],['Sidste 7 dage',p=>p.date>=day(-7)&&p.date<TODAY],['Sidste 30 dage',p=>p.date>=day(-30)&&p.date<TODAY]].map(([t,g])=>{const r=rec(s.filter(g));
+  const o=SHOW!=TODAY?1:0,last=day(o-1);return[[o?'I dag':'I går',p=>p.date==last],['Sidste 7 dage',p=>p.date>=day(o-7)&&p.date<=last],['Sidste 30 dage',p=>p.date>=day(o-30)&&p.date<=last]].map(([t,g])=>{const r=rec(s.filter(g));
   return`<div class="tr"><span>${t}</span><b class="${r.n&&r.u>0?'pos':''}">${r.n?`${r.w}/${r.n}`:'–'}</b><small>${r.n?`${Math.round(r.w/r.n*100)} % ramt · ${r.u>=0?'+':''}${dk(r.u,1)} units`:'Ingen afgjorte spil endnu'}</small></div>`}).join('');
 }
 function kupon(title,legs,txt){
   if(!legs.length)return'';const o=legs.reduce((a,p)=>a*p.odds,1),pr=legs.reduce((a,p)=>a*p.prob/100,1);
   const ks=legs.some(p=>p.status=='lost')?'lost':legs.every(p=>p.status=='won'||p.status=='void')&&legs.some(p=>p.status=='won')?'won':'';
-  return`<div class="kp"><h3>${title} ${ks?`<span class="res ${ks}">${ks=='won'?'✓ Kuponen gik hjem':'✗ Kuponen tabte'}</span>`:''}</h3><p class="lead" style="margin:0">${txt}</p><ol>${legs.map(p=>`<li><b>${esc(p.sel)}</b> @ ${dk(p.odds)} ${resB(p)}<small>${esc(p.match)} · ${esc(p.time||'')} · ${dk(p.prob,0)} % chance</small></li>`).join('')}</ol>
+  return`<div class="kp"><h3>${title} ${ks?`<span class="rb ${ks}">${ks=='won'?'✓ Kuponen gik hjem':'✗ Kuponen tabte'}</span>`:''}</h3><p class="lead" style="margin:0">${txt}</p><ol>${legs.map(p=>`<li><b>${esc(p.sel)}</b> @ ${dk(p.odds)} ${resB(p)}<small>${esc(p.match)} · ${esc(p.time||'')} · ${dk(p.prob,0)} % chance</small></li>`).join('')}</ol>
   <div class="tot"><div class="odds"><small>Samlet odds</small>${dk(o)}</div><div style="text-align:right"><small style="color:var(--mute)">Chance for at alle går hjem</small><br><b>${dk(pr*100,0)} %</b></div></div></div>`;
 }
 function render(){
