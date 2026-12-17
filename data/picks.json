@@ -682,9 +682,9 @@
   "stake": 1,
   "why": "Panathinaikos får 2,2 og Brighton 2,5 kort i forventning (liga + Europa, justeret for dommer Milanović, der giver 5,5 kort pr. kamp i karrieren). Chancen for mindst ét kort til hvert hold er 77 %.",
   "status": "open",
-  "pick": false,
+  "pick": true,
   "fill": true,
-  "fillWhy": "Kun 1 spil havde fair odds i dag. Det her er det næstsikreste: 77 % chance, men oddsen 1,22 svarer til 82 %, så den er ca. 7 % for lav.",
+  "fillWhy": "Kun 1 spil havde fair odds i dag. Det her er blandt dagens sikreste: 77 % chance, men oddsen 1,22 svarer til 82 %, så den er ca. 7 % for lav. Vi tager det med, fordi det er et af dagens sikreste spil.",
   "createdAt": 1797523908010,
   "conf": "Mellem"
  },
@@ -702,9 +702,9 @@
   "stake": 1,
   "why": "Vi forventer ca. 9,9 hjørnespark (Atalanta tager 7,0 i Conference League, Mjällby giver 5,1 væk i ligaen). Chancen for mindst 8 er 72 %.",
   "status": "open",
-  "pick": false,
+  "pick": true,
   "fill": true,
-  "fillWhy": "Kun 1 spil havde fair odds i dag. 72 % chance, men oddsen 1,30 svarer til 77 %, så den er ca. 6 % for lav.",
+  "fillWhy": "Kun 1 spil havde fair odds i dag. 72 % chance, men oddsen 1,30 svarer til 77 %, så den er ca. 6 % for lav. Vi tager det med, fordi det er et af dagens sikreste spil.",
   "createdAt": 1797523908010,
   "conf": "Mellem"
  }

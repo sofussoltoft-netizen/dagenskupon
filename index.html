@@ -154,7 +154,7 @@ footer .logo{font-size:22px}
     <aside class="track" aria-label="Træfsikkerhed">
       <h2>Vores træfsikkerhed</h2>
       <div id="track"></div>
-      <p>Kun de sikre spil til fair odds tæller (ikke dem med gult skilt). Alle afgjorte spil er med, også de tabte.</p>
+      <p>Dagens 3 sikreste spil tæller, også dem med gult skilt. Alle afgjorte spil er med, også de tabte.</p>
     </aside>
   </div>
 </section>
@@ -258,7 +258,7 @@ function betCard(p){
   const e=edge(p),b=botOf(p);
   return`<article class="bet">${p.ex?'<span class="ex">Eksempel</span>':''}
   <div class="meta"><span>${esc(p.league)} · ${esc(p.time||'')}</span><span>${esc(b.name)}</span></div>
-  ${p.fill?`<span class="fill">Under fair odds</span><p class="fillwhy">${esc(p.fillWhy||'Der var ikke 3 sikre spil til fair odds i dag. Det her er det næstbedste, men oddsen er lidt for lav.')}</p>`:''}
+  ${p.fill?`<span class="fill">Blandt dagens sikreste, men under fair odds</span><p class="fillwhy">${esc(p.fillWhy||'Der var ikke 3 sikre spil til fair odds i dag. Det her er et af de sikreste, men oddsen er lidt for lav.')}</p>`:''}
   <h3>${esc(p.match)}</h3><div class="sel">${esc(p.sel)}</div>
   <div class="row"><div class="odds"><small>Odds hos ${esc(p.book)}</small>${dk(p.odds)}</div><span class="val ${valCls(e)}">Værdi ${sgn(e)}</span></div>
   <div class="meter"><div class="l"><span>Chance for at vinde <b>${dk(p.prob,0)} %</b></span><span>Sikkerhed <b>${conf(p)}</b></span></div><div class="t"><i style="width:${Math.min(100,+p.prob)}%"></i></div></div>
