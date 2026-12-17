@@ -1,4 +1,4 @@
-"""Dagens Kupon goal/result model (Resultat-Rikke, Mål-Mads, Lucky Lotte).
+"""Kupon Klubben goal/result model (Resultat-Rikke, Mål-Mads, Lucky Lotte).
 
 Input JSON (list of matches):
  {"match": "A – B", "elo_h": 1723, "elo_a": 1653,          # ClubElo (null = derive from market)
