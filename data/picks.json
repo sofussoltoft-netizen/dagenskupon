@@ -358,7 +358,7 @@
   "pick": false,
   "createdAt": 1797523221781,
   "conf": "Lav",
-  "value": true
+  "value": false
  },
  {
   "id": "p20261217h05",
@@ -521,7 +521,8 @@
   "status": "open",
   "pick": false,
   "createdAt": 1797523221781,
-  "conf": "Mellem"
+  "conf": "Mellem",
+  "value": true
  },
  {
   "id": "p20261217h14",
