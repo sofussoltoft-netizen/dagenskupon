@@ -12,7 +12,7 @@ solve goal supremacy so the Dixon-Coles score matrix matches the Elo expectation
 import json, math, sys
 HFA = 60          # Elo home advantage in Europe
 RHO = -0.10       # Dixon-Coles low-score correction
-W_MODEL = 0.4     # weight of our model vs bookmaker (no-vig); raise when calibration proves us right
+W_MODEL = 0.1  # backtest 17/12 (13.604 kampe): every model weight > 0 made 1X2 and O/U 2.5 worse than bet365 no-vig; value bets lost 13-30 %
 
 def pois(l, k): return math.exp(-l) * l**k / math.factorial(k)
 
