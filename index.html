@@ -146,7 +146,7 @@ footer .logo{font-size:22px}
   <div class="wrap">
     <div>
       <div class="hhead"><h1>Dagens 3 sikreste bets</h1><span id="today"></span></div>
-      <p class="sub">Lave odds (1,20-1,60) med størst chance for at vinde. Værdien står ærligt på hvert kort.</p>
+      <p class="sub">Lave odds (1,20-1,60) med størst chance for at vinde, og kun hvor oddsen er fair eller bedre. Nogle dage er der færre end 3.</p>
       <div class="top3" id="top3"></div>
     </div>
     <aside class="track" aria-label="Træfsikkerhed">
@@ -268,8 +268,8 @@ function render(){
   let today=all.filter(p=>p.date==TODAY&&LEAGUES.includes(p.league));
   isEx=!today.length;if(isEx)today=EX;
   const flagged=today.filter(p=>p.pick);
-  const top=(flagged.length?flagged:today.filter(p=>p.odds>=1.2&&p.odds<=1.6&&edge(p)>=-0.07)).slice().sort((a,b)=>b.prob-a.prob).slice(0,3);
-  $('top3').innerHTML=top.length?top.map(betCard).join(''):'';
+  const top=(flagged.length?flagged:today.filter(p=>p.odds>=1.2&&p.odds<=1.6&&edge(p)>=-0.01)).slice().sort((a,b)=>b.prob-a.prob).slice(0,3);
+  $('top3').innerHTML=top.length?top.map(betCard).join(''):'<div class="empty">Ingen sikre spil til fair odds i dag.</div>';
   const vf=today.filter(p=>p.value&&!top.includes(p));
   const val=(vf.length?vf:today.filter(p=>!top.includes(p)&&edge(p)>0)).slice().sort((a,b)=>edge(b)-edge(a)).slice(0,3);
   $('value3').innerHTML=val.length?val.map(betCard).join(''):'<div class="empty">Ingen spil med værdi i dag.</div>';

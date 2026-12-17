@@ -651,24 +651,6 @@
   "value": true
  },
  {
-  "id": "p20261217s01",
-  "date": "2026-12-17",
-  "time": "21:00",
-  "league": "Conference League",
-  "book": "bet365",
-  "match": "Panathinaikos – Brighton",
-  "mkt": "Kort",
-  "sel": "Begge hold får et kort",
-  "odds": 1.22,
-  "prob": 76.6,
-  "stake": 1,
-  "why": "Panathinaikos får 2,2 og Brighton 2,5 kort i forventning (liga + Europa, justeret for dommer Milanović, der giver 5,5 kort pr. kamp i karrieren). Chancen for mindst ét kort til hvert hold er 77 %. Oddsen 1,22 svarer til 82 %, så den er lidt for lav (-7 %).",
-  "status": "open",
-  "pick": true,
-  "createdAt": 1797523800457,
-  "conf": "Høj"
- },
- {
   "id": "p20261217s02",
   "date": "2026-12-17",
   "time": "21:00",
@@ -680,28 +662,10 @@
   "odds": 1.3,
   "prob": 76.3,
   "stake": 1,
-  "why": "Vi forventer ca. 10,9 hjørnespark (Hearts tager 6,2 i ligaen, Pafos giver 6,4 væk i Conference League). Chancen for mindst 8 er 76 %, blandet halvt med bet365's odds. Oddsen er næsten fair (-1 %).",
+  "why": "Vi forventer ca. 10,9 hjørnespark (Hearts tager 6,2 i ligaen, Pafos giver 6,4 væk i Conference League). Chancen for mindst 8 er 76 %, blandet halvt med bet365's odds. Oddsen 1,30 er fair: vores 76 % svarer til fair odds 1,31.",
   "status": "open",
   "pick": true,
   "createdAt": 1797523800457,
   "conf": "Høj"
- },
- {
-  "id": "p20261217s03",
-  "date": "2026-12-17",
-  "time": "21:00",
-  "league": "Conference League",
-  "book": "bet365",
-  "match": "Atalanta – Mjällby AIF",
-  "mkt": "Hjørnespark",
-  "sel": "Over 7 hjørnespark (mindst 8)",
-  "odds": 1.3,
-  "prob": 72.2,
-  "stake": 1,
-  "why": "Vi forventer ca. 9,9 hjørnespark (Atalanta tager 7,0 i Conference League, Mjällby giver 5,1 væk i ligaen). Chancen for mindst 8 er 72 %. Oddsen er lidt for lav (-6 %).",
-  "status": "open",
-  "pick": true,
-  "createdAt": 1797523800457,
-  "conf": "Mellem"
  }
 ]
