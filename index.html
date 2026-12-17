@@ -47,6 +47,7 @@ nav .l a:hover{color:#fff;background:#ffffff14}
 .panel{border-radius:24px;padding:clamp(16px,2.4vw,28px)}
 .panel.safe{background:linear-gradient(135deg,#ffffff10,#ffffff04);border:1px solid #ffffff1f}
 .panel.vv{background:linear-gradient(135deg,#ffd60a26,#ffd60a08);border:1px solid #ffd60a55}
+.panel.mix,.panel.kups{background:linear-gradient(135deg,#ffffff10,#ffffff04);border:1px solid #ffffff1f}
 .eyebrow{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:10px}
 .safe .eyebrow{background:#3ddc8426;color:#7ef0b0}
 .vv .eyebrow{background:var(--yel);color:#111}
@@ -198,6 +199,13 @@ footer b{color:#fff}
       <p class="sub">En blanding af de sikreste spil og spillene med mest værdi. Ét spil pr. kamp. Alle spil på en kupon skal gå hjem.</p>
       <div class="kup" id="kup3"></div>
       <div class="dots" data-for="kup3"></div>
+    </div>
+    <div class="panel mix">
+      <span class="eyebrow">Chance + værdi</span>
+      <div class="hhead"><h2>Dagens 3 bedste spil</h2><span class="swipe-hint">Swipe →</span></div>
+      <p class="sub">De tre enkeltspil med den bedste blanding af høj chance og god værdi. Ét spil pr. kamp.</p>
+      <div class="top3" id="mix3"></div>
+      <div class="dots" data-for="mix3"></div>
     </div>
     <div class="panel vv">
       <span class="eyebrow">Mest værdi</span>
@@ -351,6 +359,10 @@ function render(){
   if(!isEx)dayScore(today,top);
   const vf=today.filter(p=>p.value&&!top.includes(p));
   const val=(vf.length?vf:today.filter(p=>!top.includes(p)&&edge(p)>0)).slice().sort((a,b)=>edge(b)-edge(a)).slice(0,3);
+  const cw=p=>p.conf=='Høj'?1:p.conf=='Lav'?0.4:0.8;
+  const mixS=p=>p.prob/100+3*cw(p)*Math.min(edge(p),0.15);
+  const mix=[];for(const p of today.filter(p=>edge(p)>=-0.06&&p.odds>=1.15).sort((a,b)=>mixS(b)-mixS(a))){if(mix.length>=3)break;if(!sameMatch(mix,p))mix.push(p)}
+  $('mix3').innerHTML=mix.length?mix.map(betCard).join(''):'<div class="empty">Ingen spil i dag.</div>';
   $('value3').innerHTML=val.length?val.map(betCard).join(''):'<div class="empty">Ingen spil med værdi i dag.</div>';
   $('trackSafe').innerHTML=trackRows(p=>p.pick===true||p.pick===1);
   $('trackVal').innerHTML=trackRows(p=>p.value===true);
@@ -397,7 +409,7 @@ function renderBots(){
 $('sort').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sortBy=b.dataset.s;[...$('sort').children].forEach(x=>x.setAttribute('aria-pressed',x==b));render()});
 $('today').textContent=new Date().toLocaleDateString('da-DK',{weekday:'long',day:'numeric',month:'long'}).replace(/^./,c=>c.toUpperCase());
 function dots(){document.querySelectorAll('.dots').forEach(d=>{const sc=$(d.dataset.for);const n=sc.children.length;if(d.children.length!=n)d.innerHTML='<i></i>'.repeat(n);const w=sc.children[0]?.getBoundingClientRect().width||1;const k=Math.round(sc.scrollLeft/(w+12));[...d.children].forEach((x,i)=>x.classList.toggle('on',i==Math.min(k,n-1)))})}
-['top3','value3','kup','kup3'].forEach(id=>$(id).addEventListener('scroll',dots,{passive:true}));
+['top3','value3','kup','kup3','mix3'].forEach(id=>$(id).addEventListener('scroll',dots,{passive:true}));
 render();
 fetch('data/picks.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(d=>{if(Array.isArray(d)){all=d;render()}}).catch(()=>{});
 fetch('data/cards.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(d=>{if(Array.isArray(d)){cards=d;render()}}).catch(()=>{});
