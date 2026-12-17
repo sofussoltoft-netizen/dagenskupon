@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dagens Kupon</title>
-<meta name="claude:search" content="Dagens Kupon viser dagens tre bedste value-bets i de fem store fodboldligaer, med odds, chance for at vinde og dagens værdi. Under dem står alle dagens andre odds, og hvert spil kan foldes ud med begrundelsen. Siden er mørkegrøn med et kursivt logo i midten af menuen og viser hvor mange picks der er ramt i går, de sidste 7 og 30 dage.">
+<meta name="claude:search" content="Dagens Kupon viser dagens tre bedste value-bets i de fem store fodboldligaer og de europæiske turneringer, med odds, chance for at vinde og dagens værdi. Under dem står alle dagens andre odds, og hvert spil kan foldes ud med begrundelsen. Siden er mørkegrøn med et kursivt logo i midten af menuen og viser hvor mange picks der er ramt i går, de sidste 7 og 30 dage.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700;1,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -167,7 +167,7 @@ footer .logo{font-size:22px}
 <section class="band" id="bots" style="background:var(--card)">
   <div class="wrap">
     <h2>Fire bots, hver med sit speciale</h2>
-    <p class="lead">Hver bot gennemgår dagens kampe i Premier League, La Liga, Serie A, Bundesliga og Ligue 1 i sit eget marked.</p>
+    <p class="lead">Hver bot gennemgår dagens kampe i de 5 store ligaer og i Champions League, Europa League og Conference League i sit eget marked.</p>
     <div class="bots" id="botList"></div>
   </div>
 </section>
@@ -197,7 +197,7 @@ footer .logo{font-size:22px}
     <h2 style="margin-bottom:18px">Spørgsmål og svar</h2>
     <div class="faq">
       <details><summary>Hvad betyder dagens værdi?</summary><p>Hvor meget bedre oddsen er end den burde være. Hvis noget sker 70 % af gangene, er fair odds 1,43. Får du 1,53, er værdien +7 %. Over mange spil giver positiv værdi plus, selvom enkelte spil taber.</p></details>
-      <details><summary>Hvordan vælges dagens 3 bets?</summary><p>Fire bots regner på skud, tacklinger, kort og kampens udfald i de fem store ligaer. De tre spil med højest værdi og nok data bag bliver dagens bets. Resten står under alle dagens odds.</p></details>
+      <details><summary>Hvordan vælges dagens 3 bets?</summary><p>Fire bots regner på skud, tacklinger, kort og kampens udfald i de fem store ligaer og de europæiske turneringer. De tre spil med højest værdi og nok data bag bliver dagens bets. Resten står under alle dagens odds.</p></details>
       <details><summary>Kan jeg være sikker på at vinde?</summary><p>Nej. Ingen kan love gevinst i spil. Vi viser hvor oddsene er for høje og fører et ærligt regnskab over alle bets.</p></details>
       <details><summary>Hvilke bookmakere bruger I?</summary><p>bet365, Unibet og Danske Spil. Alle har dansk licens.</p></details>
     </div>
@@ -221,7 +221,7 @@ const sgn=(x,d=1)=>(x>=0?'+':'')+dk(x*100,d)+' %';
 const ymd=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 const day=o=>{const d=new Date();d.setDate(d.getDate()+o);return ymd(d)};
 const TODAY=day(0);
-const LEAGUES=['Premier League','La Liga','Serie A','Bundesliga','Ligue 1'];
+const LEAGUES=['Premier League','La Liga','Serie A','Bundesliga','Ligue 1','Champions League','Europa League','Conference League'];
 const BOTS=[
  {id:'skud',name:'Skudbot',c:'#ffd60a',ink:'#111',mk:['Skud på mål','Skud'],d:'Skud og skud på mål pr. spiller.',ic:'<circle cx="14" cy="14" r="10" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M14 7.5l4 3-1.6 5h-4.8L10 10.5z" fill="currentColor"/>'},
  {id:'tackle',name:'Tacklebot',c:'#3ddc84',ink:'#0b2a1a',mk:['Tacklinger'],d:'Tacklinger pr. spiller.',ic:'<path d="M4 21l8-5 3.5 3.5 8-2.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22" cy="10" r="3.4" fill="currentColor"/>'},
@@ -229,7 +229,7 @@ const BOTS=[
  {id:'kamp',name:'Kampbot',c:'#8fd3ff',ink:'#0b1f2e',mk:['Mål','Kampresultat','Hjørnespark','Andet'],d:'Mål, resultat og hjørnespark.',ic:'<rect x="3" y="6" width="22" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M14 6v16" stroke="currentColor" stroke-width="2.4"/><circle cx="14" cy="14" r="3.4" fill="none" stroke="currentColor" stroke-width="2.4"/>'}];
 const botOf=p=>BOTS.find(b=>b.id==p.bot)||BOTS.find(b=>b.mk.includes(p.mkt))||BOTS[3];
 const edge=p=>p.prob/100*p.odds-1;
-const conf=p=>{const n=+p.n||0,e=edge(p);let s=1;if(n>=10||(!n&&p.mkt=='Kort'))s++;if(e>=0.06)s++;if(p.prob>=60)s++;return['','Lav','Mellem','Høj'][Math.min(3,Math.max(1,s-(n&&n<5?1:0)))]};
+const conf=p=>{if(p.conf)return p.conf;const n=+p.n||0,e=edge(p);let s=1;if(n>=10||(!n&&p.mkt=='Kort'))s++;if(e>=0.06)s++;if(p.prob>=60)s++;return['','Lav','Mellem','Høj'][Math.min(3,Math.max(1,s-(n&&n<5?1:0)))]};
 const valCls=e=>e>=0.03?'':e>=0?'lo':'neg';
 const EX=[
  {ex:1,date:TODAY,time:'21:00',league:'Premier League',book:'bet365',match:'Hjemmehold – Udehold',mkt:'Skud på mål',sel:'Angriber 1+ skud på mål',odds:1.53,prob:71,n:10,why:'Har haft skud på mål i 8 af de seneste 10 kampe. Modstanderen giver flest afslutninger i ligaen væk på udebane.',pick:1},
