@@ -77,6 +77,7 @@ nav .l a:hover{color:#fff;background:#ffffff14}
 .why p{margin:4px 0 6px;font-size:14px;color:var(--mute)}
 .why dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:13px;margin:6px 0}
 .why dt{color:var(--mute)}.why dd{margin:0;font-weight:600}
+.warn{font-size:13px;font-weight:700;color:light-dark(#8a1416,#ffb3b4);margin-top:-6px}
 .fill{display:inline-block;background:#fff3cd;color:#7a5200;border:1px solid #f0d27a;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;justify-self:start}
 .fillwhy{font-size:13px;color:#7a5200;margin:6px 0 0}
 .why .fill{margin-top:10px}
@@ -257,7 +258,7 @@ function betCard(p){
   const e=edge(p),b=botOf(p);
   return`<article class="bet">${p.ex?'<span class="ex">Eksempel</span>':''}
   <div class="meta"><span>${esc(p.league)} · ${esc(p.time||'')}</span><span>${esc(b.name)}</span></div>
-  <h3>${esc(p.match)}</h3><div class="sel">${esc(p.sel)}</div>
+  <h3>${esc(p.match)}</h3><div class="sel">${esc(p.sel)}</div>${p.warn?`<div class="warn">⚠ ${esc(p.warn)}</div>`:''}
   <div class="row"><div class="odds"><small>Odds hos ${esc(p.book)}</small>${dk(p.odds)}</div><span class="val ${valCls(e)}">Værdi ${sgn(e)}</span></div>
   <div class="meter"><div class="l"><span>Chance for at vinde <b>${dk(p.prob,0)} %</b></span><span>Sikkerhed <b>${conf(p)}</b></span></div><div class="t"><i style="width:${Math.min(100,+p.prob)}%"></i></div></div>
   <details class="why"><summary>Hvorfor dette spil?</summary>${p.fill?`<span class="fill">Blandt dagens sikreste, men under fair odds</span><p class="fillwhy">${esc(p.fillWhy||'Der var ikke 3 sikre spil til fair odds i dag. Det her er et af de sikreste, men oddsen er lidt for lav.')}</p>`:''}<p>${esc(p.why)}</p>${facts(p)}</details></article>`;
@@ -294,13 +295,13 @@ function render(){
   $('list').innerHTML=rest.length?rest.map(p=>{const e=edge(p);return`<details class="item"><summary>
     <span class="tm">${esc(p.time||'')}<small>${esc(p.league)}</small></span>
     <span class="m">${esc(p.match)}${p.ex?' <small>Eksempel</small>':''}</span>
-    <span class="s">${esc(p.sel)}<small>${esc(p.mkt)} · ${esc(p.book)}</small></span>
+    <span class="s">${esc(p.sel)}<small>${p.warn?'⚠ '+esc(p.warn)+' · ':''}${esc(p.mkt)} · ${esc(p.book)}</small></span>
     <span class="o">${dk(p.odds)}</span><span class="val ${valCls(e)}">${sgn(e)}</span></summary>
     <div class="body"><p>${esc(p.why)}</p><div><div class="meter"><div class="l"><span>Chance <b>${dk(p.prob,0)} %</b></span><span>Sikkerhed <b>${conf(p)}</b></span></div><div class="t"><i style="width:${Math.min(100,+p.prob)}%"></i></div></div>${facts(p)}</div></div></details>`}).join('')
     :'<div class="empty">Ingen flere odds i dag.</div>';
   const yc=cards.filter(c=>c.date==TODAY).sort((a,b)=>b.prob-a.prob).slice(0,10);
   $('yellow').innerHTML=yc.length?yc.map((c,i)=>`<details class="item"><summary style="grid-template-columns:28px minmax(0,1.4fr) minmax(0,1.4fr) 70px 96px 20px">
-    <span class="tm">${i+1}</span><span class="m">${esc(c.player)}<small>${esc(c.team)}</small></span><span class="s">${esc(c.match)}<small>${esc(c.time||'')} · ${esc(c.league)}</small></span>
+    <span class="tm">${i+1}</span><span class="m">${esc(c.player)}<small>${c.warn?'⚠ '+esc(c.warn):esc(c.team)}</small></span><span class="s">${esc(c.match)}<small>${esc(c.time||'')} · ${esc(c.league)}</small></span>
     <span class="o">${dk(c.prob,0)} %</span>${c.odds?`<span class="val ${valCls(c.prob/100*c.odds-1)}">bet365 ${dk(c.odds)}</span>`:`<span class="val lo">Fair ${dk(100/c.prob)}</span>`}</summary><div class="body"><p>${esc(c.why)}</p><div><p>Fair odds ${dk(100/c.prob)}.${c.odds?` bet365 giver ${dk(c.odds)} (værdi ${sgn(c.prob/100*c.odds-1)}).`:' bet365 har ingen odds på ham i dag. Spil kun, hvis du finder en odds over fair odds.'}</p></div></div></details>`).join('')
     :'<div class="empty">Ingen kortdata for spillere i dag.</div>';
   const pickLegs=(src)=>{const l=[];for(const p of src){if(!sameMatch(l,p))l.push(p)}return l.slice(0,3)};
