@@ -45,6 +45,8 @@ nav .l a:hover{color:#fff;background:#ffffff14}
 .hhead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}
 .hhead h1{font-size:clamp(30px,4vw,44px);font-weight:800;letter-spacing:-.02em}
 .hhead span{color:#b9cfc2;font-size:15px}
+.hero .sub{margin:-6px 0 16px;opacity:.8;font-size:15px}
+#vaerdi .bet{border:1px solid var(--line)}
 .top3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 @media(max-width:820px){.top3{grid-template-columns:minmax(0,1fr)}}
 .bet{background:var(--card);color:var(--ink);border-radius:18px;padding:18px;display:grid;gap:12px;align-content:start;position:relative}
@@ -135,7 +137,7 @@ footer .logo{font-size:22px}
 </head>
 <body>
 <nav>
-  <div class="l"><a href="#top">Dagens bets</a><a href="#alle">Alle odds</a><a href="#resultater">Resultater</a></div>
+  <div class="l"><a href="#top">Sikreste</a><a href="#vaerdi">Bedste værdi</a><a href="#alle">Alle odds</a><a href="#resultater">Resultater</a></div>
   <a class="logo" href="#top">Dagens Kupon</a>
   <div class="r"><span class="age" title="Kun for personer over 18 år">18+</span><a class="try" href="#priser">Prøv gratis</a></div>
 </nav>
@@ -143,14 +145,23 @@ footer .logo{font-size:22px}
 <section class="band hero" id="top">
   <div class="wrap">
     <div>
-      <div class="hhead"><h1>Dagens 3 bets</h1><span id="today"></span></div>
+      <div class="hhead"><h1>Dagens 3 sikreste bets</h1><span id="today"></span></div>
+      <p class="sub">Spillene med størst chance for at vinde. Vi tager kun spil med, hvor oddsen er fair eller bedre.</p>
       <div class="top3" id="top3"></div>
     </div>
     <aside class="track" aria-label="Træfsikkerhed">
       <h2>Vores træfsikkerhed</h2>
       <div id="track"></div>
-      <p>Kun dagens 3 bets tæller. Alle afgjorte spil er med, også de tabte.</p>
+      <p>Kun dagens 3 sikreste bets tæller. Alle afgjorte spil er med, også de tabte.</p>
     </aside>
+  </div>
+</section>
+
+<section class="band" id="vaerdi">
+  <div class="wrap">
+    <h2>Dagens bedste værdi</h2>
+    <p class="lead">Her er oddsen højest i forhold til chancen. Større gevinst, men oftere tab. Spil små beløb.</p>
+    <div class="top3" id="value3"></div>
   </div>
 </section>
 
@@ -257,9 +268,12 @@ function render(){
   let today=all.filter(p=>p.date==TODAY&&LEAGUES.includes(p.league));
   isEx=!today.length;if(isEx)today=EX;
   const flagged=today.filter(p=>p.pick);
-  const top=(flagged.length?flagged:today).slice().sort((a,b)=>edge(b)-edge(a)).slice(0,3);
+  const top=(flagged.length?flagged:today.filter(p=>edge(p)>=0)).slice().sort((a,b)=>b.prob-a.prob).slice(0,3);
   $('top3').innerHTML=top.length?top.map(betCard).join(''):'';
-  const rest=today.filter(p=>!top.includes(p)&&(lg=='Alle'||p.league==lg)).sort((a,b)=>edge(b)-edge(a));
+  const vf=today.filter(p=>p.value&&!top.includes(p));
+  const val=(vf.length?vf:today.filter(p=>!top.includes(p)&&edge(p)>0)).slice().sort((a,b)=>edge(b)-edge(a)).slice(0,3);
+  $('value3').innerHTML=val.length?val.map(betCard).join(''):'<div class="empty">Ingen spil med værdi i dag.</div>';
+  const rest=today.filter(p=>!top.includes(p)&&!val.includes(p)&&(lg=='Alle'||p.league==lg)).sort((a,b)=>edge(b)-edge(a));
   $('chips').innerHTML=['Alle',...LEAGUES].map(l=>`<button aria-pressed="${l==lg}" data-l="${l}">${l}</button>`).join('');
   $('list').innerHTML=rest.length?rest.map(p=>{const e=edge(p);return`<details class="item"><summary>
     <span class="tm">${esc(p.time||'')}<small>${esc(p.league)}</small></span>

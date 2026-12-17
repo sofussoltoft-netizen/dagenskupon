@@ -122,7 +122,7 @@
   "stake": 1,
   "why": "Julian Brandt har haft 1+ skud på mål i 4 af de seneste 5 kampe (1, 0, 1, 1, 1). Oddsen 1,36 svarer til 74 %. Justeret for lille datagrundlag giver formen 76 %. Men Getafe giver kun 4,4 skud på mål pr. kamp væk i Conference League (snit 4,6), så det er sværere end normalt. Samlet vurdering: 75 %, fair odds 1,33.",
   "status": "open",
-  "pick": false,
+  "pick": true,
   "createdAt": 1797520764132
  },
  {
@@ -301,7 +301,7 @@
   "stake": 1,
   "why": "Dommer Antoni Bandić (BIH) har givet 3, 8 og 3 kort i sine UEFA-kampe i år (snit 4,7, vi trækker mod 4,3 fordi det er få kampe). Ajax-kampe har i snit 4,4 kort og Getafe-kampe 5,8 i Conference League. Getafe skal vinde, så vi lægger 5 % oveni. Forventet 5,0 kort. Chancen for maks. 5 kort er 62 %, fair odds 1,62.",
   "status": "open",
-  "pick": false,
+  "pick": true,
   "createdAt": 1797521851919,
   "conf": "Mellem"
  },
@@ -339,7 +339,8 @@
   "status": "open",
   "pick": false,
   "createdAt": 1797522378230,
-  "conf": "Lav"
+  "conf": "Lav",
+  "value": true
  },
  {
   "id": "p20261217e11",
@@ -355,9 +356,10 @@
   "stake": 1,
   "why": "Ud fra Conference League-tallene forventer vi 3,1 hjørnespark til CS U Craiova og 4,7 til FC København, i alt ca. 7,8. Vi blander modellen halvt med bet365's egne odds, fordi holdene kun har spillet 5 kampe. Samlet 53 %, fair odds 1,87. Præcis 9 er et eget marked, så det taber.",
   "status": "open",
-  "pick": true,
+  "pick": false,
   "createdAt": 1797522378230,
-  "conf": "Mellem"
+  "conf": "Mellem",
+  "value": true
  },
  {
   "id": "p20261217e12",
@@ -391,9 +393,10 @@
   "stake": 1,
   "why": "Ud fra Conference League-tallene forventer vi 3,8 hjørnespark til Lugano og 4,7 til Sint-Truidense, i alt ca. 8,5. Vi blander modellen halvt med bet365's egne odds, fordi holdene kun har spillet 5 kampe. Samlet 56 %, fair odds 1,79. Præcis 10 er et eget marked, så det taber.",
   "status": "open",
-  "pick": true,
+  "pick": false,
   "createdAt": 1797522378230,
-  "conf": "Mellem"
+  "conf": "Mellem",
+  "value": true
  },
  {
   "id": "p20261217e14",
