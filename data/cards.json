@@ -175,7 +175,8 @@
   "ref": 4.63,
   "prob": 26,
   "why": "Gabriele Bracaglia har 6 gule kort i 13 kampe denne sæson og laver 1,51 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Simone Sozza giver 4,63 kort pr. kamp. Står i den forventede startopstilling.",
-  "status": "open"
+  "status": "lost",
+  "settledAt": 1797632163727
  },
  {
   "id": "y2026121802",
@@ -190,7 +191,8 @@
   "ref": 4.63,
   "prob": 25,
   "why": "Giorgio Cittadini har 3 gule kort i 12 kampe denne sæson og laver 2,72 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Simone Sozza giver 4,63 kort pr. kamp. Står i den forventede startopstilling.",
-  "status": "open"
+  "status": "won",
+  "settledAt": 1797632163727
  },
  {
   "id": "y2026121803",
@@ -205,7 +207,8 @@
   "ref": 4.63,
   "prob": 24,
   "why": "Patrizio Masini har 3 gule kort i 13 kampe denne sæson og laver 2,57 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Simone Sozza giver 4,63 kort pr. kamp. Står i den forventede startopstilling.",
-  "status": "open"
+  "status": "lost",
+  "settledAt": 1797632163727
  },
  {
   "id": "y2026121804",
@@ -220,7 +223,8 @@
   "ref": 4.39,
   "prob": 24,
   "why": "Danilo Veiga har 6 gule kort i 14 kampe denne sæson og laver 1,36 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Juan Luca Sacchi giver 4,39 kort pr. kamp. Står i den forventede startopstilling.",
-  "status": "open"
+  "status": "lost",
+  "settledAt": 1797632163727
  },
  {
   "id": "y2026121805",
@@ -235,7 +239,8 @@
   "ref": 4.63,
   "prob": 22,
   "why": "Diogo Leite har 2 gule kort i 9 kampe denne sæson og laver 2,18 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Simone Sozza giver 4,63 kort pr. kamp. Står i den forventede startopstilling.",
-  "status": "open"
+  "status": "lost",
+  "settledAt": 1797632163727
  },
  {
   "id": "y2026121806",
@@ -250,7 +255,8 @@
   "ref": 4.63,
   "prob": 22,
   "why": "Oliver Provstgaard har 4 gule kort i 13 kampe denne sæson og laver 1,5 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Simone Sozza giver 4,63 kort pr. kamp. Står i den forventede startopstilling.",
-  "status": "open"
+  "status": "lost",
+  "settledAt": 1797632163727
  },
  {
   "id": "y2026121807",
@@ -265,7 +271,8 @@
   "ref": 4.06,
   "prob": 22,
   "why": "Dayot Upamecano har 3 gule kort i 11 kampe denne sæson og laver 1,65 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Timo Gerach giver 4,06 kort pr. kamp. Står i den forventede startopstilling.",
-  "status": "open"
+  "status": "lost",
+  "settledAt": 1797632163727
  },
  {
   "id": "y2026121808",
@@ -280,7 +287,8 @@
   "ref": 4.06,
   "prob": 21,
   "why": "Niclas Füllkrug har 2 gule kort i 13 kampe denne sæson og laver 2,28 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Timo Gerach giver 4,06 kort pr. kamp. Står i den forventede startopstilling.",
-  "status": "open"
+  "status": "lost",
+  "settledAt": 1797632163727
  },
  {
   "id": "y2026121809",
@@ -295,7 +303,8 @@
   "ref": 4.39,
   "prob": 21,
   "why": "Jamil Siebert har 4 gule kort i 15 kampe denne sæson og laver 1,43 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Juan Luca Sacchi giver 4,39 kort pr. kamp. Står i den forventede startopstilling.",
-  "status": "open"
+  "status": "lost",
+  "settledAt": 1797632163727
  },
  {
   "id": "y2026121810",
@@ -310,8 +319,9 @@
   "ref": 4.39,
   "prob": 21,
   "why": "Monteiro har 2 gule kort i 12 kampe denne sæson og laver 2,23 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Juan Luca Sacchi giver 4,39 kort pr. kamp. Står i den forventede startopstilling.",
-  "status": "open",
-  "warn": "Starter ikke i dag"
+  "status": "lost",
+  "warn": "Starter ikke i dag",
+  "settledAt": 1797632163727
  },
  {
   "id": "y2026121811",
@@ -326,7 +336,8 @@
   "ref": 4.39,
   "prob": 19,
   "why": "Nicolò Barella har 3 gule kort i 14 kampe denne sæson og laver 1,43 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Juan Luca Sacchi giver 4,39 kort pr. kamp. Står i den forventede startopstilling.",
-  "status": "open"
+  "status": "lost",
+  "settledAt": 1797632163727
  },
  {
   "id": "y2026121812",
@@ -341,7 +352,160 @@
   "ref": 4.63,
   "prob": 18,
   "why": "Matteo Cancellieri har 1 gule kort i 11 kampe denne sæson og laver 1,86 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Simone Sozza giver 4,63 kort pr. kamp. Står i den forventede startopstilling.",
+  "status": "lost",
+  "warn": "Starter ikke i dag",
+  "settledAt": 1797632163727
+ },
+ {
+  "id": "y2026121901",
+  "date": "2026-12-19",
+  "time": "16:00",
+  "league": "Premier League",
+  "match": "Manchester City – Hull City",
+  "player": "Matt Crooks",
+  "team": "Hull",
+  "yellows": 8,
+  "apps": 11,
+  "ref": 3.39,
+  "prob": 34,
+  "why": "Matt Crooks har 8 gule kort i 11 kampe denne sæson og laver 2,6 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Simon Hooper giver 3,39 kort pr. kamp. Står i den forventede startopstilling.",
+  "status": "open"
+ },
+ {
+  "id": "y2026121902",
+  "date": "2026-12-19",
+  "time": "15:30",
+  "league": "Bundesliga",
+  "match": "Elversberg – HSV",
+  "player": "Otto Stange",
+  "team": "HSV",
+  "yellows": 2,
+  "apps": 10,
+  "ref": 4.3,
+  "prob": 28,
+  "why": "Otto Stange har 2 gule kort i 10 kampe denne sæson og laver 4,0 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Daniel Schlager giver 4,30 kort pr. kamp. Står i den forventede startopstilling.",
   "status": "open",
-  "warn": "Starter ikke i dag"
+  "odds": 4.0
+ },
+ {
+  "id": "y2026121903",
+  "date": "2026-12-19",
+  "time": "16:15",
+  "league": "La Liga",
+  "match": "Valencia – Espanyol",
+  "player": "Guido Rodríguez",
+  "team": "Valencia",
+  "yellows": 6,
+  "apps": 12,
+  "ref": null,
+  "prob": 27,
+  "why": "Guido Rodríguez har 6 gule kort i 12 kampe denne sæson og laver 1,8 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommeren er ikke offentliggjort endnu. Står i den forventede startopstilling.",
+  "status": "open"
+ },
+ {
+  "id": "y2026121904",
+  "date": "2026-12-19",
+  "time": "16:15",
+  "league": "La Liga",
+  "match": "Valencia – Espanyol",
+  "player": "Clemens Riedel",
+  "team": "Espanyol",
+  "yellows": 5,
+  "apps": 11,
+  "ref": null,
+  "prob": 27,
+  "why": "Clemens Riedel har 5 gule kort i 11 kampe denne sæson og laver 2,1 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommeren er ikke offentliggjort endnu. Står i den forventede startopstilling.",
+  "status": "open"
+ },
+ {
+  "id": "y2026121905",
+  "date": "2026-12-19",
+  "time": "18:30",
+  "league": "La Liga",
+  "match": "Osasuna – Villarreal",
+  "player": "Valentin Rosier",
+  "team": "Osasuna",
+  "yellows": 4,
+  "apps": 9,
+  "ref": null,
+  "prob": 26,
+  "why": "Valentin Rosier har 4 gule kort i 9 kampe denne sæson og laver 2,0 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommeren er ikke offentliggjort endnu. Står i den forventede startopstilling.",
+  "status": "open"
+ },
+ {
+  "id": "y2026121906",
+  "date": "2026-12-19",
+  "time": "20:45",
+  "league": "Serie A",
+  "match": "Roma – Juventus",
+  "player": "Leonardo Balerdi",
+  "team": "Roma",
+  "yellows": 4,
+  "apps": 11,
+  "ref": 4.93,
+  "prob": 26,
+  "why": "Leonardo Balerdi har 4 gule kort i 11 kampe denne sæson og laver 2,3 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Andrea Colombo giver 4,93 kort pr. kamp. Står i den forventede startopstilling.",
+  "status": "open"
+ },
+ {
+  "id": "y2026121907",
+  "date": "2026-12-19",
+  "time": "15:30",
+  "league": "Bundesliga",
+  "match": "Elversberg – HSV",
+  "player": "Nicolás Capaldo",
+  "team": "HSV",
+  "yellows": 4,
+  "apps": 9,
+  "ref": 4.3,
+  "prob": 26,
+  "why": "Nicolás Capaldo har 4 gule kort i 9 kampe denne sæson og laver 1,8 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Daniel Schlager giver 4,30 kort pr. kamp. Står i den forventede startopstilling.",
+  "status": "open"
+ },
+ {
+  "id": "y2026121908",
+  "date": "2026-12-19",
+  "time": "16:00",
+  "league": "Premier League",
+  "match": "Manchester City – Hull City",
+  "player": "Lucas Gourna-Douath",
+  "team": "Hull",
+  "yellows": 4,
+  "apps": 9,
+  "ref": 3.39,
+  "prob": 25,
+  "why": "Lucas Gourna-Douath har 4 gule kort i 9 kampe denne sæson og laver 1,5 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Simon Hooper giver 3,39 kort pr. kamp. Står i den forventede startopstilling.",
+  "status": "open"
+ },
+ {
+  "id": "y2026121909",
+  "date": "2026-12-19",
+  "time": "16:00",
+  "league": "Premier League",
+  "match": "Leeds – Fulham",
+  "player": "Jayden Bogle",
+  "team": "Leeds",
+  "yellows": 5,
+  "apps": 14,
+  "ref": 3.97,
+  "prob": 25,
+  "why": "Jayden Bogle har 5 gule kort i 14 kampe denne sæson og laver 2,0 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Peter Bankes giver 3,97 kort pr. kamp. Står i den forventede startopstilling.",
+  "status": "open",
+  "odds": 4.5
+ },
+ {
+  "id": "y2026121910",
+  "date": "2026-12-19",
+  "time": "18:30",
+  "league": "La Liga",
+  "match": "Osasuna – Villarreal",
+  "player": "Santi Comesaña",
+  "team": "Villarreal",
+  "yellows": 4,
+  "apps": 15,
+  "ref": null,
+  "prob": 25,
+  "why": "Santi Comesaña har 4 gule kort i 15 kampe denne sæson og laver 2,4 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommeren er ikke offentliggjort endnu. Står i den forventede startopstilling.",
+  "status": "open"
  }
 ]
