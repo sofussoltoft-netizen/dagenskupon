@@ -1883,7 +1883,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219g01",
@@ -1903,7 +1903,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h01",
@@ -1923,7 +1923,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h02",
@@ -1943,7 +1943,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h03",
@@ -1963,7 +1963,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h04",
@@ -1983,7 +1983,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h05",
@@ -2003,7 +2003,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h06",
@@ -2023,7 +2023,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h07",
@@ -2043,7 +2043,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h08",
@@ -2063,27 +2063,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
- },
- {
-  "id": "p20261219k01",
-  "date": "2026-12-19",
-  "time": "13:30",
-  "league": "Premier League",
-  "book": "bet365",
-  "match": "Brentford – Newcastle",
-  "mkt": "Kort",
-  "sel": "Under 5,5 kort",
-  "odds": 1.3,
-  "prob": 74.7,
-  "stake": 1,
-  "bot": "kort",
-  "why": "Brentford får 1,80 gule pr. kamp (seneste 5: 0,8) og begår 12,5 frispark, Newcastle får 2,73 (seneste 5: 3,0) og begår 12,8. Dommer Thomas Bramall: 3,42 kort pr. kamp i 201 kampe (vægtes lavt, testet). Modellen forventer 1,8-2,2 kort. Blandet halvt med bet365: 75 %, fair odds 1,34.",
-  "conf": "Mellem",
-  "status": "open",
-  "pick": false,
-  "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219r02",
@@ -2103,7 +2083,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219g02",
@@ -2123,7 +2103,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h10",
@@ -2143,7 +2123,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h11",
@@ -2163,7 +2143,27 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
+ },
+ {
+  "id": "p20261219k01",
+  "date": "2026-12-19",
+  "time": "16:00",
+  "league": "Premier League",
+  "book": "bet365",
+  "match": "Manchester City – Hull City",
+  "mkt": "Kort",
+  "sel": "Under 2,5 kort",
+  "odds": 3.25,
+  "prob": 33.4,
+  "stake": 1,
+  "bot": "kort",
+  "why": "Man City får 1,52 gule pr. kamp (seneste 5: 1,0) og begår 11,2 frispark, Hull får 3,00 (seneste 5: 3,0) og begår 11,1. Dommer Simon Hooper: 3,39 kort pr. kamp i 486 kampe (vægtes lavt, testet). Modellen forventer 1,1-2,2 kort. Blandet halvt med bet365: 33 %, fair odds 2,99.",
+  "conf": "Mellem",
+  "status": "open",
+  "pick": false,
+  "value": true,
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219k02",
@@ -2173,17 +2173,37 @@
   "book": "bet365",
   "match": "Manchester City – Hull City",
   "mkt": "Kort",
-  "sel": "Under 2,5 kort",
-  "odds": 3.25,
-  "prob": 33.8,
+  "sel": "Under 4,5 kort",
+  "odds": 1.44,
+  "prob": 69.8,
   "stake": 1,
   "bot": "kort",
-  "why": "Man City får 1,52 gule pr. kamp (seneste 5: 1,0) og begår 11,2 frispark, Hull får 3,00 (seneste 5: 3,0) og begår 11,1. Dommer Simon Hooper: 3,39 kort pr. kamp i 486 kampe (vægtes lavt, testet). Modellen forventer 1,2-2,1 kort. Blandet halvt med bet365: 34 %, fair odds 2,96.",
+  "why": "Man City får 1,52 gule pr. kamp (seneste 5: 1,0) og begår 11,2 frispark, Hull får 3,00 (seneste 5: 3,0) og begår 11,1. Dommer Simon Hooper: 3,39 kort pr. kamp i 486 kampe (vægtes lavt, testet). Modellen forventer 1,1-2,2 kort. Blandet halvt med bet365: 70 %, fair odds 1,43.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
-  "value": true,
-  "createdAt": 1797634635605
+  "value": false,
+  "createdAt": 1797634685916
+ },
+ {
+  "id": "p20261219k03",
+  "date": "2026-12-19",
+  "time": "16:00",
+  "league": "Premier League",
+  "book": "bet365",
+  "match": "Manchester City – Hull City",
+  "mkt": "Kort",
+  "sel": "Under 5,5 kort",
+  "odds": 1.22,
+  "prob": 81.6,
+  "stake": 1,
+  "bot": "kort",
+  "why": "Man City får 1,52 gule pr. kamp (seneste 5: 1,0) og begår 11,2 frispark, Hull får 3,00 (seneste 5: 3,0) og begår 11,1. Dommer Simon Hooper: 3,39 kort pr. kamp i 486 kampe (vægtes lavt, testet). Modellen forventer 1,1-2,2 kort. Blandet halvt med bet365: 82 %, fair odds 1,23.",
+  "conf": "Mellem",
+  "status": "open",
+  "pick": false,
+  "value": false,
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219k04",
@@ -2193,17 +2213,17 @@
   "book": "bet365",
   "match": "Manchester City – Hull City",
   "mkt": "Kort",
-  "sel": "Under 4,5 kort",
-  "odds": 1.44,
-  "prob": 70.1,
+  "sel": "Hull under 1,5 kort",
+  "odds": 3.75,
+  "prob": 30.6,
   "stake": 1,
   "bot": "kort",
-  "why": "Man City får 1,52 gule pr. kamp (seneste 5: 1,0) og begår 11,2 frispark, Hull får 3,00 (seneste 5: 3,0) og begår 11,1. Dommer Simon Hooper: 3,39 kort pr. kamp i 486 kampe (vægtes lavt, testet). Modellen forventer 1,2-2,1 kort. Blandet halvt med bet365: 70 %, fair odds 1,43.",
+  "why": "Man City får 1,52 gule pr. kamp (seneste 5: 1,0) og begår 11,2 frispark, Hull får 3,00 (seneste 5: 3,0) og begår 11,1. Dommer Simon Hooper: 3,39 kort pr. kamp i 486 kampe (vægtes lavt, testet). Modellen forventer 1,1-2,2 kort. Blandet halvt med bet365: 31 %, fair odds 3,27.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
-  "value": false,
-  "createdAt": 1797634635605
+  "value": true,
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219k05",
@@ -2213,60 +2233,20 @@
   "book": "bet365",
   "match": "Manchester City – Hull City",
   "mkt": "Kort",
-  "sel": "Under 5,5 kort",
-  "odds": 1.22,
-  "prob": 81.8,
+  "sel": "Hull under 3,5 kort",
+  "odds": 1.33,
+  "prob": 76.8,
   "stake": 1,
   "bot": "kort",
-  "why": "Man City får 1,52 gule pr. kamp (seneste 5: 1,0) og begår 11,2 frispark, Hull får 3,00 (seneste 5: 3,0) og begår 11,1. Dommer Simon Hooper: 3,39 kort pr. kamp i 486 kampe (vægtes lavt, testet). Modellen forventer 1,2-2,1 kort. Blandet halvt med bet365: 82 %, fair odds 1,22.",
+  "why": "Man City får 1,52 gule pr. kamp (seneste 5: 1,0) og begår 11,2 frispark, Hull får 3,00 (seneste 5: 3,0) og begår 11,1. Dommer Simon Hooper: 3,39 kort pr. kamp i 486 kampe (vægtes lavt, testet). Modellen forventer 1,1-2,2 kort. Blandet halvt med bet365: 77 %, fair odds 1,3.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219k06",
-  "date": "2026-12-19",
-  "time": "16:00",
-  "league": "Premier League",
-  "book": "bet365",
-  "match": "Manchester City – Hull City",
-  "mkt": "Kort",
-  "sel": "Hull under 1,5 kort",
-  "odds": 3.75,
-  "prob": 31.3,
-  "stake": 1,
-  "bot": "kort",
-  "why": "Man City får 1,52 gule pr. kamp (seneste 5: 1,0) og begår 11,2 frispark, Hull får 3,00 (seneste 5: 3,0) og begår 11,1. Dommer Simon Hooper: 3,39 kort pr. kamp i 486 kampe (vægtes lavt, testet). Modellen forventer 1,2-2,1 kort. Blandet halvt med bet365: 31 %, fair odds 3,2.",
-  "conf": "Mellem",
-  "status": "open",
-  "pick": false,
-  "value": true,
-  "createdAt": 1797634635605
- },
- {
-  "id": "p20261219k07",
-  "date": "2026-12-19",
-  "time": "16:00",
-  "league": "Premier League",
-  "book": "bet365",
-  "match": "Manchester City – Hull City",
-  "mkt": "Kort",
-  "sel": "Hull under 3,5 kort",
-  "odds": 1.33,
-  "prob": 77.3,
-  "stake": 1,
-  "bot": "kort",
-  "why": "Man City får 1,52 gule pr. kamp (seneste 5: 1,0) og begår 11,2 frispark, Hull får 3,00 (seneste 5: 3,0) og begår 11,1. Dommer Simon Hooper: 3,39 kort pr. kamp i 486 kampe (vægtes lavt, testet). Modellen forventer 1,2-2,1 kort. Blandet halvt med bet365: 77 %, fair odds 1,29.",
-  "conf": "Mellem",
-  "status": "open",
-  "pick": false,
-  "value": false,
-  "createdAt": 1797634635605
- },
- {
-  "id": "p20261219k08",
   "date": "2026-12-19",
   "time": "16:00",
   "league": "Premier League",
@@ -2278,12 +2258,12 @@
   "prob": 75.4,
   "stake": 1,
   "bot": "kort",
-  "why": "Man City får 1,52 gule pr. kamp (seneste 5: 1,0) og begår 11,2 frispark, Hull får 3,00 (seneste 5: 3,0) og begår 11,1. Dommer Simon Hooper: 3,39 kort pr. kamp i 486 kampe (vægtes lavt, testet). Modellen forventer 1,2-2,1 kort. Blandet halvt med bet365: 75 %, fair odds 1,33.",
+  "why": "Man City får 1,52 gule pr. kamp (seneste 5: 1,0) og begår 11,2 frispark, Hull får 3,00 (seneste 5: 3,0) og begår 11,1. Dommer Simon Hooper: 3,39 kort pr. kamp i 486 kampe (vægtes lavt, testet). Modellen forventer 1,1-2,2 kort. Blandet halvt med bet365: 75 %, fair odds 1,33.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219r03",
@@ -2303,7 +2283,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219g03",
@@ -2323,7 +2303,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h12",
@@ -2343,7 +2323,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h13",
@@ -2363,10 +2343,10 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k09",
+  "id": "p20261219k07",
   "date": "2026-12-19",
   "time": "16:00",
   "league": "Premier League",
@@ -2375,15 +2355,15 @@
   "mkt": "Kort",
   "sel": "Begge hold får 2+ kort: nej",
   "odds": 1.44,
-  "prob": 68.3,
+  "prob": 68.2,
   "stake": 1,
   "bot": "kort",
-  "why": "Leeds får 1,73 gule pr. kamp (seneste 5: 1,4) og begår 12,8 frispark, Fulham får 2,07 (seneste 5: 2,4) og begår 10,9. Dommer Peter Bankes: 3,97 kort pr. kamp i 354 kampe (vægtes lavt, testet). Modellen forventer 1,5-2,1 kort. Blandet halvt med bet365: 68 %, fair odds 1,46.",
+  "why": "Leeds får 1,73 gule pr. kamp (seneste 5: 1,4) og begår 12,8 frispark, Fulham får 2,07 (seneste 5: 2,4) og begår 10,9. Dommer Peter Bankes: 3,97 kort pr. kamp i 354 kampe (vægtes lavt, testet). Modellen forventer 1,5-2,1 kort. Blandet halvt med bet365: 68 %, fair odds 1,47.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219r04",
@@ -2403,10 +2383,10 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k10",
+  "id": "p20261219k08",
   "date": "2026-12-19",
   "time": "16:00",
   "league": "Premier League",
@@ -2415,7 +2395,7 @@
   "mkt": "Kort",
   "sel": "Under 4,5 kort",
   "odds": 1.4,
-  "prob": 70.4,
+  "prob": 70.2,
   "stake": 1,
   "bot": "kort",
   "why": "Bournemouth får 2,29 gule pr. kamp (seneste 5: 1,2) og begår 13,5 frispark, Coventry får 1,13 (seneste 5: 1,2) og begår 10,7. Dommer Craig Pawson: 3,67 kort pr. kamp i 534 kampe (vægtes lavt, testet). Modellen forventer 1,5-1,9 kort. Blandet halvt med bet365: 70 %, fair odds 1,42.",
@@ -2423,7 +2403,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219r05",
@@ -2443,7 +2423,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h14",
@@ -2463,7 +2443,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h15",
@@ -2483,7 +2463,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h16",
@@ -2503,7 +2483,27 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
+ },
+ {
+  "id": "p20261219k09",
+  "date": "2026-12-19",
+  "time": "18:30",
+  "league": "Premier League",
+  "book": "bet365",
+  "match": "Liverpool – Tottenham",
+  "mkt": "Kort",
+  "sel": "Under 3,5 kort",
+  "odds": 3.0,
+  "prob": 38.7,
+  "stake": 1,
+  "bot": "kort",
+  "why": "Liverpool får 1,90 gule pr. kamp (seneste 5: 2,8) og begår 13,0 frispark, Tottenham får 1,87 (seneste 5: 2,4) og begår 13,7. Dommer Chris Kavanagh: 3,74 kort pr. kamp i 399 kampe (vægtes lavt, testet). Modellen forventer 1,8-2,1 kort. Blandet halvt med bet365: 39 %, fair odds 2,58.",
+  "conf": "Mellem",
+  "status": "open",
+  "pick": false,
+  "value": true,
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219k11",
@@ -2513,17 +2513,37 @@
   "book": "bet365",
   "match": "Liverpool – Tottenham",
   "mkt": "Kort",
-  "sel": "Under 3,5 kort",
-  "odds": 3.0,
-  "prob": 38.9,
+  "sel": "Under 5,5 kort",
+  "odds": 1.5,
+  "prob": 70.4,
   "stake": 1,
   "bot": "kort",
-  "why": "Liverpool får 1,90 gule pr. kamp (seneste 5: 2,8) og begår 13,0 frispark, Tottenham får 1,87 (seneste 5: 2,4) og begår 13,7. Dommer Chris Kavanagh: 3,74 kort pr. kamp i 399 kampe (vægtes lavt, testet). Modellen forventer 1,8-2,1 kort. Blandet halvt med bet365: 39 %, fair odds 2,57.",
+  "why": "Liverpool får 1,90 gule pr. kamp (seneste 5: 2,8) og begår 13,0 frispark, Tottenham får 1,87 (seneste 5: 2,4) og begår 13,7. Dommer Chris Kavanagh: 3,74 kort pr. kamp i 399 kampe (vægtes lavt, testet). Modellen forventer 1,8-2,1 kort. Blandet halvt med bet365: 70 %, fair odds 1,42.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
-  "value": true,
-  "createdAt": 1797634635605
+  "value": false,
+  "createdAt": 1797634685916
+ },
+ {
+  "id": "p20261219k12",
+  "date": "2026-12-19",
+  "time": "18:30",
+  "league": "Premier League",
+  "book": "bet365",
+  "match": "Liverpool – Tottenham",
+  "mkt": "Kort",
+  "sel": "Under 6,5 kort",
+  "odds": 1.25,
+  "prob": 81.5,
+  "stake": 1,
+  "bot": "kort",
+  "why": "Liverpool får 1,90 gule pr. kamp (seneste 5: 2,8) og begår 13,0 frispark, Tottenham får 1,87 (seneste 5: 2,4) og begår 13,7. Dommer Chris Kavanagh: 3,74 kort pr. kamp i 399 kampe (vægtes lavt, testet). Modellen forventer 1,8-2,1 kort. Blandet halvt med bet365: 81 %, fair odds 1,23.",
+  "conf": "Mellem",
+  "status": "open",
+  "pick": false,
+  "value": false,
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219k13",
@@ -2533,17 +2553,17 @@
   "book": "bet365",
   "match": "Liverpool – Tottenham",
   "mkt": "Kort",
-  "sel": "Under 5,5 kort",
-  "odds": 1.5,
-  "prob": 70.6,
+  "sel": "Tottenham under 1,5 kort",
+  "odds": 3.5,
+  "prob": 32.2,
   "stake": 1,
   "bot": "kort",
-  "why": "Liverpool får 1,90 gule pr. kamp (seneste 5: 2,8) og begår 13,0 frispark, Tottenham får 1,87 (seneste 5: 2,4) og begår 13,7. Dommer Chris Kavanagh: 3,74 kort pr. kamp i 399 kampe (vægtes lavt, testet). Modellen forventer 1,8-2,1 kort. Blandet halvt med bet365: 71 %, fair odds 1,42.",
+  "why": "Liverpool får 1,90 gule pr. kamp (seneste 5: 2,8) og begår 13,0 frispark, Tottenham får 1,87 (seneste 5: 2,4) og begår 13,7. Dommer Chris Kavanagh: 3,74 kort pr. kamp i 399 kampe (vægtes lavt, testet). Modellen forventer 1,8-2,1 kort. Blandet halvt med bet365: 32 %, fair odds 3,1.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
-  "value": false,
-  "createdAt": 1797634635605
+  "value": true,
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219k14",
@@ -2553,60 +2573,20 @@
   "book": "bet365",
   "match": "Liverpool – Tottenham",
   "mkt": "Kort",
-  "sel": "Under 6,5 kort",
-  "odds": 1.25,
-  "prob": 81.6,
-  "stake": 1,
-  "bot": "kort",
-  "why": "Liverpool får 1,90 gule pr. kamp (seneste 5: 2,8) og begår 13,0 frispark, Tottenham får 1,87 (seneste 5: 2,4) og begår 13,7. Dommer Chris Kavanagh: 3,74 kort pr. kamp i 399 kampe (vægtes lavt, testet). Modellen forventer 1,8-2,1 kort. Blandet halvt med bet365: 82 %, fair odds 1,23.",
-  "conf": "Mellem",
-  "status": "open",
-  "pick": false,
-  "value": false,
-  "createdAt": 1797634635605
- },
- {
-  "id": "p20261219k15",
-  "date": "2026-12-19",
-  "time": "18:30",
-  "league": "Premier League",
-  "book": "bet365",
-  "match": "Liverpool – Tottenham",
-  "mkt": "Kort",
-  "sel": "Tottenham under 1,5 kort",
-  "odds": 3.5,
-  "prob": 32.9,
-  "stake": 1,
-  "bot": "kort",
-  "why": "Liverpool får 1,90 gule pr. kamp (seneste 5: 2,8) og begår 13,0 frispark, Tottenham får 1,87 (seneste 5: 2,4) og begår 13,7. Dommer Chris Kavanagh: 3,74 kort pr. kamp i 399 kampe (vægtes lavt, testet). Modellen forventer 1,8-2,1 kort. Blandet halvt med bet365: 33 %, fair odds 3,04.",
-  "conf": "Mellem",
-  "status": "open",
-  "pick": false,
-  "value": true,
-  "createdAt": 1797634635605
- },
- {
-  "id": "p20261219k17",
-  "date": "2026-12-19",
-  "time": "18:30",
-  "league": "Premier League",
-  "book": "bet365",
-  "match": "Liverpool – Tottenham",
-  "mkt": "Kort",
   "sel": "Tottenham under 3,5 kort",
   "odds": 1.28,
-  "prob": 78.9,
+  "prob": 78.5,
   "stake": 1,
   "bot": "kort",
-  "why": "Liverpool får 1,90 gule pr. kamp (seneste 5: 2,8) og begår 13,0 frispark, Tottenham får 1,87 (seneste 5: 2,4) og begår 13,7. Dommer Chris Kavanagh: 3,74 kort pr. kamp i 399 kampe (vægtes lavt, testet). Modellen forventer 1,8-2,1 kort. Blandet halvt med bet365: 79 %, fair odds 1,27.",
+  "why": "Liverpool får 1,90 gule pr. kamp (seneste 5: 2,8) og begår 13,0 frispark, Tottenham får 1,87 (seneste 5: 2,4) og begår 13,7. Dommer Chris Kavanagh: 3,74 kort pr. kamp i 399 kampe (vægtes lavt, testet). Modellen forventer 1,8-2,1 kort. Blandet halvt med bet365: 78 %, fair odds 1,27.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k19",
+  "id": "p20261219k16",
   "date": "2026-12-19",
   "time": "18:30",
   "league": "Premier League",
@@ -2615,15 +2595,15 @@
   "mkt": "Kort",
   "sel": "Begge hold får 2+ kort: nej",
   "odds": 1.9,
-  "prob": 57.5,
+  "prob": 57.4,
   "stake": 1,
   "bot": "kort",
-  "why": "Liverpool får 1,90 gule pr. kamp (seneste 5: 2,8) og begår 13,0 frispark, Tottenham får 1,87 (seneste 5: 2,4) og begår 13,7. Dommer Chris Kavanagh: 3,74 kort pr. kamp i 399 kampe (vægtes lavt, testet). Modellen forventer 1,8-2,1 kort. Blandet halvt med bet365: 58 %, fair odds 1,74.",
+  "why": "Liverpool får 1,90 gule pr. kamp (seneste 5: 2,8) og begår 13,0 frispark, Tottenham får 1,87 (seneste 5: 2,4) og begår 13,7. Dommer Chris Kavanagh: 3,74 kort pr. kamp i 399 kampe (vægtes lavt, testet). Modellen forventer 1,8-2,1 kort. Blandet halvt med bet365: 57 %, fair odds 1,74.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219r06",
@@ -2643,7 +2623,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219g04",
@@ -2663,7 +2643,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h17",
@@ -2683,7 +2663,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h18",
@@ -2703,7 +2683,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h19",
@@ -2723,7 +2703,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h20",
@@ -2743,7 +2723,47 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
+ },
+ {
+  "id": "p20261219k17",
+  "date": "2026-12-19",
+  "time": "14:00",
+  "league": "La Liga",
+  "book": "bet365",
+  "match": "Sevilla – Racing Santander",
+  "mkt": "Kort",
+  "sel": "Under 3,5 kort",
+  "odds": 3.5,
+  "prob": 32.6,
+  "stake": 1,
+  "bot": "kort",
+  "why": "Sevilla får 2,75 gule pr. kamp (seneste 5: 2,8) og begår 15,1 frispark, Racing får 2,31 (seneste 5: 1,6) og begår 11,6. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,1-2,3 kort. Blandet halvt med bet365: 33 %, fair odds 3,07.",
+  "conf": "Mellem",
+  "status": "open",
+  "pick": false,
+  "value": true,
+  "createdAt": 1797634685916
+ },
+ {
+  "id": "p20261219k19",
+  "date": "2026-12-19",
+  "time": "14:00",
+  "league": "La Liga",
+  "book": "bet365",
+  "match": "Sevilla – Racing Santander",
+  "mkt": "Kort",
+  "sel": "Under 5,5 kort",
+  "odds": 1.57,
+  "prob": 65.3,
+  "stake": 1,
+  "bot": "kort",
+  "why": "Sevilla får 2,75 gule pr. kamp (seneste 5: 2,8) og begår 15,1 frispark, Racing får 2,31 (seneste 5: 1,6) og begår 11,6. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,1-2,3 kort. Blandet halvt med bet365: 65 %, fair odds 1,53.",
+  "conf": "Mellem",
+  "status": "open",
+  "pick": false,
+  "value": false,
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219k20",
@@ -2753,37 +2773,37 @@
   "book": "bet365",
   "match": "Sevilla – Racing Santander",
   "mkt": "Kort",
-  "sel": "Under 3,5 kort",
-  "odds": 3.5,
-  "prob": 33.8,
+  "sel": "Under 6,5 kort",
+  "odds": 1.3,
+  "prob": 77.8,
   "stake": 1,
   "bot": "kort",
-  "why": "Sevilla får 2,75 gule pr. kamp (seneste 5: 2,8) og begår 15,1 frispark, Racing får 2,31 (seneste 5: 1,6) og begår 11,6. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,0-2,3 kort. Blandet halvt med bet365: 34 %, fair odds 2,96.",
+  "why": "Sevilla får 2,75 gule pr. kamp (seneste 5: 2,8) og begår 15,1 frispark, Racing får 2,31 (seneste 5: 1,6) og begår 11,6. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,1-2,3 kort. Blandet halvt med bet365: 78 %, fair odds 1,29.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
-  "value": true,
-  "createdAt": 1797634635605
+  "value": false,
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k22",
+  "id": "p20261219k21",
   "date": "2026-12-19",
   "time": "14:00",
   "league": "La Liga",
   "book": "bet365",
   "match": "Sevilla – Racing Santander",
   "mkt": "Kort",
-  "sel": "Under 5,5 kort",
-  "odds": 1.57,
-  "prob": 66.4,
+  "sel": "Racing under 1,5 kort",
+  "odds": 4.0,
+  "prob": 28.2,
   "stake": 1,
   "bot": "kort",
-  "why": "Sevilla får 2,75 gule pr. kamp (seneste 5: 2,8) og begår 15,1 frispark, Racing får 2,31 (seneste 5: 1,6) og begår 11,6. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,0-2,3 kort. Blandet halvt med bet365: 66 %, fair odds 1,51.",
+  "why": "Sevilla får 2,75 gule pr. kamp (seneste 5: 2,8) og begår 15,1 frispark, Racing får 2,31 (seneste 5: 1,6) og begår 11,6. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,1-2,3 kort. Blandet halvt med bet365: 28 %, fair odds 3,54.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
-  "value": false,
-  "createdAt": 1797634635605
+  "value": true,
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219k23",
@@ -2793,60 +2813,20 @@
   "book": "bet365",
   "match": "Sevilla – Racing Santander",
   "mkt": "Kort",
-  "sel": "Under 6,5 kort",
-  "odds": 1.3,
-  "prob": 78.6,
-  "stake": 1,
-  "bot": "kort",
-  "why": "Sevilla får 2,75 gule pr. kamp (seneste 5: 2,8) og begår 15,1 frispark, Racing får 2,31 (seneste 5: 1,6) og begår 11,6. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,0-2,3 kort. Blandet halvt med bet365: 79 %, fair odds 1,27.",
-  "conf": "Mellem",
-  "status": "open",
-  "pick": false,
-  "value": false,
-  "createdAt": 1797634635605
- },
- {
-  "id": "p20261219k24",
-  "date": "2026-12-19",
-  "time": "14:00",
-  "league": "La Liga",
-  "book": "bet365",
-  "match": "Sevilla – Racing Santander",
-  "mkt": "Kort",
-  "sel": "Racing under 1,5 kort",
-  "odds": 4.0,
-  "prob": 28.8,
-  "stake": 1,
-  "bot": "kort",
-  "why": "Sevilla får 2,75 gule pr. kamp (seneste 5: 2,8) og begår 15,1 frispark, Racing får 2,31 (seneste 5: 1,6) og begår 11,6. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,0-2,3 kort. Blandet halvt med bet365: 29 %, fair odds 3,47.",
-  "conf": "Mellem",
-  "status": "open",
-  "pick": false,
-  "value": true,
-  "createdAt": 1797634635605
- },
- {
-  "id": "p20261219k26",
-  "date": "2026-12-19",
-  "time": "14:00",
-  "league": "La Liga",
-  "book": "bet365",
-  "match": "Sevilla – Racing Santander",
-  "mkt": "Kort",
   "sel": "Racing under 3,5 kort",
   "odds": 1.36,
-  "prob": 74.9,
+  "prob": 74.4,
   "stake": 1,
   "bot": "kort",
-  "why": "Sevilla får 2,75 gule pr. kamp (seneste 5: 2,8) og begår 15,1 frispark, Racing får 2,31 (seneste 5: 1,6) og begår 11,6. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,0-2,3 kort. Blandet halvt med bet365: 75 %, fair odds 1,34.",
+  "why": "Sevilla får 2,75 gule pr. kamp (seneste 5: 2,8) og begår 15,1 frispark, Racing får 2,31 (seneste 5: 1,6) og begår 11,6. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,1-2,3 kort. Blandet halvt med bet365: 74 %, fair odds 1,34.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k28",
+  "id": "p20261219k25",
   "date": "2026-12-19",
   "time": "14:00",
   "league": "La Liga",
@@ -2855,15 +2835,15 @@
   "mkt": "Kort",
   "sel": "Begge hold får 2+ kort: nej",
   "odds": 2.1,
-  "prob": 52.7,
+  "prob": 51.6,
   "stake": 1,
   "bot": "kort",
-  "why": "Sevilla får 2,75 gule pr. kamp (seneste 5: 2,8) og begår 15,1 frispark, Racing får 2,31 (seneste 5: 1,6) og begår 11,6. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,0-2,3 kort. Blandet halvt med bet365: 53 %, fair odds 1,9.",
+  "why": "Sevilla får 2,75 gule pr. kamp (seneste 5: 2,8) og begår 15,1 frispark, Racing får 2,31 (seneste 5: 1,6) og begår 11,6. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,1-2,3 kort. Blandet halvt med bet365: 52 %, fair odds 1,94.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219r07",
@@ -2883,7 +2863,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219r08",
@@ -2903,7 +2883,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219g05",
@@ -2923,7 +2903,47 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
+ },
+ {
+  "id": "p20261219k27",
+  "date": "2026-12-19",
+  "time": "18:30",
+  "league": "La Liga",
+  "book": "bet365",
+  "match": "Osasuna – Villarreal",
+  "mkt": "Kort",
+  "sel": "Under 4,5 kort",
+  "odds": 2.75,
+  "prob": 43.9,
+  "stake": 1,
+  "bot": "kort",
+  "why": "Osasuna får 2,56 gule pr. kamp (seneste 5: 1,8) og begår 14,7 frispark, Villarreal får 2,55 (seneste 5: 3,0) og begår 11,7. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,4-2,1 kort. Blandet halvt med bet365: 44 %, fair odds 2,28.",
+  "conf": "Mellem",
+  "status": "open",
+  "pick": false,
+  "value": true,
+  "createdAt": 1797634685916
+ },
+ {
+  "id": "p20261219k29",
+  "date": "2026-12-19",
+  "time": "18:30",
+  "league": "La Liga",
+  "book": "bet365",
+  "match": "Osasuna – Villarreal",
+  "mkt": "Kort",
+  "sel": "Under 6,5 kort",
+  "odds": 1.5,
+  "prob": 72.1,
+  "stake": 1,
+  "bot": "kort",
+  "why": "Osasuna får 2,56 gule pr. kamp (seneste 5: 1,8) og begår 14,7 frispark, Villarreal får 2,55 (seneste 5: 3,0) og begår 11,7. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,4-2,1 kort. Blandet halvt med bet365: 72 %, fair odds 1,39.",
+  "conf": "Mellem",
+  "status": "open",
+  "pick": false,
+  "value": false,
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219k30",
@@ -2933,17 +2953,17 @@
   "book": "bet365",
   "match": "Osasuna – Villarreal",
   "mkt": "Kort",
-  "sel": "Under 4,5 kort",
-  "odds": 2.75,
-  "prob": 45.3,
+  "sel": "Under 7,5 kort",
+  "odds": 1.25,
+  "prob": 82.4,
   "stake": 1,
   "bot": "kort",
-  "why": "Osasuna får 2,56 gule pr. kamp (seneste 5: 1,8) og begår 14,7 frispark, Villarreal får 2,55 (seneste 5: 3,0) og begår 11,7. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,3-2,0 kort. Blandet halvt med bet365: 45 %, fair odds 2,21.",
+  "why": "Osasuna får 2,56 gule pr. kamp (seneste 5: 1,8) og begår 14,7 frispark, Villarreal får 2,55 (seneste 5: 3,0) og begår 11,7. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,4-2,1 kort. Blandet halvt med bet365: 82 %, fair odds 1,21.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
-  "value": true,
-  "createdAt": 1797634635605
+  "value": false,
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219k32",
@@ -2953,17 +2973,17 @@
   "book": "bet365",
   "match": "Osasuna – Villarreal",
   "mkt": "Kort",
-  "sel": "Under 6,5 kort",
-  "odds": 1.5,
-  "prob": 73.0,
+  "sel": "Osasuna under 2,5 kort",
+  "odds": 2.2,
+  "prob": 49.5,
   "stake": 1,
   "bot": "kort",
-  "why": "Osasuna får 2,56 gule pr. kamp (seneste 5: 1,8) og begår 14,7 frispark, Villarreal får 2,55 (seneste 5: 3,0) og begår 11,7. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,3-2,0 kort. Blandet halvt med bet365: 73 %, fair odds 1,37.",
+  "why": "Osasuna får 2,56 gule pr. kamp (seneste 5: 1,8) og begår 14,7 frispark, Villarreal får 2,55 (seneste 5: 3,0) og begår 11,7. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,4-2,1 kort. Blandet halvt med bet365: 50 %, fair odds 2,02.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
-  "value": false,
-  "createdAt": 1797634635605
+  "value": true,
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219k33",
@@ -2973,17 +2993,17 @@
   "book": "bet365",
   "match": "Osasuna – Villarreal",
   "mkt": "Kort",
-  "sel": "Under 7,5 kort",
-  "odds": 1.25,
-  "prob": 83.0,
+  "sel": "Osasuna under 3,5 kort",
+  "odds": 1.44,
+  "prob": 71.1,
   "stake": 1,
   "bot": "kort",
-  "why": "Osasuna får 2,56 gule pr. kamp (seneste 5: 1,8) og begår 14,7 frispark, Villarreal får 2,55 (seneste 5: 3,0) og begår 11,7. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,3-2,0 kort. Blandet halvt med bet365: 83 %, fair odds 1,21.",
+  "why": "Osasuna får 2,56 gule pr. kamp (seneste 5: 1,8) og begår 14,7 frispark, Villarreal får 2,55 (seneste 5: 3,0) og begår 11,7. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,4-2,1 kort. Blandet halvt med bet365: 71 %, fair odds 1,41.",
   "conf": "Mellem",
   "status": "open",
-  "pick": true,
+  "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219k35",
@@ -2993,17 +3013,17 @@
   "book": "bet365",
   "match": "Osasuna – Villarreal",
   "mkt": "Kort",
-  "sel": "Osasuna under 2,5 kort",
-  "odds": 2.2,
-  "prob": 50.9,
+  "sel": "Villarreal under 2,5 kort",
+  "odds": 2.1,
+  "prob": 54.8,
   "stake": 1,
   "bot": "kort",
-  "why": "Osasuna får 2,56 gule pr. kamp (seneste 5: 1,8) og begår 14,7 frispark, Villarreal får 2,55 (seneste 5: 3,0) og begår 11,7. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,3-2,0 kort. Blandet halvt med bet365: 51 %, fair odds 1,96.",
+  "why": "Osasuna får 2,56 gule pr. kamp (seneste 5: 1,8) og begår 14,7 frispark, Villarreal får 2,55 (seneste 5: 3,0) og begår 11,7. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,4-2,1 kort. Blandet halvt med bet365: 55 %, fair odds 1,83.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219k36",
@@ -3013,17 +3033,17 @@
   "book": "bet365",
   "match": "Osasuna – Villarreal",
   "mkt": "Kort",
-  "sel": "Osasuna under 3,5 kort",
-  "odds": 1.44,
-  "prob": 72.2,
+  "sel": "Villarreal under 3,5 kort",
+  "odds": 1.4,
+  "prob": 75.2,
   "stake": 1,
   "bot": "kort",
-  "why": "Osasuna får 2,56 gule pr. kamp (seneste 5: 1,8) og begår 14,7 frispark, Villarreal får 2,55 (seneste 5: 3,0) og begår 11,7. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,3-2,0 kort. Blandet halvt med bet365: 72 %, fair odds 1,38.",
+  "why": "Osasuna får 2,56 gule pr. kamp (seneste 5: 1,8) og begår 14,7 frispark, Villarreal får 2,55 (seneste 5: 3,0) og begår 11,7. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,4-2,1 kort. Blandet halvt med bet365: 75 %, fair odds 1,33.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219k38",
@@ -3033,57 +3053,17 @@
   "book": "bet365",
   "match": "Osasuna – Villarreal",
   "mkt": "Kort",
-  "sel": "Villarreal under 2,5 kort",
-  "odds": 2.1,
-  "prob": 55.4,
-  "stake": 1,
-  "bot": "kort",
-  "why": "Osasuna får 2,56 gule pr. kamp (seneste 5: 1,8) og begår 14,7 frispark, Villarreal får 2,55 (seneste 5: 3,0) og begår 11,7. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,3-2,0 kort. Blandet halvt med bet365: 55 %, fair odds 1,81.",
-  "conf": "Mellem",
-  "status": "open",
-  "pick": false,
-  "value": true,
-  "createdAt": 1797634635605
- },
- {
-  "id": "p20261219k39",
-  "date": "2026-12-19",
-  "time": "18:30",
-  "league": "La Liga",
-  "book": "bet365",
-  "match": "Osasuna – Villarreal",
-  "mkt": "Kort",
-  "sel": "Villarreal under 3,5 kort",
-  "odds": 1.4,
-  "prob": 75.6,
-  "stake": 1,
-  "bot": "kort",
-  "why": "Osasuna får 2,56 gule pr. kamp (seneste 5: 1,8) og begår 14,7 frispark, Villarreal får 2,55 (seneste 5: 3,0) og begår 11,7. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,3-2,0 kort. Blandet halvt med bet365: 76 %, fair odds 1,32.",
-  "conf": "Mellem",
-  "status": "open",
-  "pick": false,
-  "value": false,
-  "createdAt": 1797634635605
- },
- {
-  "id": "p20261219k41",
-  "date": "2026-12-19",
-  "time": "18:30",
-  "league": "La Liga",
-  "book": "bet365",
-  "match": "Osasuna – Villarreal",
-  "mkt": "Kort",
   "sel": "Begge hold får 2+ kort: nej",
   "odds": 2.75,
-  "prob": 46.6,
+  "prob": 45.5,
   "stake": 1,
   "bot": "kort",
-  "why": "Osasuna får 2,56 gule pr. kamp (seneste 5: 1,8) og begår 14,7 frispark, Villarreal får 2,55 (seneste 5: 3,0) og begår 11,7. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,3-2,0 kort. Blandet halvt med bet365: 47 %, fair odds 2,14.",
+  "why": "Osasuna får 2,56 gule pr. kamp (seneste 5: 1,8) og begår 14,7 frispark, Villarreal får 2,55 (seneste 5: 3,0) og begår 11,7. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,4-2,1 kort. Blandet halvt med bet365: 46 %, fair odds 2,2.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219r09",
@@ -3103,7 +3083,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219g06",
@@ -3123,7 +3103,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h21",
@@ -3143,7 +3123,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h22",
@@ -3163,7 +3143,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h23",
@@ -3183,7 +3163,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h24",
@@ -3203,50 +3183,10 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k42",
-  "date": "2026-12-19",
-  "time": "21:00",
-  "league": "La Liga",
-  "book": "bet365",
-  "match": "Barcelona – Real Sociedad",
-  "mkt": "Kort",
-  "sel": "Under 4,5 kort",
-  "odds": 1.44,
-  "prob": 68.3,
-  "stake": 1,
-  "bot": "kort",
-  "why": "Barcelona får 1,26 gule pr. kamp (seneste 5: 1,0) og begår 10,7 frispark, Real Sociedad får 2,26 (seneste 5: 2,6) og begår 11,9. Dommeren er ikke offentliggjort endnu. Modellen forventer 1,3-2,2 kort. Blandet halvt med bet365: 68 %, fair odds 1,46.",
-  "conf": "Mellem",
-  "status": "open",
-  "pick": false,
-  "value": false,
-  "createdAt": 1797634635605
- },
- {
-  "id": "p20261219k43",
-  "date": "2026-12-19",
-  "time": "21:00",
-  "league": "La Liga",
-  "book": "bet365",
-  "match": "Barcelona – Real Sociedad",
-  "mkt": "Kort",
-  "sel": "Under 5,5 kort",
-  "odds": 1.2,
-  "prob": 81.3,
-  "stake": 1,
-  "bot": "kort",
-  "why": "Barcelona får 1,26 gule pr. kamp (seneste 5: 1,0) og begår 10,7 frispark, Real Sociedad får 2,26 (seneste 5: 2,6) og begår 11,9. Dommeren er ikke offentliggjort endnu. Modellen forventer 1,3-2,2 kort. Blandet halvt med bet365: 81 %, fair odds 1,23.",
-  "conf": "Mellem",
-  "status": "open",
-  "pick": false,
-  "value": false,
-  "createdAt": 1797634635605
- },
- {
-  "id": "p20261219k44",
+  "id": "p20261219k39",
   "date": "2026-12-19",
   "time": "21:00",
   "league": "La Liga",
@@ -3255,15 +3195,15 @@
   "mkt": "Kort",
   "sel": "Begge hold får 2+ kort: nej",
   "odds": 1.44,
-  "prob": 70.2,
+  "prob": 69.3,
   "stake": 1,
   "bot": "kort",
-  "why": "Barcelona får 1,26 gule pr. kamp (seneste 5: 1,0) og begår 10,7 frispark, Real Sociedad får 2,26 (seneste 5: 2,6) og begår 11,9. Dommeren er ikke offentliggjort endnu. Modellen forventer 1,3-2,2 kort. Blandet halvt med bet365: 70 %, fair odds 1,42.",
+  "why": "Barcelona får 1,26 gule pr. kamp (seneste 5: 1,0) og begår 10,7 frispark, Real Sociedad får 2,26 (seneste 5: 2,6) og begår 11,9. Dommeren er ikke offentliggjort endnu. Modellen forventer 1,4-2,2 kort. Blandet halvt med bet365: 69 %, fair odds 1,44.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219r10",
@@ -3283,7 +3223,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219r11",
@@ -3303,7 +3243,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219g07",
@@ -3323,10 +3263,10 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k45",
+  "id": "p20261219k40",
   "date": "2026-12-19",
   "time": "18:00",
   "league": "Serie A",
@@ -3343,10 +3283,10 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k46",
+  "id": "p20261219k41",
   "date": "2026-12-19",
   "time": "18:00",
   "league": "Serie A",
@@ -3355,7 +3295,7 @@
   "mkt": "Kort",
   "sel": "Over 4,5 kort",
   "odds": 3.25,
-  "prob": 32.8,
+  "prob": 32.7,
   "stake": 1,
   "bot": "kort",
   "why": "Milan får 1,62 gule pr. kamp (seneste 5: 1,0) og begår 10,1 frispark, Como får 1,24 (seneste 5: 1,4) og begår 9,9. Dommer Livio Marinelli: 4,46 kort pr. kamp i 229 kampe (vægtes lavt, testet). Modellen forventer 1,9-2,0 kort. Blandet halvt med bet365: 33 %, fair odds 3,05.",
@@ -3363,10 +3303,10 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k47",
+  "id": "p20261219k42",
   "date": "2026-12-19",
   "time": "18:00",
   "league": "Serie A",
@@ -3383,7 +3323,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219r12",
@@ -3403,7 +3343,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h25",
@@ -3423,7 +3363,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h26",
@@ -3443,7 +3383,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h27",
@@ -3463,7 +3403,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h29",
@@ -3483,7 +3423,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h30",
@@ -3503,10 +3443,10 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k49",
+  "id": "p20261219k44",
   "date": "2026-12-19",
   "time": "20:45",
   "league": "Serie A",
@@ -3523,10 +3463,10 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k51",
+  "id": "p20261219k46",
   "date": "2026-12-19",
   "time": "20:45",
   "league": "Serie A",
@@ -3543,10 +3483,10 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k52",
+  "id": "p20261219k47",
   "date": "2026-12-19",
   "time": "20:45",
   "league": "Serie A",
@@ -3563,10 +3503,10 @@
   "status": "open",
   "pick": true,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k54",
+  "id": "p20261219k49",
   "date": "2026-12-19",
   "time": "20:45",
   "league": "Serie A",
@@ -3583,7 +3523,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219r13",
@@ -3603,10 +3543,10 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k56",
+  "id": "p20261219k51",
   "date": "2026-12-19",
   "time": "15:30",
   "league": "Bundesliga",
@@ -3615,18 +3555,18 @@
   "mkt": "Kort",
   "sel": "Under 3,5 kort",
   "odds": 2.5,
-  "prob": 44.6,
+  "prob": 44.5,
   "stake": 1,
   "bot": "kort",
-  "why": "Leverkusen får 1,89 gule pr. kamp (seneste 5: 2,2) og begår 10,9 frispark, Frankfurt får 2,23 (seneste 5: 2,2) og begår 10,4. Dommer Daniel Siebert: 4,26 kort pr. kamp i 471 kampe (vægtes lavt, testet). Modellen forventer 1,6-2,1 kort. Blandet halvt med bet365: 45 %, fair odds 2,24.",
+  "why": "Leverkusen får 1,89 gule pr. kamp (seneste 5: 2,2) og begår 10,9 frispark, Frankfurt får 2,23 (seneste 5: 2,2) og begår 10,4. Dommer Daniel Siebert: 4,26 kort pr. kamp i 471 kampe (vægtes lavt, testet). Modellen forventer 1,6-2,1 kort. Blandet halvt med bet365: 45 %, fair odds 2,25.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k58",
+  "id": "p20261219k53",
   "date": "2026-12-19",
   "time": "15:30",
   "league": "Bundesliga",
@@ -3638,15 +3578,15 @@
   "prob": 76.6,
   "stake": 1,
   "bot": "kort",
-  "why": "Leverkusen får 1,89 gule pr. kamp (seneste 5: 2,2) og begår 10,9 frispark, Frankfurt får 2,23 (seneste 5: 2,2) og begår 10,4. Dommer Daniel Siebert: 4,26 kort pr. kamp i 471 kampe (vægtes lavt, testet). Modellen forventer 1,6-2,1 kort. Blandet halvt med bet365: 77 %, fair odds 1,3.",
+  "why": "Leverkusen får 1,89 gule pr. kamp (seneste 5: 2,2) og begår 10,9 frispark, Frankfurt får 2,23 (seneste 5: 2,2) og begår 10,4. Dommer Daniel Siebert: 4,26 kort pr. kamp i 471 kampe (vægtes lavt, testet). Modellen forventer 1,6-2,1 kort. Blandet halvt med bet365: 77 %, fair odds 1,31.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k59",
+  "id": "p20261219k54",
   "date": "2026-12-19",
   "time": "15:30",
   "league": "Bundesliga",
@@ -3655,18 +3595,18 @@
   "mkt": "Kort",
   "sel": "Frankfurt under 1,5 kort",
   "odds": 3.5,
-  "prob": 32.8,
+  "prob": 32.6,
   "stake": 1,
   "bot": "kort",
-  "why": "Leverkusen får 1,89 gule pr. kamp (seneste 5: 2,2) og begår 10,9 frispark, Frankfurt får 2,23 (seneste 5: 2,2) og begår 10,4. Dommer Daniel Siebert: 4,26 kort pr. kamp i 471 kampe (vægtes lavt, testet). Modellen forventer 1,6-2,1 kort. Blandet halvt med bet365: 33 %, fair odds 3,05.",
+  "why": "Leverkusen får 1,89 gule pr. kamp (seneste 5: 2,2) og begår 10,9 frispark, Frankfurt får 2,23 (seneste 5: 2,2) og begår 10,4. Dommer Daniel Siebert: 4,26 kort pr. kamp i 471 kampe (vægtes lavt, testet). Modellen forventer 1,6-2,1 kort. Blandet halvt med bet365: 33 %, fair odds 3,07.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k61",
+  "id": "p20261219k56",
   "date": "2026-12-19",
   "time": "15:30",
   "league": "Bundesliga",
@@ -3675,7 +3615,7 @@
   "mkt": "Kort",
   "sel": "Frankfurt under 3,5 kort",
   "odds": 1.28,
-  "prob": 78.9,
+  "prob": 78.7,
   "stake": 1,
   "bot": "kort",
   "why": "Leverkusen får 1,89 gule pr. kamp (seneste 5: 2,2) og begår 10,9 frispark, Frankfurt får 2,23 (seneste 5: 2,2) og begår 10,4. Dommer Daniel Siebert: 4,26 kort pr. kamp i 471 kampe (vægtes lavt, testet). Modellen forventer 1,6-2,1 kort. Blandet halvt med bet365: 79 %, fair odds 1,27.",
@@ -3683,10 +3623,10 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k62",
+  "id": "p20261219k57",
   "date": "2026-12-19",
   "time": "15:30",
   "league": "Bundesliga",
@@ -3703,10 +3643,10 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k63",
+  "id": "p20261219k58",
   "date": "2026-12-19",
   "time": "15:30",
   "league": "Bundesliga",
@@ -3723,7 +3663,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219r14",
@@ -3743,7 +3683,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h31",
@@ -3763,10 +3703,10 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k65",
+  "id": "p20261219k60",
   "date": "2026-12-19",
   "time": "15:30",
   "league": "Bundesliga",
@@ -3783,10 +3723,10 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k66",
+  "id": "p20261219k61",
   "date": "2026-12-19",
   "time": "15:30",
   "league": "Bundesliga",
@@ -3795,7 +3735,7 @@
   "mkt": "Kort",
   "sel": "Under 5,5 kort",
   "odds": 1.44,
-  "prob": 71.5,
+  "prob": 71.4,
   "stake": 1,
   "bot": "kort",
   "why": "Mainz får 2,38 gule pr. kamp (seneste 5: 2,2) og begår 13,4 frispark, Köln får 2,23 (seneste 5: 1,6) og begår 9,3. Dommer Max Burda: 4,66 kort pr. kamp i 189 kampe (vægtes lavt, testet). Modellen forventer 2,0-1,9 kort. Blandet halvt med bet365: 71 %, fair odds 1,4.",
@@ -3803,10 +3743,10 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k67",
+  "id": "p20261219k62",
   "date": "2026-12-19",
   "time": "15:30",
   "league": "Bundesliga",
@@ -3823,10 +3763,10 @@
   "status": "open",
   "pick": true,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k69",
+  "id": "p20261219k64",
   "date": "2026-12-19",
   "time": "15:30",
   "league": "Bundesliga",
@@ -3835,15 +3775,15 @@
   "mkt": "Kort",
   "sel": "Begge hold får 2+ kort: nej",
   "odds": 1.83,
-  "prob": 58.0,
+  "prob": 57.9,
   "stake": 1,
   "bot": "kort",
-  "why": "Mainz får 2,38 gule pr. kamp (seneste 5: 2,2) og begår 13,4 frispark, Köln får 2,23 (seneste 5: 1,6) og begår 9,3. Dommer Max Burda: 4,66 kort pr. kamp i 189 kampe (vægtes lavt, testet). Modellen forventer 2,0-1,9 kort. Blandet halvt med bet365: 58 %, fair odds 1,72.",
+  "why": "Mainz får 2,38 gule pr. kamp (seneste 5: 2,2) og begår 13,4 frispark, Köln får 2,23 (seneste 5: 1,6) og begår 9,3. Dommer Max Burda: 4,66 kort pr. kamp i 189 kampe (vægtes lavt, testet). Modellen forventer 2,0-1,9 kort. Blandet halvt med bet365: 58 %, fair odds 1,73.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219r15",
@@ -3863,7 +3803,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219h32",
@@ -3883,50 +3823,10 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219h33",
-  "date": "2026-12-19",
-  "time": "15:30",
-  "league": "Bundesliga",
-  "book": "bet365",
-  "match": "Elversberg – HSV",
-  "mkt": "Hjørnespark",
-  "sel": "HSV under 4,5 hjørnespark",
-  "odds": 3.0,
-  "prob": 46.5,
-  "stake": 1,
-  "bot": "hjorne",
-  "why": "Elversberg tager 5,2 og giver 6,6 hjørnespark væk pr. kamp (seneste 5: 7,0 / 4,6). HSV tager 4,6 og giver 4,6 væk (seneste 5: 6,0 / 2,6). Modellen (testet på 14.075 kampe) forventer 5,9-4,2 hjørnespark. HSV forventes 4,2. Blandet halvt med bet365: 47 %, fair odds 2,15.",
-  "conf": "Mellem",
-  "status": "open",
-  "pick": false,
-  "value": true,
-  "createdAt": 1797634635605
- },
- {
-  "id": "p20261219h36",
-  "date": "2026-12-19",
-  "time": "15:30",
-  "league": "Bundesliga",
-  "book": "bet365",
-  "match": "Elversberg – HSV",
-  "mkt": "Hjørnespark",
-  "sel": "HSV under 7,5 hjørnespark",
-  "odds": 1.33,
-  "prob": 80.6,
-  "stake": 1,
-  "bot": "hjorne",
-  "why": "Elversberg tager 5,2 og giver 6,6 hjørnespark væk pr. kamp (seneste 5: 7,0 / 4,6). HSV tager 4,6 og giver 4,6 væk (seneste 5: 6,0 / 2,6). Modellen (testet på 14.075 kampe) forventer 5,9-4,2 hjørnespark. HSV forventes 4,2. Blandet halvt med bet365: 81 %, fair odds 1,24.",
-  "conf": "Mellem",
-  "status": "open",
-  "pick": false,
-  "value": false,
-  "createdAt": 1797634635605
- },
- {
-  "id": "p20261219k71",
+  "id": "p20261219k66",
   "date": "2026-12-19",
   "time": "15:30",
   "league": "Bundesliga",
@@ -3935,18 +3835,18 @@
   "mkt": "Kort",
   "sel": "Under 3,5 kort",
   "odds": 2.62,
-  "prob": 41.1,
+  "prob": 41.0,
   "stake": 1,
   "bot": "kort",
-  "why": "Elversberg får 1,62 gule pr. kamp (seneste 5: 1,4) og begår 11,4 frispark, HSV får 2,00 (seneste 5: 2,2) og begår 12,7. Dommer Daniel Schlager: 4,30 kort pr. kamp i 311 kampe (vægtes lavt, testet). Modellen forventer 1,7-2,2 kort. Blandet halvt med bet365: 41 %, fair odds 2,43.",
+  "why": "Elversberg får 1,62 gule pr. kamp (seneste 5: 1,4) og begår 11,4 frispark, HSV får 2,00 (seneste 5: 2,2) og begår 12,7. Dommer Daniel Schlager: 4,30 kort pr. kamp i 311 kampe (vægtes lavt, testet). Modellen forventer 1,6-2,3 kort. Blandet halvt med bet365: 41 %, fair odds 2,44.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k72",
+  "id": "p20261219k67",
   "date": "2026-12-19",
   "time": "15:30",
   "league": "Bundesliga",
@@ -3955,18 +3855,18 @@
   "mkt": "Kort",
   "sel": "Under 5,5 kort",
   "odds": 1.4,
-  "prob": 72.5,
+  "prob": 72.4,
   "stake": 1,
   "bot": "kort",
-  "why": "Elversberg får 1,62 gule pr. kamp (seneste 5: 1,4) og begår 11,4 frispark, HSV får 2,00 (seneste 5: 2,2) og begår 12,7. Dommer Daniel Schlager: 4,30 kort pr. kamp i 311 kampe (vægtes lavt, testet). Modellen forventer 1,7-2,2 kort. Blandet halvt med bet365: 73 %, fair odds 1,38.",
+  "why": "Elversberg får 1,62 gule pr. kamp (seneste 5: 1,4) og begår 11,4 frispark, HSV får 2,00 (seneste 5: 2,2) og begår 12,7. Dommer Daniel Schlager: 4,30 kort pr. kamp i 311 kampe (vægtes lavt, testet). Modellen forventer 1,6-2,3 kort. Blandet halvt med bet365: 72 %, fair odds 1,38.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k74",
+  "id": "p20261219k69",
   "date": "2026-12-19",
   "time": "15:30",
   "league": "Bundesliga",
@@ -3978,12 +3878,12 @@
   "prob": 59.5,
   "stake": 1,
   "bot": "kort",
-  "why": "Elversberg får 1,62 gule pr. kamp (seneste 5: 1,4) og begår 11,4 frispark, HSV får 2,00 (seneste 5: 2,2) og begår 12,7. Dommer Daniel Schlager: 4,30 kort pr. kamp i 311 kampe (vægtes lavt, testet). Modellen forventer 1,7-2,2 kort. Blandet halvt med bet365: 59 %, fair odds 1,68.",
+  "why": "Elversberg får 1,62 gule pr. kamp (seneste 5: 1,4) og begår 11,4 frispark, HSV får 2,00 (seneste 5: 2,2) og begår 12,7. Dommer Daniel Schlager: 4,30 kort pr. kamp i 311 kampe (vægtes lavt, testet). Modellen forventer 1,6-2,3 kort. Blandet halvt med bet365: 59 %, fair odds 1,68.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219r16",
@@ -4003,10 +3903,10 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219h37",
+  "id": "p20261219h33",
   "date": "2026-12-19",
   "time": "15:30",
   "league": "Bundesliga",
@@ -4023,10 +3923,10 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219h38",
+  "id": "p20261219h34",
   "date": "2026-12-19",
   "time": "15:30",
   "league": "Bundesliga",
@@ -4043,10 +3943,10 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219h39",
+  "id": "p20261219h35",
   "date": "2026-12-19",
   "time": "15:30",
   "league": "Bundesliga",
@@ -4063,10 +3963,10 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219h41",
+  "id": "p20261219h37",
   "date": "2026-12-19",
   "time": "15:30",
   "league": "Bundesliga",
@@ -4083,10 +3983,10 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k75",
+  "id": "p20261219k70",
   "date": "2026-12-19",
   "time": "15:30",
   "league": "Bundesliga",
@@ -4095,7 +3995,7 @@
   "mkt": "Kort",
   "sel": "Under 2,5 kort",
   "odds": 3.4,
-  "prob": 33.6,
+  "prob": 33.5,
   "stake": 1,
   "bot": "kort",
   "why": "Augsburg får 1,54 gule pr. kamp (seneste 5: 2,0) og begår 9,3 frispark, Paderborn får 1,23 (seneste 5: 0,6) og begår 10,3. Dommer Harm Osmers: 4,21 kort pr. kamp i 374 kampe (vægtes lavt, testet). Modellen forventer 1,4-1,8 kort. Blandet halvt med bet365: 34 %, fair odds 2,98.",
@@ -4103,10 +4003,10 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k77",
+  "id": "p20261219k72",
   "date": "2026-12-19",
   "time": "15:30",
   "league": "Bundesliga",
@@ -4115,18 +4015,18 @@
   "mkt": "Kort",
   "sel": "Under 4,5 kort",
   "odds": 1.44,
-  "prob": 70.6,
+  "prob": 70.5,
   "stake": 1,
   "bot": "kort",
-  "why": "Augsburg får 1,54 gule pr. kamp (seneste 5: 2,0) og begår 9,3 frispark, Paderborn får 1,23 (seneste 5: 0,6) og begår 10,3. Dommer Harm Osmers: 4,21 kort pr. kamp i 374 kampe (vægtes lavt, testet). Modellen forventer 1,4-1,8 kort. Blandet halvt med bet365: 71 %, fair odds 1,42.",
+  "why": "Augsburg får 1,54 gule pr. kamp (seneste 5: 2,0) og begår 9,3 frispark, Paderborn får 1,23 (seneste 5: 0,6) og begår 10,3. Dommer Harm Osmers: 4,21 kort pr. kamp i 374 kampe (vægtes lavt, testet). Modellen forventer 1,4-1,8 kort. Blandet halvt med bet365: 70 %, fair odds 1,42.",
   "conf": "Mellem",
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k78",
+  "id": "p20261219k73",
   "date": "2026-12-19",
   "time": "15:30",
   "league": "Bundesliga",
@@ -4141,12 +4041,12 @@
   "why": "Augsburg får 1,54 gule pr. kamp (seneste 5: 2,0) og begår 9,3 frispark, Paderborn får 1,23 (seneste 5: 0,6) og begår 10,3. Dommer Harm Osmers: 4,21 kort pr. kamp i 374 kampe (vægtes lavt, testet). Modellen forventer 1,4-1,8 kort. Blandet halvt med bet365: 83 %, fair odds 1,21.",
   "conf": "Mellem",
   "status": "open",
-  "pick": false,
+  "pick": true,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k79",
+  "id": "p20261219k74",
   "date": "2026-12-19",
   "time": "15:30",
   "league": "Bundesliga",
@@ -4155,7 +4055,7 @@
   "mkt": "Kort",
   "sel": "Begge hold får et kort: nej",
   "odds": 3.5,
-  "prob": 31.7,
+  "prob": 31.6,
   "stake": 1,
   "bot": "kort",
   "why": "Augsburg får 1,54 gule pr. kamp (seneste 5: 2,0) og begår 9,3 frispark, Paderborn får 1,23 (seneste 5: 0,6) og begår 10,3. Dommer Harm Osmers: 4,21 kort pr. kamp i 374 kampe (vægtes lavt, testet). Modellen forventer 1,4-1,8 kort. Blandet halvt med bet365: 32 %, fair odds 3,16.",
@@ -4163,10 +4063,10 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219k80",
+  "id": "p20261219k75",
   "date": "2026-12-19",
   "time": "15:30",
   "league": "Bundesliga",
@@ -4183,7 +4083,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219r17",
@@ -4203,10 +4103,10 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219h42",
+  "id": "p20261219h38",
   "date": "2026-12-19",
   "time": "18:30",
   "league": "Bundesliga",
@@ -4223,10 +4123,10 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219h44",
+  "id": "p20261219h40",
   "date": "2026-12-19",
   "time": "18:30",
   "league": "Bundesliga",
@@ -4243,10 +4143,10 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219h45",
+  "id": "p20261219h41",
   "date": "2026-12-19",
   "time": "18:30",
   "league": "Bundesliga",
@@ -4263,10 +4163,10 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
-  "id": "p20261219h46",
+  "id": "p20261219h42",
   "date": "2026-12-19",
   "time": "18:30",
   "league": "Bundesliga",
@@ -4283,7 +4183,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219t01",
@@ -4303,7 +4203,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219t02",
@@ -4323,7 +4223,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219y01",
@@ -4343,7 +4243,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219y02",
@@ -4363,7 +4263,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219s01",
@@ -4383,7 +4283,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219y03",
@@ -4403,7 +4303,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219y04",
@@ -4423,7 +4323,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219t03",
@@ -4443,7 +4343,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219t04",
@@ -4463,7 +4363,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219t05",
@@ -4483,7 +4383,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219t06",
@@ -4503,7 +4403,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219y05",
@@ -4523,7 +4423,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219s02",
@@ -4543,7 +4443,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219t07",
@@ -4563,7 +4463,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219t08",
@@ -4583,7 +4483,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219t09",
@@ -4603,7 +4503,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219t10",
@@ -4623,7 +4523,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219t11",
@@ -4643,7 +4543,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219y06",
@@ -4663,7 +4563,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219y07",
@@ -4683,7 +4583,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219t12",
@@ -4703,7 +4603,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219t13",
@@ -4723,7 +4623,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219y08",
@@ -4743,7 +4643,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219y09",
@@ -4763,7 +4663,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219s03",
@@ -4783,7 +4683,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219s04",
@@ -4803,7 +4703,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219s05",
@@ -4823,7 +4723,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219s06",
@@ -4843,7 +4743,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219t14",
@@ -4863,7 +4763,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219y10",
@@ -4883,7 +4783,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219y11",
@@ -4903,7 +4803,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219y12",
@@ -4923,7 +4823,7 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219t15",
@@ -4943,7 +4843,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219t16",
@@ -4963,7 +4863,7 @@
   "status": "open",
   "pick": false,
   "value": true,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  },
  {
   "id": "p20261219y13",
@@ -4983,6 +4883,6 @@
   "status": "open",
   "pick": false,
   "value": false,
-  "createdAt": 1797634635605
+  "createdAt": 1797634685916
  }
 ]
