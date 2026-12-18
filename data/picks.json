@@ -1574,8 +1574,9 @@
   "pick": false,
   "createdAt": 1797548361176,
   "conf": "Lav",
-  "value": true,
-  "bot": "skud"
+  "value": false,
+  "bot": "skud",
+  "warn": "Starter ikke i dag"
  },
  {
   "id": "p20261218y01",

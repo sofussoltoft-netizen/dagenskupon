@@ -340,6 +340,7 @@
   "ref": 4.63,
   "prob": 18,
   "why": "Matteo Cancellieri har 1 gule kort i 11 kampe denne sæson og laver 1,86 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Simone Sozza giver 4,63 kort pr. kamp. Står i den forventede startopstilling.",
-  "status": "open"
+  "status": "open",
+  "warn": "Starter ikke i dag"
  }
 ]
