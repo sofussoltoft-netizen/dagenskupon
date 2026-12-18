@@ -1029,7 +1029,10 @@
   "createdAt": 1797547020237,
   "bot": "hjorne",
   "conf": "Mellem",
-  "value": true
+  "value": true,
+  "closeOdds": 1.72,
+  "closeAt": 1797612814002,
+  "warn": "Oddsen er faldet til 1,72 før kampstart, så der er ikke længere værdi til den nye pris"
  },
  {
   "id": "p20261218h02",
