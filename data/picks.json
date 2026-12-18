@@ -1658,8 +1658,9 @@
   "pick": false,
   "createdAt": 1797548361176,
   "conf": "Lav",
-  "value": true,
-  "bot": "kort"
+  "value": false,
+  "bot": "kort",
+  "warn": "Starter ikke i dag"
  },
  {
   "id": "p20261218s03",
@@ -1678,8 +1679,9 @@
   "pick": false,
   "createdAt": 1797548361176,
   "conf": "Lav",
-  "value": true,
-  "bot": "skud"
+  "value": false,
+  "bot": "skud",
+  "warn": "Starter ikke i dag"
  },
  {
   "id": "p20261218s04",
@@ -1698,8 +1700,9 @@
   "pick": false,
   "createdAt": 1797548361176,
   "conf": "Lav",
-  "value": true,
-  "bot": "skud"
+  "value": false,
+  "bot": "skud",
+  "warn": "Starter ikke i dag"
  },
  {
   "id": "p20261218y04",
@@ -1738,8 +1741,9 @@
   "pick": false,
   "createdAt": 1797548361176,
   "conf": "Lav",
-  "value": true,
-  "bot": "kort"
+  "value": false,
+  "bot": "kort",
+  "warn": "Starter ikke i dag"
  },
  {
   "id": "p20261218t01",

@@ -310,7 +310,8 @@
   "ref": 4.39,
   "prob": 21,
   "why": "Monteiro har 2 gule kort i 12 kampe denne sæson og laver 2,23 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Juan Luca Sacchi giver 4,39 kort pr. kamp. Står i den forventede startopstilling.",
-  "status": "open"
+  "status": "open",
+  "warn": "Starter ikke i dag"
  },
  {
   "id": "y2026121811",
