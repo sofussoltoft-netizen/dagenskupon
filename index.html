@@ -125,6 +125,7 @@ nav .l a:hover{color:#fff;background:#ffffff14}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
 .chips button{min-height:40px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:0 14px;font-weight:600;font-size:14px;cursor:pointer}
 .chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.days{justify-content:center;margin:10px 0 4px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.days::-webkit-scrollbar{display:none}.days button{flex:0 0 auto;min-height:36px;font-size:13px}
 .list{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
 .item{border-top:1px solid var(--line)}
 .item:first-child{border-top:0}
@@ -190,6 +191,7 @@ footer b{color:#fff}
   <div class="wrap">
     <header class="intro">
       <span id="today"></span>
+      <div class="chips days" id="days" role="group" aria-label="Vælg dag"></div>
       <h1>Dagens bedste odds, baseret på statistik</h1>
       <p>Ni bots gennemgår hver kamp: form, holdstyrke, dommer, skader og tusindvis af tal. De finder de spil, hvor oddsen er bedre end den burde være.</p>
     </header>
@@ -280,8 +282,10 @@ const dk=(x,d=2)=>Number(x).toFixed(d).replace('.',',');
 const sgn=(x,d=1)=>(x>=0?'+':'')+dk(x*100,d)+' %';
 const ymd=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 const day=o=>{const d=new Date();d.setDate(d.getDate()+o);return ymd(d)};
-const TODAY=day(0);let SHOW=TODAY;
-const showDate=()=>{const d=new Date();if(SHOW!=TODAY)d.setDate(d.getDate()+1);const e=document.getElementById('today');if(e)e.textContent=d.toLocaleDateString('da-DK',{weekday:'long',day:'numeric',month:'long'}).replace(/^./,c=>c.toUpperCase())};
+const TODAY=day(0);let SHOW=TODAY,AUTO=TODAY,PICK=null;
+const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const showDate=()=>{const e=document.getElementById('today');if(e)e.textContent=pd(SHOW).toLocaleDateString('da-DK',{weekday:'long',day:'numeric',month:'long'}).replace(/^./,c=>c.toUpperCase())};
+const dayLbl=d=>d==TODAY?'I dag':d==day(-1)?'I går':d==day(1)?'I morgen':pd(d).toLocaleDateString('da-DK',{weekday:'short',day:'numeric',month:'short'}).replace('.','').replace(/^./,c=>c.toUpperCase());
 const LEAGUES=['Premier League','La Liga','Serie A','Bundesliga','Ligue 1','Champions League','Europa League','Conference League'];
 const BOTS=[
  {id:'hjorne',name:'Hjørne-Henning',e:'🚩',c:'#8fd3ff',mk:['Hjørnespark'],d:'Tæller hjørnespark som andre tæller får. Tjekker hvor mange hvert hold tager og giver væk, og finder de linjer hvor bookmakeren har sat tallet forkert.'},
@@ -334,7 +338,7 @@ const sameMatch=(l,p)=>l.some(x=>x.match==p.match);
 function rec(list){let w=0,u=0;list.forEach(p=>{const st=+p.stake||1;if(p.status=='won'){w++;u+=st*(p.odds-1)}else u-=st});return{n:list.length,w,u}}
 function trackRows(f){
   const s=all.filter(p=>f(p)&&(p.status=='won'||p.status=='lost'));
-  const o=SHOW!=TODAY?1:0,last=day(o-1);return[[o?'I dag':'I går',p=>p.date==last],['Sidste 7 dage',p=>p.date>=day(o-7)&&p.date<=last],['Sidste 30 dage',p=>p.date>=day(o-30)&&p.date<=last]].map(([t,g])=>{const r=rec(s.filter(g));
+  const o=AUTO!=TODAY?1:0,last=day(o-1);return[[o?'I dag':'I går',p=>p.date==last],['Sidste 7 dage',p=>p.date>=day(o-7)&&p.date<=last],['Sidste 30 dage',p=>p.date>=day(o-30)&&p.date<=last]].map(([t,g])=>{const r=rec(s.filter(g));
   return`<div class="tr"><span>${t}</span><b class="${r.n&&r.u>0?'pos':''}">${r.n?`${r.w}/${r.n}`:'–'}</b><small>${r.n?`${Math.round(r.w/r.n*100)} % ramt · ${r.u>=0?'+':''}${dk(r.u,1)} units`:'Ingen afgjorte spil endnu'}</small></div>`}).join('');
 }
 function kupon(title,legs,txt,tag,col){
@@ -344,7 +348,10 @@ function kupon(title,legs,txt,tag,col){
   <div class="tot"><div class="odds"><small>Samlet odds</small>${dk(o)}</div><div style="text-align:right"><small style="color:var(--mute)">Chance for at alle går hjem</small><br><b>${dk(pr*100,0)} %</b></div></div><div class="ev">Værdi samlet: ${sgn(pr*o-1)} · 10 kr giver ${dk(10*o,0)} kr, hvis den går hjem</div></div>`;
 }
 function render(){
-  SHOW=(!all.some(p=>p.date==TODAY&&p.status=='open')&&all.some(p=>p.date==day(1)))?day(1):TODAY;showDate();
+  AUTO=(!all.some(p=>p.date==TODAY&&p.status=='open')&&all.some(p=>p.date==day(1)))?day(1):TODAY;SHOW=PICK||AUTO;showDate();
+  const ds=[...new Set(all.filter(p=>LEAGUES.includes(p.league)).map(p=>p.date))].filter(d=>d<=day(1)).sort().slice(-8);
+  $('days').innerHTML=ds.length>1?ds.map(d=>`<button type="button" data-d="${d}" aria-pressed="${d==SHOW}">${dayLbl(d)}</button>`).join(''):'';
+  const sel=$('days').querySelector('[aria-pressed=true]'),dc=$('days');if(sel)dc.scrollLeft=sel.offsetLeft-dc.clientWidth/2+sel.offsetWidth/2;
   let today=all.filter(p=>p.date==SHOW&&LEAGUES.includes(p.league));
   isEx=!today.length;if(isEx)today=EX;
   const flagged=today.filter(p=>p.pick);
@@ -401,6 +408,7 @@ function renderBots(){
   return`<div class="bot${b.id=='chef'?' chef':''}" style="--c:${b.c}"><div class="hd"><span class="face" aria-hidden="true">${b.e}</span><div><h3>${b.name}</h3><span class="tag">${b.id=='chef'?'Vælger dagens spil':(t?t+' spil i dag':'Ingen spil i dag')}</span></div></div><p>${b.d}</p><div class="rec">${d.length?`Ramt <b>${w} af ${d.length}</b> · forventet ${dk(d.reduce((a,p)=>a+p.prob/100,0),1)}`:'Ingen afgjorte spil endnu'}</div></div>`}).join('');
 }
 ['listMore','yellowMore'].forEach(id=>$(id).addEventListener('click',e=>{const k=e.currentTarget.dataset.k;showAll[k]=!showAll[k];render()}));
+$('days').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;PICK=b.dataset.d==AUTO?null:b.dataset.d;render()});
 $('sort').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sortBy=b.dataset.s;[...$('sort').children].forEach(x=>x.setAttribute('aria-pressed',x==b));render()});
 $('today').textContent=new Date().toLocaleDateString('da-DK',{weekday:'long',day:'numeric',month:'long'}).replace(/^./,c=>c.toUpperCase());
 function dots(){document.querySelectorAll('.dots').forEach(d=>{const sc=$(d.dataset.for);const n=sc.children.length;if(d.children.length!=n)d.innerHTML='<i></i>'.repeat(n);const w=sc.children[0]?.getBoundingClientRect().width||1;const k=Math.round(sc.scrollLeft/(w+12));[...d.children].forEach((x,i)=>x.classList.toggle('on',i==Math.min(k,n-1)))})}
