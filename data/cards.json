@@ -369,7 +369,8 @@
   "ref": 3.39,
   "prob": 34,
   "why": "Matt Crooks har 8 gule kort i 11 kampe denne sæson og laver 2,6 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Simon Hooper giver 3,39 kort pr. kamp. Står i den forventede startopstilling.",
-  "status": "open"
+  "status": "lost",
+  "settledAt": 1797721373311
  },
  {
   "id": "y2026121902",
@@ -384,8 +385,9 @@
   "ref": 4.3,
   "prob": 28,
   "why": "Otto Stange har 2 gule kort i 10 kampe denne sæson og laver 4,0 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Daniel Schlager giver 4,30 kort pr. kamp. Står i den forventede startopstilling.",
-  "status": "open",
-  "odds": 4.0
+  "status": "won",
+  "odds": 4.0,
+  "settledAt": 1797721373311
  },
  {
   "id": "y2026121903",
@@ -400,7 +402,8 @@
   "ref": null,
   "prob": 27,
   "why": "Guido Rodríguez har 6 gule kort i 12 kampe denne sæson og laver 1,8 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommeren er ikke offentliggjort endnu. Står i den forventede startopstilling.",
-  "status": "open"
+  "status": "lost",
+  "settledAt": 1797721373311
  },
  {
   "id": "y2026121904",
@@ -415,7 +418,8 @@
   "ref": null,
   "prob": 27,
   "why": "Clemens Riedel har 5 gule kort i 11 kampe denne sæson og laver 2,1 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommeren er ikke offentliggjort endnu. Står i den forventede startopstilling.",
-  "status": "open"
+  "status": "lost",
+  "settledAt": 1797721373311
  },
  {
   "id": "y2026121905",
@@ -430,7 +434,8 @@
   "ref": null,
   "prob": 26,
   "why": "Valentin Rosier har 4 gule kort i 9 kampe denne sæson og laver 2,0 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommeren er ikke offentliggjort endnu. Står i den forventede startopstilling.",
-  "status": "open"
+  "status": "lost",
+  "settledAt": 1797721373311
  },
  {
   "id": "y2026121906",
@@ -445,7 +450,8 @@
   "ref": 4.93,
   "prob": 26,
   "why": "Leonardo Balerdi har 4 gule kort i 11 kampe denne sæson og laver 2,3 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Andrea Colombo giver 4,93 kort pr. kamp. Står i den forventede startopstilling.",
-  "status": "open"
+  "status": "lost",
+  "settledAt": 1797721373311
  },
  {
   "id": "y2026121907",
@@ -460,7 +466,8 @@
   "ref": 4.3,
   "prob": 26,
   "why": "Nicolás Capaldo har 4 gule kort i 9 kampe denne sæson og laver 1,8 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Daniel Schlager giver 4,30 kort pr. kamp. Står i den forventede startopstilling.",
-  "status": "open"
+  "status": "lost",
+  "settledAt": 1797721373311
  },
  {
   "id": "y2026121908",
@@ -475,7 +482,8 @@
   "ref": 3.39,
   "prob": 25,
   "why": "Lucas Gourna-Douath har 4 gule kort i 9 kampe denne sæson og laver 1,5 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Simon Hooper giver 3,39 kort pr. kamp. Står i den forventede startopstilling.",
-  "status": "open"
+  "status": "lost",
+  "settledAt": 1797721373311
  },
  {
   "id": "y2026121909",
@@ -490,8 +498,9 @@
   "ref": 3.97,
   "prob": 25,
   "why": "Jayden Bogle har 5 gule kort i 14 kampe denne sæson og laver 2,0 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Peter Bankes giver 3,97 kort pr. kamp. Står i den forventede startopstilling.",
-  "status": "open",
-  "odds": 4.5
+  "status": "lost",
+  "odds": 4.5,
+  "settledAt": 1797721373311
  },
  {
   "id": "y2026121910",
@@ -506,6 +515,7 @@
   "ref": null,
   "prob": 25,
   "why": "Santi Comesaña har 4 gule kort i 15 kampe denne sæson og laver 2,4 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommeren er ikke offentliggjort endnu. Står i den forventede startopstilling.",
-  "status": "open"
+  "status": "won",
+  "settledAt": 1797721373311
  }
 ]

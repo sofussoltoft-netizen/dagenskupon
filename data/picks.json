@@ -1880,10 +1880,11 @@
   "bot": "resultat",
   "why": "Brentford: VUUVVTVT i de seneste 8 (16-7 i mål), Newcastle: VTVVUUTT i de seneste 8 (10-9 i mål). Indbyrdes: 3-0-7.  bet365 giver Brentford 49 % (prisen uden bookmakerens margin). Vi bruger markedets pris, fordi ingen model slog den på 13.604 kampe. Mangler: A. Hickey, C. Wilson, J. Schuster, E. Jaouen, T. Livramento.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219g01",
@@ -1900,10 +1901,11 @@
   "bot": "mal",
   "why": "Brentford scorer 1,9 og lukker 0,9 ind pr. ligakamp (xG 1,7), Newcastle scorer 1,4 og lukker 1,3 ind (xG 1,3). bet365 uden margin: 60 %. Brentford: VUUVVTVT i de seneste 8 (16-7 i mål), Newcastle: VTVVUUTT i de seneste 8 (10-9 i mål).",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h01",
@@ -1920,10 +1922,11 @@
   "bot": "hjorne",
   "why": "Brentford tager 4,1 og giver 5,0 hjørnespark væk pr. kamp (seneste 5: 4,6 / 4,6). Newcastle tager 5,2 og giver 4,4 væk (seneste 5: 7,0 / 2,8). Modellen (testet på 14.075 kampe) forventer 5,3-4,2 hjørnespark. Blandet med bet365: 34 %, fair odds 2,94.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h02",
@@ -1940,10 +1943,11 @@
   "bot": "hjorne",
   "why": "Brentford tager 4,1 og giver 5,0 hjørnespark væk pr. kamp (seneste 5: 4,6 / 4,6). Newcastle tager 5,2 og giver 4,4 væk (seneste 5: 7,0 / 2,8). Modellen (testet på 14.075 kampe) forventer 5,3-4,2 hjørnespark. Blandet med bet365: 68 %, fair odds 1,48.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h03",
@@ -1960,10 +1964,11 @@
   "bot": "hjorne",
   "why": "Brentford tager 4,1 og giver 5,0 hjørnespark væk pr. kamp (seneste 5: 4,6 / 4,6). Newcastle tager 5,2 og giver 4,4 væk (seneste 5: 7,0 / 2,8). Modellen (testet på 14.075 kampe) forventer 5,3-4,2 hjørnespark. Blandet med bet365: 77 %, fair odds 1,31.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h04",
@@ -1980,10 +1985,11 @@
   "bot": "hjorne",
   "why": "Brentford tager 4,1 og giver 5,0 hjørnespark væk pr. kamp (seneste 5: 4,6 / 4,6). Newcastle tager 5,2 og giver 4,4 væk (seneste 5: 7,0 / 2,8). Modellen (testet på 14.075 kampe) forventer 5,3-4,2 hjørnespark. Brentford forventes 5,3. Blandet halvt med bet365: 68 %, fair odds 1,48.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h05",
@@ -2000,10 +2006,11 @@
   "bot": "hjorne",
   "why": "Brentford tager 4,1 og giver 5,0 hjørnespark væk pr. kamp (seneste 5: 4,6 / 4,6). Newcastle tager 5,2 og giver 4,4 væk (seneste 5: 7,0 / 2,8). Modellen (testet på 14.075 kampe) forventer 5,3-4,2 hjørnespark. Brentford forventes 5,3. Blandet halvt med bet365: 78 %, fair odds 1,28.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h06",
@@ -2020,10 +2027,11 @@
   "bot": "hjorne",
   "why": "Brentford tager 4,1 og giver 5,0 hjørnespark væk pr. kamp (seneste 5: 4,6 / 4,6). Newcastle tager 5,2 og giver 4,4 væk (seneste 5: 7,0 / 2,8). Modellen (testet på 14.075 kampe) forventer 5,3-4,2 hjørnespark. Newcastle forventes 4,2. Blandet halvt med bet365: 39 %, fair odds 2,55.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h07",
@@ -2040,10 +2048,11 @@
   "bot": "hjorne",
   "why": "Brentford tager 4,1 og giver 5,0 hjørnespark væk pr. kamp (seneste 5: 4,6 / 4,6). Newcastle tager 5,2 og giver 4,4 væk (seneste 5: 7,0 / 2,8). Modellen (testet på 14.075 kampe) forventer 5,3-4,2 hjørnespark. Newcastle forventes 4,2. Blandet halvt med bet365: 69 %, fair odds 1,44.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h08",
@@ -2060,10 +2069,11 @@
   "bot": "hjorne",
   "why": "Brentford tager 4,1 og giver 5,0 hjørnespark væk pr. kamp (seneste 5: 4,6 / 4,6). Newcastle tager 5,2 og giver 4,4 væk (seneste 5: 7,0 / 2,8). Modellen (testet på 14.075 kampe) forventer 5,3-4,2 hjørnespark. Newcastle forventes 4,2. Blandet halvt med bet365: 80 %, fair odds 1,25.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219r02",
@@ -2080,10 +2090,11 @@
   "bot": "resultat",
   "why": "Man City: VUTUVUUU i de seneste 8 (17-11 i mål), Hull: VVUVVTUU i de seneste 8 (13-7 i mål). Indbyrdes: 7-2-1.  bet365 giver Man City 77 % (prisen uden bookmakerens margin). Vi bruger markedets pris, fordi ingen model slog den på 13.604 kampe. Mangler: M. Kovačić, E. Matazo, E. Stroud, H. Morita.",
   "conf": "Høj",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219g02",
@@ -2100,10 +2111,11 @@
   "bot": "mal",
   "why": "Man City scorer 2,0 og lukker 1,3 ind pr. ligakamp (xG 2,0), Hull scorer 1,4 og lukker 0,9 ind (xG 1,1). bet365 uden margin: 66 %. Man City: VUTUVUUU i de seneste 8 (17-11 i mål), Hull: VVUVVTUU i de seneste 8 (13-7 i mål).",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h10",
@@ -2120,10 +2132,11 @@
   "bot": "hjorne",
   "why": "Man City tager 6,4 og giver 4,1 hjørnespark væk pr. kamp (seneste 5: 6,6 / 4,6). Hull tager 4,3 og giver 6,5 væk (seneste 5: 4,6 / 7,2). Modellen (testet på 14.075 kampe) forventer 7,7-3,2 hjørnespark. Man City forventes 7,7. Blandet halvt med bet365: 70 %, fair odds 1,43.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h11",
@@ -2140,10 +2153,11 @@
   "bot": "hjorne",
   "why": "Man City tager 6,4 og giver 4,1 hjørnespark væk pr. kamp (seneste 5: 6,6 / 4,6). Hull tager 4,3 og giver 6,5 væk (seneste 5: 4,6 / 7,2). Modellen (testet på 14.075 kampe) forventer 7,7-3,2 hjørnespark. Man City forventes 7,7. Blandet halvt med bet365: 78 %, fair odds 1,28.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k01",
@@ -2160,10 +2174,11 @@
   "bot": "kort",
   "why": "Man City får 1,52 gule pr. kamp (seneste 5: 1,0) og begår 11,2 frispark, Hull får 3,00 (seneste 5: 3,0) og begår 11,1. Dommer Simon Hooper: 3,39 kort pr. kamp i 486 kampe (vægtes lavt, testet). Modellen forventer 1,1-2,2 kort. Blandet halvt med bet365: 33 %, fair odds 2,99.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k02",
@@ -2180,10 +2195,11 @@
   "bot": "kort",
   "why": "Man City får 1,52 gule pr. kamp (seneste 5: 1,0) og begår 11,2 frispark, Hull får 3,00 (seneste 5: 3,0) og begår 11,1. Dommer Simon Hooper: 3,39 kort pr. kamp i 486 kampe (vægtes lavt, testet). Modellen forventer 1,1-2,2 kort. Blandet halvt med bet365: 70 %, fair odds 1,43.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k03",
@@ -2200,10 +2216,11 @@
   "bot": "kort",
   "why": "Man City får 1,52 gule pr. kamp (seneste 5: 1,0) og begår 11,2 frispark, Hull får 3,00 (seneste 5: 3,0) og begår 11,1. Dommer Simon Hooper: 3,39 kort pr. kamp i 486 kampe (vægtes lavt, testet). Modellen forventer 1,1-2,2 kort. Blandet halvt med bet365: 82 %, fair odds 1,23.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k04",
@@ -2220,10 +2237,11 @@
   "bot": "kort",
   "why": "Man City får 1,52 gule pr. kamp (seneste 5: 1,0) og begår 11,2 frispark, Hull får 3,00 (seneste 5: 3,0) og begår 11,1. Dommer Simon Hooper: 3,39 kort pr. kamp i 486 kampe (vægtes lavt, testet). Modellen forventer 1,1-2,2 kort. Blandet halvt med bet365: 31 %, fair odds 3,27.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k05",
@@ -2240,10 +2258,11 @@
   "bot": "kort",
   "why": "Man City får 1,52 gule pr. kamp (seneste 5: 1,0) og begår 11,2 frispark, Hull får 3,00 (seneste 5: 3,0) og begår 11,1. Dommer Simon Hooper: 3,39 kort pr. kamp i 486 kampe (vægtes lavt, testet). Modellen forventer 1,1-2,2 kort. Blandet halvt med bet365: 77 %, fair odds 1,3.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k06",
@@ -2260,10 +2279,11 @@
   "bot": "kort",
   "why": "Man City får 1,52 gule pr. kamp (seneste 5: 1,0) og begår 11,2 frispark, Hull får 3,00 (seneste 5: 3,0) og begår 11,1. Dommer Simon Hooper: 3,39 kort pr. kamp i 486 kampe (vægtes lavt, testet). Modellen forventer 1,1-2,2 kort. Blandet halvt med bet365: 75 %, fair odds 1,33.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219r03",
@@ -2280,10 +2300,11 @@
   "bot": "resultat",
   "why": "Leeds: UVTVVVTU i de seneste 8 (10-6 i mål), Fulham: TUUTUUUT i de seneste 8 (7-11 i mål). Indbyrdes: 5-0-5.  bet365 giver Leeds 53 % (prisen uden bookmakerens margin). Vi bruger markedets pris, fordi ingen model slog den på 13.604 kampe. Mangler: B. Aaronson, M. Joseph, N. Okafor, B. Lecomte, E. Smith Rowe, H. Larsson.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219g03",
@@ -2300,10 +2321,11 @@
   "bot": "mal",
   "why": "Leeds scorer 1,3 og lukker 0,8 ind pr. ligakamp (xG 1,5), Fulham scorer 1,0 og lukker 1,3 ind (xG 1,4). bet365 uden margin: 53 %. Leeds: UVTVVVTU i de seneste 8 (10-6 i mål), Fulham: TUUTUUUT i de seneste 8 (7-11 i mål).",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h12",
@@ -2320,10 +2342,11 @@
   "bot": "hjorne",
   "why": "Leeds tager 4,3 og giver 4,2 hjørnespark væk pr. kamp (seneste 5: 4,4 / 4,4). Fulham tager 5,5 og giver 4,8 væk (seneste 5: 4,6 / 5,6). Modellen (testet på 14.075 kampe) forventer 5,6-3,8 hjørnespark. Fulham forventes 3,8. Blandet halvt med bet365: 63 %, fair odds 1,6.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h13",
@@ -2340,10 +2363,11 @@
   "bot": "hjorne",
   "why": "Leeds tager 4,3 og giver 4,2 hjørnespark væk pr. kamp (seneste 5: 4,4 / 4,4). Fulham tager 5,5 og giver 4,8 væk (seneste 5: 4,6 / 5,6). Modellen (testet på 14.075 kampe) forventer 5,6-3,8 hjørnespark. Fulham forventes 3,8. Blandet halvt med bet365: 76 %, fair odds 1,32.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k07",
@@ -2360,10 +2384,11 @@
   "bot": "kort",
   "why": "Leeds får 1,73 gule pr. kamp (seneste 5: 1,4) og begår 12,8 frispark, Fulham får 2,07 (seneste 5: 2,4) og begår 10,9. Dommer Peter Bankes: 3,97 kort pr. kamp i 354 kampe (vægtes lavt, testet). Modellen forventer 1,5-2,1 kort. Blandet halvt med bet365: 68 %, fair odds 1,47.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219r04",
@@ -2380,10 +2405,11 @@
   "bot": "resultat",
   "why": "Bournemouth: TTTTUVVV i de seneste 8 (11-15 i mål), Coventry: TTVTVTVT i de seneste 8 (10-19 i mål). Indbyrdes: 3-1-2.  bet365 giver Bournemouth 68 % (prisen uden bookmakerens margin). Vi bruger markedets pris, fordi ingen model slog den på 13.604 kampe. Mangler: A. Tóth, J. Sánchez, H. Wright, J. Eccles, T. Awoniyi.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k08",
@@ -2400,10 +2426,11 @@
   "bot": "kort",
   "why": "Bournemouth får 2,29 gule pr. kamp (seneste 5: 1,2) og begår 13,5 frispark, Coventry får 1,13 (seneste 5: 1,2) og begår 10,7. Dommer Craig Pawson: 3,67 kort pr. kamp i 534 kampe (vægtes lavt, testet). Modellen forventer 1,5-1,9 kort. Blandet halvt med bet365: 70 %, fair odds 1,42.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219r05",
@@ -2420,10 +2447,11 @@
   "bot": "resultat",
   "why": "Liverpool: VUTTVUVV i de seneste 8 (15-9 i mål), Tottenham: TUUVVTVV i de seneste 8 (10-5 i mål). Indbyrdes: 7-1-2.  bet365 giver Liverpool 51 % (prisen uden bookmakerens margin). Vi bruger markedets pris, fordi ingen model slog den på 13.604 kampe. Mangler: G. Leoni, H. Ekitiké, R. Gravenberch, Sávio, W. Odobert, X. Simons.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h14",
@@ -2440,10 +2468,11 @@
   "bot": "hjorne",
   "why": "Liverpool tager 7,0 og giver 4,2 hjørnespark væk pr. kamp (seneste 5: 6,6 / 4,2). Tottenham tager 7,2 og giver 3,8 væk (seneste 5: 6,6 / 3,2). Modellen (testet på 14.075 kampe) forventer 5,9-4,1 hjørnespark. Blandet med bet365: 65 %, fair odds 1,53.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h15",
@@ -2460,10 +2489,11 @@
   "bot": "hjorne",
   "why": "Liverpool tager 7,0 og giver 4,2 hjørnespark væk pr. kamp (seneste 5: 6,6 / 4,2). Tottenham tager 7,2 og giver 3,8 væk (seneste 5: 6,6 / 3,2). Modellen (testet på 14.075 kampe) forventer 5,9-4,1 hjørnespark. Blandet med bet365: 75 %, fair odds 1,34.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h16",
@@ -2480,10 +2510,11 @@
   "bot": "hjorne",
   "why": "Liverpool tager 7,0 og giver 4,2 hjørnespark væk pr. kamp (seneste 5: 6,6 / 4,2). Tottenham tager 7,2 og giver 3,8 væk (seneste 5: 6,6 / 3,2). Modellen (testet på 14.075 kampe) forventer 5,9-4,1 hjørnespark. Tottenham forventes 4,1. Blandet halvt med bet365: 73 %, fair odds 1,37.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k09",
@@ -2500,10 +2531,11 @@
   "bot": "kort",
   "why": "Liverpool får 1,90 gule pr. kamp (seneste 5: 2,8) og begår 13,0 frispark, Tottenham får 1,87 (seneste 5: 2,4) og begår 13,7. Dommer Chris Kavanagh: 3,74 kort pr. kamp i 399 kampe (vægtes lavt, testet). Modellen forventer 1,8-2,1 kort. Blandet halvt med bet365: 39 %, fair odds 2,58.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k11",
@@ -2520,10 +2552,11 @@
   "bot": "kort",
   "why": "Liverpool får 1,90 gule pr. kamp (seneste 5: 2,8) og begår 13,0 frispark, Tottenham får 1,87 (seneste 5: 2,4) og begår 13,7. Dommer Chris Kavanagh: 3,74 kort pr. kamp i 399 kampe (vægtes lavt, testet). Modellen forventer 1,8-2,1 kort. Blandet halvt med bet365: 70 %, fair odds 1,42.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k12",
@@ -2540,10 +2573,11 @@
   "bot": "kort",
   "why": "Liverpool får 1,90 gule pr. kamp (seneste 5: 2,8) og begår 13,0 frispark, Tottenham får 1,87 (seneste 5: 2,4) og begår 13,7. Dommer Chris Kavanagh: 3,74 kort pr. kamp i 399 kampe (vægtes lavt, testet). Modellen forventer 1,8-2,1 kort. Blandet halvt med bet365: 81 %, fair odds 1,23.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k13",
@@ -2560,10 +2594,11 @@
   "bot": "kort",
   "why": "Liverpool får 1,90 gule pr. kamp (seneste 5: 2,8) og begår 13,0 frispark, Tottenham får 1,87 (seneste 5: 2,4) og begår 13,7. Dommer Chris Kavanagh: 3,74 kort pr. kamp i 399 kampe (vægtes lavt, testet). Modellen forventer 1,8-2,1 kort. Blandet halvt med bet365: 32 %, fair odds 3,1.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k14",
@@ -2580,10 +2615,11 @@
   "bot": "kort",
   "why": "Liverpool får 1,90 gule pr. kamp (seneste 5: 2,8) og begår 13,0 frispark, Tottenham får 1,87 (seneste 5: 2,4) og begår 13,7. Dommer Chris Kavanagh: 3,74 kort pr. kamp i 399 kampe (vægtes lavt, testet). Modellen forventer 1,8-2,1 kort. Blandet halvt med bet365: 78 %, fair odds 1,27.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k16",
@@ -2600,10 +2636,11 @@
   "bot": "kort",
   "why": "Liverpool får 1,90 gule pr. kamp (seneste 5: 2,8) og begår 13,0 frispark, Tottenham får 1,87 (seneste 5: 2,4) og begår 13,7. Dommer Chris Kavanagh: 3,74 kort pr. kamp i 399 kampe (vægtes lavt, testet). Modellen forventer 1,8-2,1 kort. Blandet halvt med bet365: 57 %, fair odds 1,74.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219r06",
@@ -2620,10 +2657,11 @@
   "bot": "resultat",
   "why": "Sevilla: VUVVVUUT i de seneste 8 (23-9 i mål), Racing: UTTVVVTV i de seneste 8 (13-13 i mål). Indbyrdes: 3-3-4.  bet365 giver Sevilla 63 % (prisen uden bookmakerens margin). Vi bruger markedets pris, fordi ingen model slog den på 13.604 kampe. Mangler: A. González, J. Á. Carmona, Miguel Sierra, A. Mantilla, A. Martín, M. Gueye.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219g04",
@@ -2640,10 +2678,11 @@
   "bot": "mal",
   "why": "Sevilla scorer 1,8 og lukker 1,4 ind pr. ligakamp (xG 1,2), Racing scorer 1,6 og lukker 2,2 ind (xG 1,6). bet365 uden margin: 66 %. Sevilla: VUVVVUUT i de seneste 8 (23-9 i mål), Racing: UTTVVVTV i de seneste 8 (13-13 i mål).",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h17",
@@ -2660,10 +2699,11 @@
   "bot": "hjorne",
   "why": "Sevilla tager 3,6 og giver 3,4 hjørnespark væk pr. kamp (seneste 5: 4,4 / 3,8). Racing tager 4,9 og giver 8,2 væk (seneste 5: 5,6 / 9,8). Modellen (testet på 14.075 kampe) forventer 6,7-3,4 hjørnespark. Sevilla forventes 6,7. Blandet halvt med bet365: 72 %, fair odds 1,38.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h18",
@@ -2680,10 +2720,11 @@
   "bot": "hjorne",
   "why": "Sevilla tager 3,6 og giver 3,4 hjørnespark væk pr. kamp (seneste 5: 4,4 / 3,8). Racing tager 4,9 og giver 8,2 væk (seneste 5: 5,6 / 9,8). Modellen (testet på 14.075 kampe) forventer 6,7-3,4 hjørnespark. Racing forventes 3,4. Blandet halvt med bet365: 34 %, fair odds 2,92.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h19",
@@ -2700,10 +2741,11 @@
   "bot": "hjorne",
   "why": "Sevilla tager 3,6 og giver 3,4 hjørnespark væk pr. kamp (seneste 5: 4,4 / 3,8). Racing tager 4,9 og giver 8,2 væk (seneste 5: 5,6 / 9,8). Modellen (testet på 14.075 kampe) forventer 6,7-3,4 hjørnespark. Racing forventes 3,4. Blandet halvt med bet365: 68 %, fair odds 1,48.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h20",
@@ -2720,10 +2762,11 @@
   "bot": "hjorne",
   "why": "Sevilla tager 3,6 og giver 3,4 hjørnespark væk pr. kamp (seneste 5: 4,4 / 3,8). Racing tager 4,9 og giver 8,2 væk (seneste 5: 5,6 / 9,8). Modellen (testet på 14.075 kampe) forventer 6,7-3,4 hjørnespark. Racing forventes 3,4. Blandet halvt med bet365: 80 %, fair odds 1,25.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k17",
@@ -2740,10 +2783,11 @@
   "bot": "kort",
   "why": "Sevilla får 2,75 gule pr. kamp (seneste 5: 2,8) og begår 15,1 frispark, Racing får 2,31 (seneste 5: 1,6) og begår 11,6. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,1-2,3 kort. Blandet halvt med bet365: 33 %, fair odds 3,07.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k19",
@@ -2760,10 +2804,11 @@
   "bot": "kort",
   "why": "Sevilla får 2,75 gule pr. kamp (seneste 5: 2,8) og begår 15,1 frispark, Racing får 2,31 (seneste 5: 1,6) og begår 11,6. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,1-2,3 kort. Blandet halvt med bet365: 65 %, fair odds 1,53.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k20",
@@ -2780,10 +2825,11 @@
   "bot": "kort",
   "why": "Sevilla får 2,75 gule pr. kamp (seneste 5: 2,8) og begår 15,1 frispark, Racing får 2,31 (seneste 5: 1,6) og begår 11,6. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,1-2,3 kort. Blandet halvt med bet365: 78 %, fair odds 1,29.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k21",
@@ -2800,10 +2846,11 @@
   "bot": "kort",
   "why": "Sevilla får 2,75 gule pr. kamp (seneste 5: 2,8) og begår 15,1 frispark, Racing får 2,31 (seneste 5: 1,6) og begår 11,6. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,1-2,3 kort. Blandet halvt med bet365: 28 %, fair odds 3,54.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k23",
@@ -2820,10 +2867,11 @@
   "bot": "kort",
   "why": "Sevilla får 2,75 gule pr. kamp (seneste 5: 2,8) og begår 15,1 frispark, Racing får 2,31 (seneste 5: 1,6) og begår 11,6. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,1-2,3 kort. Blandet halvt med bet365: 74 %, fair odds 1,34.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k25",
@@ -2840,10 +2888,11 @@
   "bot": "kort",
   "why": "Sevilla får 2,75 gule pr. kamp (seneste 5: 2,8) og begår 15,1 frispark, Racing får 2,31 (seneste 5: 1,6) og begår 11,6. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,1-2,3 kort. Blandet halvt med bet365: 52 %, fair odds 1,94.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219r07",
@@ -2860,10 +2909,11 @@
   "bot": "resultat",
   "why": "Valencia: VUVVUVVT i de seneste 8 (17-7 i mål), Espanyol: UUUVUVTT i de seneste 8 (9-9 i mål). Indbyrdes: 3-6-1.  bet365 giver Valencia 44 % (prisen uden bookmakerens margin). Vi bruger markedets pris, fordi ingen model slog den på 13.604 kampe. Mangler: H. Duro, A. Dieng, D. López, G. Moscardo, Á. Calatrava.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219r08",
@@ -2880,10 +2930,11 @@
   "bot": "resultat",
   "why": "Osasuna: TTVVUVUT i de seneste 8 (10-11 i mål), Villarreal: TVVVVVVT i de seneste 8 (19-13 i mål). Indbyrdes: 2-3-5.  bet365 giver Villarreal 43 % (prisen uden bookmakerens margin). Vi bruger markedets pris, fordi ingen model slog den på 13.604 kampe. Mangler: A. Fernández, N. Saliba, R. Veiga, T. Buchanan.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219g05",
@@ -2900,10 +2951,11 @@
   "bot": "mal",
   "why": "Osasuna scorer 1,0 og lukker 1,8 ind pr. ligakamp (xG 1,3), Villarreal scorer 1,6 og lukker 1,2 ind (xG 1,9). bet365 uden margin: 55 %. Osasuna: TTVVUVUT i de seneste 8 (10-11 i mål), Villarreal: TVVVVVVT i de seneste 8 (19-13 i mål).",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k27",
@@ -2920,10 +2972,11 @@
   "bot": "kort",
   "why": "Osasuna får 2,56 gule pr. kamp (seneste 5: 1,8) og begår 14,7 frispark, Villarreal får 2,55 (seneste 5: 3,0) og begår 11,7. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,4-2,1 kort. Blandet halvt med bet365: 44 %, fair odds 2,28.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k29",
@@ -2940,10 +2993,11 @@
   "bot": "kort",
   "why": "Osasuna får 2,56 gule pr. kamp (seneste 5: 1,8) og begår 14,7 frispark, Villarreal får 2,55 (seneste 5: 3,0) og begår 11,7. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,4-2,1 kort. Blandet halvt med bet365: 72 %, fair odds 1,39.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k30",
@@ -2960,10 +3014,11 @@
   "bot": "kort",
   "why": "Osasuna får 2,56 gule pr. kamp (seneste 5: 1,8) og begår 14,7 frispark, Villarreal får 2,55 (seneste 5: 3,0) og begår 11,7. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,4-2,1 kort. Blandet halvt med bet365: 82 %, fair odds 1,21.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k32",
@@ -2980,10 +3035,11 @@
   "bot": "kort",
   "why": "Osasuna får 2,56 gule pr. kamp (seneste 5: 1,8) og begår 14,7 frispark, Villarreal får 2,55 (seneste 5: 3,0) og begår 11,7. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,4-2,1 kort. Blandet halvt med bet365: 50 %, fair odds 2,02.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k33",
@@ -3000,10 +3056,11 @@
   "bot": "kort",
   "why": "Osasuna får 2,56 gule pr. kamp (seneste 5: 1,8) og begår 14,7 frispark, Villarreal får 2,55 (seneste 5: 3,0) og begår 11,7. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,4-2,1 kort. Blandet halvt med bet365: 71 %, fair odds 1,41.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k35",
@@ -3020,10 +3077,11 @@
   "bot": "kort",
   "why": "Osasuna får 2,56 gule pr. kamp (seneste 5: 1,8) og begår 14,7 frispark, Villarreal får 2,55 (seneste 5: 3,0) og begår 11,7. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,4-2,1 kort. Blandet halvt med bet365: 55 %, fair odds 1,83.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k36",
@@ -3040,10 +3098,11 @@
   "bot": "kort",
   "why": "Osasuna får 2,56 gule pr. kamp (seneste 5: 1,8) og begår 14,7 frispark, Villarreal får 2,55 (seneste 5: 3,0) og begår 11,7. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,4-2,1 kort. Blandet halvt med bet365: 75 %, fair odds 1,33.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k38",
@@ -3060,10 +3119,11 @@
   "bot": "kort",
   "why": "Osasuna får 2,56 gule pr. kamp (seneste 5: 1,8) og begår 14,7 frispark, Villarreal får 2,55 (seneste 5: 3,0) og begår 11,7. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,4-2,1 kort. Blandet halvt med bet365: 46 %, fair odds 2,2.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219r09",
@@ -3080,10 +3140,11 @@
   "bot": "resultat",
   "why": "Barcelona: VVVVVVVV i de seneste 8 (29-7 i mål), Real Sociedad: VVVTTTTT i de seneste 8 (13-19 i mål). Indbyrdes: 7-0-3.  bet365 giver Barcelona 84 % (prisen uden bookmakerens margin). Vi bruger markedets pris, fordi ingen model slog den på 13.604 kampe. Mangler: A. Christensen, F. de Jong, H. Abdelkarim, A. Barrenetxea.",
   "conf": "Høj",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219g06",
@@ -3100,10 +3161,11 @@
   "bot": "mal",
   "why": "Barcelona scorer 4,0 og lukker 1,1 ind pr. ligakamp (xG 3,3), Real Sociedad scorer 1,6 og lukker 2,0 ind (xG 1,5). bet365 uden margin: 83 %. Barcelona: VVVVVVVV i de seneste 8 (29-7 i mål), Real Sociedad: VVVTTTTT i de seneste 8 (13-19 i mål).",
   "conf": "Høj",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h21",
@@ -3120,10 +3182,11 @@
   "bot": "hjorne",
   "why": "Barcelona tager 5,9 og giver 3,1 hjørnespark væk pr. kamp (seneste 5: 4,4 / 4,6). Real Sociedad tager 6,7 og giver 4,8 væk (seneste 5: 7,0 / 5,6). Modellen (testet på 14.075 kampe) forventer 7,3-3,1 hjørnespark. Blandet med bet365: 70 %, fair odds 1,43.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h22",
@@ -3140,10 +3203,11 @@
   "bot": "hjorne",
   "why": "Barcelona tager 5,9 og giver 3,1 hjørnespark væk pr. kamp (seneste 5: 4,4 / 4,6). Real Sociedad tager 6,7 og giver 4,8 væk (seneste 5: 7,0 / 5,6). Modellen (testet på 14.075 kampe) forventer 7,3-3,1 hjørnespark. Blandet med bet365: 78 %, fair odds 1,28.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h23",
@@ -3160,10 +3224,11 @@
   "bot": "hjorne",
   "why": "Barcelona tager 5,9 og giver 3,1 hjørnespark væk pr. kamp (seneste 5: 4,4 / 4,6). Real Sociedad tager 6,7 og giver 4,8 væk (seneste 5: 7,0 / 5,6). Modellen (testet på 14.075 kampe) forventer 7,3-3,1 hjørnespark. Barcelona forventes 7,3. Blandet halvt med bet365: 65 %, fair odds 1,53.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h24",
@@ -3180,10 +3245,11 @@
   "bot": "hjorne",
   "why": "Barcelona tager 5,9 og giver 3,1 hjørnespark væk pr. kamp (seneste 5: 4,4 / 4,6). Real Sociedad tager 6,7 og giver 4,8 væk (seneste 5: 7,0 / 5,6). Modellen (testet på 14.075 kampe) forventer 7,3-3,1 hjørnespark. Real Sociedad forventes 3,1. Blandet halvt med bet365: 75 %, fair odds 1,33.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k39",
@@ -3200,10 +3266,11 @@
   "bot": "kort",
   "why": "Barcelona får 1,26 gule pr. kamp (seneste 5: 1,0) og begår 10,7 frispark, Real Sociedad får 2,26 (seneste 5: 2,6) og begår 11,9. Dommeren er ikke offentliggjort endnu. Modellen forventer 1,4-2,2 kort. Blandet halvt med bet365: 69 %, fair odds 1,44.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219r10",
@@ -3220,10 +3287,11 @@
   "bot": "resultat",
   "why": "Sassuolo: VTTUTTTT i de seneste 8 (7-19 i mål), Parma: VTTTTVUT i de seneste 8 (7-13 i mål). Indbyrdes: 2-4-4.  bet365 giver Sassuolo 51 % (prisen uden bookmakerens margin). Vi bruger markedets pris, fordi ingen model slog den på 13.604 kampe. Mangler: F. Leysen, V. Adžić, G. Fabbian, D. Carlos.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219r11",
@@ -3240,10 +3308,11 @@
   "bot": "resultat",
   "why": "Milan: UVVVVVVT i de seneste 8 (17-7 i mål), Como: VUTTVVVT i de seneste 8 (8-7 i mål). Indbyrdes: 7-3-0.  bet365 giver Milan 37 % (prisen uden bookmakerens margin). Vi bruger markedets pris, fordi ingen model slog den på 13.604 kampe. Mangler: A. Rabiot, A. Saelemaekers, M. Gabbia, J. Rodriguez, M. Kean.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219g07",
@@ -3260,10 +3329,11 @@
   "bot": "mal",
   "why": "Milan scorer 2,1 og lukker 1,0 ind pr. ligakamp (xG 1,6), Como scorer 1,7 og lukker 0,9 ind (xG 1,5). bet365 uden margin: 53 %. Milan: UVVVVVVT i de seneste 8 (17-7 i mål), Como: VUTTVVVT i de seneste 8 (8-7 i mål).",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k40",
@@ -3280,10 +3350,11 @@
   "bot": "kort",
   "why": "Milan får 1,62 gule pr. kamp (seneste 5: 1,0) og begår 10,1 frispark, Como får 1,24 (seneste 5: 1,4) og begår 9,9. Dommer Livio Marinelli: 4,46 kort pr. kamp i 229 kampe (vægtes lavt, testet). Modellen forventer 1,9-2,0 kort. Blandet halvt med bet365: 70 %, fair odds 1,43.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k41",
@@ -3300,10 +3371,11 @@
   "bot": "kort",
   "why": "Milan får 1,62 gule pr. kamp (seneste 5: 1,0) og begår 10,1 frispark, Como får 1,24 (seneste 5: 1,4) og begår 9,9. Dommer Livio Marinelli: 4,46 kort pr. kamp i 229 kampe (vægtes lavt, testet). Modellen forventer 1,9-2,0 kort. Blandet halvt med bet365: 33 %, fair odds 3,05.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k42",
@@ -3320,10 +3392,11 @@
   "bot": "kort",
   "why": "Milan får 1,62 gule pr. kamp (seneste 5: 1,0) og begår 10,1 frispark, Como får 1,24 (seneste 5: 1,4) og begår 9,9. Dommer Livio Marinelli: 4,46 kort pr. kamp i 229 kampe (vægtes lavt, testet). Modellen forventer 1,9-2,0 kort. Blandet halvt med bet365: 70 %, fair odds 1,42.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219r12",
@@ -3340,10 +3413,11 @@
   "bot": "resultat",
   "why": "Roma: TUTVUVVT i de seneste 8 (17-9 i mål), Juventus: TVVVTVVU i de seneste 8 (22-10 i mål). Indbyrdes: 1-5-4.  bet365 giver Roma 50 % (prisen uden bookmakerens margin). Vi bruger markedets pris, fordi ingen model slog den på 13.604 kampe. Mangler: G. Mancini, L. Pellegrini, N. Molina, J. Cabal, K. Grabara, K. Thuram.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h25",
@@ -3360,10 +3434,11 @@
   "bot": "hjorne",
   "why": "Roma tager 6,2 og giver 3,3 hjørnespark væk pr. kamp (seneste 5: 7,2 / 3,2). Juventus tager 6,7 og giver 3,7 væk (seneste 5: 4,8 / 4,8). Modellen (testet på 14.075 kampe) forventer 5,7-3,9 hjørnespark. Blandet med bet365: 68 %, fair odds 1,46.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h26",
@@ -3380,10 +3455,11 @@
   "bot": "hjorne",
   "why": "Roma tager 6,2 og giver 3,3 hjørnespark væk pr. kamp (seneste 5: 7,2 / 3,2). Juventus tager 6,7 og giver 3,7 væk (seneste 5: 4,8 / 4,8). Modellen (testet på 14.075 kampe) forventer 5,7-3,9 hjørnespark. Blandet med bet365: 78 %, fair odds 1,29.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h27",
@@ -3400,10 +3476,11 @@
   "bot": "hjorne",
   "why": "Roma tager 6,2 og giver 3,3 hjørnespark væk pr. kamp (seneste 5: 7,2 / 3,2). Juventus tager 6,7 og giver 3,7 væk (seneste 5: 4,8 / 4,8). Modellen (testet på 14.075 kampe) forventer 5,7-3,9 hjørnespark. Juventus forventes 3,9. Blandet halvt med bet365: 43 %, fair odds 2,34.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h29",
@@ -3420,10 +3497,11 @@
   "bot": "hjorne",
   "why": "Roma tager 6,2 og giver 3,3 hjørnespark væk pr. kamp (seneste 5: 7,2 / 3,2). Juventus tager 6,7 og giver 3,7 væk (seneste 5: 4,8 / 4,8). Modellen (testet på 14.075 kampe) forventer 5,7-3,9 hjørnespark. Juventus forventes 3,9. Blandet halvt med bet365: 72 %, fair odds 1,39.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h30",
@@ -3440,10 +3518,11 @@
   "bot": "hjorne",
   "why": "Roma tager 6,2 og giver 3,3 hjørnespark væk pr. kamp (seneste 5: 7,2 / 3,2). Juventus tager 6,7 og giver 3,7 væk (seneste 5: 4,8 / 4,8). Modellen (testet på 14.075 kampe) forventer 5,7-3,9 hjørnespark. Juventus forventes 3,9. Blandet halvt med bet365: 82 %, fair odds 1,22.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k44",
@@ -3460,10 +3539,11 @@
   "bot": "kort",
   "why": "Roma får 2,14 gule pr. kamp (seneste 5: 3,8) og begår 13,1 frispark, Juventus får 1,19 (seneste 5: 0,4) og begår 11,9. Dommer Andrea Colombo: 4,93 kort pr. kamp i 138 kampe (vægtes lavt, testet). Modellen forventer 1,8-2,0 kort. Blandet halvt med bet365: 41 %, fair odds 2,45.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k46",
@@ -3480,10 +3560,11 @@
   "bot": "kort",
   "why": "Roma får 2,14 gule pr. kamp (seneste 5: 3,8) og begår 13,1 frispark, Juventus får 1,19 (seneste 5: 0,4) og begår 11,9. Dommer Andrea Colombo: 4,93 kort pr. kamp i 138 kampe (vægtes lavt, testet). Modellen forventer 1,8-2,0 kort. Blandet halvt med bet365: 72 %, fair odds 1,39.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k47",
@@ -3500,10 +3581,11 @@
   "bot": "kort",
   "why": "Roma får 2,14 gule pr. kamp (seneste 5: 3,8) og begår 13,1 frispark, Juventus får 1,19 (seneste 5: 0,4) og begår 11,9. Dommer Andrea Colombo: 4,93 kort pr. kamp i 138 kampe (vægtes lavt, testet). Modellen forventer 1,8-2,0 kort. Blandet halvt med bet365: 84 %, fair odds 1,2.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": true,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k49",
@@ -3520,10 +3602,11 @@
   "bot": "kort",
   "why": "Roma får 2,14 gule pr. kamp (seneste 5: 3,8) og begår 13,1 frispark, Juventus får 1,19 (seneste 5: 0,4) og begår 11,9. Dommer Andrea Colombo: 4,93 kort pr. kamp i 138 kampe (vægtes lavt, testet). Modellen forventer 1,8-2,0 kort. Blandet halvt med bet365: 59 %, fair odds 1,7.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219r13",
@@ -3540,10 +3623,11 @@
   "bot": "resultat",
   "why": "Leverkusen: VVVTVVVV i de seneste 8 (24-8 i mål), Frankfurt: UVVUVUVV i de seneste 8 (20-11 i mål). Indbyrdes: 8-0-2.  bet365 giver Leverkusen 66 % (prisen uden bookmakerens margin). Vi bruger markedets pris, fordi ingen model slog den på 13.604 kampe. Mangler: R. Andrich, J. Ngankam, O. Højlund, R. Koch.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k51",
@@ -3560,10 +3644,11 @@
   "bot": "kort",
   "why": "Leverkusen får 1,89 gule pr. kamp (seneste 5: 2,2) og begår 10,9 frispark, Frankfurt får 2,23 (seneste 5: 2,2) og begår 10,4. Dommer Daniel Siebert: 4,26 kort pr. kamp i 471 kampe (vægtes lavt, testet). Modellen forventer 1,6-2,1 kort. Blandet halvt med bet365: 45 %, fair odds 2,25.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k53",
@@ -3580,10 +3665,11 @@
   "bot": "kort",
   "why": "Leverkusen får 1,89 gule pr. kamp (seneste 5: 2,2) og begår 10,9 frispark, Frankfurt får 2,23 (seneste 5: 2,2) og begår 10,4. Dommer Daniel Siebert: 4,26 kort pr. kamp i 471 kampe (vægtes lavt, testet). Modellen forventer 1,6-2,1 kort. Blandet halvt med bet365: 77 %, fair odds 1,31.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k54",
@@ -3600,10 +3686,11 @@
   "bot": "kort",
   "why": "Leverkusen får 1,89 gule pr. kamp (seneste 5: 2,2) og begår 10,9 frispark, Frankfurt får 2,23 (seneste 5: 2,2) og begår 10,4. Dommer Daniel Siebert: 4,26 kort pr. kamp i 471 kampe (vægtes lavt, testet). Modellen forventer 1,6-2,1 kort. Blandet halvt med bet365: 33 %, fair odds 3,07.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k56",
@@ -3620,10 +3707,11 @@
   "bot": "kort",
   "why": "Leverkusen får 1,89 gule pr. kamp (seneste 5: 2,2) og begår 10,9 frispark, Frankfurt får 2,23 (seneste 5: 2,2) og begår 10,4. Dommer Daniel Siebert: 4,26 kort pr. kamp i 471 kampe (vægtes lavt, testet). Modellen forventer 1,6-2,1 kort. Blandet halvt med bet365: 79 %, fair odds 1,27.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k57",
@@ -3640,10 +3728,11 @@
   "bot": "kort",
   "why": "Leverkusen får 1,89 gule pr. kamp (seneste 5: 2,2) og begår 10,9 frispark, Frankfurt får 2,23 (seneste 5: 2,2) og begår 10,4. Dommer Daniel Siebert: 4,26 kort pr. kamp i 471 kampe (vægtes lavt, testet). Modellen forventer 1,6-2,1 kort. Blandet halvt med bet365: 27 %, fair odds 3,7.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k58",
@@ -3660,10 +3749,11 @@
   "bot": "kort",
   "why": "Leverkusen får 1,89 gule pr. kamp (seneste 5: 2,2) og begår 10,9 frispark, Frankfurt får 2,23 (seneste 5: 2,2) og begår 10,4. Dommer Daniel Siebert: 4,26 kort pr. kamp i 471 kampe (vægtes lavt, testet). Modellen forventer 1,6-2,1 kort. Blandet halvt med bet365: 64 %, fair odds 1,57.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219r14",
@@ -3680,10 +3770,11 @@
   "bot": "resultat",
   "why": "Mainz: TVVTTTTT i de seneste 8 (11-20 i mål), Köln: VTTVUTUV i de seneste 8 (19-12 i mål). Indbyrdes: 2-4-4.  bet365 giver Mainz 47 % (prisen uden bookmakerens margin). Vi bruger markedets pris, fordi ingen model slog den på 13.604 kampe. Mangler: D. Kohr, K. Potulski, K. Sano, A. Castro-Montes, E. Skhiri, I. Rondić.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h31",
@@ -3700,10 +3791,11 @@
   "bot": "hjorne",
   "why": "Mainz tager 5,5 og giver 4,8 hjørnespark væk pr. kamp (seneste 5: 5,0 / 5,4). Köln tager 4,7 og giver 6,6 væk (seneste 5: 4,0 / 7,8). Modellen (testet på 14.075 kampe) forventer 6,0-4,1 hjørnespark. Köln forventes 4,1. Blandet halvt med bet365: 73 %, fair odds 1,37.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k60",
@@ -3720,10 +3812,11 @@
   "bot": "kort",
   "why": "Mainz får 2,38 gule pr. kamp (seneste 5: 2,2) og begår 13,4 frispark, Köln får 2,23 (seneste 5: 1,6) og begår 9,3. Dommer Max Burda: 4,66 kort pr. kamp i 189 kampe (vægtes lavt, testet). Modellen forventer 2,0-1,9 kort. Blandet halvt med bet365: 40 %, fair odds 2,5.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k61",
@@ -3740,10 +3833,11 @@
   "bot": "kort",
   "why": "Mainz får 2,38 gule pr. kamp (seneste 5: 2,2) og begår 13,4 frispark, Köln får 2,23 (seneste 5: 1,6) og begår 9,3. Dommer Max Burda: 4,66 kort pr. kamp i 189 kampe (vægtes lavt, testet). Modellen forventer 2,0-1,9 kort. Blandet halvt med bet365: 71 %, fair odds 1,4.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k62",
@@ -3760,10 +3854,11 @@
   "bot": "kort",
   "why": "Mainz får 2,38 gule pr. kamp (seneste 5: 2,2) og begår 13,4 frispark, Köln får 2,23 (seneste 5: 1,6) og begår 9,3. Dommer Max Burda: 4,66 kort pr. kamp i 189 kampe (vægtes lavt, testet). Modellen forventer 2,0-1,9 kort. Blandet halvt med bet365: 83 %, fair odds 1,2.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": true,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k64",
@@ -3780,10 +3875,11 @@
   "bot": "kort",
   "why": "Mainz får 2,38 gule pr. kamp (seneste 5: 2,2) og begår 13,4 frispark, Köln får 2,23 (seneste 5: 1,6) og begår 9,3. Dommer Max Burda: 4,66 kort pr. kamp i 189 kampe (vægtes lavt, testet). Modellen forventer 2,0-1,9 kort. Blandet halvt med bet365: 58 %, fair odds 1,73.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219r15",
@@ -3800,10 +3896,11 @@
   "bot": "resultat",
   "why": "Elversberg: VVTTTVTT i de seneste 8 (14-18 i mål), HSV: TVUTUVTT i de seneste 8 (9-16 i mål). Indbyrdes: 2-1-1.  bet365 giver Elversberg 55 % (prisen uden bookmakerens margin). Vi bruger markedets pris, fordi ingen model slog den på 13.604 kampe. Mangler: C. Campbell, B. Nadir, M. Muheim, N. Remberg.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h32",
@@ -3820,10 +3917,11 @@
   "bot": "hjorne",
   "why": "Elversberg tager 5,2 og giver 6,6 hjørnespark væk pr. kamp (seneste 5: 7,0 / 4,6). HSV tager 4,6 og giver 4,6 væk (seneste 5: 6,0 / 2,6). Modellen (testet på 14.075 kampe) forventer 5,9-4,2 hjørnespark. Blandet med bet365: 65 %, fair odds 1,54.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k66",
@@ -3840,10 +3938,11 @@
   "bot": "kort",
   "why": "Elversberg får 1,62 gule pr. kamp (seneste 5: 1,4) og begår 11,4 frispark, HSV får 2,00 (seneste 5: 2,2) og begår 12,7. Dommer Daniel Schlager: 4,30 kort pr. kamp i 311 kampe (vægtes lavt, testet). Modellen forventer 1,6-2,3 kort. Blandet halvt med bet365: 41 %, fair odds 2,44.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k67",
@@ -3860,10 +3959,11 @@
   "bot": "kort",
   "why": "Elversberg får 1,62 gule pr. kamp (seneste 5: 1,4) og begår 11,4 frispark, HSV får 2,00 (seneste 5: 2,2) og begår 12,7. Dommer Daniel Schlager: 4,30 kort pr. kamp i 311 kampe (vægtes lavt, testet). Modellen forventer 1,6-2,3 kort. Blandet halvt med bet365: 72 %, fair odds 1,38.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k69",
@@ -3880,10 +3980,11 @@
   "bot": "kort",
   "why": "Elversberg får 1,62 gule pr. kamp (seneste 5: 1,4) og begår 11,4 frispark, HSV får 2,00 (seneste 5: 2,2) og begår 12,7. Dommer Daniel Schlager: 4,30 kort pr. kamp i 311 kampe (vægtes lavt, testet). Modellen forventer 1,6-2,3 kort. Blandet halvt med bet365: 59 %, fair odds 1,68.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219r16",
@@ -3900,10 +4001,11 @@
   "bot": "resultat",
   "why": "Augsburg: TVVVVTTV i de seneste 8 (20-15 i mål), Paderborn: TTVTVUUT i de seneste 8 (15-14 i mål). Indbyrdes: 5-3-1.  bet365 giver Augsburg 60 % (prisen uden bookmakerens margin). Vi bruger markedets pris, fordi ingen model slog den på 13.604 kampe. Mangler: C. Matsima, F. Sakar, S. Mounié, L. Curda, M. Hansen.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h33",
@@ -3920,10 +4022,11 @@
   "bot": "hjorne",
   "why": "Augsburg tager 5,5 og giver 5,1 hjørnespark væk pr. kamp (seneste 5: 6,4 / 4,4). Paderborn tager 4,0 og giver 5,8 væk (seneste 5: 2,8 / 6,5). Modellen (testet på 14.075 kampe) forventer 6,5-3,6 hjørnespark. Augsburg forventes 6,5. Blandet halvt med bet365: 81 %, fair odds 1,23.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h34",
@@ -3940,10 +4043,11 @@
   "bot": "hjorne",
   "why": "Augsburg tager 5,5 og giver 5,1 hjørnespark væk pr. kamp (seneste 5: 6,4 / 4,4). Paderborn tager 4,0 og giver 5,8 væk (seneste 5: 2,8 / 6,5). Modellen (testet på 14.075 kampe) forventer 6,5-3,6 hjørnespark. Augsburg forventes 6,5. Blandet halvt med bet365: 70 %, fair odds 1,44.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h35",
@@ -3960,10 +4064,11 @@
   "bot": "hjorne",
   "why": "Augsburg tager 5,5 og giver 5,1 hjørnespark væk pr. kamp (seneste 5: 6,4 / 4,4). Paderborn tager 4,0 og giver 5,8 væk (seneste 5: 2,8 / 6,5). Modellen (testet på 14.075 kampe) forventer 6,5-3,6 hjørnespark. Paderborn forventes 3,6. Blandet halvt med bet365: 30 %, fair odds 3,34.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h37",
@@ -3980,10 +4085,11 @@
   "bot": "hjorne",
   "why": "Augsburg tager 5,5 og giver 5,1 hjørnespark væk pr. kamp (seneste 5: 6,4 / 4,4). Paderborn tager 4,0 og giver 5,8 væk (seneste 5: 2,8 / 6,5). Modellen (testet på 14.075 kampe) forventer 6,5-3,6 hjørnespark. Paderborn forventes 3,6. Blandet halvt med bet365: 76 %, fair odds 1,31.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k70",
@@ -4000,10 +4106,11 @@
   "bot": "kort",
   "why": "Augsburg får 1,54 gule pr. kamp (seneste 5: 2,0) og begår 9,3 frispark, Paderborn får 1,23 (seneste 5: 0,6) og begår 10,3. Dommer Harm Osmers: 4,21 kort pr. kamp i 374 kampe (vægtes lavt, testet). Modellen forventer 1,4-1,8 kort. Blandet halvt med bet365: 34 %, fair odds 2,98.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k72",
@@ -4020,10 +4127,11 @@
   "bot": "kort",
   "why": "Augsburg får 1,54 gule pr. kamp (seneste 5: 2,0) og begår 9,3 frispark, Paderborn får 1,23 (seneste 5: 0,6) og begår 10,3. Dommer Harm Osmers: 4,21 kort pr. kamp i 374 kampe (vægtes lavt, testet). Modellen forventer 1,4-1,8 kort. Blandet halvt med bet365: 70 %, fair odds 1,42.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k73",
@@ -4040,10 +4148,11 @@
   "bot": "kort",
   "why": "Augsburg får 1,54 gule pr. kamp (seneste 5: 2,0) og begår 9,3 frispark, Paderborn får 1,23 (seneste 5: 0,6) og begår 10,3. Dommer Harm Osmers: 4,21 kort pr. kamp i 374 kampe (vægtes lavt, testet). Modellen forventer 1,4-1,8 kort. Blandet halvt med bet365: 83 %, fair odds 1,21.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": true,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k74",
@@ -4060,10 +4169,11 @@
   "bot": "kort",
   "why": "Augsburg får 1,54 gule pr. kamp (seneste 5: 2,0) og begår 9,3 frispark, Paderborn får 1,23 (seneste 5: 0,6) og begår 10,3. Dommer Harm Osmers: 4,21 kort pr. kamp i 374 kampe (vægtes lavt, testet). Modellen forventer 1,4-1,8 kort. Blandet halvt med bet365: 32 %, fair odds 3,16.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219k75",
@@ -4080,10 +4190,11 @@
   "bot": "kort",
   "why": "Augsburg får 1,54 gule pr. kamp (seneste 5: 2,0) og begår 9,3 frispark, Paderborn får 1,23 (seneste 5: 0,6) og begår 10,3. Dommer Harm Osmers: 4,21 kort pr. kamp i 374 kampe (vægtes lavt, testet). Modellen forventer 1,4-1,8 kort. Blandet halvt med bet365: 70 %, fair odds 1,43.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219r17",
@@ -4100,10 +4211,11 @@
   "bot": "resultat",
   "why": "Leipzig: TUTVUVVT i de seneste 8 (22-21 i mål), Dortmund: VVVTTUVV i de seneste 8 (14-12 i mål). Indbyrdes: 6-2-2.  bet365 giver Leipzig 50 % (prisen uden bookmakerens margin). Vi bruger markedets pris, fordi ingen model slog den på 13.604 kampe. Mangler: A. Ouédraogo, M. Guiu, N. Seiwald, F. Nmecha, E. Can, G. Konstantelias.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h38",
@@ -4120,10 +4232,11 @@
   "bot": "hjorne",
   "why": "Leipzig tager 5,7 og giver 5,2 hjørnespark væk pr. kamp (seneste 5: 7,6 / 5,4). Dortmund tager 5,8 og giver 5,0 væk (seneste 5: 5,8 / 5,0). Modellen (testet på 14.075 kampe) forventer 5,9-4,3 hjørnespark. Leipzig forventes 5,9. Blandet halvt med bet365: 74 %, fair odds 1,35.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h40",
@@ -4140,10 +4253,11 @@
   "bot": "hjorne",
   "why": "Leipzig tager 5,7 og giver 5,2 hjørnespark væk pr. kamp (seneste 5: 7,6 / 5,4). Dortmund tager 5,8 og giver 5,0 væk (seneste 5: 5,8 / 5,0). Modellen (testet på 14.075 kampe) forventer 5,9-4,3 hjørnespark. Leipzig forventes 5,9. Blandet halvt med bet365: 33 %, fair odds 3,06.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h41",
@@ -4160,10 +4274,11 @@
   "bot": "hjorne",
   "why": "Leipzig tager 5,7 og giver 5,2 hjørnespark væk pr. kamp (seneste 5: 7,6 / 5,4). Dortmund tager 5,8 og giver 5,0 væk (seneste 5: 5,8 / 5,0). Modellen (testet på 14.075 kampe) forventer 5,9-4,3 hjørnespark. Dortmund forventes 4,3. Blandet halvt med bet365: 69 %, fair odds 1,46.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219h42",
@@ -4180,10 +4295,11 @@
   "bot": "hjorne",
   "why": "Leipzig tager 5,7 og giver 5,2 hjørnespark væk pr. kamp (seneste 5: 7,6 / 5,4). Dortmund tager 5,8 og giver 5,0 væk (seneste 5: 5,8 / 5,0). Modellen (testet på 14.075 kampe) forventer 5,9-4,3 hjørnespark. Dortmund forventes 4,3. Blandet halvt med bet365: 80 %, fair odds 1,25.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219t01",
@@ -4200,10 +4316,11 @@
   "bot": "tackle",
   "why": "Abdukodir Khusanov (Man City) laver 2,7 tacklinger pr. 90 min i 11 kampe og ventes at spille ca. 89 min. Tackle-Tage v2 siger 38 %, blandet 70/30 med bet365: 37 %, fair odds 2,7.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219t02",
@@ -4220,10 +4337,11 @@
   "bot": "tackle",
   "why": "Joško Gvardiol (Man City) laver 2,1 tacklinger pr. 90 min i 15 kampe og ventes at spille ca. 84 min. Tackle-Tage v2 siger 29 %, blandet 70/30 med bet365: 28 %, fair odds 3,57.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219y01",
@@ -4240,10 +4358,11 @@
   "bot": "kort",
   "why": "Joško Gvardiol (Man City) har 3 gule kort i 15 kampe og begår 1,3 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene). Dommer Simon Hooper giver 3,39 kort pr. kamp. Model 19 %, blandet halvt med bet365: 16 %, fair odds 6,25.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219y02",
@@ -4260,10 +4379,11 @@
   "bot": "kort",
   "why": "Jayden Bogle (Leeds) har 5 gule kort i 14 kampe og begår 2,0 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene). Dommer Peter Bankes giver 3,97 kort pr. kamp. Model 25 %, blandet halvt med bet365: 23 %, fair odds 4,35.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219s01",
@@ -4280,10 +4400,11 @@
   "bot": "skud",
   "why": "Ethan Ampadu (Leeds) har 0,07 skud på mål pr. 90 min i ligaen i 15 kampe og ventes at spille ca. 90 min. Skarpe Søren v2 (testet på 64.265 spillerkampe) siger 23 %, blandet 70/30 med bet365: 21 %, fair odds 4,76.",
   "conf": "Lav",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219y03",
@@ -4300,10 +4421,11 @@
   "bot": "kort",
   "why": "Sean Longstaff (Leeds) har 3 gule kort i 11 kampe og begår 1,6 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene). Dommer Peter Bankes giver 3,97 kort pr. kamp. Model 22 %, blandet halvt med bet365: 18 %, fair odds 5,56.",
   "conf": "Lav",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219y04",
@@ -4320,10 +4442,11 @@
   "bot": "kort",
   "why": "Dominic Calvert-Lewin (Leeds) har 3 gule kort i 15 kampe og begår 1,7 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene). Dommer Peter Bankes giver 3,97 kort pr. kamp. Model 20 %, blandet halvt med bet365: 17 %, fair odds 5,88.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219t03",
@@ -4340,10 +4463,11 @@
   "bot": "tackle",
   "why": "James Hill (Bournemouth) laver 2,5 tacklinger pr. 90 min i 15 kampe og ventes at spille ca. 90 min. Tackle-Tage v2 siger 60 %, blandet 70/30 med bet365: 58 %, fair odds 1,72.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219t04",
@@ -4360,10 +4484,11 @@
   "bot": "tackle",
   "why": "James Hill (Bournemouth) laver 2,5 tacklinger pr. 90 min i 15 kampe og ventes at spille ca. 90 min. Tackle-Tage v2 siger 37 %, blandet 70/30 med bet365: 35 %, fair odds 2,86.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219t05",
@@ -4380,10 +4505,11 @@
   "bot": "tackle",
   "why": "Justin Kluivert (Bournemouth) laver 1,0 tacklinger pr. 90 min i 12 kampe og ventes at spille ca. 74 min. Tackle-Tage v2 siger 31 %, blandet 70/30 med bet365: 30 %, fair odds 3,33.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219t06",
@@ -4400,10 +4526,11 @@
   "bot": "tackle",
   "why": "Marcus Tavernier (Bournemouth) laver 1,3 tacklinger pr. 90 min i 15 kampe og ventes at spille ca. 84 min. Tackle-Tage v2 siger 19 %, blandet 70/30 med bet365: 18 %, fair odds 5,56.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219y05",
@@ -4420,10 +4547,11 @@
   "bot": "kort",
   "why": "Dominic Solanke (Tottenham) har 1 gule kort i 14 kampe og begår 1,8 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene). Dommer Chris Kavanagh giver 3,74 kort pr. kamp. Model 17 %, blandet halvt med bet365: 15 %, fair odds 6,67.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219s02",
@@ -4440,10 +4568,11 @@
   "bot": "skud",
   "why": "Gabriel Suazo (Sevilla) har 0,25 skud på mål pr. 90 min i ligaen i 16 kampe og ventes at spille ca. 90 min. Skarpe Søren v2 (testet på 64.265 spillerkampe) siger 22 %, blandet 70/30 med bet365: 21 %, fair odds 4,76.",
   "conf": "Lav",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219t07",
@@ -4460,10 +4589,11 @@
   "bot": "tackle",
   "why": "César Tárrega (Valencia) laver 2,2 tacklinger pr. 90 min i 13 kampe og ventes at spille ca. 86 min. Tackle-Tage v2 siger 54 %, blandet 70/30 med bet365: 52 %, fair odds 1,92.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219t08",
@@ -4480,10 +4610,11 @@
   "bot": "tackle",
   "why": "César Tárrega (Valencia) laver 2,2 tacklinger pr. 90 min i 13 kampe og ventes at spille ca. 86 min. Tackle-Tage v2 siger 31 %, blandet 70/30 med bet365: 29 %, fair odds 3,45.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219t09",
@@ -4500,10 +4631,11 @@
   "bot": "tackle",
   "why": "Rubén García (Osasuna) laver 2,9 tacklinger pr. 90 min i 15 kampe og ventes at spille ca. 72 min. Tackle-Tage v2 siger 54 %, blandet 70/30 med bet365: 53 %, fair odds 1,89.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219t10",
@@ -4520,10 +4652,11 @@
   "bot": "tackle",
   "why": "Rubén García (Osasuna) laver 2,9 tacklinger pr. 90 min i 15 kampe og ventes at spille ca. 72 min. Tackle-Tage v2 siger 32 %, blandet 70/30 med bet365: 29 %, fair odds 3,45.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219t11",
@@ -4540,10 +4673,11 @@
   "bot": "tackle",
   "why": "Alexander Freeman (Villarreal) laver 3,1 tacklinger pr. 90 min i 15 kampe og ventes at spille ca. 88 min. Tackle-Tage v2 siger 44 %, blandet 70/30 med bet365: 43 %, fair odds 2,33.",
   "conf": "Lav",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219y06",
@@ -4560,10 +4694,11 @@
   "bot": "kort",
   "why": "Fermín López (Barcelona) har 4 gule kort i 14 kampe og begår 2,3 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene). Model 24 %, blandet halvt med bet365: 20 %, fair odds 5.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219y07",
@@ -4580,10 +4715,11 @@
   "bot": "kort",
   "why": "Gonçalo Ramos (Milan) har 3 gule kort i 15 kampe og begår 1,9 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene). Dommer Livio Marinelli giver 4,46 kort pr. kamp. Model 21 %, blandet halvt med bet365: 19 %, fair odds 5,26.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219t12",
@@ -4600,10 +4736,11 @@
   "bot": "tackle",
   "why": "Daniele Ghilardi (Roma) laver 4,1 tacklinger pr. 90 min i 10 kampe og ventes at spille ca. 84 min. Tackle-Tage v2 siger 71 %, blandet 70/30 med bet365: 67 %, fair odds 1,49.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219t13",
@@ -4620,10 +4757,11 @@
   "bot": "tackle",
   "why": "Daniele Ghilardi (Roma) laver 4,1 tacklinger pr. 90 min i 10 kampe og ventes at spille ca. 84 min. Tackle-Tage v2 siger 49 %, blandet 70/30 med bet365: 44 %, fair odds 2,27.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219y08",
@@ -4640,10 +4778,11 @@
   "bot": "kort",
   "why": "Ezequiel Fernández (Leverkusen) har 3 gule kort i 13 kampe og begår 0,9 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene). Dommer Daniel Siebert giver 4,26 kort pr. kamp. Model 18 %, blandet halvt med bet365: 16 %, fair odds 6,25.",
   "conf": "Lav",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219y09",
@@ -4660,10 +4799,11 @@
   "bot": "kort",
   "why": "Afonso Moreira (Leverkusen) har 2 gule kort i 13 kampe og begår 1,1 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene). Dommer Daniel Siebert giver 4,26 kort pr. kamp. Model 17 %, blandet halvt med bet365: 16 %, fair odds 6,25.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219s03",
@@ -4680,10 +4820,11 @@
   "bot": "skud",
   "why": "Anthony Caci (Mainz) har 0,61 skud på mål pr. 90 min i ligaen i 13 kampe og ventes at spille ca. 79 min. Skarpe Søren v2 (testet på 64.265 spillerkampe) siger 39 %, blandet 70/30 med bet365: 38 %, fair odds 2,63.",
   "conf": "Lav",
-  "status": "open",
+  "status": "void",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219s04",
@@ -4700,10 +4841,11 @@
   "bot": "skud",
   "why": "Phillipp Mwene (Mainz) har 0,35 skud på mål pr. 90 min i ligaen i 11 kampe og ventes at spille ca. 82 min. Skarpe Søren v2 (testet på 64.265 spillerkampe) siger 33 %, blandet 70/30 med bet365: 31 %, fair odds 3,23.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219s05",
@@ -4720,10 +4862,11 @@
   "bot": "skud",
   "why": "Phillip Tietz (Mainz) har 1,62 skud på mål pr. 90 min i ligaen i 13 kampe og ventes at spille ca. 88 min. Skarpe Søren v2 (testet på 64.265 spillerkampe) siger 74 %, blandet 70/30 med bet365: 71 %, fair odds 1,41.",
   "conf": "Lav",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219s06",
@@ -4740,10 +4883,11 @@
   "bot": "skud",
   "why": "Phillip Tietz (Mainz) har 1,62 skud på mål pr. 90 min i ligaen i 13 kampe og ventes at spille ca. 88 min. Skarpe Søren v2 (testet på 64.265 spillerkampe) siger 38 %, blandet 70/30 med bet365: 36 %, fair odds 2,78.",
   "conf": "Lav",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219t14",
@@ -4760,10 +4904,11 @@
   "bot": "tackle",
   "why": "Luca Sirch (Elversberg) laver 2,2 tacklinger pr. 90 min i 12 kampe og ventes at spille ca. 90 min. Tackle-Tage v2 siger 32 %, blandet 70/30 med bet365: 31 %, fair odds 3,23.",
   "conf": "Lav",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219y10",
@@ -4780,10 +4925,11 @@
   "bot": "kort",
   "why": "Lasse Günther (Elversberg) har 3 gule kort i 13 kampe og begår 0,7 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene). Dommer Daniel Schlager giver 4,30 kort pr. kamp. Model 17 %, blandet halvt med bet365: 16 %, fair odds 6,25.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219y11",
@@ -4800,10 +4946,11 @@
   "bot": "kort",
   "why": "Francis Onyeka (Elversberg) har 3 gule kort i 11 kampe og begår 1,5 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene). Dommer Daniel Schlager giver 4,30 kort pr. kamp. Model 21 %, blandet halvt med bet365: 19 %, fair odds 5,26.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219y12",
@@ -4820,10 +4967,11 @@
   "bot": "kort",
   "why": "Otto Stange (HSV) har 2 gule kort i 10 kampe og begår 4,0 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene). Dommer Daniel Schlager giver 4,30 kort pr. kamp. Model 28 %, blandet halvt med bet365: 26 %, fair odds 3,85.",
   "conf": "Lav",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219t15",
@@ -4840,10 +4988,11 @@
   "bot": "tackle",
   "why": "Felix Götze (Paderborn) laver 3,5 tacklinger pr. 90 min i 8 kampe og ventes at spille ca. 90 min. Tackle-Tage v2 siger 67 %, blandet 70/30 med bet365: 63 %, fair odds 1,59.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219t16",
@@ -4860,10 +5009,11 @@
   "bot": "tackle",
   "why": "Felix Götze (Paderborn) laver 3,5 tacklinger pr. 90 min i 8 kampe og ventes at spille ca. 90 min. Tackle-Tage v2 siger 44 %, blandet 70/30 med bet365: 39 %, fair odds 2,56.",
   "conf": "Lav",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": true,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  },
  {
   "id": "p20261219y13",
@@ -4880,9 +5030,10 @@
   "bot": "kort",
   "why": "Ezechiel Banzuzi (Leipzig) har 2 gule kort i 12 kampe og begår 2,2 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene). Dommer Robert Schröder giver 4,16 kort pr. kamp. Model 21 %, blandet halvt med bet365: 19 %, fair odds 5,26.",
   "conf": "Lav",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797634685916
+  "createdAt": 1797634685916,
+  "settledAt": 1797721373311
  }
 ]
