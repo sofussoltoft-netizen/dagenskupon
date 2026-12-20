@@ -29,9 +29,14 @@ def sot_prob(sot, minutes, apps, pos, exp_min, k=1, opp_conc=None, lg_conc=None,
     lam = s * exp_min / 90 * adj * (1.06 if home else 0.94)
     return _pois_ge(lam, k)
 
+# Live calibration 21/12: the top-10 yellow-card list said 10.6 expected hits on 40 players, 6 came in
+# (picking the highest probabilities selects the most over-rated players). Shrink until re-fitted;
+# always blend 0.5 with bet365 when it has a price.
+YELLOW_CAL = 0.7
+
 def yellow_prob(yellows, apps, fouls_per90):
     rate = (yellows + 0.45) / (apps + 3)
-    return 1 - math.exp(-(0.07 + 0.75 * (0.5 * rate + 0.5 * fouls_per90 * 0.13)))
+    return YELLOW_CAL * (1 - math.exp(-(0.07 + 0.75 * (0.5 * rate + 0.5 * fouls_per90 * 0.13))))
 
 if __name__ == '__main__':
     print(round(sot_prob(30, 2400, 28, 'F', 80, 1, 4.8, 4.3), 3), round(yellow_prob(6, 15, 1.8), 3))

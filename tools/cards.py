@@ -15,6 +15,9 @@ import json, math, os, sys
 P = json.load(open(os.path.join(os.path.dirname(__file__), 'cards_params.json')))
 LGA = 4.5          # league average cards per match (top-10 leagues); pass lga for other leagues if known
 W_MODEL = 0.5      # blend with bet365 no-vig
+# Live calibration 21/12: on 32 top-5 league matches (19-20/12) the model said 3.97 cards/match, Sofascore
+# incidents showed 4.72 (all leagues under). Card-under picks hit 49 % vs 63 % expected. Scale until re-fitted.
+CAL = 1.19
 
 def _lam(par, f):
     z = par['intercept']
@@ -33,7 +36,7 @@ def lambdas(m):
              h_f=m.get('h_f'), a_f=m.get('a_f'), h_fd=m.get('h_fd'), a_fd=m.get('a_fd'))
     key = 'frispark' if all(f[k] is not None for k in ('h_f', 'a_f', 'h_fd', 'a_fd')) else 'styrke'
     p = P[key]
-    return _lam(p['home'], f), _lam(p['away'], f), p['var_total'], p['var_team'], key
+    return CAL * _lam(p['home'], f), CAL * _lam(p['away'], f), p['var_total'], p['var_team'], key
 
 def nb_pmf(mean, var, kmax=25):
     if var <= 1.02:

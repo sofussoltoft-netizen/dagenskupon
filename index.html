@@ -396,7 +396,7 @@ function render(){
   const safeP=top.slice().sort((a,b)=>b.prob-a.prob);
   const valT=today.filter(p=>(isEx||trust(p))&&edge(p)>0&&p.odds<=3).sort((a,b)=>safeRank(b)-safeRank(a));
   const k1=add([],safeP,1.8);
-  const k2=add(add([],safeP.slice(0,1)),mix,2.5);
+  const k2=add(add([],safeP.slice(0,1)),[...mix,...safeP.slice(1)],2.5);const same=(x,y)=>x.length==y.length&&x.every(p=>y.includes(p));if(same(k1,k2))k2.length=0;
   const k3=add(add([],valT,4),mix,4);
   $('kup').innerHTML=kupon('Tryg kupon',k1,'De sikreste spil samlet. Lav gevinst, men den går oftest hjem.','Sikker','#2a7a4e')
    +kupon('Balance-kupon',k2,'Det sikreste spil sammen med de sikre spil, der betaler bedst. Høj chance og lidt mere gevinst.','Sikker + pris','#c98a00')
