@@ -193,29 +193,29 @@ footer b{color:#fff}
       <span id="today"></span>
       <div class="chips days" id="days" role="group" aria-label="Vælg dag"></div>
       <h1>Dagens bedste odds, baseret på statistik</h1>
-      <p>Ni bots gennemgår hver kamp: form, holdstyrke, dommer, skader og tusindvis af tal. De finder de spil, hvor oddsen er bedre end den burde være.</p>
+      <p>Ni bots gennemgår hver kamp: form, holdstyrke, dommer, skader og tusindvis af tal. De finder de spil med størst chance for at gå hjem, til den bedste pris.</p>
     </header>
     <div class="dscore" id="dscore" hidden></div>
-    <div class="panel mix">
-      <span class="eyebrow">Chance + værdi</span>
-      <div class="hhead"><h2>Dagens 3 bedste spil</h2><span class="swipe-hint">Swipe →</span></div>
-      <p class="sub">De tre enkeltspil med den bedste blanding af høj chance og god værdi. Ét spil pr. kamp.</p>
-      <div class="top3" id="mix3"></div>
-      <div class="dots" data-for="mix3"></div>
-    </div>
-    <div class="panel vv">
-      <span class="eyebrow">Mest værdi</span>
-      <div class="hhead"><h2>Dagens bedste værdi</h2><span class="swipe-hint">Swipe →</span></div>
-      <p class="sub">Her er oddsen højest i forhold til chancen. Større gevinst, men oftere tab.</p>
-      <div class="top3" id="value3"></div>
-      <div class="dots" data-for="value3"></div>
-    </div>
     <div class="panel safe">
       <span class="eyebrow">Højeste chance</span>
       <div class="hhead"><h2>Dagens 3 sikreste bets</h2><span class="swipe-hint">Swipe →</span></div>
       <p class="sub">Lave odds (1,20-1,60) med størst chance for at vinde.</p>
       <div class="top3" id="top3"></div>
       <div class="dots" data-for="top3"></div>
+    </div>
+    <div class="panel mix">
+      <span class="eyebrow">Høj chance + bedst pris</span>
+      <div class="hhead"><h2>Dagens 3 bedste spil</h2><span class="swipe-hint">Swipe →</span></div>
+      <p class="sub">Spil med mindst 65 % chance, hvor bet365 betaler bedst i forhold til chancen. Ét spil pr. kamp.</p>
+      <div class="top3" id="mix3"></div>
+      <div class="dots" data-for="mix3"></div>
+    </div>
+    <div class="panel vv">
+      <span class="eyebrow">For de modige</span>
+      <div class="hhead"><h2>Dagens bedste værdi</h2><span class="swipe-hint">Swipe →</span></div>
+      <p class="sub">Her er oddsen højest i forhold til chancen. Større gevinst, men oftere tab.</p>
+      <div class="top3" id="value3"></div>
+      <div class="dots" data-for="value3"></div>
     </div>
   </div>
 </section>
@@ -299,11 +299,11 @@ const BOTS=[
  {id:'chef',name:'Chef-Bent',e:'🧠',c:'#ffffff',mk:['Andet'],d:'Chefen. Sammenligner alle de andre bots, tjekker hvem der har ramt bedst, og vælger dagens sikreste, bedste værdi og kuponer.'}];
 const botOf=p=>BOTS.find(b=>b.id==p.bot)||BOTS.find(b=>b.mk.includes(p.mkt))||BOTS[8];
 const edge=p=>p.prob/100*p.odds-1;
-function dayScore(today,top){const vb=today.filter(p=>p.value&&edge(p)>0);const w=p=>p.conf=='Høj'?1:p.conf=='Lav'?0.1:0.6;const pts=vb.reduce((a,p)=>a+w(p)*Math.min(edge(p),0.15)*20,0);const avg=vb.length?vb.reduce((a,p)=>a+edge(p),0)/vb.length:0;
- const fair=top.filter(p=>!p.fill).length;let sc=1+Math.min(7,pts)+2*fair/3;sc=Math.max(1,Math.min(10,Math.round(sc)));
+function dayScore(today,top){const safe=today.filter(p=>p.prob>=65&&p.odds>=1.2&&p.odds<=2.2&&edge(p)>=-0.01);const best=safe.slice().sort((a,b)=>b.prob-a.prob).slice(0,6);const avg=best.length?best.reduce((a,p)=>a+p.prob,0)/best.length:0;
+ const fair=top.filter(p=>!p.fill).length;let sc=1+9*Math.max(0,Math.min(1,(avg-60)/30))*Math.min(1,best.length/6);sc=Math.max(1,Math.min(10,Math.round(sc)));const vb=safe;
  const [t,c]=sc<=3?['Svag dag','#e5383b']:sc<=6?['Middel dag','#ffd60a']:sc<=8?['God dag','#3ddc84']:['Topdag','#3ddc84'];
  const f=x=>(x*100).toFixed(1).replace('.',',');
- const why=`${vb.length} spil med værdi${vb.length?` (snit +${f(avg)} %)`:''}${vb.some(p=>p.conf=='Lav')?', spil med lav sikkerhed tæller kun lidt':''} · ${fair} af 3 sikre bets til fair odds. Højere tal betyder flere spil med værdi, ikke en garanti for gevinst.`;
+ const why=`${safe.length} sikre spil til fair pris i dag · de ${best.length} bedste har i snit ${avg.toFixed(0)} % chance · ${fair} af 3 sikreste til fair odds. Højere tal betyder flere sikre spil, aldrig en garanti for gevinst.`;
  const e=$('dscore');e.hidden=false;e.style.setProperty('--c',c);
  e.innerHTML=`<div class="num">${sc}<small>/10</small></div><div style="flex:1"><b>Dagens score: ${t}</b><div class="bar">${Array.from({length:10},(_,i)=>`<i class="${i<sc?'on':''}"></i>`).join('')}</div><p>${why}</p></div>`;}
 
@@ -359,16 +359,14 @@ function render(){
   if(top.length<3){const fl=today.filter(p=>!top.includes(p)&&(p.fill||(!flagged.length&&p.odds>=1.2&&p.odds<=1.6))).sort((a,b)=>(b.fill?1:0)-(a.fill?1:0)||b.prob-a.prob).slice(0,3-top.length).map(p=>p.fill?p:Object.assign({},p,{fill:true}));top=top.concat(fl)}
   $('top3').innerHTML=top.length?top.map(betCard).join(''):'<div class="empty">Ingen sikre spil i dag.</div>';
   if(!isEx)dayScore(today,top);
-  const vf=today.filter(p=>p.value&&!top.includes(p));
-  const val=(vf.length?vf:today.filter(p=>!top.includes(p)&&edge(p)>0)).slice().sort((a,b)=>edge(b)-edge(a)).slice(0,3);
+  const mix=[];for(const p of today.filter(p=>p.prob>=65&&p.odds>=1.2&&p.odds<=2.2&&edge(p)>=-0.01&&!top.some(t=>t.id==p.id)&&!sameMatch(top,p)).sort((a,b)=>edge(b)-edge(a)||b.prob-a.prob)){if(mix.length>=3)break;if(!sameMatch(mix,p))mix.push(p)}
+  $('mix3').innerHTML=mix.map(betCard).join('')+'<div class="bet none"><b>Der er ikke flere i dag</b><p>Ingen andre spil har mindst 65 % chance til en fair pris i dag. Vi viser hellere færre spil end dårlige spil.</p></div>'.repeat(3-mix.length);
+  const vf=today.filter(p=>p.value&&!top.includes(p)&&!mix.includes(p));
+  const val=(vf.length?vf:today.filter(p=>!top.includes(p)&&!mix.includes(p)&&edge(p)>0)).slice().sort((a,b)=>edge(b)-edge(a)).slice(0,3);
   $('value3').innerHTML=val.length?val.map(betCard).join(''):'<div class="empty">Ingen spil med værdi i dag.</div>';
-  const cw=p=>p.conf=='Høj'?1:p.conf=='Lav'?0.4:0.8;
-  const mixS=p=>p.prob/100+3*cw(p)*Math.min(edge(p),0.15);
-  const mix=[];for(const p of today.filter(p=>p.value&&edge(p)>0&&p.conf!='Lav'&&p.odds>=1.15&&!top.some(t=>t.id==p.id)&&!val.includes(p)).sort((a,b)=>mixS(b)-mixS(a))){if(mix.length>=3)break;if(!sameMatch(mix,p))mix.push(p)}
-  $('mix3').innerHTML=mix.map(betCard).join('')+'<div class="bet none"><b>Der er ikke flere i dag</b><p>Ingen andre spil har både god chance og plus i værdi i dag. Vi viser hellere færre spil end dårlige spil.</p></div>'.repeat(3-mix.length);
   $('trackSafe').innerHTML=trackRows(p=>p.pick===true||p.pick===1);
   $('trackVal').innerHTML=trackRows(p=>p.value===true);
-  const rest=today.filter(p=>!top.some(t=>t.id==p.id)&&!val.includes(p)).sort(sortBy=='val'?(a,b)=>edge(b)-edge(a):(a,b)=>b.prob-a.prob).slice(0,10);
+  const rest=today.filter(p=>!top.some(t=>t.id==p.id)&&!val.includes(p)&&!mix.includes(p)).sort(sortBy=='val'?(a,b)=>edge(b)-edge(a):(a,b)=>b.prob-a.prob).slice(0,10);
   const nL=showAll.list?10:3,nY=showAll.yellow?10:3;
   $('listMore').hidden=rest.length<=3;$('listMore').textContent=showAll.list?'Vis færre':`Vis flere (${rest.length-3})`;
   $('list').innerHTML=rest.length?rest.slice(0,nL).map(p=>{const e=edge(p);return`<details class="item"><summary>
@@ -395,10 +393,10 @@ function render(){
   const valMain=today.filter(p=>p.value&&edge(p)>0&&p.conf!='Lav').sort((a,b)=>edge(b)-edge(a));
   const valLav=today.filter(p=>p.value&&edge(p)>0&&p.conf=='Lav'&&p.odds<=7).sort((a,b)=>edge(b)*b.prob-edge(a)*a.prob);
   const k1=add([],safeP,1.8);
-  const k2=add(valMain.slice(0,1),safeP,2.5);
+  const k2=add(add([],safeP.slice(0,1)),mix,2.5);
   const k3=add(valMain.slice(0,1),valLav,4);
   $('kup').innerHTML=kupon('Tryg kupon',k1,'De sikreste spil samlet. Lav gevinst, men den går oftest hjem.','Sikker','#2a7a4e')
-   +kupon('Balance-kupon',k2,'Dagens bedste værdispil sammen med et af de sikreste spil. Den bedste blanding af chance og gevinst.','Sikker + værdi','#c98a00')
+   +kupon('Balance-kupon',k2,'Det sikreste spil sammen med de sikre spil, der betaler bedst. Høj chance og lidt mere gevinst.','Sikker + pris','#c98a00')
    +kupon('Værdi-kupon',k3,'Spillene med mest værdi samlet. Høj gevinst, men lille chance. Spil et lille beløb.','Mest værdi','#b8325a');
   $('kup').innerHTML+=(lotte.length?kupon('🚀 Lucky Lottes vilde kupon',lotte,`Odds over 100, bygget af de spil med mest værdi, ét pr. kamp. Chancen er ca. 1 af ${Math.round(1/lp)}, så den går sjældent hjem. Kun for sjov og med et meget lille beløb.`):'');
 }
