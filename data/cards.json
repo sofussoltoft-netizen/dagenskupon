@@ -531,8 +531,9 @@
   "ref": "Adam Herczeg",
   "prob": 36,
   "why": "Saša Lukić har 4 gule kort i 11 ligakampe denne sæson og begår 2,2 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Adam Herczeg giver 3,68 kort pr. kamp i 133 kampe. Står i den forventede startopstilling. bet365 giver 2,0, blandet halvt med modellen.",
-  "status": "open",
-  "odds": 2.0
+  "status": "void",
+  "odds": 2.0,
+  "settledAt": 1797808862829
  },
  {
   "id": "y2026122007",
@@ -547,8 +548,9 @@
   "ref": null,
   "prob": 31,
   "why": "Mario Martín har 4 gule kort i 12 ligakampe denne sæson og begår 2,4 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommeren er ikke offentliggjort endnu. Står i den forventede startopstilling. bet365 giver 2,62, blandet halvt med modellen.",
-  "status": "open",
-  "odds": 2.62
+  "status": "lost",
+  "odds": 2.62,
+  "settledAt": 1797808862829
  },
  {
   "id": "y2026122005",
@@ -563,8 +565,9 @@
   "ref": null,
   "prob": 30,
   "why": "Nemanja Gudelj har 6 gule kort i 13 ligakampe denne sæson og begår 2,1 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommeren er ikke offentliggjort endnu. Står i den forventede startopstilling. bet365 giver 2,87, blandet halvt med modellen.",
-  "status": "open",
-  "odds": 2.87
+  "status": "lost",
+  "odds": 2.87,
+  "settledAt": 1797808862829
  },
  {
   "id": "y2026122003",
@@ -579,7 +582,8 @@
   "ref": "Benjamin Brand",
   "prob": 29,
   "why": "Jens Castrop har 3 gule kort i 6 ligakampe denne sæson og begår 2,6 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Benjamin Brand giver 4,27 kort pr. kamp i 249 kampe. Står i den forventede startopstilling. bet365 havde ikke kortmarkedet åbent i nat.",
-  "status": "open"
+  "status": "lost",
+  "settledAt": 1797808862829
  },
  {
   "id": "y2026122009",
@@ -594,8 +598,9 @@
   "ref": "Andy Madley",
   "prob": 29,
   "why": "Yéremy Pino har 7 gule kort i 14 ligakampe denne sæson og begår 1,1 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Andy Madley giver 3,29 kort pr. kamp i 476 kampe. Står i den forventede startopstilling. bet365 giver 2,87, blandet halvt med modellen.",
-  "status": "open",
-  "odds": 2.87
+  "status": "lost",
+  "odds": 2.87,
+  "settledAt": 1797808862829
  },
  {
   "id": "y2026122001",
@@ -610,8 +615,9 @@
   "ref": "Daniele Chiffi",
   "prob": 28,
   "why": "Mikel Amondarain har 2 gule kort i 6 ligakampe denne sæson og begår 4,1 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Daniele Chiffi giver 4,38 kort pr. kamp i 299 kampe. Står i den forventede startopstilling. bet365 giver 3,75, blandet halvt med modellen.",
-  "status": "open",
-  "odds": 3.75
+  "status": "lost",
+  "odds": 3.75,
+  "settledAt": 1797808862829
  },
  {
   "id": "y2026122006",
@@ -626,7 +632,8 @@
   "ref": "Benjamin Brand",
   "prob": 26,
   "why": "Zento Uno har 3 gule kort i 9 ligakampe denne sæson og begår 2,5 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Benjamin Brand giver 4,27 kort pr. kamp i 249 kampe. Står i den forventede startopstilling. bet365 havde ikke kortmarkedet åbent i nat.",
-  "status": "open"
+  "status": "won",
+  "settledAt": 1797808862829
  },
  {
   "id": "y2026122002",
@@ -641,8 +648,9 @@
   "ref": "Adam Herczeg",
   "prob": 25,
   "why": "Chema Andrés har 5 gule kort i 11 ligakampe denne sæson og begår 2,5 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Adam Herczeg giver 3,68 kort pr. kamp i 133 kampe. Står i den forventede startopstilling. bet365 giver 4,33, blandet halvt med modellen.",
-  "status": "open",
-  "odds": 4.33
+  "status": "lost",
+  "odds": 4.33,
+  "settledAt": 1797808862829
  },
  {
   "id": "y2026122010",
@@ -657,7 +665,8 @@
   "ref": "Benjamin Brand",
   "prob": 25,
   "why": "Tim Kleindienst har 1 gule kort i 6 ligakampe denne sæson og begår 3,2 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Benjamin Brand giver 4,27 kort pr. kamp i 249 kampe. Står i den forventede startopstilling. bet365 havde ikke kortmarkedet åbent i nat.",
-  "status": "open"
+  "status": "lost",
+  "settledAt": 1797808862829
  },
  {
   "id": "y2026122004",
@@ -672,7 +681,8 @@
   "ref": "Samuel Barrott",
   "prob": 23,
   "why": "Liam Delap har 5 gule kort i 13 ligakampe denne sæson og begår 2,7 frispark pr. 90 min (frispark forudsiger kort bedre end kort alene, testet på 64.265 spillerkampe). Dommer Samuel Barrott giver 3,81 kort pr. kamp i 185 kampe. Står i den forventede startopstilling. bet365 giver 5, blandet halvt med modellen.",
-  "status": "open",
-  "odds": 5.0
+  "status": "lost",
+  "odds": 5.0,
+  "settledAt": 1797808862829
  }
 ]

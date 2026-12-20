@@ -9,40 +9,40 @@
   "weight": 0.83
  },
  "hjorne": {
-  "n": 67,
-  "won": 47,
-  "expected": 40.2,
-  "brier": 0.186,
-  "roi": 18.3,
+  "n": 94,
+  "won": 67,
+  "expected": 58.6,
+  "brier": 0.174,
+  "roi": 13.2,
   "clv": 6.0,
-  "weight": 1.29
+  "weight": 1.27
  },
  "kort": {
-  "n": 86,
-  "won": 29,
-  "expected": 42.7,
-  "brier": 0.21,
-  "roi": -30.2,
+  "n": 115,
+  "won": 46,
+  "expected": 60.8,
+  "brier": 0.2,
+  "roi": -26.7,
   "clv": 0.0,
-  "weight": 0.71
+  "weight": 0.78
  },
  "resultat": {
-  "n": 23,
-  "won": 15,
-  "expected": 12.7,
+  "n": 40,
+  "won": 27,
+  "expected": 21.3,
   "brier": 0.207,
-  "roi": 10.6,
+  "roi": 18.3,
   "clv": 6.9,
-  "weight": 1.29
+  "weight": 1.39
  },
  "mal": {
-  "n": 16,
-  "won": 10,
-  "expected": 9.3,
-  "brier": 0.205,
-  "roi": 3.6,
+  "n": 23,
+  "won": 16,
+  "expected": 13.5,
+  "brier": 0.196,
+  "roi": 13.0,
   "clv": 3.5,
-  "weight": 1.12
+  "weight": 1.21
  },
  "longshot": {
   "n": 3,
