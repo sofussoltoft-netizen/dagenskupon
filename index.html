@@ -205,12 +205,12 @@ footer b{color:#fff}
     </div>
     <div class="panel mix">
       <span class="eyebrow">Høj chance + bedst pris</span>
-      <div class="hhead"><h2>Dagens 3 bedste spil</h2><span class="swipe-hint">Swipe →</span></div>
-      <p class="sub">Spil med mindst 65 % chance, hvor bet365 betaler bedst i forhold til chancen. Ét spil pr. kamp.</p>
+      <div class="hhead"><h2>Dagens bedste sikre spil</h2><span class="swipe-hint">Swipe →</span></div>
+      <p class="sub">Op til 6 spil med mindst 65 % chance, hvor bet365 betaler bedst i forhold til chancen. Ét spil pr. kamp. Vi viser kun dem, der lever op til kravet.</p>
       <div class="top3" id="mix3"></div>
       <div class="dots" data-for="mix3"></div>
     </div>
-    <div class="panel vv">
+    <div class="panel vv" hidden>
       <span class="eyebrow">For de modige</span>
       <div class="hhead"><h2>Dagens bedste værdi</h2><span class="swipe-hint">Swipe →</span></div>
       <p class="sub">Her er oddsen højest i forhold til chancen. Større gevinst, men oftere tab.</p>
@@ -244,7 +244,7 @@ footer b{color:#fff}
   <div class="wrap">
     <h2>Dagens andre gode odds</h2>
     <p class="lead">De bedste af resten. Tryk på et spil for at se hvorfor.</p>
-    <div class="sort" id="sort"><button data-s="val" aria-pressed="true">Bedste værdi</button><button data-s="safe" aria-pressed="false">Sikreste</button></div>
+    <div class="sort" id="sort"><button data-s="safe" aria-pressed="true">Sikreste</button><button data-s="val" aria-pressed="false">Bedste værdi</button></div>
     <div class="list" id="list"></div>
     <button class="more" id="listMore" data-k="list" hidden></button>
   </div>
@@ -336,7 +336,7 @@ function betCard(p){
 function facts(p){
   return`<dl><dt>Fair odds</dt><dd>${dk(100/p.prob)}</dd><dt>Marked</dt><dd>${esc(p.mkt)}</dd>${p.n?`<dt>Datagrundlag</dt><dd>${esc(p.n)} kampe</dd>`:''}${p.status&&p.status!='open'?`<dt>Status</dt><dd>${{won:'Vundet',lost:'Tabt',void:'Annulleret'}[p.status]||''}</dd>`:''}</dl>`;
 }
-let sortBy='val',cards=[];const showAll={list:false,yellow:false};
+let sortBy='safe',cards=[];const showAll={list:false,yellow:false};
 const sameMatch=(l,p)=>l.some(x=>x.match==p.match);
 function rec(list){let w=0,u=0;list.forEach(p=>{const st=+p.stake||1;if(p.status=='won'){w++;u+=st*(p.odds-1)}else u-=st});return{n:list.length,w,u}}
 function trackRows(f){
@@ -363,14 +363,14 @@ function render(){
   for(const p of today.filter(p=>okT(p)&&!top.includes(p)&&p.odds>=1.2&&p.odds<=1.6).sort((a,b)=>b.prob-a.prob)){if(top.length>=3)break;if(!sameMatch(top,p))top.push(p.fill?p:Object.assign({},p,{fill:true}))}
   $('top3').innerHTML=top.length?top.map(betCard).join(''):'<div class="empty">Ingen sikre spil i dag.</div>';
   if(!isEx)dayScore(today,top);
-  const mix=[];for(const p of today.filter(p=>(isEx||trust(p))&&p.prob>=65&&p.odds>=1.2&&p.odds<=2.2&&edge(p)>=-0.01&&!top.some(t=>t.id==p.id)&&!sameMatch(top,p)).sort((a,b)=>safeRank(b)-safeRank(a))){if(mix.length>=3)break;if(!sameMatch(mix,p))mix.push(p)}
-  $('mix3').innerHTML=mix.map(betCard).join('')+'<div class="bet none"><b>Der er ikke flere i dag</b><p>Ingen andre spil har mindst 65 % chance til en fair pris i dag. Vi viser hellere færre spil end dårlige spil.</p></div>'.repeat(3-mix.length);
+  const mix=[];for(const p of today.filter(p=>(isEx||trust(p))&&p.prob>=65&&p.odds>=1.2&&p.odds<=2.2&&edge(p)>=-0.01&&!top.some(t=>t.id==p.id)&&!sameMatch(top,p)).sort((a,b)=>safeRank(b)-safeRank(a))){if(mix.length>=6)break;if(!sameMatch(mix,p))mix.push(p)}
+  $('mix3').innerHTML=mix.length?mix.map(betCard).join(''):'<div class="bet none"><b>Ingen flere i dag</b><p>Ingen andre spil har mindst 65 % chance til en fair pris i dag. Vi viser hellere færre spil end dårlige spil.</p></div>';
   const vf=today.filter(p=>p.value&&(isEx||trust(p))&&!top.includes(p)&&!mix.includes(p));
   const val=(vf.length?vf:today.filter(p=>(isEx||trust(p))&&!top.includes(p)&&!mix.includes(p)&&edge(p)>0)).slice().sort((a,b)=>Math.min(edge(b),.15)-Math.min(edge(a),.15)||b.prob-a.prob).slice(0,3);
   $('value3').innerHTML=val.length?val.map(betCard).join(''):'<div class="empty">Ingen spil med værdi i dag.</div>';
   $('trackSafe').innerHTML=trackRows(p=>p.pick===true||p.pick===1);
   $('trackVal').innerHTML=trackRows(p=>p.value===true);
-  const rest=today.filter(p=>!top.some(t=>t.id==p.id)&&!val.includes(p)&&!mix.includes(p)).sort(sortBy=='val'?(a,b)=>edge(b)-edge(a):(a,b)=>b.prob-a.prob).slice(0,10);
+  const rest=today.filter(p=>!top.some(t=>t.id==p.id)&&!mix.includes(p)).sort(sortBy=='val'?(a,b)=>edge(b)-edge(a):(a,b)=>b.prob-a.prob).slice(0,10);
   const nL=showAll.list?10:3,nY=showAll.yellow?10:3;
   $('listMore').hidden=rest.length<=3;$('listMore').textContent=showAll.list?'Vis færre':`Vis flere (${rest.length-3})`;
   $('list').innerHTML=rest.length?rest.slice(0,nL).map(p=>{const e=edge(p);return`<details class="item"><summary>
