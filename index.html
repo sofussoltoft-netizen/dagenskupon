@@ -300,7 +300,8 @@ const BOTS=[
 const botOf=p=>BOTS.find(b=>b.id==p.bot)||BOTS.find(b=>b.mk.includes(p.mkt))||BOTS[8];
 const edge=p=>p.prob/100*p.odds-1;
 // 21/12: kun bots der har ramt over deres forventning (17.-20/12) må stå i de sikre paneler og kuponer
-const TRUST=['hjorne','mal','resultat'];const trust=p=>TRUST.includes(botOf(p).id);
+// 21/12 01:35 Frederik: brug alle bots, vælg kun de sikreste med bedst værdi. Bots på prøve (kort, skud, tackle) bruger bet365's pris som chance.
+const TRUST=['hjorne','mal','resultat','kort','skud','tackle','offside'];const trust=p=>TRUST.includes(botOf(p).id);
 const safeRank=p=>p.prob+50*Math.min(edge(p),0.05);
 function dayScore(today,top){const safe=today.filter(p=>trust(p)&&p.prob>=65&&p.odds>=1.2&&p.odds<=2.2&&edge(p)>=-0.01);const best=safe.slice().sort((a,b)=>b.prob-a.prob).slice(0,6);const avg=best.length?best.reduce((a,p)=>a+p.prob,0)/best.length:0;
  const fair=top.filter(p=>!p.fill).length;let sc=1+9*Math.max(0,Math.min(1,(avg-60)/30))*Math.min(1,best.length/6);sc=Math.max(1,Math.min(10,Math.round(sc)));const vb=safe;
