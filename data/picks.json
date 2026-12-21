@@ -6731,10 +6731,11 @@
   "bot": "resultat",
   "why": "bet365 giver 47 % uden margin. Chelsea: TVTTTVVU i de seneste 8 (19-19 i mål), Aston Villa: UUTUVUUV (18-12). Villa har vundet 4 af de seneste 5 indbyrdes (Chelsea 0 sejre). Chelsea mangler Anselmino, Emegha, Hato og R. James; Villa mangler Garnacho, Onana, Goretzka og Lindelöf.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221r02",
@@ -6751,10 +6752,11 @@
   "bot": "resultat",
   "why": "bet365 giver 28 % uden margin. Chelsea: TVTTTVVU i de seneste 8 (19-19 i mål), Aston Villa: UUTUVUUV (18-12). Villa har vundet 4 af de seneste 5 indbyrdes (Chelsea 0 sejre). Chelsea mangler Anselmino, Emegha, Hato og R. James; Villa mangler Garnacho, Onana, Goretzka og Lindelöf.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221g01",
@@ -6771,10 +6773,11 @@
   "bot": "mal",
   "why": "Chelsea scorer 2,0 og lukker 1,8 ind pr. ligakamp, Aston Villa scorer 1,8 og lukker 1,5 ind. bet365 uden margin: 62 %. Chelsea: TVTTTVVU i de seneste 8 (19-19 i mål), Aston Villa: UUTUVUUV (18-12). Villa har vundet 4 af de seneste 5 indbyrdes (Chelsea 0 sejre). Chelsea mangler Anselmino, Emegha, Hato og R. James; Villa mangler Garnacho, Onana, Goretzka og Lindelöf.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221g02",
@@ -6791,10 +6794,11 @@
   "bot": "mal",
   "why": "Chelsea scorer 2,0 og lukker 1,8 ind pr. ligakamp, Aston Villa scorer 1,8 og lukker 1,5 ind. bet365 uden margin: 81 %. Chelsea: TVTTTVVU i de seneste 8 (19-19 i mål), Aston Villa: UUTUVUUV (18-12). Villa har vundet 4 af de seneste 5 indbyrdes (Chelsea 0 sejre). Chelsea mangler Anselmino, Emegha, Hato og R. James; Villa mangler Garnacho, Onana, Goretzka og Lindelöf.",
   "conf": "Høj",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221g03",
@@ -6811,10 +6815,11 @@
   "bot": "mal",
   "why": "Chelsea scorer 2,0 og lukker 1,8 ind pr. ligakamp, Aston Villa scorer 1,8 og lukker 1,5 ind. bet365 uden margin: 59 %. Chelsea: TVTTTVVU i de seneste 8 (19-19 i mål), Aston Villa: UUTUVUUV (18-12). Villa har vundet 4 af de seneste 5 indbyrdes (Chelsea 0 sejre). Chelsea mangler Anselmino, Emegha, Hato og R. James; Villa mangler Garnacho, Onana, Goretzka og Lindelöf.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221g04",
@@ -6831,10 +6836,11 @@
   "bot": "mal",
   "why": "bet365 uden margin: 62 %. Chelsea: TVTTTVVU i de seneste 8 (19-19 i mål), Aston Villa: UUTUVUUV (18-12). Villa har vundet 4 af de seneste 5 indbyrdes (Chelsea 0 sejre). Chelsea mangler Anselmino, Emegha, Hato og R. James; Villa mangler Garnacho, Onana, Goretzka og Lindelöf.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221h01",
@@ -6851,10 +6857,11 @@
   "bot": "hjorne",
   "why": "Chelsea tager 5,6 og giver 4,9 hjørnespark væk pr. ligakamp (seneste 5: 5,8 / 4,0). Aston Villa tager 5,0 og giver 4,5 væk (seneste 5: 8,0 / 3,8). Modellen (testet på 14.075 kampe) forventer 5,5-4,3 hjørnespark. Blandet med bet365: 67 %, fair odds 1,50.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221h02",
@@ -6871,10 +6878,11 @@
   "bot": "hjorne",
   "why": "Chelsea tager 5,6 og giver 4,9 hjørnespark væk pr. ligakamp (seneste 5: 5,8 / 4,0). Aston Villa tager 5,0 og giver 4,5 væk (seneste 5: 8,0 / 3,8). Modellen (testet på 14.075 kampe) forventer 5,5-4,3 hjørnespark. Blandet med bet365: 67 %, fair odds 1,50.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": true,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221h03",
@@ -6891,10 +6899,11 @@
   "bot": "hjorne",
   "why": "Chelsea tager 5,6 og giver 4,9 hjørnespark væk pr. ligakamp (seneste 5: 5,8 / 4,0). Aston Villa tager 5,0 og giver 4,5 væk (seneste 5: 8,0 / 3,8). Modellen (testet på 14.075 kampe) forventer 5,5-4,3 hjørnespark. Blandet med bet365: 76 %, fair odds 1,31.",
   "conf": "Høj",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221h04",
@@ -6911,10 +6920,11 @@
   "bot": "hjorne",
   "why": "Chelsea tager 5,6 og giver 4,9 hjørnespark væk pr. ligakamp (seneste 5: 5,8 / 4,0). Aston Villa tager 5,0 og giver 4,5 væk (seneste 5: 8,0 / 3,8). Modellen (testet på 14.075 kampe) forventer 5,5-4,3 hjørnespark. Chelsea forventes at få 5,5. Blandet halvt med bet365: 76 %, fair odds 1,31.",
   "conf": "Høj",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221h05",
@@ -6931,10 +6941,11 @@
   "bot": "hjorne",
   "why": "Chelsea tager 5,6 og giver 4,9 hjørnespark væk pr. ligakamp (seneste 5: 5,8 / 4,0). Aston Villa tager 5,0 og giver 4,5 væk (seneste 5: 8,0 / 3,8). Modellen (testet på 14.075 kampe) forventer 5,5-4,3 hjørnespark. Chelsea forventes at få 5,5. Blandet halvt med bet365: 62 %, fair odds 1,61.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221h06",
@@ -6951,10 +6962,11 @@
   "bot": "hjorne",
   "why": "Chelsea tager 5,6 og giver 4,9 hjørnespark væk pr. ligakamp (seneste 5: 5,8 / 4,0). Aston Villa tager 5,0 og giver 4,5 væk (seneste 5: 8,0 / 3,8). Modellen (testet på 14.075 kampe) forventer 5,5-4,3 hjørnespark. Chelsea forventes at få 5,5. Blandet halvt med bet365: 65 %, fair odds 1,54.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221h07",
@@ -6971,10 +6983,11 @@
   "bot": "hjorne",
   "why": "Chelsea tager 5,6 og giver 4,9 hjørnespark væk pr. ligakamp (seneste 5: 5,8 / 4,0). Aston Villa tager 5,0 og giver 4,5 væk (seneste 5: 8,0 / 3,8). Modellen (testet på 14.075 kampe) forventer 5,5-4,3 hjørnespark. Chelsea forventes at få 5,5. Blandet halvt med bet365: 76 %, fair odds 1,32.",
   "conf": "Høj",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221h08",
@@ -6991,10 +7004,11 @@
   "bot": "hjorne",
   "why": "Chelsea tager 5,6 og giver 4,9 hjørnespark væk pr. ligakamp (seneste 5: 5,8 / 4,0). Aston Villa tager 5,0 og giver 4,5 væk (seneste 5: 8,0 / 3,8). Modellen (testet på 14.075 kampe) forventer 5,5-4,3 hjørnespark. Aston Villa forventes at få 4,3. Blandet halvt med bet365: 76 %, fair odds 1,32.",
   "conf": "Høj",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221h09",
@@ -7011,10 +7025,11 @@
   "bot": "hjorne",
   "why": "Chelsea tager 5,6 og giver 4,9 hjørnespark væk pr. ligakamp (seneste 5: 5,8 / 4,0). Aston Villa tager 5,0 og giver 4,5 væk (seneste 5: 8,0 / 3,8). Modellen (testet på 14.075 kampe) forventer 5,5-4,3 hjørnespark. Aston Villa forventes at få 4,3. Blandet halvt med bet365: 70 %, fair odds 1,42.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221h10",
@@ -7031,12 +7046,13 @@
   "bot": "hjorne",
   "why": "Chelsea tager 5,6 og giver 4,9 hjørnespark væk pr. ligakamp (seneste 5: 5,8 / 4,0). Aston Villa tager 5,0 og giver 4,5 væk (seneste 5: 8,0 / 3,8). Modellen (testet på 14.075 kampe) forventer 5,5-4,3 hjørnespark. Aston Villa forventes at få 4,3. Blandet halvt med bet365: 81 %, fair odds 1,23.",
   "conf": "Høj",
-  "status": "open",
+  "status": "won",
   "pick": true,
   "value": false,
   "createdAt": 1797812140358,
   "fill": true,
-  "fillWhy": "Kun 2 spil var til fair odds i dag (kun 2 kampe). Dette er det næstsikreste hjørnespil, men oddsen 1,20 er lidt under fair (ca. 1,23)."
+  "fillWhy": "Kun 2 spil var til fair odds i dag (kun 2 kampe). Dette er det næstsikreste hjørnespil, men oddsen 1,20 er lidt under fair (ca. 1,23).",
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221r03",
@@ -7053,10 +7069,11 @@
   "bot": "resultat",
   "why": "bet365 giver 50 % uden margin. Athletic: UTVVUVUV i de seneste 8 (20-7 i mål), Betis: UVTVVUUV (16-9). indbyrdes de seneste 5: 1-1-... meget tætte, 4 af 5 med under 2,5 mål. Athletic mangler Guruzeta, Eguíluz og Y. Álvarez; Betis mangler Antony, Ceballos, Lo Celso, Fornals og V. Gómez.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221r04",
@@ -7073,10 +7090,11 @@
   "bot": "resultat",
   "why": "bet365 giver 25 % uden margin. Athletic: UTVVUVUV i de seneste 8 (20-7 i mål), Betis: UVTVVUUV (16-9). indbyrdes de seneste 5: 1-1-... meget tætte, 4 af 5 med under 2,5 mål. Athletic mangler Guruzeta, Eguíluz og Y. Álvarez; Betis mangler Antony, Ceballos, Lo Celso, Fornals og V. Gómez.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221g05",
@@ -7093,10 +7111,11 @@
   "bot": "mal",
   "why": "Athletic scorer 1,6 og lukker 1,1 ind pr. ligakamp, Betis scorer 1,8 og lukker 1,4 ind. bet365 uden margin: 57 %. Athletic: UTVVUVUV i de seneste 8 (20-7 i mål), Betis: UVTVVUUV (16-9). indbyrdes de seneste 5: 1-1-... meget tætte, 4 af 5 med under 2,5 mål. Athletic mangler Guruzeta, Eguíluz og Y. Álvarez; Betis mangler Antony, Ceballos, Lo Celso, Fornals og V. Gómez.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221g06",
@@ -7113,10 +7132,11 @@
   "bot": "mal",
   "why": "Athletic scorer 1,6 og lukker 1,1 ind pr. ligakamp, Betis scorer 1,8 og lukker 1,4 ind. bet365 uden margin: 79 %. Athletic: UTVVUVUV i de seneste 8 (20-7 i mål), Betis: UVTVVUUV (16-9). indbyrdes de seneste 5: 1-1-... meget tætte, 4 af 5 med under 2,5 mål. Athletic mangler Guruzeta, Eguíluz og Y. Álvarez; Betis mangler Antony, Ceballos, Lo Celso, Fornals og V. Gómez.",
   "conf": "Høj",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221g07",
@@ -7133,10 +7153,11 @@
   "bot": "mal",
   "why": "Athletic scorer 1,6 og lukker 1,1 ind pr. ligakamp, Betis scorer 1,8 og lukker 1,4 ind. bet365 uden margin: 64 %. Athletic: UTVVUVUV i de seneste 8 (20-7 i mål), Betis: UVTVVUUV (16-9). indbyrdes de seneste 5: 1-1-... meget tætte, 4 af 5 med under 2,5 mål. Athletic mangler Guruzeta, Eguíluz og Y. Álvarez; Betis mangler Antony, Ceballos, Lo Celso, Fornals og V. Gómez.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221g08",
@@ -7153,10 +7174,11 @@
   "bot": "mal",
   "why": "bet365 uden margin: 58 %. Athletic: UTVVUVUV i de seneste 8 (20-7 i mål), Betis: UVTVVUUV (16-9). indbyrdes de seneste 5: 1-1-... meget tætte, 4 af 5 med under 2,5 mål. Athletic mangler Guruzeta, Eguíluz og Y. Álvarez; Betis mangler Antony, Ceballos, Lo Celso, Fornals og V. Gómez.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221h11",
@@ -7173,10 +7195,11 @@
   "bot": "hjorne",
   "why": "Athletic tager 6,2 og giver 4,5 hjørnespark væk pr. ligakamp (seneste 5: 7,2 / 3,2). Betis tager 5,4 og giver 5,8 væk (seneste 5: 5,0 / 5,2). Modellen (testet på 14.075 kampe) forventer 6,1-4,0 hjørnespark. Blandet med bet365: 69 %, fair odds 1,45.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "lost",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221h12",
@@ -7193,10 +7216,11 @@
   "bot": "hjorne",
   "why": "Athletic tager 6,2 og giver 4,5 hjørnespark væk pr. ligakamp (seneste 5: 7,2 / 3,2). Betis tager 5,4 og giver 5,8 væk (seneste 5: 5,0 / 5,2). Modellen (testet på 14.075 kampe) forventer 6,1-4,0 hjørnespark. Blandet med bet365: 64 %, fair odds 1,56.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221h13",
@@ -7213,10 +7237,11 @@
   "bot": "hjorne",
   "why": "Athletic tager 6,2 og giver 4,5 hjørnespark væk pr. ligakamp (seneste 5: 7,2 / 3,2). Betis tager 5,4 og giver 5,8 væk (seneste 5: 5,0 / 5,2). Modellen (testet på 14.075 kampe) forventer 6,1-4,0 hjørnespark. Blandet med bet365: 74 %, fair odds 1,36.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221h14",
@@ -7233,10 +7258,11 @@
   "bot": "hjorne",
   "why": "Athletic tager 6,2 og giver 4,5 hjørnespark væk pr. ligakamp (seneste 5: 7,2 / 3,2). Betis tager 5,4 og giver 5,8 væk (seneste 5: 5,0 / 5,2). Modellen (testet på 14.075 kampe) forventer 6,1-4,0 hjørnespark. Blandet med bet365: 81 %, fair odds 1,23.",
   "conf": "Høj",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221h15",
@@ -7253,10 +7279,11 @@
   "bot": "hjorne",
   "why": "Athletic tager 6,2 og giver 4,5 hjørnespark væk pr. ligakamp (seneste 5: 7,2 / 3,2). Betis tager 5,4 og giver 5,8 væk (seneste 5: 5,0 / 5,2). Modellen (testet på 14.075 kampe) forventer 6,1-4,0 hjørnespark. Athletic forventes at få 6,1. Blandet halvt med bet365: 68 %, fair odds 1,47.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221h16",
@@ -7273,10 +7300,11 @@
   "bot": "hjorne",
   "why": "Athletic tager 6,2 og giver 4,5 hjørnespark væk pr. ligakamp (seneste 5: 7,2 / 3,2). Betis tager 5,4 og giver 5,8 væk (seneste 5: 5,0 / 5,2). Modellen (testet på 14.075 kampe) forventer 6,1-4,0 hjørnespark. Athletic forventes at få 6,1. Blandet halvt med bet365: 71 %, fair odds 1,42.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221h17",
@@ -7293,10 +7321,11 @@
   "bot": "hjorne",
   "why": "Athletic tager 6,2 og giver 4,5 hjørnespark væk pr. ligakamp (seneste 5: 7,2 / 3,2). Betis tager 5,4 og giver 5,8 væk (seneste 5: 5,0 / 5,2). Modellen (testet på 14.075 kampe) forventer 6,1-4,0 hjørnespark. Betis forventes at få 4,0. Blandet halvt med bet365: 74 %, fair odds 1,36.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221h18",
@@ -7313,10 +7342,11 @@
   "bot": "hjorne",
   "why": "Athletic tager 6,2 og giver 4,5 hjørnespark væk pr. ligakamp (seneste 5: 7,2 / 3,2). Betis tager 5,4 og giver 5,8 væk (seneste 5: 5,0 / 5,2). Modellen (testet på 14.075 kampe) forventer 6,1-4,0 hjørnespark. Betis forventes at få 4,0. Blandet halvt med bet365: 43 %, fair odds 2,31.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": true,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221h19",
@@ -7333,10 +7363,11 @@
   "bot": "hjorne",
   "why": "Athletic tager 6,2 og giver 4,5 hjørnespark væk pr. ligakamp (seneste 5: 7,2 / 3,2). Betis tager 5,4 og giver 5,8 væk (seneste 5: 5,0 / 5,2). Modellen (testet på 14.075 kampe) forventer 6,1-4,0 hjørnespark. Betis forventes at få 4,0. Blandet halvt med bet365: 74 %, fair odds 1,36.",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": true,
   "value": false,
-  "createdAt": 1797812140358
+  "createdAt": 1797812140358,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221k01",
@@ -7353,10 +7384,11 @@
   "stake": 1,
   "bot": "kort",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797813231114
+  "createdAt": 1797813231114,
+  "settledAt": 1797896067692
  },
  {
   "id": "p20261221k02",
@@ -7373,9 +7405,10 @@
   "stake": 1,
   "bot": "kort",
   "conf": "Mellem",
-  "status": "open",
+  "status": "won",
   "pick": false,
   "value": false,
-  "createdAt": 1797813231114
+  "createdAt": 1797813231114,
+  "settledAt": 1797896067692
  }
 ]
