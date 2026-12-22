@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kupon Klubben · Design 3: Kuponen først</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1b4d33;--paper:#fffdf6;--ink:#1a1a1a;--mute:#6b6b63;--yel:#ffd60a;--grn:#167a45;--red:#c62828}
+*{box-sizing:border-box}body{margin:0;background:var(--bg) radial-gradient(1000px 500px at 50% -10%,#2b7a50,transparent);color:#fff;font:16px/1.5 Inter,system-ui,sans-serif;min-height:100vh}
+a{color:inherit}h1,h2,h3{margin:0}
+header{text-align:center;padding:26px 16px 8px}
+.logo{font:700 15px "Space Mono",monospace;letter-spacing:.3em;text-transform:uppercase}.logo span{color:var(--yel)}
+header h1{font-size:clamp(28px,5vw,46px);font-weight:800;letter-spacing:-.02em;margin:10px 0 4px}
+header p{color:#cfe3d6;margin:0}
+.days{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:14px 0 0}.days a{text-decoration:none;font-size:13px;padding:5px 11px;border-radius:99px;border:1px solid #ffffff40}.days a.on{background:#fff;color:#1b4d33;font-weight:700}
+.slips{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px max(16px,calc(50vw - 200px)) 34px;scrollbar-width:none}
+.slip{flex:0 0 min(400px,88vw);scroll-snap-align:center;background:var(--paper);color:var(--ink);padding:22px 22px 26px;font-family:"Space Mono",monospace;position:relative;box-shadow:0 18px 40px #0005;
+ -webkit-mask:radial-gradient(circle 8px at 50% 100%,#0000 98%,#000) 0 100%/20px 100% repeat-x;mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/16px 100%}
+.slip h2{font-size:20px;text-transform:uppercase;letter-spacing:.06em}.slip .k{font-size:12px;color:var(--mute)}
+.slip hr{border:0;border-top:2px dashed #ccc;margin:14px 0}
+.leg{display:grid;grid-template-columns:1fr auto;gap:2px 10px;font-size:14px;margin-bottom:12px}.leg small{grid-column:1/-1;color:var(--mute);font-size:12px}
+.tot{display:flex;justify-content:space-between;align-items:end}.tot b{font-size:34px}
+.stamp{position:absolute;top:12px;right:14px;transform:rotate(-14deg);border:4px solid currentColor;padding:4px 12px;font:700 22px "Space Mono";letter-spacing:.1em;border-radius:6px;opacity:.85}.stamp.won{color:var(--grn)}.stamp.lost{color:var(--red)}
+.cp{margin-top:16px;width:100%;border:0;background:var(--ink);color:#fff;font:700 15px Inter;padding:14px;border-radius:10px;cursor:pointer}
+.hint{text-align:center;font-size:13px;color:#cfe3d6;margin-top:-18px}
+main{background:#f3f1ea;color:var(--ink);border-radius:28px 28px 0 0;padding:30px max(5vw,16px);margin-top:20px}
+.w{max-width:960px;margin:0 auto}
+main h2{font-size:24px;font-weight:800;margin:10px 0 4px}main .lead{color:var(--mute);margin:0 0 14px}
+.singles{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-bottom:28px}
+.s{background:#fff;border-radius:14px;padding:14px;display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;border:1px solid #e6e2d6}
+.s b{font-size:15px}.s small{grid-column:1;color:var(--mute);font-size:13px}.s .o{grid-row:1/3;grid-column:2;font:700 24px "Space Mono"}
+.s .tag{grid-column:1/-1;font-size:12px;font-weight:700;color:var(--grn)}
+.hist{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px}
+.h{background:#fff;border:1px solid #e6e2d6;border-radius:12px;padding:12px;font-family:"Space Mono";font-size:13px}.h b{display:block;font-size:18px}.h.won b{color:var(--grn)}.h.lost b{color:var(--red)}
+footer{background:#f3f1ea;color:var(--mute);font-size:13px;padding:10px max(5vw,16px) 30px;text-align:center}
+</style></head><body>
+<header><div class="logo">Kupon <span>Klubben</span> · 18+</div><h1 id="h1">Dagens kuponer</h1><p>Færdige kuponer af dagens sikreste spil. Kopiér og byg dem hos bet365.</p><nav class="days" id="days"></nav></header>
+<div class="slips" id="slips"></div><div class="hint">Swipe for flere kuponer →</div>
+<main><div class="w">
+ <h2>Vil du hellere spille singler?</h2><p class="lead">De 3 sikreste og dagens bedste sikre spil.</p><div class="singles" id="sg"></div>
+ <h2>Sådan gik den trygge kupon</h2><p class="lead" id="hl"></p><div class="hist" id="hist"></div>
+</div></main>
+<footer id="rg"></footer>
+<script src="core.js"></script>
+<script>
+KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);
+$('h1').textContent='Kuponer · '+KK.dayName(d.date);
+$('days').innerHTML=d.dates.slice(-7).map(x=>`<a href="?d=${x}" class="${x==d.date?'on':''}">${KK.shortDay(x)}</a>`).join('');
+const K=[['Tryg kupon','Går oftest hjem',d.k1],['Balance-kupon','Lidt mere gevinst',d.k2],['Stor sikker kupon','Op til 8 sikre spil',d.big]].filter(k=>k[2].length);
+$('slips').innerHTML=K.map(([t,s,l],i)=>{const ks=KK.kStatus(l);return`<div class="slip">${ks=='won'||ks=='lost'?`<div class="stamp ${ks}">${ks=='won'?'VUNDET':'TABT'}</div>`:''}<h2>${t}</h2><div class="k">${s} · ${l.length} spil</div><hr>${l.map(p=>`<div class="leg"><b>${esc(KK.b365(p))}</b><span>${dk(p.odds)}</span><small>${esc(p.match)} · ${esc(p.time)} · ${KK.pct(p)}</small></div>`).join('')}<hr><div class="tot"><div class="k">SAMLET ODDS<br>Chance ${Math.round(KK.kProb(l)*100)} %<br>10 kr → ${dk(10*KK.kOdds(l),0)} kr</div><b>${dk(KK.kOdds(l))}</b></div><button class="cp" data-i="${i}">Kopiér kupon</button></div>`}).join('');
+$('slips').onclick=e=>{const b=e.target.closest('[data-i]');if(b)KK.copy(K[b.dataset.i][2],b)};
+$('sg').innerHTML=[...d.top.map(p=>[p,'Top 3 sikreste']),...d.mix.map(p=>[p,'Bedste sikre spil'])].map(([p,t])=>`<div class="s"><span class="tag">${t} ${p.status=='won'?'· ✓ vundet':p.status=='lost'?'· ✗ tabt':''}</span><b>${esc(p.sel)}</b><span class="o">${dk(p.odds)}</span><small>${esc(p.match)} · ${KK.pct(p)} chance</small></div>`).join('');
+$('hl').textContent=`Gik hjem ${d.trygW} af ${d.trygN} dage.`;
+$('hist').innerHTML=d.hist.map(h=>`<div class="h ${h.tryg}">${KK.shortDay(h.date)}<b>${h.tryg=='won'?'✓ '+dk(h.trygOdds):h.tryg=='lost'?'✗ tabt':'–'}</b></div>`).join('');
+$('rg').innerHTML=KK.rg;});
+</script></body></html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kupon Klubben · Design 1: Ryddet klassiker</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--pitch:#0c2e1d;--bg:#f4f6f2;--card:#fff;--ink:#0d1a13;--mute:#5a6a61;--line:#e3e9e4;--yel:#ffd60a;--grn:#12924f;--red:#c62828}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif}
+a{color:inherit}h1,h2,h3{margin:0;line-height:1.15}
+nav{position:sticky;top:0;z-index:5;background:#06180e;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:12px max(5vw,16px);border-bottom:2px solid var(--yel)}
+.logo{font:italic 700 26px/1 "Playfair Display",serif;text-decoration:none}.logo span{color:var(--yel)}
+.age{border:1.5px solid #fff9;border-radius:99px;font-size:12px;font-weight:800;padding:2px 8px}
+.hero{background:linear-gradient(180deg,#0f3b25,#0a2817);color:#fff;padding:28px max(5vw,16px) 36px}
+.w{max-width:1120px;margin:0 auto}
+.days{display:flex;gap:6px;overflow-x:auto;margin-bottom:18px;scrollbar-width:none}
+.days a{flex:none;text-decoration:none;font-size:13px;font-weight:600;padding:7px 12px;border-radius:99px;background:#ffffff14;color:#d5e5da}.days a.on{background:var(--yel);color:#111}
+.hero h1{font-size:clamp(28px,4.4vw,44px);font-weight:800;letter-spacing:-.02em}
+.hero .sub{color:#c6dacd;margin:8px 0 18px;max-width:60ch}
+.score{display:inline-flex;gap:10px;align-items:center;background:#ffffff14;border:1px solid #ffffff26;border-radius:99px;padding:6px 14px 6px 6px;font-weight:700;font-size:14px;margin-bottom:22px}
+.score b{background:var(--yel);color:#111;border-radius:99px;padding:4px 10px;font-size:15px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.bet{background:var(--card);color:var(--ink);border-radius:18px;padding:18px;display:grid;gap:10px;align-content:start}
+.meta{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);font-weight:600}
+.bet h3{font-size:17px}.sel{font-weight:600}
+.row{display:flex;justify-content:space-between;align-items:end}
+.odds{font-size:32px;font-weight:800;letter-spacing:-.02em;line-height:1}.odds small{display:block;font-size:11px;color:var(--mute);font-weight:600}
+.pc{font-weight:800;font-size:15px;color:var(--grn)}
+.bar{height:6px;background:#edf1ee;border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:var(--grn)}
+.chip{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;color:var(--mute)}
+.rb{font-size:12px;font-weight:800;padding:2px 8px;border-radius:99px;color:#fff;width:fit-content}.rb.won{background:var(--grn)}.rb.lost{background:var(--red)}
+details summary{cursor:pointer;font-weight:700;font-size:14px}details p{font-size:14px;color:var(--mute);margin:6px 0 0}
+section{padding:36px max(5vw,16px)}section h2{font-size:clamp(24px,3vw,32px);font-weight:800;margin-bottom:4px}.lead{color:var(--mute);margin:0 0 18px}
+.list{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.li{display:grid;grid-template-columns:1fr auto auto;gap:14px;align-items:center;padding:14px 18px;border-top:1px solid var(--line)}.li:first-child{border:0}
+.li b{display:block}.li small{color:var(--mute);font-size:13px}.li .o{font-weight:800;font-size:18px}
+.kups{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.kp{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:grid;gap:10px;align-content:start}
+.kp ol{margin:0;padding-left:20px;display:grid;gap:6px;font-size:14px}.kp li small{display:block;color:var(--mute)}
+.kp .tot{display:flex;justify-content:space-between;align-items:end;border-top:1px solid var(--line);padding-top:10px}
+.btn{border:0;border-radius:99px;background:var(--ink);color:#fff;font-weight:700;padding:10px 16px;cursor:pointer;font:inherit;font-size:14px}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.st{background:var(--pitch);color:#fff;border-radius:16px;padding:18px}.st b{font-size:34px;display:block;letter-spacing:-.02em}.st span{color:#b9cfc2;font-size:14px}
+.strip{display:flex;gap:6px;margin-top:14px;flex-wrap:wrap}.strip i{font-style:normal;font-size:12px;font-weight:700;padding:6px 10px;border-radius:10px;background:#e7efe9}.strip i.won{background:#d6f3e2;color:#0b6b38}.strip i.lost{background:#fbe0e0;color:#9a1b1b}
+.botline{display:flex;flex-wrap:wrap;gap:8px}.botline span{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 12px;font-size:13px;font-weight:600}
+footer{background:#06130c;color:#b9cdc1;font-size:14px;padding:28px max(5vw,16px)}
+@media(max-width:820px){.grid3{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-16px;padding-inline:16px}.grid3>*{flex:0 0 86%;scroll-snap-align:start}.li{grid-template-columns:1fr auto}.li .pc{display:none}}
+</style></head><body>
+<nav><a class="logo" href="#">Kupon <span>Klubben</span></a><span class="age">18+</span></nav>
+<header class="hero"><div class="w">
+ <div class="days" id="days"></div>
+ <h1 id="h1">Dagens sikreste spil</h1>
+ <p class="sub">Vores bots gennemgår hver kamp og finder de spil, der oftest går hjem, til den bedste pris.</p>
+ <div class="score" id="score"></div>
+ <div class="grid3" id="top"></div>
+</div></header>
+<section><div class="w"><h2>Dagens bedste sikre spil</h2><p class="lead">Mindst 65 % chance og fair pris. Ét spil pr. kamp.</p><div class="list" id="mix"></div></div></section>
+<section style="background:#fff"><div class="w"><h2>Dagens kuponer</h2><p class="lead">Kopiér kuponen og byg den under "Byg væddemål" hos bet365.</p><div class="kups" id="kups"></div></div></section>
+<section><div class="w"><h2>Vores resultater</h2><p class="lead">Kun de sikre spil tæller. Alle afgjorte spil er med.</p><div class="res" id="res"></div><div class="strip" id="strip"></div></div></section>
+<section style="background:#fff"><div class="w"><h2>Andre spil i dag</h2><p class="lead">Resten, sorteret efter chance.</p><div class="list" id="rest"></div></div></section>
+<section><div class="w"><h2 style="font-size:20px;margin-bottom:10px">Botterne bag</h2><div class="botline" id="bots"></div></div></section>
+<footer><div class="w" id="rg"></div></footer>
+<script src="core.js"></script>
+<script>
+KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);
+$('days').innerHTML=d.dates.slice(-7).map(x=>`<a href="?d=${x}" class="${x==d.date?'on':''}">${KK.shortDay(x)}</a>`).join('');
+$('h1').textContent=KK.dayName(d.date)+': de 3 sikreste';
+$('score').innerHTML=`<b>${d.score}/10</b> ${d.scoreLbl} · ${d.safeN} sikre spil til fair pris`;
+const rb=p=>p.status&&KK.RES[p.status]?`<span class="rb ${p.status}">${KK.RES[p.status]}</span>`:'';
+$('top').innerHTML=d.top.map(p=>{const b=KK.bot(p);return`<article class="bet"><div class="meta"><span>${esc(p.league)} · ${esc(p.time)}</span><span class="chip">${b.e} ${b.name}</span></div><h3>${esc(p.match)}</h3><div class="sel">${esc(p.sel)}</div>${rb(p)}<div class="row"><div class="odds"><small>bet365</small>${dk(p.odds)}</div><div class="pc">${KK.pct(p)} chance</div></div><div class="bar"><i style="width:${p.prob}%"></i></div><details><summary>Hvorfor?</summary><p>${esc(p.why)}</p></details></article>`}).join('')||'<p>Ingen spil denne dag.</p>';
+const li=p=>`<div class="li"><div><b>${esc(p.sel)} ${rb(p)}</b><small>${esc(p.match)} · ${esc(p.time)} · ${KK.bot(p).e} ${KK.bot(p).name}</small></div><span class="pc">${KK.pct(p)}</span><span class="o">${dk(p.odds)}</span></div>`;
+$('mix').innerHTML=d.mix.map(li).join('')||'<div class="li">Ingen flere sikre spil i dag.</div>';
+const kp=(t,l,txt)=>l.length?`<div class="kp"><h3>${t} ${KK.kStatus(l)!='open'?`<span class="rb ${KK.kStatus(l)}">${KK.RES[KK.kStatus(l)]}</span>`:''}</h3><small style="color:var(--mute)">${txt}</small><ol>${l.map(p=>`<li><b>${esc(KK.b365(p))}</b> @ ${dk(p.odds)}<small>${esc(p.match)} · ${KK.pct(p)}</small></li>`).join('')}</ol><div class="tot"><div class="odds"><small>Samlet odds</small>${dk(KK.kOdds(l))}</div><button class="btn" data-k="${t}">Kopiér kupon</button></div></div>`:'';
+const K={'Tryg kupon':d.k1,'Balance-kupon':d.k2,'Stor sikker kupon':d.big};
+$('kups').innerHTML=kp('Tryg kupon',d.k1,'De sikreste spil. Går oftest hjem.')+kp('Balance-kupon',d.k2,'Sikker plus lidt mere gevinst.')+kp('Stor sikker kupon',d.big,'Op til 8 af dagens sikreste spil fra alle bots.');
+$('kups').onclick=e=>{const b=e.target.closest('[data-k]');if(b)KK.copy(K[b.dataset.k],b)};
+$('res').innerHTML=`<div class="st"><span>3 sikreste</span><b>${d.safeAll.w}/${d.safeAll.n}</b><span>${d.safeAll.pct} % ramt</span></div><div class="st"><span>Bedste sikre spil</span><b>${d.mixAll.w}/${d.mixAll.n}</b><span>${d.mixAll.pct} % ramt</span></div><div class="st"><span>Tryg kupon</span><b>${d.trygW}/${d.trygN}</b><span>dage gik den hjem</span></div>`;
+$('strip').innerHTML=d.hist.map(h=>`<i class="${h.tryg}">${KK.shortDay(h.date)} ${h.tryg=='won'?'✓':h.tryg=='lost'?'✗':'·'}</i>`).join('');
+$('rest').innerHTML=d.rest.slice(0,8).map(li).join('')||'<div class="li">Ingen.</div>';
+$('bots').innerHTML=d.bots.map(b=>`<span>${b.e} ${b.name} · ${b.pct} %</span>`).join('');
+$('rg').innerHTML=KK.rg;});
+</script></body></html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kupon Klubben · Design 8: Tabellen (byg selv)</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fafaf7;--ink:#111;--mute:#6a6a64;--line:#e4e4dd;--acc:#0a7d44;--hl:#fff6c2;--red:#b3261e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 "IBM Plex Sans",system-ui,sans-serif}
+a{color:inherit}h1,h2{margin:0}
+header{border-bottom:1px solid var(--ink);padding:12px max(3vw,12px);display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
+.logo{font:600 16px "IBM Plex Mono"}.logo b{background:var(--ink);color:var(--bg);padding:0 4px}
+.days a{text-decoration:none;color:var(--mute);margin-right:10px;font-family:"IBM Plex Mono"}.days a.on{color:var(--ink);font-weight:600;border-bottom:2px solid var(--ink)}
+.kpi{margin-left:auto;font-family:"IBM Plex Mono";font-size:13px;color:var(--mute)}.kpi b{color:var(--ink)}
+.lay{display:grid;grid-template-columns:1fr 320px;gap:0;min-height:calc(100vh - 50px)}
+.tbl{padding:14px max(3vw,12px);overflow-x:auto}
+.filt{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}.filt button{font:inherit;border:1px solid var(--line);background:#fff;padding:5px 10px;cursor:pointer;border-radius:4px}.filt button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.filt label{margin-left:auto;font-size:13px;color:var(--mute);display:flex;gap:6px;align-items:center}
+table{width:100%;border-collapse:collapse;font-size:13.5px}th{position:sticky;top:0;background:var(--bg);text-align:left;font-weight:600;color:var(--mute);border-bottom:1px solid var(--ink);padding:6px 8px;cursor:pointer;white-space:nowrap}
+td{padding:7px 8px;border-bottom:1px solid var(--line);white-space:nowrap}td.n{font-family:"IBM Plex Mono";text-align:right}tr:hover td{background:#f1f1ea}
+tr.top td{background:var(--hl)}tr.sel td{background:#dff3e7}
+.tg{font:600 10px "IBM Plex Mono";padding:1px 4px;border:1px solid;margin-right:4px}
+.won{color:var(--acc)}.lost{color:var(--red)}
+.bar{display:inline-block;width:50px;height:6px;background:var(--line);vertical-align:middle;margin-left:6px}.bar i{display:block;height:100%;background:var(--acc)}
+aside{border-left:1px solid var(--ink);padding:14px;position:sticky;top:0;height:100vh;overflow:auto;background:#fff}
+aside h2{font:600 13px "IBM Plex Mono";text-transform:uppercase;margin-bottom:8px}
+.leg{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px dashed var(--line);font-size:13px}.leg button{border:0;background:none;cursor:pointer;color:var(--mute)}
+.sum{font-family:"IBM Plex Mono";margin:12px 0;display:grid;grid-template-columns:1fr auto;gap:4px}.sum b{font-size:18px}
+.warn{color:var(--red);font-size:12px}
+.pre{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.pre button,.go{font:inherit;font-size:12px;border:1px solid var(--ink);background:#fff;padding:5px 8px;cursor:pointer}.go{width:100%;background:var(--ink);color:#fff;padding:10px}
+.rg{font-size:12px;color:var(--mute);margin-top:18px}
+@media(max-width:900px){.bar{display:none}.lay{grid-template-columns:1fr}aside{position:static;height:auto;border-left:0;border-top:1px solid var(--ink)}.hm{display:none}}
+</style></head><body>
+<header><span class="logo"><b>KK</b> Kupon Klubben</span><nav class="days" id="days"></nav><span class="kpi" id="kpi"></span></header>
+<div class="lay">
+<div class="tbl">
+ <div class="filt" id="filt"></div>
+ <table><thead><tr><th></th><th data-s="sel">Spil</th><th data-s="match" class="hm">Kamp</th><th data-s="time" class="hm">Kl.</th><th data-s="prob">Chance</th><th data-s="odds">Odds</th><th data-s="fair" class="hm">Fair</th><th data-s="bot" class="hm">Bot</th><th>Res.</th></tr></thead><tbody id="tb"></tbody></table>
+</div>
+<aside><h2>Byg din kupon</h2><div class="pre" id="pre"></div><div id="legs"></div><div class="sum" id="sum"></div><div class="warn" id="warn"></div><button class="go" id="go">Kopiér til bet365</button><div class="rg" id="rg"></div></aside>
+</div>
+<script src="core.js"></script>
+<script>
+KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);
+$('days').innerHTML=d.dates.slice(-7).map(x=>`<a href="?d=${x}" class="${x==d.date?'on':''}">${x.slice(8)}/${x.slice(5,7)}</a>`).join('');
+$('kpi').innerHTML=`score <b>${d.score}/10</b> · top3 <b>${d.safeAll.w}/${d.safeAll.n}</b> · tryg <b>${d.trygW}/${d.trygN}</b>`;
+let mk='Alle',min=60,sk='prob',dir=-1;const pick=new Set();
+const mks=['Alle',...new Set(d.today.map(p=>p.mkt))];
+const drawF=()=>{$('filt').innerHTML=mks.map(m=>`<button class="${m==mk?'on':''}" data-m="${m}">${m}</button>`).join('')+`<label>Min. chance <input type="range" min="0" max="85" step="5" value="${min}" id="mn"> <b id="mv">${min} %</b></label>`;$('mn').oninput=e=>{min=+e.target.value;$('mv').textContent=min+' %';draw()}};
+$('filt').onclick=e=>{const b=e.target.closest('button');if(b){mk=b.dataset.m;drawF();draw()}};
+const val=(p,k)=>k=='fair'?100/p.prob:k=='bot'?KK.bot(p).name:p[k];
+function draw(){const rows=d.today.filter(p=>(mk=='Alle'||p.mkt==mk)&&p.prob>=min).sort((a,b)=>{const x=val(a,sk),y=val(b,sk);return(x>y?1:x<y?-1:0)*dir});
+$('tb').innerHTML=rows.map(p=>`<tr class="${pick.has(p.id)?'sel':d.top.includes(p)?'top':''}"><td><input type="checkbox" data-id="${p.id}" ${pick.has(p.id)?'checked':''}></td><td>${d.top.includes(p)?'<span class="tg">TOP3</span>':d.mix.includes(p)?'<span class="tg">SIKKER</span>':''}${esc(p.sel)}</td><td class="hm">${esc(p.match)}</td><td class="hm n">${esc(p.time)}</td><td class="n">${KK.pct(p)}<span class="bar"><i style="width:${p.prob}%"></i></span></td><td class="n"><b>${dk(p.odds)}</b></td><td class="n hm">${KK.fair(p)}</td><td class="hm">${KK.bot(p).e} ${KK.bot(p).name}</td><td class="${p.status}">${p.status=='won'?'✓':p.status=='lost'?'✗':''}</td></tr>`).join('');slip()}
+document.querySelector('thead').onclick=e=>{const t=e.target.closest('[data-s]');if(!t)return;dir=sk==t.dataset.s?-dir:-1;sk=t.dataset.s;draw()};
+$('tb').onchange=e=>{const id=e.target.dataset.id;if(!id)return;e.target.checked?pick.add(id):pick.delete(id);draw()};
+const legs=()=>d.today.filter(p=>pick.has(p.id));
+function slip(){const l=legs();$('legs').innerHTML=l.map(p=>`<div class="leg"><span>${esc(KK.b365(p))}<br><small style="color:var(--mute)">${esc(p.match)}</small></span><span>${dk(p.odds)} <button data-x="${p.id}">✕</button></span></div>`).join('')||'<p style="color:var(--mute)">Sæt flueben i tabellen, eller vælg en færdig kupon.</p>';
+$('sum').innerHTML=l.length?`<span>Samlet odds</span><b>${dk(KK.kOdds(l))}</b><span>Chance (ca.)</span><b>${Math.round(KK.kProb(l)*100)} %</b><span>10 kr giver</span><b>${dk(10*KK.kOdds(l),0)} kr</b>`:'';
+const key=p=>{const m=p.sel.match(/^(.*?)\s*(over|under)/i);return p.match+p.mkt+(m?m[1]:p.sel)};const dup=l.filter((p,i)=>l.findIndex(x=>key(x)==key(p))!=i);
+$('warn').textContent=dup.length?'Advarsel: to spil på samme hold og marked. De hænger sammen eller modsiger hinanden.':''}
+$('legs').onclick=e=>{const x=e.target.dataset.x;if(x){pick.delete(x);draw()}};
+$('pre').innerHTML=[['Tryg',d.k1],['Balance',d.k2],['Stor sikker',d.big]].filter(k=>k[1].length).map(([t],i)=>`<button data-p="${i}">${t}</button>`).join('');
+const P=[d.k1,d.k2,d.big].filter(l=>l.length);$('pre').onclick=e=>{const b=e.target.closest('[data-p]');if(!b)return;pick.clear();P[b.dataset.p].forEach(p=>pick.add(p.id));draw()};
+$('go').onclick=e=>{const l=legs();if(l.length)KK.copy(l,e.target)};
+$('rg').innerHTML=KK.rg;drawF();draw();});
+</script></body></html>

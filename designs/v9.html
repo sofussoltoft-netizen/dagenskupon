@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kupon Klubben · Design 9: Sikkerhedstrin</title>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7fb;--ink:#14161f;--mute:#6b6f80;--g:#16a34a;--g2:#dcfce7;--y:#ca8a04;--y2:#fef3c7;--o:#ea580c;--o2:#ffedd5;--red:#dc2626}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,system-ui,sans-serif}
+a{color:inherit}h1,h2,h3{margin:0}
+.top{background:#fff;border-bottom:1px solid #e6e8f0}.ti{max-width:1000px;margin:0 auto;padding:14px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:22px}.logo span{background:var(--g);color:#fff;border-radius:8px;padding:0 6px;margin-left:2px}
+.days{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-left:auto}.days a{flex:none;text-decoration:none;font-size:13px;font-weight:500;padding:6px 12px;border-radius:99px;background:#eef0f6}.days a.on{background:var(--ink);color:#fff}
+.w{max-width:1000px;margin:0 auto;padding:22px 16px}
+.intro{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;background:#fff;border-radius:22px;padding:20px;margin-bottom:22px;box-shadow:0 1px 0 #e6e8f0}
+.intro h1{font-size:clamp(24px,3.6vw,34px);font-weight:800}.intro p{margin:4px 0 0;color:var(--mute)}
+.light{display:grid;gap:6px;background:#1c1f2b;padding:10px;border-radius:16px}.light i{width:30px;height:30px;border-radius:50%;opacity:.25}.light i.on{opacity:1;box-shadow:0 0 14px currentColor}
+.tier{margin-bottom:26px}.th{display:flex;align-items:center;gap:12px;margin-bottom:12px}.th .dot{width:16px;height:16px;border-radius:50%}.th h2{font-size:22px;font-weight:800}.th small{color:var(--mute)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.c{background:#fff;border-radius:18px;padding:16px;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:center;border:2px solid transparent}
+.c .pc{grid-row:1/4;width:68px;height:68px;border-radius:18px;display:grid;place-items:center;font-weight:800;font-size:21px}
+.c b{font-size:15px}.c small{color:var(--mute);font-size:13px}.c .o{font-weight:700}
+.c.won{border-color:var(--g)}.c.lost{border-color:var(--red);opacity:.75}
+.c .st{font-size:12px;font-weight:700}.won .st{color:var(--g)}.lost .st{color:var(--red)}
+.star{font-size:11px;font-weight:700;background:var(--ink);color:#fff;border-radius:6px;padding:1px 6px;margin-right:4px}
+.kup{background:var(--ink);color:#fff;border-radius:22px;padding:20px;display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;margin-bottom:26px}
+.kup h2{font-size:20px}.kup p{margin:4px 0 0;color:#b8bccb;font-size:14px}.kup b{font-size:34px}.kup button{grid-column:1/-1;border:0;border-radius:12px;background:#fff;color:var(--ink);font:inherit;font-weight:700;padding:12px;cursor:pointer}
+.rec{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}.rec div{background:#fff;border-radius:18px;padding:16px}.rec b{font-size:28px;display:block}.rec span{color:var(--mute);font-size:13px}
+footer{color:var(--mute);font-size:13px;padding:10px 16px 40px;max-width:1000px;margin:0 auto}
+</style></head><body>
+<div class="top"><div class="ti"><span class="logo">Kupon<span>Klubben</span></span><nav class="days" id="days"></nav><b style="font-size:12px;border:1.5px solid;border-radius:99px;padding:0 6px">18+</b></div></div>
+<div class="w">
+ <div class="intro"><div><h1 id="h1"></h1><p id="ip"></p></div><div class="light" id="light"></div></div>
+ <div class="kup" id="kup"></div>
+ <div id="tiers"></div>
+ <h2 style="font-size:22px;margin-bottom:12px">Hvor tit har vi ret?</h2>
+ <div class="rec" id="rec"></div>
+</div>
+<footer id="rg"></footer>
+<script src="core.js"></script>
+<script>
+KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);
+$('days').innerHTML=d.dates.slice(-7).map(x=>`<a href="?d=${x}" class="${x==d.date?'on':''}">${KK.shortDay(x)}</a>`).join('');
+$('h1').textContent=KK.dayName(d.date);$('ip').textContent=`Dagens score ${d.score}/10 (${d.scoreLbl}). Spillene er sorteret i tre trin efter chance.`;
+const lvl=d.score>=7?0:d.score>=4?1:2;$('light').innerHTML=['var(--g)','var(--y)','var(--red)'].map((c,i)=>`<i style="background:${c};color:${c}" class="${i==lvl?'on':''}"></i>`).join('');
+const l=d.big.length>=3?d.big:d.k1;if(l.length){$('kup').innerHTML=`<div><h2>Dagens grønne kupon ${KK.kStatus(l)=='won'?'✓':KK.kStatus(l)=='lost'?'✗':''}</h2><p>${l.length} spil fra det grønne og gule trin · ca. ${Math.round(KK.kProb(l)*100)} % chance</p></div><b>${dk(KK.kOdds(l))}</b><button id="cp">Kopiér kuponen</button>`;$('cp').onclick=e=>KK.copy(l,e.target)}else $('kup').remove();
+const T=[['Næsten sikkert','75 % chance eller mere','var(--g)','var(--g2)',p=>p.prob>=75],['Meget sandsynligt','65-75 % chance','var(--y)','var(--y2)',p=>p.prob>=65&&p.prob<75],['Sandsynligt','55-65 % chance','var(--o)','var(--o2)',p=>p.prob>=55&&p.prob<65]];
+$('tiers').innerHTML=T.map(([t,s,c,bg,f])=>{const ps=d.today.filter(f).filter(p=>p.odds>=1.15).sort((a,b)=>b.prob-a.prob).slice(0,9);if(!ps.length)return'';return`<div class="tier"><div class="th"><span class="dot" style="background:${c}"></span><h2>${t}</h2><small>${s}</small></div><div class="cards">${ps.map(p=>`<div class="c ${p.status}"><div class="pc" style="background:${bg};color:${c}">${Math.round(p.prob)}%</div><b>${d.top.includes(p)?'<span class="star">TOP 3</span>':''}${esc(p.sel)}</b><small>${esc(p.match)} · ${esc(p.time)}</small><span><span class="o">Odds ${dk(p.odds)}</span> <span class="st">${KK.RES[p.status]||''}</span></span></div>`).join('')}</div></div>`}).join('');
+$('rec').innerHTML=`<div><b>${d.safeAll.pct} %</b><span>De 3 sikreste (${d.safeAll.w}/${d.safeAll.n})</span></div><div><b>${d.mixAll.pct} %</b><span>Bedste sikre spil (${d.mixAll.w}/${d.mixAll.n})</span></div><div><b>${d.trygW}/${d.trygN}</b><span>Trygge kuponer gik hjem</span></div>`;
+$('rg').innerHTML=KK.rg;});
+</script></body></html>

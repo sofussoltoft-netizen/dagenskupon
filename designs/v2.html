@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kupon Klubben · Design 2: Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1410;--pan:#111d17;--pan2:#17271f;--ink:#e8f1eb;--mute:#93ab9c;--line:#22382c;--acc:#3ddc84;--yel:#ffd60a;--red:#ff6b6b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:inherit}h1,h2,h3{margin:0}
+.top{display:flex;align-items:center;gap:16px;padding:14px 24px;border-bottom:1px solid var(--line)}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.02em}.logo i{color:var(--acc);font-style:normal}
+.top .days{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.days a{flex:none;text-decoration:none;font-size:13px;padding:6px 10px;border-radius:8px;color:var(--mute)}.days a.on{background:var(--pan2);color:var(--ink);font-weight:700}
+.age{font-size:12px;font-weight:800;border:1px solid var(--mute);border-radius:6px;padding:1px 6px}
+.dash{display:grid;grid-template-columns:260px 1fr 340px;gap:18px;padding:18px 24px;max-width:1500px;margin:0 auto;align-items:start}
+.box{background:var(--pan);border:1px solid var(--line);border-radius:14px;padding:16px}
+.box h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);margin-bottom:12px}
+.side{display:grid;gap:18px;position:sticky;top:18px}
+.big{font-size:56px;font-weight:800;line-height:1;letter-spacing:-.03em}.big small{font-size:20px;color:var(--mute)}
+.gauge{display:flex;gap:3px;margin:10px 0}.gauge i{flex:1;height:6px;border-radius:3px;background:var(--pan2)}.gauge i.on{background:var(--acc)}
+.kpi{display:flex;justify-content:space-between;padding:9px 0;border-top:1px solid var(--line);font-size:14px}.kpi b{font-size:16px}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:10px}.cal i{aspect-ratio:1;border-radius:6px;background:var(--pan2);display:grid;place-items:center;font-style:normal;font-size:11px;font-weight:700}.cal i.won{background:#1f7a4a}.cal i.lost{background:#8a2a2a}
+.main{display:grid;gap:18px}
+.t3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.bet{background:var(--pan2);border-radius:12px;padding:14px;display:grid;gap:8px;border:1px solid var(--line)}
+.bet .m{font-size:12px;color:var(--mute)}.bet h3{font-size:16px}.bet .o{display:flex;justify-content:space-between;align-items:baseline}
+.bet .o b{font-size:28px;font-weight:800}.pc{color:var(--acc);font-weight:700}
+.ring{--p:70;width:44px;height:44px;border-radius:50%;background:conic-gradient(var(--acc) calc(var(--p)*1%),var(--pan) 0);display:grid;place-items:center;font-size:11px;font-weight:800}.ring span{background:var(--pan2);border-radius:50%;width:34px;height:34px;display:grid;place-items:center}
+table{width:100%;border-collapse:collapse;font-size:14px}th{text-align:left;color:var(--mute);font-weight:600;font-size:12px;padding:6px 8px}td{padding:10px 8px;border-top:1px solid var(--line)}td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+.st{font-size:11px;font-weight:800;padding:2px 6px;border-radius:5px}.st.won{background:#1f7a4a}.st.lost{background:#8a2a2a}
+.slip{position:sticky;top:18px;display:grid;gap:12px}
+.tabs{display:flex;gap:4px;background:var(--pan2);padding:4px;border-radius:10px}.tabs button{flex:1;border:0;background:none;color:var(--mute);font:inherit;font-weight:700;font-size:13px;padding:8px;border-radius:7px;cursor:pointer}.tabs button.on{background:var(--acc);color:#05140b}
+.leg{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px dashed var(--line);font-size:14px}.leg small{display:block;color:var(--mute);font-size:12px}
+.tot{display:flex;justify-content:space-between;font-size:14px;color:var(--mute)}.tot b{font-size:24px;color:var(--ink)}
+.cp{width:100%;border:0;border-radius:10px;background:var(--yel);color:#111;font:inherit;font-weight:800;padding:12px;cursor:pointer}
+.bots{display:flex;flex-wrap:wrap;gap:6px}.bots span{font-size:12px;background:var(--pan2);border-radius:6px;padding:4px 8px}
+footer{padding:20px 24px;color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
+@media(max-width:1100px){.dash{grid-template-columns:1fr}.side,.slip{position:static}.side{order:2}.slip{order:1}.main{order:0}}
+@media(max-width:700px){.t3{grid-template-columns:1fr}.dash{padding:14px}.top{padding:12px 14px}.hide-m{display:none}}
+</style></head><body>
+<div class="top"><span class="logo">Kupon<i>Klubben</i></span><nav class="days" id="days"></nav><span class="age">18+</span></div>
+<div class="dash">
+ <aside class="side">
+  <div class="box"><h2>Dagens score</h2><div class="big" id="sc"></div><div class="gauge" id="ga"></div><div id="scl" style="color:var(--mute);font-size:13px"></div></div>
+  <div class="box"><h2>Resultater</h2><div id="kpi"></div><div class="cal" id="cal"></div></div>
+  <div class="box"><h2>Bots</h2><div class="bots" id="bots"></div></div>
+ </aside>
+ <main class="main">
+  <div class="box"><h2 id="d1">De 3 sikreste</h2><div class="t3" id="t3"></div></div>
+  <div class="box"><h2>Bedste sikre spil + alle andre</h2><table><thead><tr><th>Spil</th><th class="hide-m">Kamp</th><th>Chance</th><th style="text-align:right">Odds</th></tr></thead><tbody id="tb"></tbody></table></div>
+ </main>
+ <aside class="slip"><div class="box"><h2>Kupon</h2><div class="tabs" id="tabs"></div><div id="legs"></div></div></aside>
+</div>
+<footer id="rg"></footer>
+<script src="core.js"></script>
+<script>
+KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);
+$('days').innerHTML=d.dates.slice(-7).map(x=>`<a href="?d=${x}" class="${x==d.date?'on':''}">${KK.shortDay(x)}</a>`).join('');
+$('sc').innerHTML=`${d.score}<small>/10</small>`;$('ga').innerHTML=Array.from({length:10},(_,i)=>`<i class="${i<d.score?'on':''}"></i>`).join('');
+$('scl').textContent=`${d.scoreLbl}. ${d.safeN} sikre spil til fair pris, snit ${Math.round(d.avg)} % chance.`;
+$('kpi').innerHTML=[['3 sikreste',d.safeAll],['Bedste sikre',d.mixAll]].map(([t,r])=>`<div class="kpi"><span>${t}</span><b>${r.w}/${r.n} · ${r.pct} %</b></div>`).join('')+`<div class="kpi"><span>Tryg kupon</span><b>${d.trygW}/${d.trygN} dage</b></div>`;
+$('cal').innerHTML=d.hist.slice(-14).map(h=>`<i class="${h.tryg}" title="${h.date}">${+h.date.slice(8)}</i>`).join('');
+$('bots').innerHTML=d.bots.map(b=>`<span>${b.e} ${b.name.split('-')[0]} ${b.pct}%</span>`).join('');
+$('d1').textContent='De 3 sikreste · '+KK.dayName(d.date);
+const st=p=>p.status=='won'||p.status=='lost'?`<span class="st ${p.status}">${p.status=='won'?'✓':'✗'}</span>`:'';
+$('t3').innerHTML=d.top.map(p=>`<div class="bet"><div class="m">${esc(p.league)} · ${esc(p.time)} · ${KK.bot(p).e}</div><h3>${esc(p.sel)} ${st(p)}</h3><div class="m">${esc(p.match)}</div><div class="o"><b>${dk(p.odds)}</b><div class="ring" style="--p:${p.prob}"><span>${Math.round(p.prob)}%</span></div></div></div>`).join('');
+$('tb').innerHTML=[...d.mix.map(p=>[p,1]),...d.rest.slice(0,12).map(p=>[p,0])].map(([p,m])=>`<tr><td>${m?'⭐ ':''}<b>${esc(p.sel)}</b> ${st(p)}</td><td class="hide-m" style="color:var(--mute)">${esc(p.match)}</td><td class="pc">${KK.pct(p)}</td><td class="n">${dk(p.odds)}</td></tr>`).join('');
+const K=[['Tryg',d.k1],['Balance',d.k2],['Stor sikker',d.big]].filter(k=>k[1].length);let cur=0;
+const draw=()=>{$('tabs').innerHTML=K.map((k,i)=>`<button class="${i==cur?'on':''}" data-i="${i}">${k[0]}</button>`).join('');const l=K[cur][1];
+$('legs').innerHTML=l.map(p=>`<div class="leg"><div>${esc(KK.b365(p))}<small>${esc(p.match)}</small></div><b>${dk(p.odds)}</b></div>`).join('')+`<div class="tot" style="margin:12px 0"><span>Samlet odds<br>Chance ${Math.round(KK.kProb(l)*100)} %</span><b>${dk(KK.kOdds(l))}</b></div><button class="cp" id="cp">Kopiér til bet365</button>`;$('cp').onclick=e=>KK.copy(l,e.target)};
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(b){cur=+b.dataset.i;draw()}};if(K.length)draw();
+$('rg').innerHTML=KK.rg;});
+</script></body></html>

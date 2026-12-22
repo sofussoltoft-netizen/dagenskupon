@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kupon Klubben · Design 4: Tidslinje</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#101814;--mute:#66736b;--line:#e6ebe7;--acc:#0f8a4b;--soft:#eef6f1;--yel:#ffd60a;--red:#c62828}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif}
+a{color:inherit}h1,h2,h3{margin:0}
+.bar{position:sticky;top:0;z-index:4;background:#fffe;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bi{max-width:760px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:800;letter-spacing:-.02em}.logo b{color:var(--acc)}.age{margin-left:auto;font-size:12px;font-weight:800;border:1.5px solid var(--ink);border-radius:99px;padding:1px 7px}
+.days{max-width:760px;margin:0 auto;padding:0 16px 10px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}.days a{flex:none;text-decoration:none;font-size:13px;font-weight:600;padding:6px 12px;border-radius:99px;background:var(--soft)}.days a.on{background:var(--ink);color:#fff}
+.w{max-width:760px;margin:0 auto;padding:20px 16px}
+h1{font-size:30px;font-weight:800;letter-spacing:-.02em}.sub{color:var(--mute);margin:4px 0 18px}
+.sum{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:26px}.sum div{background:var(--soft);border-radius:12px;padding:12px}.sum b{display:block;font-size:22px}.sum span{font-size:12px;color:var(--mute)}
+.tl{position:relative;padding-left:70px}.tl:before{content:"";position:absolute;left:52px;top:6px;bottom:0;width:2px;background:var(--line)}
+.slot{position:relative;margin-bottom:24px}.slot>time{position:absolute;left:-70px;top:0;width:50px;text-align:right;font-weight:800;font-variant-numeric:tabular-nums}
+.slot:before{content:"";position:absolute;left:-23px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px #fff}
+.match{border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-bottom:12px}
+.mh{padding:12px 14px;background:var(--soft);display:flex;justify-content:space-between;gap:8px;font-weight:700}.mh small{color:var(--mute);font-weight:500}
+.b{display:grid;grid-template-columns:1fr auto auto;gap:4px 12px;align-items:center;padding:12px 14px;border-top:1px solid var(--line)}
+.b .s{font-weight:600}.b .s em{font-style:normal;font-size:11px;font-weight:800;background:var(--yel);border-radius:5px;padding:1px 6px;margin-right:6px}.b .s em.m{background:#d8efe1}
+.b small{grid-column:1/-1;color:var(--mute);font-size:13px}.b .p{color:var(--acc);font-weight:700;font-size:14px}.b .o{font-weight:800;font-size:18px;min-width:44px;text-align:right}
+.b.won .o{color:var(--acc)}.b.lost .o{color:var(--red);text-decoration:line-through}
+details.more summary{cursor:pointer;padding:10px 14px;border-top:1px solid var(--line);font-size:14px;font-weight:600;color:var(--mute)}
+.kup{background:var(--ink);color:#fff;border-radius:18px;padding:18px;margin:8px 0 20px}.kup h2{font-size:18px}.kup ol{padding-left:18px;font-size:14px;margin:10px 0}.kup .r{display:flex;justify-content:space-between;align-items:center}.kup button{border:0;border-radius:99px;background:var(--yel);font:inherit;font-weight:800;padding:9px 14px;cursor:pointer}
+footer{color:var(--mute);font-size:13px;padding:20px 16px 40px;max-width:760px;margin:0 auto;border-top:1px solid var(--line)}
+</style></head><body>
+<div class="bar"><div class="bi"><span class="logo">Kupon <b>Klubben</b></span><span class="age">18+</span></div><nav class="days" id="days"></nav></div>
+<div class="w">
+ <h1 id="h1"></h1><p class="sub">Dagens kampe i rækkefølge. Bedste spil pr. kamp øverst.</p>
+ <div class="sum" id="sum"></div>
+ <div id="kup"></div>
+ <div class="tl" id="tl"></div>
+</div>
+<footer id="rg"></footer>
+<script src="core.js"></script>
+<script>
+KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);
+$('days').innerHTML=d.dates.slice(-7).map(x=>`<a href="?d=${x}" class="${x==d.date?'on':''}">${KK.shortDay(x)}</a>`).join('');
+$('h1').textContent=KK.dayName(d.date);
+$('sum').innerHTML=`<div><b>${d.score}/10</b><span>${d.scoreLbl}</span></div><div><b>${d.safeAll.w}/${d.safeAll.n}</b><span>sikreste ramt</span></div><div><b>${d.trygW}/${d.trygN}</b><span>trygge kuponer</span></div>`;
+const l=d.k2.length?d.k2:d.k1;if(l.length){$('kup').innerHTML=`<div class="kup"><h2>Dagens kupon ${KK.kStatus(l)=='won'?'✓':KK.kStatus(l)=='lost'?'✗':''}</h2><ol>${l.map(p=>`<li>${esc(KK.b365(p))} @ ${dk(p.odds)}</li>`).join('')}</ol><div class="r"><b>Odds ${dk(KK.kOdds(l))}</b><button id="cp">Kopiér</button></div></div>`;$('cp').onclick=e=>KK.copy(l,e.target)}
+const tag=p=>d.top.includes(p)?'<em>TOP 3</em>':d.mix.includes(p)?'<em class="m">SIKKER</em>':'';
+const row=p=>`<div class="b ${p.status}"><span class="s">${tag(p)}${esc(p.sel)}</span><span class="p">${KK.pct(p)}</span><span class="o">${dk(p.odds)}</span><small>${KK.bot(p).e} ${KK.bot(p).name}</small></div>`;
+const slots={};d.matches.forEach(m=>(slots[m.time]=slots[m.time]||[]).push(m));
+$('tl').innerHTML=Object.entries(slots).map(([t,ms])=>`<div class="slot"><time>${t}</time>${ms.map(m=>{const key=[...d.top,...d.mix].filter(p=>p.match==m.match);const rest=m.bets.filter(p=>!key.includes(p));const first=[...key,...rest].slice(0,Math.max(2,key.length));const more=[...key,...rest].slice(first.length);return`<div class="match"><div class="mh"><span>${esc(m.match)}</span><small>${esc(m.league)}</small></div>${first.map(row).join('')}${more.length?`<details class="more"><summary>${more.length} spil mere</summary>${more.map(row).join('')}</details>`:''}</div>`}).join('')}</div>`).join('')||'<p>Ingen kampe.</p>';
+$('rg').innerHTML=KK.rg;});
+</script></body></html>
