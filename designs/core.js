@@ -74,8 +74,10 @@ async function load(){
   const hist=days.filter(d=>d.today.some(settled)).map(d=>({date:d.date,safe:record(d.top),mix:record(d.mix),tryg:kStatus(d.k1),big:kStatus(d.big),bigOdds:kOdds(d.big),trygOdds:kOdds(d.k1)}));
   const safeAll=record(days.flatMap(d=>d.top));const mixAll=record(days.flatMap(d=>d.mix));
   const trygDays=hist.filter(h=>h.tryg=='won'||h.tryg=='lost');const trygW=trygDays.filter(h=>h.tryg=='won').length;
-  const botRec={};for(const p of all.filter(settled)){const b=p.bot||'chef';(botRec[b]=botRec[b]||[]).push(p)}
-  const bots=Object.entries(BOTS).filter(([id,b])=>id=='chef'||(b[3]||'fodbold')==SPORT).map(([id,b])=>{const r=record(botRec[id]||[]);const ex=(botRec[id]||[]).reduce((a,p)=>a+p.prob/100,0);return{id,name:b[0],e:b[1],c:b[2],...r,exp:r.n?Math.round(100*ex/r.n):0,todayN:cur.today.filter(p=>p.bot==id).length}}).filter(b=>b.n||b.todayN);
+  // Frederik 22/12: botternes resultater tæller kun deres sikre spil (mindst 60 % chance, odds 1,20-2,20, NBA fra 1,15). Værdispil og lange odds er ikke med.
+  const SAFE_LO=SPORT=='nba'?1.15:1.2,safeBet=p=>!p.value&&p.bot!='longshot'&&p.prob>=60&&p.odds>=SAFE_LO&&p.odds<=2.2;
+  const botRec={},botAll={};for(const p of all.filter(settled)){const b=p.bot||'chef';botAll[b]=(botAll[b]||0)+1;if(safeBet(p))(botRec[b]=botRec[b]||[]).push(p)}
+  const bots=Object.entries(BOTS).filter(([id,b])=>id=='chef'||(b[3]||'fodbold')==SPORT).map(([id,b])=>{const r=record(botRec[id]||[]);const ex=(botRec[id]||[]).reduce((a,p)=>a+p.prob/100,0);return{id,name:b[0],e:b[1],c:b[2],...r,allN:botAll[id]||0,exp:r.n?Math.round(100*ex/r.n):0,todayN:cur.today.filter(p=>p.bot==id).length}}).filter(b=>b.n||b.todayN||b.allN);
   const roster=Object.entries(BOTS).filter(([id,b])=>(b[3]||'fodbold')==SPORT).map(([id,b])=>({id,name:b[0],e:b[1]}));
   const yellow=SPORT=='nba'?[]:cards.filter(c=>c.date==date).sort((a,b)=>b.prob-a.prob).slice(0,10);
   return{...cur,sport:SPORT,dates,days,hist,safeAll,mixAll,trygW,trygN:trygDays.length,bots,roster,yellow,all};

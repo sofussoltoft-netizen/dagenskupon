@@ -76,6 +76,24 @@ details.why dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:0
 .more{display:block;margin:10px auto 0;border:1px solid var(--line);background:#fff;border-radius:99px;padding:9px 20px;font-weight:700;cursor:pointer}
 .ycard{display:inline-block;width:10px;height:14px;background:#ffd60a;border-radius:2px;vertical-align:-2px;margin-right:6px}
 .bots{display:flex;flex-wrap:wrap;gap:8px}.bots span{background:#fff;border:1px solid var(--line);border-radius:99px;padding:6px 12px;font-size:13px;font-weight:600}.bots small{color:var(--mute);font-weight:500}
+/* botterne som fold-ud (Frederik 22/12, version 5) */
+.av{display:inline-grid;place-items:center;border-radius:50%;background:color-mix(in srgb,var(--c) 32%,#fff);font-style:normal;flex:none;line-height:1}
+.bt{overflow:hidden}
+.bt summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:16px;padding:14px 20px}.bt summary::-webkit-details-marker{display:none}
+.bt .stack{display:flex;flex:none}.bt .stack .av{width:36px;height:36px;font-size:17px;box-shadow:0 0 0 3px #fff;margin-left:-9px}.bt .stack .av:first-child{margin-left:0}
+.bt .tx b{display:block;font-size:15px}.bt .tx small{color:var(--mute);font-size:13px}
+.bt .chev{margin-left:auto;flex:none;display:flex;align-items:center;gap:8px;font-weight:700;font-size:13px;color:var(--acc)}
+.bt .chev:after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.bt[open] .chev:after{transform:translateY(2px) rotate(-135deg)}
+.bt .tb{padding:0 20px 16px;border-top:1px solid var(--line)}
+.bt .rw{display:grid;grid-template-columns:1fr 92px 92px 150px;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.bt .rw.th{font-size:11px;font-weight:800;color:var(--mute);text-transform:uppercase;letter-spacing:.04em;padding:12px 0 8px}
+.bt .rw .nm{display:flex;align-items:center;gap:10px}.bt .rw .nm .av{width:32px;height:32px;font-size:16px}.bt .rw .nm small{display:block;color:var(--mute);font-size:12px}
+.bt .rw .n b{font-weight:800}.bt .rw .n small{color:var(--mute);font-size:12px;margin-left:4px}.bt .rw .n.up b{color:#0b6b38}.bt .rw .n.dn b{color:#b35f0f}
+.bt .bd{justify-self:start;font-size:12px;font-weight:800;border-radius:99px;padding:3px 10px;white-space:nowrap}.bt .bd.up{background:#d6f3e2;color:#0b6b38}.bt .bd.dn{background:#fdebd6;color:#8a4a0c}.bt .bd.nw{background:#eef2ef;color:var(--mute)}
+.bt .note{color:var(--mute);font-size:12px;margin-top:10px}
+@media(max-width:720px){.bt summary{padding:12px 14px;gap:12px}.bt .stack .av{width:30px;height:30px;font-size:14px;margin-left:-10px}.bt .stack .av:nth-child(n+5){display:none}.bt .chev span{display:none}
+ .bt .tb{padding:0 14px 14px}.bt .rw{grid-template-columns:1fr 64px 76px}.bt .rw .bdc{display:none}.bt .rw .n small{display:block;margin:0}}
 footer{margin-top:30px;padding:20px 16px 34px;background:#0a4f31;color:#cdeedb;font-size:14px}footer .in{max-width:1100px;margin:0 auto}footer b{color:#fff}footer a{color:#fff}
 @media(max-width:420px){.logo{font-size:19px}.rofus{padding:5px 7px}.rofus svg{height:11px}}
 /* mobil: logo i midten, ROFUS til venstre, 18+ til højre, Fodbold/NBA som menulinje i bunden (Frederik 22/12) */
@@ -106,10 +124,10 @@ footer{margin-top:30px;padding:20px 16px 34px;background:#0a4f31;color:#cdeedb;f
   <div class="card pad" id="rest"></div><button class="more" id="restMore" hidden></button></section>
  <section class="sec sm" id="ySec"><h2><span class="ycard"></span>Spiller får gult kort</h2><p class="sub">Spillerne med størst chance for et gult kort, ud fra sæsonens kort, dommeren og den forventede startopstilling.</p>
   <div class="card pad" id="yellow"></div><button class="more" id="yMore" hidden></button></section>
- <section class="sec" id="botSec"><h2 style="font-size:18px">Botterne bag spillene</h2><p class="sub" id="botsSub">Ni bots regner på hver kamp hver aften. Tallet er, hvor ofte deres spil er gået hjem.</p><div class="bots" id="bots"></div></section>
+ <section class="sec" id="botSec"><details class="card bt" id="bots"></details></section>
 </div>
 <footer><div class="in"><p><b>18+ · Spil ansvarligt.</b> Vi giver statistik og vurderinger, ikke garantier for gevinst.</p><p>Brug for hjælp? Ring til StopSpillet på 70 22 28 25 (gratis og anonymt), eller luk dig ude af alt spil i <a href="https://www.spillemyndigheden.dk/rofus">ROFUS</a>.</p></div></footer>
-<!-- Skift ?v= hver gang designs/core.js ændres, så browsere ikke bruger en gammel kopi --><script src="designs/core.js?v=20261222-7"></script>
+<!-- Skift ?v= hver gang designs/core.js ændres, så browsere ikke bruger en gammel kopi --><script src="designs/core.js?v=20261222-8"></script>
 <script>
 [...document.querySelectorAll('#sport a')].forEach(a=>{if(a.dataset.s==KK.SPORT){a.classList.add('on');a.setAttribute('aria-current','page')}});
 KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);const nba=d.sport=='nba';
@@ -163,8 +181,19 @@ const drawY=()=>{const y=d.yellow;if(!y.length){$('ySec').hidden=true;return}con
  $('yellow').innerHTML=y.slice(0,n).map((c,i)=>`<div class="li"><div class="t"><span><b>${i+1}. ${esc(c.player)}</b> ${KK.RES[c.status]?`<span class="st ${c.status}" style="display:inline">${KK.RES[c.status]}</span>`:''}<small>${esc(c.team||'')} · ${esc(c.match)} · ${esc(c.time||'')}</small></span><b>${Math.round(c.prob)} %${c.odds?` · ${dk(c.odds)}`:''}</b></div><details class="why"><summary>Hvorfor?</summary><p>${esc(c.why)}</p><dl><dt>Fair odds</dt><dd>${dk(100/c.prob)}</dd>${c.odds?`<dt>bet365</dt><dd>${dk(c.odds)}</dd>`:''}</dl></details></div>`).join('');
  $('yMore').hidden=y.length<=3;$('yMore').textContent=showY?'Vis færre':`Vis flere (${y.length-3})`};
 $('yMore').onclick=()=>{showY=!showY;drawY()};drawY();
-if(nba)$('botsSub').textContent='Én bot pr. marked regner på hver kamp, før den starter. Tallet er, hvor ofte deres spil er gået hjem.';
-$('bots').innerHTML=(d.bots.some(b=>b.n)?d.bots.filter(b=>b.n).map(b=>`<span>${b.e} ${b.name} <small>${b.pct} %</small></span>`):d.roster.map(b=>`<span>${b.e} ${b.name} <small>ny</small></span>`)).join('');
+// botterne som fold-ud (Frederik 22/12); kun botternes sikre spil tæller (se core.js)
+const MK={hjorne:'Hjørnespark',resultat:'Resultat',mal:'Mål',skud:'Skud på mål',kort:'Kort',tackle:'Tacklinger',offside:'Offside',longshot:'Lange odds',chef:'Vælger de bedste',
+ point:'Point',rebound:'Rebounds',assist:'Assists',trepoint:'3-pointere',combo:'Point, rebounds og assists',forsvar:'Steals og blocks',handicap:'Handicap',total:'Kamptotal',vinder:'Kampvinder'};
+const brec=Object.fromEntries(d.bots.map(b=>[b.id,b]));
+const BL=[...new Set([...d.roster.map(r=>r.id),...d.bots.map(b=>b.id)])].map(id=>{const k=KK.bot({bot:id});const r=brec[id]||{n:0,w:0,pct:0,exp:0,allN:0};
+ return{id,name:k.name,e:k.e,c:k.c=='#ffffff'?'#b9d6c5':k.c,mk:MK[id]||'',n:r.n,w:r.w,pct:r.pct,exp:r.exp,allN:r.allN||0}}).sort((a,b)=>(b.n>0)-(a.n>0)||b.pct-a.pct||b.n-a.n);
+const bav=b=>`<i class="av" style="--c:${b.c}" aria-hidden="true">${b.e}</i>`,bok=b=>b.pct>=b.exp,bbest=BL.filter(b=>b.n>=5).sort((a,b)=>b.pct-a.pct||b.n-a.n)[0];
+$('bots').innerHTML=`<summary><span class="stack">${BL.map(bav).join('')}</span><span class="tx"><b>${BL.length} bots regner på hver kamp</b><small>${bbest?`Bedst lige nu: ${bbest.name}, ${bbest.pct}&nbsp;% ramt`:'De første resultater kommer, når kampene er spillet.'}</small></span><span class="chev"><span id="botsL">Se botterne</span></span></summary>
+ <div class="tb"><div class="rw th"><span>Bot</span><span>Ramt</span><span>Forventet</span><span class="bdc"></span></div>
+ ${BL.map(b=>`<div class="rw"><div class="nm">${bav(b)}<div><b>${b.name}</b><small>${b.mk}</small></div></div><div class="n ${b.n?(bok(b)?'up':'dn'):''}">${b.n?`<b>${b.pct} %</b><small>${b.w}/${b.n}</small>`:'–'}</div><div class="n">${b.n?b.exp+' %':'–'}</div>
+  <span class="bdc">${b.n?`<span class="bd ${bok(b)?'up':'dn'}">${b.pct>b.exp?'Over forventet':b.pct==b.exp?'Som forventet':'Under forventet'}</span>`:`<span class="bd nw">${b.allN?'Ingen sikre spil':'Ny'}</span>`}</span></div>`).join('')}
+ <p class="note">Kun sikre spil tæller: mindst 60 % chance og odds ${nba?'1,15':'1,20'} til 2,20. Værdispil og lange odds er ikke med. Forventet er den gennemsnitlige chance, botten selv gav sine spil.</p></div>`;
+$('bots').addEventListener('toggle',()=>{$('botsL').textContent=$('bots').open?'Skjul':'Se botterne'});
 });
 </script>
 </body>
