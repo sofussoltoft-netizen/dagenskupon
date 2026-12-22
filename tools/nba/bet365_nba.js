@@ -6,6 +6,14 @@
 //   Læs i bidder på 980 tegn og gem som /tmp/nba_work/b365/<point|rebounds|assists|threes|pra|steals|blocks|pa|pr>.txt
 // Kamplinjer: på Matchkupon-fanen: eval(localStorage.kkNGc); nbaGames() -> localStorage.kkNG -> /tmp/nba_work/gamelines.txt
 // "Denne side er desværre ikke længere tilgængelig" = markedet er ikke åbent endnu (reload hjælper ikke). Sig det, spring ikke over i stilhed.
+// Kampsiderne (fundet 22/12 kl. 18): når NBA-sidens fane er lukket, så klik på holdnavnet på NBA-siden. Kampens egen side har fanen
+//   Popular (I0) med 6 tabeller á 6 spillere: Point, 3-point scoret, Rebounds, Assists, "Point, assists & rebounds" og Steals.
+//   eval(localStorage.kkNMc); await nbaMP('tor')  -> localStorage['kkNM_tor'] (sektion~række;række#sektion~...). Nøglen er udeholdets
+//   forkortelse med små bogstaver (tor for TOR Raptors @ WAS Wizards). Gem som /tmp/nba_work/mp/<nøgle>.txt og kør
+//   python3 -I tools/nba/mp_to_b365.py /tmp/nba_work/mp /tmp/nba_work/b365 /tmp/nba_work/gamelines.txt
+//   Kampsidens andre faner gav "ikke tilgængelig", og Blocks, P&A, P&R, A&R, S&B og alternative linjer kunne ikke foldes ud (lukket).
+//   Sproget skifter mellem dansk og engelsk (Points / Threes Made ...); nbaMP og mp_to_b365.py kender begge.
+//   Kommer man tilbage fra en lukket side, er fanebjælken væk: location.hash='#/AC/B18/C20604387/D48/E1453/F10/'; location.reload().
 
 // --- kkN ---
 window.nbaParse=function(){
@@ -33,3 +41,24 @@ for(let i=0;i<L.length;i++){if(/^(Man|Tir|Ons|Tor|Fre|Lør|Søn) \d+ \w+$/.test(
  if(/^[A-Z]{2,4} \S/.test(L[i])&&/^[A-Z]{2,4} \S/.test(L[i+1]||'')&&/^[+-][\d.]+$/.test(L[i+2]||'')){const a=L[i],h=L[i+1],s=L.slice(i+2,i+14);
   const t=s.find(x=>/^\d\d:\d\d$/.test(x))||'';out.push([day,t,a,h,s[0]+':'+s[1],s[2]+':'+s[3],s[4]+':'+s[5],s[6]+':'+s[7],s[8],s[9]].join('|'));i+=11}}
 localStorage.kkNG=out.join('#');return out.length+' kampe, '+localStorage.kkNG.length+' tegn'};
+
+// --- kkNMc (kampsiderne, se øverst) ---
+window.nbaMP=async function(key){
+const LB=/^(Spiller|Player) \/ Last 5$/,LB2=/(Spiller|Player) \/ Last/;
+const clk=e=>{for(const t of ['pointerdown','mousedown','pointerup','mouseup','click'])e.dispatchEvent(new MouseEvent(t,{bubbles:true,cancelable:true,view:window}))};
+const leaves=()=>[...document.querySelectorAll('*')].filter(e=>e.children.length==0&&e.textContent.trim());
+for(const v of leaves().filter(e=>/^(Vis flere|Show more)$/.test(e.textContent.trim())))clk(v);
+await new Promise(r=>setTimeout(r,1500));
+const lt=e=>[...e.querySelectorAll('*')].filter(x=>x.children.length==0&&x.textContent.trim()).map(x=>x.textContent.trim());
+const out=[];
+for(const lab of leaves().filter(e=>LB.test(e.textContent.trim()))){
+ let t=lab;while(t&&!(t.children.length>=2&&/\d\.\d/.test(t.textContent)))t=t.parentElement;if(!t)continue;
+ const pcol=[...t.children].find(c=>LB2.test(c.textContent));
+ let rowsC=null;for(const e of pcol.querySelectorAll('*')){const k=[...e.children];if(k.length>=2&&k.every(r=>/[A-Za-zÀ-ž]{2,}/.test(r.textContent))&&!LB2.test(e.textContent)){rowsC=e;break}}
+ if(!rowsC)continue;
+ const rows=[...rowsC.children].map(r=>{const x=lt(r);const nm=x.find(s=>/[A-Za-zÀ-ž]{2,}/.test(s));const nums=x.filter(s=>/^\d+$/.test(s));return{name:nm,l5:nums.slice(-5).join('.')}});
+ const cols=[];for(const e of t.querySelectorAll('*')){const k=[...e.children];if(k.length==2&&/^\d+$/.test(k[0].textContent.trim())&&k[1].children.length==rows.length)cols.push({k:+k[0].textContent.trim(),c:[...k[1].children].map(c=>{const s=c.textContent.trim();return/^\d+\.\d+$/.test(s)?s:''})})}
+ let g=t,sec='';for(let i=0;i<10&&g;i++){g=g.parentElement;if(!g)break;const x=lt(g);const j=x.findIndex(s=>LB.test(s));if(j>0){const c=x.slice(0,j).filter(s=>s!='BV'&&s!='BB');if(c.length){sec=c[c.length-1];break}}}
+ out.push(sec+'~'+rows.map((r,i)=>{const f=cols.map(c=>c.c[i]?c.k+':'+c.c[i]:'').filter(z=>z&&+z.split(':')[1]>=1.05&&+z.split(':')[1]<=3.0).join(',');return f?r.name+'|'+r.l5+'|'+f:''}).filter(Boolean).join(';'));
+}
+localStorage['kkNM_'+key]=out.join('#');return key+': '+out.length+' tabeller ('+out.map(s=>s.split('~')[0]+'/'+(s.split('~')[1]||'').split(';').filter(Boolean).length).join(', ')+'), '+localStorage['kkNM_'+key].length+' tegn'}
