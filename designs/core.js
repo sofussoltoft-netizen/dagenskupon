@@ -67,7 +67,7 @@ async function load(){
   const T=ymd(new Date()),tomorrow=ymd(new Date(Date.now()+864e5));
   const q=new URLSearchParams(location.search).get('d');
   // Frederik 22/12: siden starter altid på i dag (fodbold og NBA); andre dage vælges i dagvælgeren
-  const date=q&&/^\d{4}-\d{2}-\d{2}$/.test(q)?q:T;
+  const date=q&&/^\d{4}-\d{2}-\d{2}$/.test(q)&&q<=T?q:T;  // ingen dage frem i tiden
   const days=dates.map(d=>compute(all,d));
   const cur=days.find(d=>d.date==date)||compute(all,date);
   const past=days.filter(d=>d.date<date||d.today.every(settled));
