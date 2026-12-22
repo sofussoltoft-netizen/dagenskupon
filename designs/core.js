@@ -66,9 +66,8 @@ async function load(){
   const dates=[...new Set(all.map(p=>p.date))].sort();
   const T=ymd(new Date()),tomorrow=ymd(new Date(Date.now()+864e5));
   const q=new URLSearchParams(location.search).get('d');
-  let date=q&&dates.includes(q)?q:(dates.includes(T)&&all.some(p=>p.date==T&&p.status=='open'))?T:dates.includes(tomorrow)?tomorrow:dates.filter(d=>d<=tomorrow).pop();
-  // NBA: nattens kampe hører til gårsdagens dato (USA). Er de stadig i gang, så vis dem.
-  const Y=ymd(new Date(Date.now()-864e5));if(SPORT=='nba'&&!(q&&dates.includes(q))&&all.some(p=>p.date==Y&&p.status=='open'))date=Y;
+  // Frederik 22/12: siden starter altid på i dag (fodbold og NBA); andre dage vælges i dagvælgeren
+  const date=q&&/^\d{4}-\d{2}-\d{2}$/.test(q)?q:T;
   const days=dates.map(d=>compute(all,d));
   const cur=days.find(d=>d.date==date)||compute(all,date);
   const past=days.filter(d=>d.date<date||d.today.every(settled));

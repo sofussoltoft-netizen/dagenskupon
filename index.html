@@ -2,7 +2,7 @@
 <html lang="da">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Kupon Klubben · Dagens sikreste spil</title>
 <meta name="description" content="Dagens sikreste fodboldspil, udvalgt af ni statistik-bots. Med begrundelse, chance og færdige kuponer. 18+.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,13 +16,20 @@ a{color:inherit}h1,h2,h3{margin:0}button{font:inherit}
 :focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
 .band{position:absolute;left:0;right:0;top:0;height:430px;z-index:-1;background:radial-gradient(700px 300px at 80% 0,#2fbf7a,transparent),linear-gradient(160deg,#0b6b41,#0a4f31)}
 .w{max-width:1100px;margin:0 auto;padding:22px 16px 40px}
-.hd{display:flex;justify-content:space-between;align-items:center;color:#fff}
-.hd b{font-weight:800;font-size:20px;letter-spacing:.02em}.hd b span{color:#9dffc6}
-.age{font-size:12px;border:1px solid #fff;border-radius:99px;padding:1px 8px}
-.sport{display:flex;gap:3px;background:#ffffff1f;border:1px solid #ffffff40;border-radius:99px;padding:3px}.sport a{text-decoration:none;color:#eafff2;font-weight:700;font-size:13px;padding:5px 13px;border-radius:99px;white-space:nowrap}.sport a.on{background:#fff;color:#0b6b41}
-.days{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:14px 0}.days::-webkit-scrollbar{display:none}
-.days a{flex:none;text-decoration:none;font-size:13px;padding:6px 12px;border-radius:99px;background:#ffffff26;border:1px solid #ffffff40;color:#fff}
-.days a.on{background:#fff;color:#0b6b41;font-weight:800}
+.hd{display:flex;align-items:center;gap:8px;color:#fff}
+.hd b{order:1;font-weight:800;font-size:20px;letter-spacing:.02em}.hd b span{color:#9dffc6}
+.badge{font-size:12px;font-weight:700;border:1px solid #fff;border-radius:99px;padding:1px 8px;color:#fff;text-decoration:none;white-space:nowrap}.rofus{order:3}.age{order:4}
+.sport{order:2;margin:0 auto;display:flex;gap:3px;background:#ffffff1f;border:1px solid #ffffff40;border-radius:99px;padding:3px}.sport a{display:flex;align-items:center;gap:5px;text-decoration:none;color:#eafff2;font-weight:700;font-size:13px;padding:5px 13px;border-radius:99px;white-space:nowrap}.sport a.on{background:#fff;color:#0b6b41}
+/* dagvælger: fold ud og vælg dag (Frederik 22/12) */
+.dp{position:relative;display:inline-block;margin-bottom:14px}
+.dp summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;padding:7px 15px;border-radius:99px;background:#ffffff26;border:1px solid #ffffff59;color:#fff}
+.dp summary::-webkit-details-marker{display:none}
+.dp summary:after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.dp[open] summary:after{transform:translateY(2px) rotate(-135deg)}
+.dpl{position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);z-index:30;width:max-content;min-width:270px;max-width:92vw;background:#fff;color:var(--ink);border-radius:18px;box-shadow:0 20px 50px #0b4f3145;padding:6px;text-align:left}
+.dpl a{display:flex;justify-content:space-between;align-items:center;gap:14px;text-decoration:none;padding:10px 12px;border-radius:12px;font-weight:700;font-size:14px}
+.dpl a small{color:var(--mute);font-weight:500;font-size:12px}.dpl a:hover{background:#f0f6f2}.dpl a.on{background:#e3f4ea;color:#0b6b41}.dpl a.on small{color:#0b6b41}
+.hero p a{color:#fff;font-weight:700}
 .hero{text-align:center;padding:22px 0 18px;color:#fff}
 .hero h1{font-size:clamp(32px,6vw,58px);font-weight:800;letter-spacing:-.03em;text-shadow:0 4px 30px #0004}
 .hero p{color:#cdeedb;margin:6px 0 0}
@@ -65,16 +72,20 @@ details.why dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:0
 .ycard{display:inline-block;width:10px;height:14px;background:#ffd60a;border-radius:2px;vertical-align:-2px;margin-right:6px}
 .bots{display:flex;flex-wrap:wrap;gap:8px}.bots span{background:#fff;border:1px solid var(--line);border-radius:99px;padding:6px 12px;font-size:13px;font-weight:600}.bots small{color:var(--mute);font-weight:500}
 footer{margin-top:30px;padding:20px 16px 34px;background:#0a4f31;color:#cdeedb;font-size:14px}footer .in{max-width:1100px;margin:0 auto}footer b{color:#fff}footer a{color:#fff}
-@media(max-width:420px){.hd b{font-size:17px}.sport a{font-size:12px;padding:4px 9px}}
+@media(max-width:420px){.hd b{font-size:17px}}
+/* mobil: logo i midten, ROFUS til venstre, 18+ til højre, Fodbold/NBA som menulinje i bunden (Frederik 22/12) */
+@media(max-width:720px){.hd{display:grid;grid-template-columns:1fr auto 1fr}.rofus,.hd b,.age{order:0;grid-row:1}.rofus{grid-column:1;justify-self:start}.hd b{grid-column:2}.age{grid-column:3;justify-self:end}
+ .sport{position:fixed;left:0;right:0;bottom:0;z-index:50;margin:0;border:0;border-radius:20px 20px 0 0;background:#fffffff5;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 -8px 24px #0b4f3124;padding:8px 12px calc(8px + env(safe-area-inset-bottom));gap:10px;justify-content:center}
+ .sport a{flex:1;max-width:200px;flex-direction:column;gap:2px;color:var(--mute);font-size:12px;padding:6px 0;border-radius:14px}.sport a .ic{font-size:22px;line-height:1.1}.sport a.on{background:#e3f4ea;color:#0b6b41}
+ footer{padding-bottom:calc(100px + env(safe-area-inset-bottom))}}
 @media(max-width:820px){.band{height:360px}.three,.row2{grid-template-columns:1fr}.kpi{gap:8px}.kpi div{padding:12px 6px}.kpi b{font-size:24px}.kpi span{font-size:11px;display:block;line-height:1.3}}
 </style>
 </head>
 <body>
 <div class="band"></div>
 <div class="w">
- <header class="hd"><b>Kupon <span>Klubben</span></b><nav class="sport" id="sport" aria-label="Vælg sport"><a href="?s=fodbold" data-s="fodbold">⚽ Fodbold</a><a href="?s=nba" data-s="nba">🏀 NBA</a></nav><span class="age" title="Kun for personer over 18 år">18+</span></header>
- <nav class="days" id="days" aria-label="Vælg dag"></nav>
- <div class="hero"><h1>Dagens 3 sikreste</h1><p id="hp"></p><div class="score" id="score" hidden></div></div>
+ <header class="hd"><a class="badge rofus" href="https://www.spillemyndigheden.dk/rofus" target="_blank" rel="noopener" title="Luk dig ude af alt spil i ROFUS">ROFUS</a><b>Kupon <span>Klubben</span></b><nav class="sport" id="sport" aria-label="Vælg sport"><a href="?s=fodbold" data-s="fodbold"><span class="ic" aria-hidden="true">⚽</span>Fodbold</a><a href="?s=nba" data-s="nba"><span class="ic" aria-hidden="true">🏀</span>NBA</a></nav><span class="badge age" title="Kun for personer over 18 år">18+</span></header>
+ <div class="hero"><details class="dp" id="dp"><summary id="dpS">I dag</summary><nav class="dpl" id="days" aria-label="Vælg dag"></nav></details><h1>Dagens 3 sikreste</h1><p id="hp"></p><div class="score" id="score" hidden></div></div>
  <div class="three" id="three"></div>
  <div class="row2">
   <section class="card pad sm"><h2 id="mixH">Flere sikre spil</h2><p class="sub">Mindst 65 % chance og fair pris. Ét spil pr. kamp.</p><div id="mix"></div></section>
@@ -90,7 +101,7 @@ footer{margin-top:30px;padding:20px 16px 34px;background:#0a4f31;color:#cdeedb;f
  <section class="sec" id="botSec"><h2 style="font-size:18px">Botterne bag spillene</h2><p class="sub" id="botsSub">Ni bots regner på hver kamp hver aften. Tallet er, hvor ofte deres spil er gået hjem.</p><div class="bots" id="bots"></div></section>
 </div>
 <footer><div class="in"><p><b>18+ · Spil ansvarligt.</b> Vi giver statistik og vurderinger, ikke garantier for gevinst.</p><p>Brug for hjælp? Ring til StopSpillet på 70 22 28 25 (gratis og anonymt), eller luk dig ude af alt spil i <a href="https://www.spillemyndigheden.dk/rofus">ROFUS</a>.</p></div></footer>
-<!-- Skift ?v= hver gang designs/core.js ændres, så browsere ikke bruger en gammel kopi --><script src="designs/core.js?v=20261222-5"></script>
+<!-- Skift ?v= hver gang designs/core.js ændres, så browsere ikke bruger en gammel kopi --><script src="designs/core.js?v=20261222-6"></script>
 <script>
 [...document.querySelectorAll('#sport a')].forEach(a=>{if(a.dataset.s==KK.SPORT){a.classList.add('on');a.setAttribute('aria-current','page')}});
 KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);const nba=d.sport=='nba';
@@ -98,14 +109,22 @@ KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);const 
 if(nba&&!d.dates.length){document.querySelector('.hero h1').textContent='NBA kommer snart';$('hp').textContent='Vores NBA-bots bliver testet på tidligere kampe lige nu. Først når de har vist, at de rammer, får de lov at give spil her.';
  ['resSec','restSec','ySec','botSec'].forEach(i=>$(i).hidden=true);document.querySelector('.row2').hidden=true;
  $('three').innerHTML=`<div class="card c" style="grid-column:1/-1"><h3>${d.roster.length} NBA-bots på vej</h3><p class="mt">Én bot pr. marked, ligesom i fodbold. De regner på spillernes minutter og form, modstanderens forsvar og tempo og på skader.</p><div class="bots" style="margin-top:14px">${d.roster.map(b=>`<span>${b.e} ${b.name} <small>under test</small></span>`).join('')}</div></div>`;return}
-$('days').innerHTML=d.dates.slice(-8).map(x=>`<a href="?s=${d.sport}&d=${x}" class="${x==d.date?'on':''}">${KK.shortDay(x)}</a>`).join('');
 const T0=(x=>`${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}-${String(x.getDate()).padStart(2,'0')}`)(new Date());
-const noToday=!new URLSearchParams(location.search).get('d')&&!d.all.some(p=>p.date==T0);
-const kd=`${KK.dayName(d.date)} · ${d.matches.length} ${d.matches.length==1?'kamp':'kampe'}`;
-if(noToday){document.querySelector('.hero h1').textContent=nba?'Der er desværre ingen NBA-kampe i dag':'Der er desværre ikke nogen kampe i dag';
- $('hp').textContent=d.date>T0?`Her er de sikreste spil til næste kampdag: ${kd}.`:`Her er resultaterne fra seneste kampdag: ${kd}.`}
-else $('hp').textContent=d.today.length?kd:'Ingen kampe denne dag';
-if(d.today.length&&!(noToday&&d.date<T0)){$('score').hidden=false;$('score').innerHTML=`<b>${d.score}/10</b> ${d.scoreLbl} · ${d.safeN} sikre spil til fair pris`}
+// dagvælger: i dag er altid med, også uden kampe
+const nk=n=>n?`${n} ${n==1?'kamp':'kampe'}`:'ingen kampe';
+$('dpS').textContent=`📅 ${KK.shortDay(d.date)}`;
+$('days').innerHTML=[...new Set([...d.dates.slice(-8),T0,d.date])].sort().map(x=>`<a href="?s=${d.sport}&d=${x}" class="${x==d.date?'on':''}"${x==d.date?' aria-current="date"':''}>${KK.shortDay(x)}<small>${/^I /.test(KK.shortDay(x))?KK.dayName(x)+' · ':''}${nk((d.days.find(y=>y.date==x)||{matches:[]}).matches.length)}</small></a>`).join('');
+document.addEventListener('click',e=>{if(!$('dp').contains(e.target))$('dp').open=false});
+const nightN=d.matches.filter(m=>(d.today.find(p=>p.match==m.match)||{}).night).length;
+const kd=`${KK.dayName(d.date)} · ${nk(d.matches.length)}`+(nba&&nightN?(nightN==d.matches.length?' i nat (dansk tid)':`, ${nightN} i nat (dansk tid)`):'');
+if(!d.today.length){document.querySelector('.hero h1').textContent=d.date==T0?(nba?'Der er desværre ingen NBA-kampe i dag':'Der er desværre ikke nogen kampe i dag'):(nba?'Ingen NBA-kampe denne dag':'Ingen kampe denne dag');
+ const nx=d.dates.find(x=>x>d.date),pv=d.dates.filter(x=>x<d.date).pop(),u=x=>`?s=${d.sport}&d=${x}`;
+ $('hp').innerHTML=nx?`Næste kampdag er ${KK.dayName(nx).toLowerCase()}. <a href="${u(nx)}">Se spillene</a>`:pv?`<a href="${u(pv)}">Se resultaterne fra ${KK.dayName(pv).toLowerCase()}</a>`:'';
+ $('three').hidden=true;document.querySelector('.row2').hidden=true;$('restSec').hidden=true;$('ySec').hidden=true;
+ // uden kort under toppen: lad det grønne bånd slutte lige efter overskriften, så resten står på lys baggrund
+ const fit=()=>{const h=document.querySelector('.hero').getBoundingClientRect();document.querySelector('.band').style.height=(h.bottom+window.scrollY+12)+'px'};fit();addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then(fit)}
+else $('hp').textContent=kd;
+if(d.today.length){$('score').hidden=false;$('score').innerHTML=`<b>${d.score}/10</b> ${d.scoreLbl} · ${d.safeN} sikre spil til fair pris`}
 const why=(p,label='Hvorfor?')=>`<details class="why"><summary>${label}</summary>${p.fill?`<span class="fillb">Blandt dagens sikreste, men under fair odds</span>${p.fillWhy?`<p>${esc(p.fillWhy)}</p>`:''}`:''}<p>${esc(p.why)}</p><dl><dt>Chance</dt><dd>${KK.pct(p)}</dd><dt>Fair odds</dt><dd>${KK.fair(p)}</dd><dt>bet365</dt><dd>${dk(p.odds)}</dd><dt>Bot</dt><dd>${KK.bot(p).e} ${KK.bot(p).name}</dd><dt>Marked</dt><dd>${esc(p.mkt)}</dd></dl></details>`;
 const st=p=>KK.RES[p.status]?`<div class="st ${p.status}">${KK.RES[p.status]}</div>`:'';
 const warn=p=>p.warn?`<div class="warn">⚠ ${esc(p.warn)}</div>`:'';
