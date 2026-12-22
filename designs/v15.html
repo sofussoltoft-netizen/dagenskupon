@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kupon Klubben · Design 15: Chat med Chef-Bent</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e9efe9;font:16px/1.45 Nunito,system-ui,sans-serif;color:#111}
+.ph{max-width:520px;margin:0 auto;min-height:100vh;background:#f7f9f7;display:flex;flex-direction:column;box-shadow:0 0 40px #0001}
+.hd{position:sticky;top:0;z-index:2;background:#0c2e1d;color:#fff;padding:12px 16px;display:flex;align-items:center;gap:12px}
+.av{width:44px;height:44px;border-radius:50%;background:#ffd60a;display:grid;place-items:center;font-size:24px}
+.hd b{display:block}.hd small{color:#9fd3b4}.hd .age{margin-left:auto;font-size:11px;border:1px solid #fff8;border-radius:99px;padding:1px 7px}
+.days{display:flex;gap:6px;overflow-x:auto;padding:8px 12px;background:#fff;border-bottom:1px solid #e3e9e4;scrollbar-width:none}.days a{flex:none;text-decoration:none;color:#555;font-size:13px;font-weight:700;padding:4px 10px;border-radius:99px;background:#eef2ee}.days a.on{background:#0c2e1d;color:#fff}
+.chat{flex:1;padding:16px 12px 120px;display:flex;flex-direction:column;gap:8px}
+.m{max-width:84%;padding:10px 14px;border-radius:18px;animation:in .3s ease both}.m.b{background:#fff;border-bottom-left-radius:6px;box-shadow:0 1px 2px #0001}.m.u{align-self:flex-end;background:#0f8a4b;color:#fff;border-bottom-right-radius:6px}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+@media(prefers-reduced-motion:reduce){.m{animation:none}}
+.bet{background:#f2f7f3;border:1px solid #dbe7de;border-radius:14px;padding:10px 12px;margin-top:8px}.bet b{display:block}.bet small{color:#667}.bet .r{display:flex;justify-content:space-between;align-items:baseline;margin-top:4px}.bet .r strong{font-size:22px}.bet .p{color:#0f8a4b;font-weight:800}
+.bet.won{border-color:#0f8a4b}.bet.lost{border-color:#c62828;opacity:.8}.st{font-size:12px;font-weight:800}.won .st{color:#0f8a4b}.lost .st{color:#c62828}
+.typing{display:inline-flex;gap:4px}.typing i{width:7px;height:7px;border-radius:50%;background:#99a;animation:t 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}@keyframes t{50%{opacity:.2}}
+.qr{position:sticky;bottom:0;background:#f7f9f7ee;backdrop-filter:blur(6px);padding:10px 12px 16px;display:flex;gap:8px;flex-wrap:wrap;border-top:1px solid #e3e9e4}
+.qr button{border:1.5px solid #0f8a4b;background:#fff;color:#0f8a4b;font:inherit;font-weight:800;font-size:14px;padding:8px 14px;border-radius:99px;cursor:pointer}
+.cp{border:0;background:#ffd60a;font:inherit;font-weight:800;padding:8px 14px;border-radius:10px;margin-top:8px;cursor:pointer}
+.rg{font-size:12px;color:#778;padding:0 14px 14px}
+</style></head><body><div class="ph">
+<div class="hd"><div class="av">🧠</div><div><b>Chef-Bent</b><small>Kupon Klubben · online</small></div><span class="age">18+</span></div>
+<nav class="days" id="days"></nav>
+<div class="chat" id="chat"></div>
+<div class="qr" id="qr"></div>
+<div class="rg" id="rg"></div>
+</div>
+<script src="core.js"></script>
+<script>
+KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);
+$('days').innerHTML=d.dates.slice(-7).map(x=>`<a href="?d=${x}" class="${x==d.date?'on':''}">${KK.shortDay(x)}</a>`).join('');
+const bet=p=>`<div class="bet ${p.status}"><b>${esc(p.sel)}</b><small>${esc(p.match)} · ${esc(p.time)} · ${KK.bot(p).e} ${KK.bot(p).name}</small><div class="r"><strong>${dk(p.odds)}</strong><span class="p">${KK.pct(p)} chance</span></div><span class="st">${KK.RES[p.status]||''}</span></div>`;
+const chat=$('chat');const say=(h,who='b')=>new Promise(r=>{if(who=='u'){chat.insertAdjacentHTML('beforeend',`<div class="m u">${h}</div>`);scrollTo(0,1e6);return setTimeout(r,250)}
+ const t=document.createElement('div');t.className='m b';t.innerHTML='<span class="typing"><i></i><i></i><i></i></span>';chat.appendChild(t);scrollTo(0,1e6);setTimeout(()=>{t.innerHTML=h;scrollTo(0,1e6);r()},matchMedia('(prefers-reduced-motion:reduce)').matches?0:650)});
+const l=d.k2.length?d.k2:d.k1;
+const A={
+ 'Hvad er dagens sikreste?':async()=>{await say(`De her 3 går oftest hjem i dag:${d.top.map(bet).join('')}`)},
+ 'Flere sikre spil':async()=>{await say(d.mix.length?`Her er dagens bedste sikre spil. Mindst 65 % chance og fair pris:${d.mix.map(bet).join('')}`:'Der er ikke flere spil, der lever op til kravet i dag. Hellere færre end dårlige.')},
+ 'Giv mig en kupon':async()=>{if(!l.length)return say('Ingen kupon i dag.');await say(`Her er dagens kupon. Byg den under "Byg væddemål" hos bet365:<ol style="padding-left:18px;margin:8px 0">${l.map(p=>`<li>${esc(KK.b365(p))} @ ${dk(p.odds)}</li>`).join('')}</ol><b>Samlet odds ${dk(KK.kOdds(l))}</b> · ca. ${Math.round(KK.kProb(l)*100)} % chance ${KK.kStatus(l)=='won'?'· ✓ den gik hjem':''}<br><button class="cp" id="cp">Kopiér kuponen</button>`);$('cp').onclick=e=>KK.copy(l,e.target)},
+ 'Hvor tit har I ret?':async()=>{await say(`Ærligt svar: de 3 sikreste har ramt <b>${d.safeAll.w} af ${d.safeAll.n}</b> (${d.safeAll.pct} %). De bedste sikre spil ${d.mixAll.pct} %. Den trygge kupon er gået hjem ${d.trygW} af ${d.trygN} dage. Vi viser alle tab også.`)},
+ 'Hvorfor det første spil?':async()=>{const p=d.top[0];if(p)await say(`${esc(p.why)}<br><small>Fair odds ${KK.fair(p)}, bet365 giver ${dk(p.odds)}.</small>`)}};
+const qr=()=>{$('qr').innerHTML=Object.keys(A).map(k=>`<button>${k}</button>`).join('')};
+$('qr').onclick=async e=>{const b=e.target.closest('button');if(!b)return;$('qr').innerHTML='';await say(b.textContent,'u');await A[b.textContent]();qr()};
+(async()=>{await say(`Godmorgen! Det er ${KK.dayName(d.date).toLowerCase()}, og jeg har gennemgået ${d.matches.length} kampe med de andre bots. 🧠`);await say(`Dagens score er <b>${d.score}/10</b> (${d.scoreLbl.toLowerCase()}). Hvad vil du se?`);qr()})();
+$('rg').innerHTML=KK.rg;});
+</script></body></html>

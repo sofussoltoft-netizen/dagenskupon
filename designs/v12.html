@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kupon Klubben · Design 12: Samlekort</title>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Inter:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#1a1030 radial-gradient(900px 500px at 50% 0,#3b1f73,transparent);color:#fff;font:15px/1.5 Inter,sans-serif;min-height:100vh}
+a{color:inherit}h1,h2{margin:0}
+header{text-align:center;padding:26px 16px 10px}header h1{font:400 clamp(30px,6vw,56px)/1 Bungee;background:linear-gradient(90deg,#ffd60a,#ff6bcb,#8fd3ff);-webkit-background-clip:text;color:transparent}
+header p{color:#c9bde6;margin:6px 0 0}
+.days{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:12px 0}.days a{text-decoration:none;font-size:13px;font-weight:700;padding:5px 12px;border-radius:99px;background:#ffffff14}.days a.on{background:#ffd60a;color:#111}
+.legend{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;font-size:13px;color:#c9bde6;margin-bottom:10px}.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.deck{display:flex;flex-wrap:wrap;gap:22px;justify-content:center;padding:16px 16px 30px;perspective:1200px}
+.card{width:230px;height:330px;position:relative;transform-style:preserve-3d;transition:transform .6s;cursor:pointer}.card.f{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;border-radius:18px;backface-visibility:hidden;padding:10px;background:var(--rb);box-shadow:0 14px 30px #0008}
+.in{background:#13102a;border-radius:12px;height:100%;padding:12px;display:grid;grid-template-rows:auto auto 1fr auto auto;gap:6px}
+.top{display:flex;justify-content:space-between;font:400 12px Bungee;color:var(--rc)}.top b{font-size:22px}
+.art{height:96px;border-radius:10px;background:radial-gradient(circle at 50% 40%,var(--rc) 0,transparent 60%),repeating-linear-gradient(45deg,#ffffff08 0 6px,transparent 6px 12px);display:grid;place-items:center;font-size:52px}
+.card h3{margin:0;font-size:15px;line-height:1.2}.card small{color:#a99cc9;font-size:12px}
+.stats{display:grid;grid-template-columns:1fr 1fr 1fr;text-align:center;border-top:1px solid #ffffff1a;padding-top:6px}.stats b{display:block;font-size:18px}.stats span{font-size:10px;color:#a99cc9;text-transform:uppercase}
+.stat{font:400 11px Bungee;text-align:center;padding:3px;border-radius:6px}.stat.won{background:#1f9d55}.stat.lost{background:#c0392b}.stat.open{background:#ffffff14}
+.back{transform:rotateY(180deg)}.back .in{grid-template-rows:auto 1fr auto;font-size:13px;color:#d8cff0;overflow:auto}
+.r1{--rb:linear-gradient(135deg,#ffd60a,#ff9f1c,#fff3a0,#ffd60a);--rc:#ffd60a}.r2{--rb:linear-gradient(135deg,#c0c7d6,#8fa0b8,#eef2f8);--rc:#c0c7d6}.r3{--rb:linear-gradient(135deg,#cd7f32,#8a5222);--rc:#e09a55}
+.r1 .face{animation:sh 3s linear infinite}@keyframes sh{50%{filter:brightness(1.15)}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.r1 .face{animation:none}}
+.pack{max-width:720px;margin:0 auto 30px;background:#ffffff0d;border:1px solid #ffffff22;border-radius:20px;padding:18px}.pack h2{font:400 20px Bungee;color:#ffd60a}.pack ol{margin:8px 0;padding-left:20px}.pack button{border:0;border-radius:12px;background:#ffd60a;font:inherit;font-weight:800;padding:10px 16px;cursor:pointer}
+.album{max-width:720px;margin:0 auto 30px;display:flex;gap:6px;flex-wrap:wrap;justify-content:center}.album i{font-style:normal;font-size:12px;font-weight:800;padding:6px 10px;border-radius:8px;background:#ffffff10}.album i.won{background:#1f9d55}.album i.lost{background:#c0392b}
+.rg{text-align:center;color:#a99cc9;font-size:12px;padding:0 16px 30px}
+</style></head><body>
+<header><h1>Kupon Klubben</h1><p>Dagens samlekort. Jo sjældnere kortet er, jo sikrere er spillet. Tryk for at vende.</p><nav class="days" id="days"></nav>
+<div class="legend"><span><i style="background:#ffd60a"></i>Guld: 75 %+</span><span><i style="background:#c0c7d6"></i>Sølv: 65-75 %</span><span><i style="background:#cd7f32"></i>Bronze: under 65 %</span></div></header>
+<div class="deck" id="deck"></div>
+<div class="pack" id="pack"></div>
+<div class="album" id="album"></div>
+<div class="rg" id="rg"></div>
+<script src="core.js"></script>
+<script>
+KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);
+$('days').innerHTML=d.dates.slice(-7).map(x=>`<a href="?d=${x}" class="${x==d.date?'on':''}">${KK.shortDay(x)}</a>`).join('');
+const cards=[...d.top,...d.mix,...d.rest.filter(p=>p.prob>=70)].slice(0,9);
+$('deck').innerHTML=cards.map((p,i)=>{const r=p.prob>=75?'r1':p.prob>=65?'r2':'r3',b=KK.bot(p);return`<div class="card ${r}" tabindex="0"><div class="face"><div class="in"><div class="top"><span>${r=='r1'?'GULD':r=='r2'?'SØLV':'BRONZE'}${d.top.includes(p)?' ★':''}</span><b>${Math.round(p.prob)}</b></div><div class="art">${b.e}</div><div><h3>${esc(p.sel)}</h3><small>${esc(p.match)} · ${esc(p.time)}</small></div><div class="stats"><div><b>${dk(p.odds)}</b><span>Odds</span></div><div><b>${KK.fair(p)}</b><span>Fair</span></div><div><b>${b.name.split('-')[0]}</b><span>Bot</span></div></div><div class="stat ${p.status||'open'}">${p.status=='won'?'VUNDET':p.status=='lost'?'TABT':'ÅBEN'}</div></div></div>
+<div class="face back"><div class="in"><b style="color:var(--rc)">Hvorfor?</b><div>${esc(p.why)}</div><small>${b.name}</small></div></div></div>`}).join('');
+$('deck').onclick=e=>{const c=e.target.closest('.card');if(c)c.classList.toggle('f')};
+const l=d.big.length?d.big:d.k1;if(l.length){$('pack').innerHTML=`<h2>Dagens pakke: ${l.length} kort · odds ${dk(KK.kOdds(l))} ${KK.kStatus(l)=='won'?'✓':KK.kStatus(l)=='lost'?'✗':''}</h2><ol>${l.map(p=>`<li>${esc(KK.b365(p))} @ ${dk(p.odds)}</li>`).join('')}</ol><button id="cp">Kopiér kuponen</button>`;$('cp').onclick=e=>KK.copy(l,e.target)}
+$('album').innerHTML='<span style="width:100%;text-align:center;color:#a99cc9;font-size:13px">Albummet: de 3 sikreste ramt '+d.safeAll.w+' af '+d.safeAll.n+'</span>'+d.hist.map(h=>`<i class="${h.safe.w==h.safe.n&&h.safe.n?'won':h.safe.n?'lost':''}">${KK.shortDay(h.date)} ${h.safe.w}/${h.safe.n}</i>`).join('');
+$('rg').innerHTML=KK.rg;});
+</script></body></html>

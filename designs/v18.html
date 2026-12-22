@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kupon Klubben · Design 18: Billetterne</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Libre+Barcode+39+Text&family=Inter:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#1d1f24 radial-gradient(800px 400px at 50% 0,#3a3f4a,transparent);color:#fff;font:15px/1.4 Inter,sans-serif;min-height:100vh}
+a{color:inherit}h1,h2{margin:0}
+header{text-align:center;padding:28px 16px 8px}header h1{font:700 clamp(34px,6vw,60px)/1 Oswald;text-transform:uppercase;letter-spacing:.06em}header h1 span{color:#ffd60a}
+header p{color:#aab;margin:6px 0}
+.days{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:10px 0}.days a{text-decoration:none;font:500 14px Oswald;text-transform:uppercase;letter-spacing:.06em;padding:4px 12px;border:1px solid #fff4;border-radius:4px}.days a.on{background:#ffd60a;color:#111;border-color:#ffd60a}
+.wrap{max-width:900px;margin:0 auto;padding:10px 16px 30px;display:grid;gap:18px}
+.t{display:grid;grid-template-columns:1fr 150px;background:#f6f1e4;color:#111;border-radius:14px;position:relative;filter:drop-shadow(0 12px 18px #0007);
+ -webkit-mask:radial-gradient(circle 12px at calc(100% - 150px) 0,#0000 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 12px at calc(100% - 150px) 100%,#0000 98%,#000) bottom/100% 51% no-repeat;mask:radial-gradient(circle 12px at calc(100% - 150px) 0,#0000 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 12px at calc(100% - 150px) 100%,#0000 98%,#000) bottom/100% 51% no-repeat}
+.t .m{padding:18px 20px;border-right:3px dashed #bbb}
+.t .k{font:500 12px Oswald;letter-spacing:.14em;text-transform:uppercase;color:#7a6f55}
+.t h2{font:700 clamp(22px,3vw,30px)/1.05 Oswald;text-transform:uppercase;margin:4px 0}
+.t .mt{color:#555}.t .row{display:flex;gap:22px;margin-top:12px}.t .row b{display:block;font:700 26px Oswald}.t .row span{font-size:11px;color:#7a6f55;text-transform:uppercase;letter-spacing:.1em}
+.t .stub{padding:16px 12px;display:grid;align-content:space-between;text-align:center}.t .stub b{font:700 40px/1 Oswald}
+.bc{font:40px/1 "Libre Barcode 39 Text";color:#111;overflow:hidden;white-space:nowrap}
+.t.gold{background:#ffe27a}.t.won .stub{background:repeating-linear-gradient(45deg,#e1f6e8 0 10px,#d0eedb 10px 20px)}.t.lost{opacity:.75}
+.stamp{position:absolute;right:170px;top:16px;transform:rotate(-10deg);border:3px solid;border-radius:6px;padding:2px 10px;font:700 18px Oswald;letter-spacing:.1em}.stamp.won{color:#13824a}.stamp.lost{color:#c62828}
+h3{font:700 22px Oswald;text-transform:uppercase;letter-spacing:.06em;margin:10px 0 0;color:#ffd60a}
+.season{background:#2a2d34;border-radius:14px;padding:16px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center}.season b{display:block;font:700 34px Oswald;color:#ffd60a}.season span{color:#aab;font-size:13px}
+.kup{background:#2a2d34;border-radius:14px;padding:16px}.kup ol{padding-left:18px;margin:8px 0}.kup button{border:0;background:#ffd60a;font:700 15px Oswald;text-transform:uppercase;letter-spacing:.06em;padding:10px 16px;border-radius:6px;cursor:pointer}
+.rg{text-align:center;color:#889;font-size:12px;padding:0 16px 30px}.rg a{color:#ccd}
+@media(max-width:600px){.stamp{top:auto;bottom:10px}.t .row b{white-space:nowrap}.t{grid-template-columns:1fr 96px;-webkit-mask:none;mask:none}.t .stub b{font-size:28px}.bc{font-size:28px}.stamp{right:110px}}
+</style></head><body>
+<header><h1>Kupon <span>Klubben</span></h1><p id="dt"></p><nav class="days" id="days"></nav></header>
+<div class="wrap">
+ <div id="tix"></div>
+ <h3>Sæsonkort</h3><div class="season" id="season"></div>
+ <h3>Dagens kupon</h3><div class="kup" id="kup"></div>
+</div>
+<div class="rg" id="rg"></div>
+<script src="core.js"></script>
+<script>
+KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);
+$('dt').textContent='Dagens billetter · '+KK.dayName(d.date)+' · 18+';$('days').innerHTML=d.dates.slice(-6).map(x=>`<a href="?d=${x}" class="${x==d.date?'on':''}">${KK.shortDay(x)}</a>`).join('');
+$('tix').innerHTML=[...d.top,...d.mix].map((p,i)=>`<div class="t ${i==0?'gold':''} ${p.status}" style="margin-bottom:18px">${p.status=='won'||p.status=='lost'?`<span class="stamp ${p.status}">${p.status=='won'?'VUNDET':'TABT'}</span>`:''}<div class="m"><div class="k">${esc(p.league)} · Kampstart ${esc(p.time)} · ${i<3?'Række '+(i+1)+' · Top 3':'Sikkert spil'}</div><h2>${esc(p.sel)}</h2><div class="mt">${esc(p.match)}</div><div class="row"><div><span>Odds</span><b>${dk(p.odds)}</b></div><div><span>Chance</span><b>${KK.pct(p)}</b></div><div><span>Fair</span><b>${KK.fair(p)}</b></div><div><span>Bot</span><b style="font-size:18px">${KK.bot(p).e}</b></div></div></div><div class="stub"><div class="k">Sæde</div><b>${String(i+1).padStart(2,'0')}</b><div class="bc">*${(p.id||'').slice(-6)}*</div></div></div>`).join('');
+$('season').innerHTML=`<div><b>${d.safeAll.w}/${d.safeAll.n}</b><span>sikreste gik hjem</span></div><div><b>${d.mixAll.pct}%</b><span>sikre spil ramt</span></div><div><b>${d.trygW}/${d.trygN}</b><span>trygge kuponer</span></div>`;
+const l=d.big.length?d.big:d.k1;if(l.length){$('kup').innerHTML=`<b style="font:700 20px Oswald">${l.length} spil · odds ${dk(KK.kOdds(l))} ${KK.kStatus(l)=='won'?'· ✓ gik hjem':''}</b><ol>${l.map(p=>`<li>${esc(KK.b365(p))} @ ${dk(p.odds)}</li>`).join('')}</ol><button id="cp">Kopiér kupon</button>`;$('cp').onclick=e=>KK.copy(l,e.target)}
+$('rg').innerHTML=KK.rg;});
+</script></body></html>

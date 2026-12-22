@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kupon Klubben · Design 17: Plakaten</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--r:#e10600;--k:#0a0a0a;--p:#f2efe6}
+*{box-sizing:border-box}body{margin:0;background:var(--p);color:var(--k);font:16px/1.4 Archivo,sans-serif}
+a{color:inherit}
+.g{display:grid;grid-template-columns:repeat(12,1fr);border-left:2px solid var(--k);max-width:1400px;margin:0 auto}
+.g>*{border-right:2px solid var(--k);border-bottom:2px solid var(--k);padding:16px}
+.logo{grid-column:span 8;font:clamp(40px,9vw,140px)/.85 "Archivo Black";text-transform:uppercase;letter-spacing:-.04em;padding-top:24px}
+.meta{grid-column:span 4;display:flex;flex-direction:column;justify-content:space-between;font-weight:600;text-transform:uppercase;font-size:13px}
+.meta .days a{display:inline-block;text-decoration:none;margin:0 8px 4px 0}.meta .days a.on{background:var(--k);color:var(--p);padding:0 4px}
+.n1{grid-column:span 7;background:var(--r);color:var(--p);position:relative;min-height:380px}
+.n1 .no{font:clamp(140px,22vw,320px)/.8 "Archivo Black";position:absolute;right:10px;bottom:-6px;opacity:.95;letter-spacing:-.06em}
+.n1 h2{font:clamp(26px,3.6vw,52px)/.95 "Archivo Black";text-transform:uppercase;margin:0;max-width:12ch;position:relative}
+.n1 p{max-width:34ch;position:relative}
+.side{grid-column:span 5;display:grid;gap:0;padding:0}
+.side>div{padding:16px;border-bottom:2px solid var(--k)}.side>div:last-child{border:0}
+.side h3{font:22px/1 "Archivo Black";text-transform:uppercase;margin:0 0 4px}
+.lbl{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.1em}
+.oddsbig{font:64px/1 "Archivo Black";letter-spacing:-.04em}
+.rs{display:inline-block;background:var(--k);color:var(--p);font-weight:600;font-size:12px;padding:2px 6px;text-transform:uppercase}
+.stat{grid-column:span 3}.stat b{font:clamp(48px,6vw,90px)/.9 "Archivo Black";letter-spacing:-.04em;display:block}
+.list{grid-column:span 7;padding:0}.list div{display:grid;grid-template-columns:1fr auto auto;gap:14px;padding:12px 16px;border-bottom:2px solid var(--k);align-items:baseline}.list div:last-child{border:0}.list b{font:22px "Archivo Black"}
+.kup{grid-column:span 5;background:var(--k);color:var(--p)}.kup h3{font:28px/1 "Archivo Black";text-transform:uppercase;margin:0 0 10px}.kup ol{padding-left:20px;margin:0 0 12px}.kup button{background:var(--r);color:var(--p);border:0;font:16px "Archivo Black";text-transform:uppercase;padding:12px 18px;cursor:pointer}
+.foot{grid-column:span 12;font-size:13px}
+@media(max-width:820px){.logo,.meta,.n1,.side,.list,.kup{grid-column:span 12}.stat{grid-column:span 6}}
+</style></head><body>
+<div class="g" id="g">
+ <div class="logo">Kupon<br>Klubben</div>
+ <div class="meta"><span id="dt"></span><nav class="days" id="days"></nav><span>Kun de sikreste spil · 18+</span></div>
+ <div class="n1" id="n1"></div>
+ <div class="side" id="side"></div>
+ <div class="stat"><span class="lbl">Sikreste ramt</span><b id="s1"></b></div>
+ <div class="stat"><span class="lbl">I procent</span><b id="s2"></b></div>
+ <div class="stat"><span class="lbl">Trygge kuponer</span><b id="s3"></b></div>
+ <div class="stat" style="background:var(--k);color:var(--p)"><span class="lbl">Dagens score</span><b id="s4"></b></div>
+ <div class="list" id="list"></div>
+ <div class="kup" id="kup"></div>
+ <div class="foot" id="rg"></div>
+</div>
+<script src="core.js"></script>
+<script>
+KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);
+$('dt').textContent=KK.dayName(d.date);$('days').innerHTML=d.dates.slice(-6).map(x=>`<a href="?d=${x}" class="${x==d.date?'on':''}">${x.slice(8)}.${x.slice(5,7)}</a>`).join('');
+const rs=p=>p.status=='won'?'<span class="rs">✓ Vundet</span>':p.status=='lost'?'<span class="rs">✗ Tabt</span>':'';
+const [a,...o]=d.top;if(a)$('n1').innerHTML=`<span class="lbl">Dagens sikreste · ${esc(a.match)} · ${esc(a.time)}</span><h2>${esc(a.sel)}</h2><p>${KK.pct(a)} chance. Odds ${dk(a.odds)}. ${rs(a)}</p><div class="no">01</div>`;
+$('side').innerHTML=o.map((p,i)=>`<div><span class="lbl">0${i+2} · ${esc(p.match)}</span><h3>${esc(p.sel)}</h3><div class="oddsbig">${dk(p.odds)}</div><span class="lbl">${KK.pct(p)} chance</span> ${rs(p)}</div>`).join('');
+$('s1').textContent=`${d.safeAll.w}/${d.safeAll.n}`;$('s2').textContent=d.safeAll.pct+'%';$('s3').textContent=`${d.trygW}/${d.trygN}`;$('s4').textContent=d.score+'/10';
+$('list').innerHTML=(d.mix.length?d.mix:d.rest.slice(0,6)).concat(d.rest.slice(0,4)).slice(0,7).map(p=>`<div><span><span class="lbl">${esc(p.match)}</span><br>${esc(p.sel)} ${rs(p)}</span><span>${KK.pct(p)}</span><b>${dk(p.odds)}</b></div>`).join('');
+const l=d.k2.length?d.k2:d.k1;if(l.length){$('kup').innerHTML=`<h3>Kuponen · ${dk(KK.kOdds(l))}</h3><ol>${l.map(p=>`<li>${esc(KK.b365(p))}</li>`).join('')}</ol><button id="cp">Kopiér</button> ${KK.kStatus(l)=='won'?'<span class="rs" style="background:var(--r)">Gik hjem</span>':''}`;$('cp').onclick=e=>KK.copy(l,e.target)}
+$('rg').innerHTML=KK.rg;});
+</script></body></html>

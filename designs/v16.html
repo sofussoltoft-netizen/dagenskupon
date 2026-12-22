@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kupon Klubben · Design 16: Swipe og byg</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#0d3b2a,#071a12);color:#fff;font:16px/1.45 Outfit,system-ui,sans-serif;min-height:100vh;overflow-x:hidden}
+.w{max-width:440px;margin:0 auto;padding:16px}
+.hd{display:flex;justify-content:space-between;align-items:center}.hd b{font-size:22px;font-weight:800}.hd b i{font-style:normal;color:#ffd60a}.hd span{font-size:12px;border:1px solid #fff8;border-radius:99px;padding:1px 7px}
+.days{display:flex;gap:6px;overflow-x:auto;margin:12px 0;scrollbar-width:none}.days a{flex:none;text-decoration:none;color:#cde;font-size:13px;padding:5px 11px;border-radius:99px;background:#ffffff14}.days a.on{background:#ffd60a;color:#111;font-weight:800}
+.tip{text-align:center;color:#a8c9b6;font-size:14px;margin:4px 0 10px}
+.stack{position:relative;height:430px}
+.c{position:absolute;inset:0;background:#fff;color:#111;border-radius:26px;padding:22px;display:grid;grid-template-rows:auto auto 1fr auto;gap:10px;box-shadow:0 20px 40px #0006;touch-action:pan-y;user-select:none;transition:transform .35s,opacity .35s}
+.c .lg{font-size:13px;color:#667;font-weight:600}.c h2{margin:0;font-size:26px;line-height:1.1}.c .mt{color:#556}
+.big{display:flex;justify-content:space-between;align-items:end}.big b{font-size:64px;font-weight:800;line-height:.9}.big small{display:block;font-size:13px;color:#667}
+.pct{width:110px;height:110px;border-radius:50%;background:conic-gradient(#0f8a4b calc(var(--p)*1%),#e8efe9 0);display:grid;place-items:center}.pct span{width:86px;height:86px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:26px;font-weight:800;color:#0f8a4b}
+.c .why{font-size:14px;color:#556;max-height:90px;overflow:auto}
+.tagw{position:absolute;top:18px;padding:4px 12px;border:4px solid;border-radius:10px;font-weight:800;font-size:22px;opacity:0;transform:rotate(-12deg)}.tagw.y{left:16px;color:#0f8a4b}.tagw.n{right:16px;color:#c62828;transform:rotate(12deg)}
+.btns{display:flex;justify-content:center;gap:24px;margin:18px 0}.btns button{width:68px;height:68px;border-radius:50%;border:0;font-size:28px;cursor:pointer;box-shadow:0 8px 20px #0005}.btns .no{background:#fff;color:#c62828}.btns .yes{background:#ffd60a}
+.slip{background:#ffffff12;border:1px solid #ffffff26;border-radius:20px;padding:14px}.slip h3{margin:0 0 6px;display:flex;justify-content:space-between}.slip ol{margin:0;padding-left:18px;font-size:14px;color:#dfeee5}.slip .t{display:flex;justify-content:space-between;align-items:center;margin-top:10px}.slip .t b{font-size:28px}
+.slip button{border:0;border-radius:12px;background:#ffd60a;font:inherit;font-weight:800;padding:9px 14px;cursor:pointer}
+.warn{color:#ffb3b3;font-size:13px}
+.done{position:absolute;inset:0;display:grid;place-content:center;text-align:center;border:2px dashed #ffffff40;border-radius:26px;color:#cde;padding:20px}
+.rg{font-size:12px;color:#9bb;margin-top:16px}.rg a{color:#fff}
+</style></head><body><div class="w">
+<div class="hd"><b>Kupon<i>Klubben</i></b><span>18+</span></div>
+<nav class="days" id="days"></nav>
+<p class="tip">Swipe → for at lægge spillet på din kupon. ← for at springe over.</p>
+<div class="stack" id="st"></div>
+<div class="btns"><button class="no" id="no" aria-label="Spring over">✕</button><button class="yes" id="yes" aria-label="Læg på kupon">✓</button></div>
+<div class="slip" id="slip"></div>
+<div class="rg" id="rg"></div>
+</div>
+<script src="core.js"></script>
+<script>
+KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);
+$('days').innerHTML=d.dates.slice(-7).map(x=>`<a href="?d=${x}" class="${x==d.date?'on':''}">${KK.shortDay(x)}</a>`).join('');
+const deck=[...d.top,...d.mix,...d.rest.filter(p=>p.prob>=60)].slice(0,15);const picked=[];let i=0;
+const key=p=>{const m=p.sel.match(/^(.*?)\s*(over|under)/i);return p.match+p.mkt+(m?m[1]:p.sel)};
+function draw(){const st=$('st');st.innerHTML=`<div class="done"><b style="font-size:22px">Det var dagens spil</b><p>Du har ${picked.length} spil på kuponen.</p></div>`;
+ deck.slice(i,i+3).reverse().forEach((p,k,arr)=>{const depth=arr.length-1-k;const e=document.createElement('div');e.className='c';e.style.transform=`translateY(${depth*10}px) scale(${1-depth*.04})`;
+ e.innerHTML=`<span class="tagw y">LÆG PÅ</span><span class="tagw n">SPRING</span><div class="lg">${esc(p.league)} · ${esc(p.time)} · ${KK.bot(p).e} ${KK.bot(p).name}${d.top.includes(p)?' · ★ TOP 3':''}</div><div><h2>${esc(p.sel)}</h2><div class="mt">${esc(p.match)}</div></div><div class="why">${esc(p.why)}</div><div class="big"><div><small>Odds</small><b>${dk(p.odds)}</b>${p.status=='won'?'<small style="color:#0f8a4b;font-weight:800">✓ Vundet</small>':p.status=='lost'?'<small style="color:#c62828;font-weight:800">✗ Tabt</small>':''}</div><div class="pct" style="--p:${p.prob}"><span>${Math.round(p.prob)}%</span></div></div>`;
+ if(depth==0)drag(e,p);st.appendChild(e)});slip()}
+function go(yes){const p=deck[i];if(!p)return;const c=$('st').lastElementChild;c.style.transform=`translateX(${yes?520:-520}px) rotate(${yes?20:-20}deg)`;c.style.opacity=0;if(yes&&!picked.includes(p))picked.push(p);i++;setTimeout(draw,300)}
+function drag(el){let x0=null,dx=0;el.onpointerdown=e=>{x0=e.clientX;el.setPointerCapture(e.pointerId);el.style.transition='none'};
+ el.onpointermove=e=>{if(x0==null)return;dx=e.clientX-x0;el.style.transform=`translateX(${dx}px) rotate(${dx/20}deg)`;el.querySelector('.y').style.opacity=Math.max(0,dx/100);el.querySelector('.n').style.opacity=Math.max(0,-dx/100)};
+ el.onpointerup=()=>{el.style.transition='';if(Math.abs(dx)>90)go(dx>0);else{el.style.transform='';el.querySelectorAll('.tagw').forEach(t=>t.style.opacity=0)}x0=null;dx=0}}
+function slip(){const l=picked;const dup=l.some((p,k)=>l.findIndex(x=>key(x)==key(p))!=k);
+ $('slip').innerHTML=`<h3><span>Din kupon</span><span>${l.length} spil</span></h3>${l.length?`<ol>${l.map(p=>`<li>${esc(KK.b365(p))} @ ${dk(p.odds)}</li>`).join('')}</ol>${dup?'<p class="warn">To spil på samme hold og marked. De hænger sammen, overvej at fjerne det ene.</p>':''}<div class="t"><div><b>${dk(KK.kOdds(l))}</b><br><small>ca. ${Math.round(KK.kProb(l)*100)} % chance</small></div><button id="cp">Kopiér</button></div>`:'<p style="color:#a8c9b6;margin:0">Tom endnu. Swipe til højre på et spil.</p>'}`;if($('cp'))$('cp').onclick=e=>KK.copy(l,e.target)}
+$('yes').onclick=()=>go(true);$('no').onclick=()=>go(false);
+addEventListener('keydown',e=>{if(e.key=='ArrowRight')go(true);if(e.key=='ArrowLeft')go(false)});
+draw();$('rg').innerHTML=KK.rg;});
+</script></body></html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kupon Klubben · Design 19: Lyskasteraften</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#fff;font:15px/1.5 Sora,system-ui,sans-serif;min-height:100vh;background:#030814;overflow-x:hidden}
+a{color:inherit}h1,h2,h3{margin:0}
+.sky{position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 120%,#0f5a32 0,#06281a 30%,#030814 65%)}
+.beam{position:absolute;top:-10%;width:30vw;height:120vh;background:linear-gradient(#fff6,transparent 70%);filter:blur(30px);transform-origin:top;opacity:.35;animation:sw 9s ease-in-out infinite alternate}
+.beam.a{left:-5vw;transform:rotate(-28deg)}.beam.b{right:-5vw;transform:rotate(28deg);animation-delay:-4s}
+@keyframes sw{to{opacity:.15;filter:blur(40px)}}
+.stand{position:absolute;bottom:0;left:0;right:0;height:28vh;background:repeating-linear-gradient(90deg,#0a1a12 0 3px,#0c2016 3px 7px);clip-path:polygon(0 40%,15% 20%,85% 20%,100% 40%,100% 100%,0 100%);opacity:.8}
+@media(prefers-reduced-motion:reduce){.beam{animation:none}}
+.w{max-width:1100px;margin:0 auto;padding:22px 16px 40px}
+.hd{display:flex;justify-content:space-between;align-items:center}.hd b{font-weight:800;font-size:20px;letter-spacing:.02em}.hd b span{color:#7dffb2}
+.days{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:14px 0}.days a{flex:none;text-decoration:none;font-size:13px;padding:6px 12px;border-radius:99px;background:#ffffff12;border:1px solid #ffffff22;backdrop-filter:blur(8px)}.days a.on{background:#7dffb2;color:#04140b;font-weight:800}
+.hero{text-align:center;padding:30px 0 20px}.hero h1{font-size:clamp(34px,6vw,64px);font-weight:800;letter-spacing:-.03em;text-shadow:0 0 30px #7dffb255}.hero p{color:#b9d4c6}
+.glass{background:linear-gradient(135deg,#ffffff1c,#ffffff08);border:1px solid #ffffff2a;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-radius:24px;box-shadow:0 20px 50px #0007}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;perspective:900px}
+.c{padding:20px;transition:transform .2s;transform-style:preserve-3d}
+.c .lg{font-size:12px;color:#b9d4c6}.c h3{font-size:19px;margin:8px 0 2px}.c .mt{color:#b9d4c6;font-size:13px}
+.c .o{display:flex;justify-content:space-between;align-items:end;margin-top:16px}.c .o b{font-size:44px;font-weight:800;line-height:1}.c .o span{font-weight:800;color:#7dffb2}
+.c .bar{height:4px;border-radius:2px;background:#ffffff1a;margin-top:12px;overflow:hidden}.c .bar i{display:block;height:100%;background:linear-gradient(90deg,#7dffb2,#ffd60a);box-shadow:0 0 12px #7dffb2}
+.c.won{box-shadow:0 0 0 1px #7dffb2,0 0 40px #7dffb244}.st{font-size:12px;font-weight:800;margin-top:8px}.won .st{color:#7dffb2}.lost .st{color:#ff8a8a}
+.row2{display:grid;grid-template-columns:1.3fr 1fr;gap:16px;margin-top:16px}
+.list{padding:8px 18px}.li{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid #ffffff14}.li:last-child{border:0}.li small{display:block;color:#b9d4c6}
+.kup{padding:20px}.kup ol{padding-left:18px;color:#dbeee3}.kup .tot{display:flex;justify-content:space-between;align-items:center}.kup .tot b{font-size:38px;font-weight:800}.kup button{border:0;border-radius:14px;background:#7dffb2;color:#04140b;font:inherit;font-weight:800;padding:12px 18px;cursor:pointer;box-shadow:0 0 24px #7dffb266}
+.kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}.kpi div{padding:16px;text-align:center}.kpi b{display:block;font-size:32px;font-weight:800;color:#7dffb2}.kpi span{color:#b9d4c6;font-size:13px}
+.rg{color:#9fb8aa;font-size:12px;margin-top:20px}
+@media(max-width:820px){.three,.row2,.kpi{grid-template-columns:1fr}}
+</style></head><body>
+<div class="sky"><div class="beam a"></div><div class="beam b"></div><div class="stand"></div></div>
+<div class="w">
+ <div class="hd"><b>Kupon <span>Klubben</span></b><span style="font-size:12px;border:1px solid #fff6;border-radius:99px;padding:1px 8px">18+</span></div>
+ <nav class="days" id="days"></nav>
+ <div class="hero"><h1 id="h1">Lyset er tændt</h1><p id="hp"></p></div>
+ <div class="three" id="three"></div>
+ <div class="row2"><div class="glass list" id="list"></div><div class="glass kup" id="kup"></div></div>
+ <div class="kpi" id="kpi"></div>
+ <div class="rg" id="rg"></div>
+</div>
+<script src="core.js"></script>
+<script>
+KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);
+$('days').innerHTML=d.dates.slice(-7).map(x=>`<a href="?d=${x}" class="${x==d.date?'on':''}">${KK.shortDay(x)}</a>`).join('');
+$('h1').textContent='Aftenens 3 sikreste';$('hp').textContent=KK.dayName(d.date)+` · ${d.matches.length} kampe under lyskasterne · score ${d.score}/10`;
+$('three').innerHTML=d.top.map(p=>`<div class="glass c ${p.status}"><div class="lg">${esc(p.league)} · ${esc(p.time)} · ${KK.bot(p).e} ${KK.bot(p).name}</div><h3>${esc(p.sel)}</h3><div class="mt">${esc(p.match)}</div><div class="o"><b>${dk(p.odds)}</b><span>${KK.pct(p)}</span></div><div class="bar"><i style="width:${p.prob}%"></i></div><div class="st">${KK.RES[p.status]||''}</div></div>`).join('');
+document.querySelectorAll('.c').forEach(c=>{c.onpointermove=e=>{const r=c.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`rotateY(${x*10}deg) rotateX(${-y*10}deg)`};c.onpointerleave=()=>c.style.transform=''});
+$('list').innerHTML='<h3 style="margin:10px 0 4px">Flere sikre spil</h3>'+(d.mix.length?d.mix:d.rest.slice(0,5)).map(p=>`<div class="li"><span>${esc(p.sel)}<small>${esc(p.match)} · ${KK.pct(p)}</small></span><b>${dk(p.odds)} ${p.status=='won'?'✓':p.status=='lost'?'✗':''}</b></div>`).join('');
+const l=d.k2.length?d.k2:d.k1;if(l.length){$('kup').innerHTML=`<h3>Dagens kupon ${KK.kStatus(l)=='won'?'✓':''}</h3><ol>${l.map(p=>`<li>${esc(KK.b365(p))} @ ${dk(p.odds)}</li>`).join('')}</ol><div class="tot"><b>${dk(KK.kOdds(l))}</b><button id="cp">Kopiér</button></div>`;$('cp').onclick=e=>KK.copy(l,e.target)}
+$('kpi').innerHTML=`<div class="glass"><b>${d.safeAll.w}/${d.safeAll.n}</b><span>sikreste gik hjem</span></div><div class="glass"><b>${d.mixAll.pct} %</b><span>sikre spil ramt</span></div><div class="glass"><b>${d.trygW}/${d.trygN}</b><span>trygge kuponer</span></div>`;
+$('rg').innerHTML=KK.rg;});
+</script></body></html>

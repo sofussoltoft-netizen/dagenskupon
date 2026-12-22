@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kupon Klubben · Design 11: Stadiontavlen</title>
+<link href="https://fonts.googleapis.com/css2?family=VT323&family=Inter:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--led:#ffb81c;--g:#4dff88;--r:#ff4d4d}
+*{box-sizing:border-box}body{margin:0;background:#050505 radial-gradient(1200px 500px at 50% -200px,#1d3a2a 0,transparent 70%);color:var(--led);font:22px/1.2 VT323,monospace;min-height:100vh}
+a{color:inherit}
+.lights{display:flex;justify-content:space-between;padding:10px 6vw 0}.lights i{width:60px;height:14px;background:radial-gradient(#fff,#fffbe0 40%,transparent 70%);filter:blur(1px);box-shadow:0 0 40px 18px #fff6}
+.board{max-width:1100px;margin:24px auto;background:#0b0b0b;border:10px solid #222;border-radius:10px;box-shadow:0 0 0 2px #444,0 30px 80px #000;padding:20px;position:relative;
+ background-image:radial-gradient(#ffffff08 1px,transparent 1.5px);background-size:6px 6px}
+.glow{text-shadow:0 0 6px currentColor,0 0 16px currentColor}
+.head{display:flex;justify-content:space-between;align-items:center;border-bottom:2px dashed #333;padding-bottom:10px;flex-wrap:wrap;gap:10px}
+.head h1{margin:0;font-size:46px;letter-spacing:.08em;font-weight:400}
+.days a{text-decoration:none;margin-left:12px;color:#665}.days a.on{color:var(--led)}
+.marq{overflow:hidden;white-space:nowrap;border-bottom:2px dashed #333;padding:6px 0;color:var(--g)}.marq span{display:inline-block;padding-left:100%;animation:m 40s linear infinite}@keyframes m{to{transform:translateX(-100%)}}
+@media(prefers-reduced-motion:reduce){.marq span{animation:none;padding:0}}
+.row{display:grid;grid-template-columns:70px 1fr 120px 100px 70px;gap:10px;padding:8px 4px;border-bottom:1px solid #1d1d1d;align-items:center}
+.row.h{color:#887;font-size:18px}.row .n{color:#fff}.row .o{text-align:right;font-size:30px}.row .p{text-align:right;color:var(--g)}.row .s{text-align:center;font-size:28px}
+.row .s.won{color:var(--g)}.row .s.lost{color:var(--r)}
+.sel small{display:block;color:#776;font-size:17px}
+h2{font-weight:400;font-size:30px;margin:18px 0 6px;color:#fff;letter-spacing:.1em}
+.score{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}.score div{background:#111;border:1px solid #222;padding:10px;text-align:center}.score b{display:block;font-size:52px;font-weight:400}.score span{color:#887;font-size:17px}
+.kup{border:2px solid var(--led);padding:12px;margin-top:10px}.kup button{background:var(--led);color:#000;border:0;font:24px VT323;padding:6px 14px;cursor:pointer;margin-top:8px}
+.rg{font:13px Inter,sans-serif;color:#776;text-align:center;padding:0 16px 30px}.rg a{color:#aaa}
+@media(max-width:700px){.row{grid-template-columns:46px 1fr 70px 40px;font-size:19px}.row .p{display:none}.row .o{font-size:24px}.head h1{font-size:34px}.score{grid-template-columns:repeat(2,1fr)}}
+</style></head><body>
+<div class="lights"><i></i><i></i><i></i><i></i></div>
+<div class="board">
+ <div class="head"><h1 class="glow">KUPON KLUBBEN</h1><nav class="days" id="days"></nav></div>
+ <div class="marq glow"><span id="mq"></span></div>
+ <div class="score glow" id="sc"></div>
+ <h2>► DAGENS SIKRESTE</h2>
+ <div class="row h"><span>KL.</span><span>SPIL</span><span class="p" style="text-align:right">CHANCE</span><span style="text-align:right">ODDS</span><span style="text-align:center">RES</span></div>
+ <div id="top"></div>
+ <h2>► FLERE SIKRE SPIL</h2><div id="mix"></div>
+ <h2>► DAGENS KUPON</h2><div class="kup glow" id="kup"></div>
+</div>
+<div class="rg" id="rg"></div>
+<script src="core.js"></script>
+<script>
+KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);
+$('days').innerHTML=d.dates.slice(-5).map(x=>`<a href="?d=${x}" class="${x==d.date?'on':''}">${x.slice(8)}.${x.slice(5,7)}</a>`).join('');
+$('mq').textContent=`+++ ${KK.dayName(d.date).toUpperCase()} +++ DE 3 SIKRESTE HAR RAMT ${d.safeAll.w} AF ${d.safeAll.n} +++ TRYG KUPON HJEM ${d.trygW} AF ${d.trygN} DAGE +++ `+d.matches.map(m=>`${m.time} ${m.match.toUpperCase()}`).join(' +++ ')+' +++ 18+ SPIL ANSVARLIGT +++';
+$('sc').innerHTML=`<div><b>${d.score}</b><span>DAGENS SCORE /10</span></div><div><b>${d.safeAll.pct}%</b><span>SIKRESTE RAMT</span></div><div><b>${d.mixAll.pct}%</b><span>SIKRE SPIL RAMT</span></div><div><b>${d.trygW}/${d.trygN}</b><span>TRYGGE KUPONER</span></div>`;
+const row=(p,i)=>`<div class="row"><span class="n">${esc(p.time)}</span><span class="sel">${esc(p.sel).toUpperCase()}<small>${esc(p.match)}</small></span><span class="p glow">${KK.pct(p)}</span><span class="o glow">${dk(p.odds)}</span><span class="s ${p.status} glow">${p.status=='won'?'✔':p.status=='lost'?'✘':'·'}</span></div>`;
+$('top').innerHTML=d.top.map(row).join('');$('mix').innerHTML=(d.mix.length?d.mix:d.rest.slice(0,5)).map(row).join('');
+const l=d.k2.length?d.k2:d.k1;if(l.length){$('kup').innerHTML=l.map((p,i)=>`${i+1}. ${esc(KK.b365(p)).toUpperCase()} @ ${dk(p.odds)}`).join('<br>')+`<br>SAMLET ODDS: ${dk(KK.kOdds(l))} ${KK.kStatus(l)=='won'?'✔ VUNDET':KK.kStatus(l)=='lost'?'✘ TABT':''}<br><button id="cp">KOPIÉR KUPON</button>`;$('cp').onclick=e=>KK.copy(l,e.target)}
+$('rg').innerHTML=KK.rg;});
+</script></body></html>

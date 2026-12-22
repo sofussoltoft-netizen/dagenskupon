@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kupon Klubben · Design 14: Tekst-tv</title>
+<style>
+@font-face{font-family:tt;src:local("Courier New")}
+*{box-sizing:border-box}body{margin:0;background:#000;color:#fff;font:bold 20px/1.25 "Courier New",monospace;min-height:100vh;display:grid;place-items:start center;padding:16px 8px}
+a{color:inherit;text-decoration:none}
+.tv{width:min(820px,100%);background:#000;border:14px solid #2a2a2a;border-radius:28px;padding:18px;box-shadow:0 0 0 4px #111,0 0 60px #0ff2,inset 0 0 60px #0ff1;position:relative;overflow:hidden}
+.tv:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(#0000 0 2px,#0003 2px 4px);pointer-events:none}
+.l{white-space:pre-wrap;word-break:break-word}
+.c{color:#0ff}.y{color:#ff0}.g{color:#0f0}.r{color:#f33}.m{color:#f0f}.w{color:#fff}
+.bgb{background:#00f;color:#ff0;display:block;padding:2px 6px}.bgr{background:#f00;color:#fff;display:block;padding:2px 6px}.bgg{background:#0a0;color:#fff;padding:0 4px}.bgy{background:#ff0;color:#000;padding:0 4px}
+.big{font-size:44px;letter-spacing:.06em;line-height:1}
+.row{display:grid;grid-template-columns:70px 1fr 80px 40px;gap:8px}
+.bar{display:flex;gap:0;margin-top:14px}.bar a{flex:1;text-align:center;padding:4px 0;color:#000}
+.bar a:nth-child(1){background:#f00}.bar a:nth-child(2){background:#0f0}.bar a:nth-child(3){background:#ff0}.bar a:nth-child(4){background:#0ff}
+.page{display:none}.page.on{display:block}
+button{font:inherit;background:#ff0;color:#000;border:0;padding:2px 10px;cursor:pointer}
+.rg{font:12px system-ui;color:#999;width:min(820px,100%);margin-top:10px}.rg a{color:#ccc;text-decoration:underline}
+@media(max-width:600px){body{font-size:15px}.big{font-size:30px}.row{grid-template-columns:44px 1fr 54px 22px}}
+</style></head><body>
+<div><div class="tv">
+ <div class="l"><span class="w">P<span id="pn">100</span></span>  <span class="c">KUPON-TEKST</span>  <span class="y" id="clk"></span></div>
+ <div class="page on" id="p100">
+  <div class="bgb big">KUPON KLUBBEN</div>
+  <div class="l c" id="dt"></div>
+  <div class="l y">DAGENS 3 SIKRESTE.........101</div>
+  <div class="l y">FLERE SIKRE SPIL..........102</div>
+  <div class="l y">DAGENS KUPON..............103</div>
+  <div class="l y">RESULTATER................104</div>
+  <div class="l g" style="margin-top:10px" id="intro"></div>
+  <div id="top100" style="margin-top:10px"></div>
+ </div>
+ <div class="page" id="p101"><div class="bgr">101 DAGENS 3 SIKRESTE</div><div id="t101"></div></div>
+ <div class="page" id="p102"><div class="bgr">102 FLERE SIKRE SPIL</div><div id="t102"></div></div>
+ <div class="page" id="p103"><div class="bgr">103 DAGENS KUPON</div><div id="t103"></div></div>
+ <div class="page" id="p104"><div class="bgr">104 RESULTATER</div><div id="t104"></div></div>
+ <div class="bar"><a href="#" data-p="101">SIKRESTE</a><a href="#" data-p="102">SPIL</a><a href="#" data-p="103">KUPON</a><a href="#" data-p="104">RESULTAT</a></div>
+ <div class="l c" style="margin-top:6px" id="days"></div>
+</div><div class="rg" id="rg"></div></div>
+<script src="core.js"></script>
+<script>
+KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);
+$('clk').textContent=new Date().toLocaleTimeString('da-DK',{hour:'2-digit',minute:'2-digit'});
+$('dt').textContent=KK.dayName(d.date).toUpperCase();
+$('intro').textContent=`DAGENS SCORE ${d.score}/10. ${d.safeN} SIKRE SPIL TIL FAIR PRIS.`;
+const row=p=>`<div class="row"><span class="c">${esc(p.time)}</span><span class="w">${esc(p.sel).toUpperCase()}<br><span class="c" style="font-size:.8em">${esc(p.match).toUpperCase()} ${KK.pct(p)}</span></span><span class="y">${dk(p.odds)}</span><span class="${p.status=='won'?'g':p.status=='lost'?'r':'w'}">${p.status=='won'?'✓':p.status=='lost'?'✗':''}</span></div>`;
+$('top100').innerHTML=d.top.slice(0,2).map(row).join('');
+$('t101').innerHTML=d.top.map(row).join('');$('t102').innerHTML=(d.mix.length?d.mix:d.rest.slice(0,6)).map(row).join('')||'<div class="l">INGEN FLERE I DAG</div>';
+const l=d.k2.length?d.k2:d.k1;$('t103').innerHTML=l.length?l.map((p,i)=>`<div class="l"><span class="y">${i+1}.</span> ${esc(KK.b365(p)).toUpperCase()} <span class="y">${dk(p.odds)}</span></div>`).join('')+`<div class="l" style="margin-top:8px"><span class="bgy">SAMLET ODDS ${dk(KK.kOdds(l))}</span> ${KK.kStatus(l)=='won'?'<span class="bgg">VUNDET</span>':''} <button id="cp">KOPIÉR</button></div>`:'';
+if($('cp'))$('cp').onclick=e=>KK.copy(l,e.target);
+$('t104').innerHTML=`<div class="l"><span class="c">3 SIKRESTE.......</span><span class="y">${d.safeAll.w}/${d.safeAll.n}</span></div><div class="l"><span class="c">SIKRE SPIL.......</span><span class="y">${d.mixAll.w}/${d.mixAll.n}</span></div><div class="l"><span class="c">TRYG KUPON.......</span><span class="y">${d.trygW}/${d.trygN} DAGE</span></div><br>`+d.hist.map(h=>`<div class="l"><span class="c">${h.date.slice(8)}/${h.date.slice(5,7)}</span>  ${h.tryg=='won'?'<span class="g">KUPON ✓</span>':h.tryg=='lost'?'<span class="r">KUPON ✗</span>':'-'}  <span class="w">SIKRESTE ${h.safe.w}/${h.safe.n}</span></div>`).join('');
+$('days').innerHTML='DAG: '+d.dates.slice(-5).map(x=>`<a href="?d=${x}" class="${x==d.date?'y':''}">${x.slice(8)}/${x.slice(5,7)}</a>`).join(' ');
+document.querySelector('.bar').onclick=e=>{const a=e.target.closest('[data-p]');if(!a)return;e.preventDefault();document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id=='p'+a.dataset.p));$('pn').textContent=a.dataset.p};
+$('rg').innerHTML=KK.rg;});
+</script></body></html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kupon Klubben · Design 20: Odds-børsen</title>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0e13;--p:#121720;--l:#1f2733;--t:#d7e0ea;--m:#7d8a9a;--up:#22c55e;--dn:#ef4444;--a:#f59e0b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:14px/1.45 Inter,sans-serif}
+a{color:inherit}h1,h2,h3{margin:0}
+.tape{overflow:hidden;white-space:nowrap;background:#06080c;border-bottom:1px solid var(--l);font:13px "JetBrains Mono"}.tape div{display:inline-block;padding:8px 0;animation:m 50s linear infinite}.tape span{margin-right:28px}@keyframes m{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.tape div{animation:none}}
+.up{color:var(--up)}.dn{color:var(--dn)}
+.bar{display:flex;align-items:center;gap:14px;padding:10px 16px;border-bottom:1px solid var(--l);flex-wrap:wrap}.bar b{font-weight:800;font-size:16px}.bar b i{font-style:normal;color:var(--a)}
+.days a{text-decoration:none;color:var(--m);font:12px "JetBrains Mono";margin-right:8px}.days a.on{color:var(--t);border-bottom:2px solid var(--a)}
+.idx{margin-left:auto;font:12px "JetBrains Mono";color:var(--m)}.idx b{color:var(--t);font-size:14px}
+.g{display:grid;grid-template-columns:1fr 1fr 340px;gap:1px;background:var(--l)}
+.g>section{background:var(--p);padding:14px}
+h2{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--m);margin-bottom:10px}
+.chart{grid-column:span 2}
+svg{width:100%;height:220px;display:block}
+.big{font:800 34px "JetBrains Mono"}.chg{font:14px "JetBrains Mono"}
+table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;font-weight:500;color:var(--m);font-size:11px;padding:5px 6px;border-bottom:1px solid var(--l)}td{padding:7px 6px;border-bottom:1px solid #1a212b;font-family:"JetBrains Mono"}td.s{font-family:Inter}
+.sym{display:inline-block;background:var(--l);border-radius:3px;padding:0 5px;font-size:11px;margin-right:6px;color:var(--a)}
+.ob{display:grid;gap:4px}.ob div{display:grid;grid-template-columns:1fr auto;gap:8px;padding:6px 8px;position:relative;font-family:"JetBrains Mono";font-size:12px}.ob div i{position:absolute;inset:0 auto 0 0;background:#22c55e22;z-index:0}.ob div *{position:relative}
+.buy{width:100%;margin-top:10px;border:0;background:var(--up);color:#04130a;font:800 14px Inter;padding:12px;border-radius:6px;cursor:pointer}
+.heat{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:4px}.heat div{padding:8px 4px;text-align:center;border-radius:4px;font:11px "JetBrains Mono"}
+.rg{padding:14px 16px;color:var(--m);font-size:12px;border-top:1px solid var(--l)}.rg a{color:var(--t)}
+@media(max-width:1000px){.g{grid-template-columns:1fr}.g>section{grid-column:auto!important}}
+</style></head><body>
+<div class="tape"><div id="tape"></div></div>
+<div class="bar"><b>KUPON<i>BØRSEN</i></b><nav class="days" id="days"></nav><span class="idx" id="idx"></span><span style="font-size:11px;border:1px solid var(--m);border-radius:4px;padding:0 5px">18+</span></div>
+<div class="g">
+ <section class="chart"><h2>Sikre spil · akkumuleret resultat (units, 1 pr. spil)</h2><div><span class="big" id="tot"></span> <span class="chg" id="chg"></span></div><svg id="svg" viewBox="0 0 600 220" preserveAspectRatio="none"></svg></section>
+ <section><h2>Ordrebog · dagens kupon</h2><div class="ob" id="ob"></div><div style="display:flex;justify-content:space-between;margin-top:10px;font-family:'JetBrains Mono'"><span>Samlet odds</span><b id="ko"></b></div><button class="buy" id="cp">Kopiér kupon til bet365</button></section>
+ <section style="grid-column:span 2"><h2>Dagens sikre spil · sorteret efter chance</h2><table><thead><tr><th>Symbol</th><th>Spil</th><th>Chance</th><th>Odds</th><th>Fair</th><th>Spread</th></tr></thead><tbody id="tb"></tbody></table></section>
+ <section><h2>Varmekort · de 3 sikreste pr. dag</h2><div class="heat" id="heat"></div><h2 style="margin-top:16px">Bots · ramt</h2><div id="bots" style="font-family:'JetBrains Mono';font-size:12px"></div></section>
+</div>
+<div class="rg" id="rg"></div>
+<script src="core.js"></script>
+<script>
+KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);
+const sym=p=>p.match.split(' – ').map(t=>t.replace(/[^A-Za-zÆØÅæøå]/g,'').slice(0,3).toUpperCase()).join('-');
+const t=[...d.top,...d.mix,...d.rest.slice(0,8)].map(p=>{const e=KK.edge(p);return`<span><b>${sym(p)}</b> ${esc(p.sel)} ${dk(p.odds)} <span class="${e>=0?'up':'dn'}">${e>=0?'▲':'▼'}${dk(Math.abs(e*100),1)}%</span></span>`}).join('');$('tape').innerHTML=t+t;
+$('days').innerHTML=d.dates.slice(-6).map(x=>`<a href="?d=${x}" class="${x==d.date?'on':''}">${x.slice(8)}/${x.slice(5,7)}</a>`).join('');
+$('idx').innerHTML=`SCORE <b>${d.score}/10</b> · TOP3 <b>${d.safeAll.pct}%</b> · TRYG <b>${d.trygW}/${d.trygN}</b>`;
+// akkumuleret kurve over alle afgjorte sikre spil (top + mix), i dato-orden
+const pts=[0];let u=0;d.days.forEach(x=>[...x.top,...x.mix].filter(p=>p.status=='won'||p.status=='lost').forEach(p=>{u+=p.status=='won'?p.odds-1:-1;pts.push(u)}));
+const mx=Math.max(1,...pts),mn=Math.min(0,...pts),X=i=>i/(pts.length-1||1)*600,Y=v=>200-(v-mn)/(mx-mn||1)*180;
+$('svg').innerHTML=`<defs><linearGradient id="gg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#22c55e" stop-opacity=".35"/><stop offset="1" stop-color="#22c55e" stop-opacity="0"/></linearGradient></defs><line x1="0" x2="600" y1="${Y(0)}" y2="${Y(0)}" stroke="#334" stroke-dasharray="4 4"/><path d="M0 ${Y(0)} ${pts.map((v,i)=>`L${X(i)} ${Y(v)}`).join(' ')} L600 220 L0 220Z" fill="url(#gg)"/><polyline fill="none" stroke="#22c55e" stroke-width="2.5" points="${pts.map((v,i)=>`${X(i)},${Y(v)}`).join(' ')}"/>`;
+$('tot').textContent=(u>=0?'+':'')+dk(u,2)+' u';$('tot').className='big '+(u>=0?'up':'dn');$('chg').textContent=`${pts.length-1} afgjorte sikre spil`;
+const l=d.big.length?d.big:d.k1;$('ob').innerHTML=l.map(p=>`<div><i style="width:${p.prob}%"></i><span>${esc(KK.b365(p))}</span><b>${dk(p.odds)}</b></div>`).join('');$('ko').textContent=l.length?dk(KK.kOdds(l))+(KK.kStatus(l)=='won'?' ✓':''):'–';$('cp').onclick=e=>l.length&&KK.copy(l,e.target);
+$('tb').innerHTML=[...d.top,...d.mix,...d.rest.filter(p=>p.prob>=65)].slice(0,14).map(p=>{const e=KK.edge(p);return`<tr><td><span class="sym">${sym(p)}</span></td><td class="s">${esc(p.sel)} ${p.status=='won'?'<span class="up">✓</span>':p.status=='lost'?'<span class="dn">✗</span>':''}</td><td>${KK.pct(p)}</td><td><b>${dk(p.odds)}</b></td><td>${KK.fair(p)}</td><td class="${e>=0?'up':'dn'}">${e>=0?'+':''}${dk(e*100,1)}%</td></tr>`}).join('');
+$('heat').innerHTML=d.hist.map(h=>{const r=h.safe.n?h.safe.w/h.safe.n:0;return`<div style="background:${h.safe.n?`rgba(34,197,94,${.2+.7*r})`:'#1a212b'}">${h.date.slice(8)}/${h.date.slice(5,7)}<br><b>${h.safe.w}/${h.safe.n}</b></div>`}).join('');
+$('bots').innerHTML=d.bots.map(b=>`<div style="display:flex;justify-content:space-between;padding:3px 0"><span>${b.e} ${b.name}</span><span class="${b.pct>=b.exp?'up':'dn'}">${b.pct}% / ${b.exp}%</span></div>`).join('');
+$('rg').innerHTML=KK.rg+' · Kursen er historik, ikke en garanti.';});
+</script></body></html>
