@@ -45,7 +45,9 @@ function compute(all,date){
   if(k1.length==k2.length&&k1.every(p=>k2.includes(p)))k2=[];
   // stor sikker kupon: de sikreste spil fra alle kampe, ingen vinduer (højst ét spil pr. hold pr. marked)
   const big=[];const key=p=>{const m=p.sel.match(/^(.*?)\s*(over|under|\d+\+)/i);return p.match+'|'+p.mkt+'|'+(m?m[1].trim().toLowerCase():p.sel)};
-  for(const p of today.filter(p=>p.prob>=70&&p.odds>=1.15&&p.odds<=1.7).sort((a,b)=>b.prob-a.prob)){if(big.length>=8)break;if(big.some(x=>key(x)==key(p)))continue;big.push(p)}
+  // Frederik 22/12: den store kupon må ikke have de samme spil som den trygge kupon (heller ikke samme spiller/hold i samme marked)
+  for(const p of today.filter(p=>p.prob>=70&&p.odds>=1.15&&p.odds<=1.7).sort((a,b)=>b.prob-a.prob)){if(big.length>=8)break;if(big.some(x=>key(x)==key(p))||k1.some(x=>x.id==p.id||key(x)==key(p)))continue;big.push(p)}
+  if(big.length<3)big.length=0;  // under 3 spil er det ikke en stor kupon
   const rest=today.filter(p=>!top.some(t=>t.id==p.id)&&!mix.includes(p)).sort((a,b)=>b.prob-a.prob);
   const kick=tm(today.slice().sort(byTime)[0]||{});
   const matches=[...new Set(today.map(p=>p.match))].map(m=>{const b=today.filter(p=>p.match==m).sort((a,c)=>c.prob-a.prob);return{match:m,league:b[0].league,time:b[0].time,ts:b[0].ts,bets:b}}).sort(byTime);
