@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kupon Klubben · 5 bud på bot-sektionen</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Samme grundstil som forsiden (G3 "Smaragd-top") */
+:root{--acc:#0b8f55;--acc2:#3ddc84;--ink:#0f1a14;--mute:#566b5e;--bg:#f3f7f4;--line:#0f1a1420;--red:#c62828;--org:#d9822b}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}h1,h2,h3,p{margin:0}button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+.card{background:#fff;border-radius:24px;box-shadow:0 20px 40px #0b4f3122}
+.sec>h2{font-size:24px;font-weight:800}.sec>.sub{color:var(--mute);margin:2px 0 12px}
+.av{display:inline-grid;place-items:center;border-radius:50%;background:color-mix(in srgb,var(--c) 32%,#fff);font-style:normal;flex:none;line-height:1}
+.ny{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.03em;text-transform:uppercase;background:#eef4f0;color:var(--mute);border-radius:99px;padding:2px 8px}
+
+/* galleri-rammen */
+.gh{background:#073a25;color:#fff}.gh .in{max-width:1100px;margin:0 auto;padding:18px 16px 20px;text-align:center}
+.gh a.bk{color:#9dffc6;font-weight:700;font-size:13px;text-decoration:none}
+.gh h1{font-size:clamp(24px,4vw,34px);font-weight:800;letter-spacing:-.02em;margin-top:6px}.gh p{color:#cdeedb;font-size:14px;margin-top:4px}
+.sw{display:inline-flex;gap:3px;background:#ffffff1f;border:1px solid #ffffff40;border-radius:99px;padding:3px;margin-top:12px}
+.sw a{text-decoration:none;color:#eafff2;font-weight:700;font-size:13px;padding:6px 15px;border-radius:99px}.sw a.on{background:#fff;color:#0b6b41}
+.w{max-width:1100px;margin:0 auto;padding:10px 16px 60px}
+.ver{margin-top:34px}
+.vl{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;padding-bottom:12px;margin-bottom:16px;border-bottom:2px dashed #0b8f5540}
+.vl b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--acc);color:#fff;font-weight:800;flex:none;align-self:center}
+.vl strong{font-size:18px;font-weight:800}.vl span{color:var(--mute);font-size:14px;flex-basis:100%;padding-left:40px}
+
+/* 1: Tabellen */
+.v1{padding:10px 22px;columns:2;column-gap:40px}
+.v1 .r{display:grid;grid-template-columns:20px auto 1fr 120px 52px;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);break-inside:avoid}
+.v1 .rk{color:var(--mute);font-weight:800;font-size:13px;text-align:center}
+.v1 .nm b{display:block;font-size:15px;line-height:1.25}.v1 .nm small{color:var(--mute);font-size:12px}
+.v1 .hb small{display:block;color:var(--mute);font-size:11px;margin-top:3px;text-align:right}
+.v1 .bar{height:6px;border-radius:3px;background:#e7efe9;overflow:hidden}.v1 .bar i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,var(--acc),var(--acc2))}
+.v1 .bar i.lo{background:linear-gradient(90deg,#e0a458,var(--org))}
+.v1 .pc{font-weight:800;font-size:17px;text-align:right}
+.v1leg{display:flex;gap:16px;flex-wrap:wrap;color:var(--mute);font-size:12px;margin-top:10px}.v1leg i{display:inline-block;width:18px;height:6px;border-radius:3px;vertical-align:2px;margin-right:6px;background:var(--acc)}.v1leg i.lo{background:var(--org)}
+
+/* 2: Bot-kort */
+.v2h{display:flex;justify-content:space-between;align-items:flex-end;gap:12px}.v2h h2{font-size:24px;font-weight:800}.v2h .sub{color:var(--mute);margin:2px 0 12px}
+.navs{display:flex;gap:8px;margin-bottom:14px}.nav{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:20px;font-weight:800;line-height:1;cursor:pointer}.nav:disabled{opacity:.35;cursor:default}
+.v2 .sc{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 16px;padding:4px 16px 30px;margin:0 -16px;scrollbar-width:none}.v2 .sc::-webkit-scrollbar{display:none}
+.v2 .bc{flex:0 0 186px;scroll-snap-align:start;padding:16px 16px 18px;border-top:6px solid var(--c);border-radius:22px;display:flex;flex-direction:column;box-shadow:0 8px 20px #0b4f3116}
+.v2 .bc .tp{display:flex;justify-content:space-between;align-items:flex-start}
+.v2 .bc .td{font-size:11px;font-weight:800;border-radius:99px;padding:3px 8px;background:#e3f4ea;color:#0b6b41;white-space:nowrap}.v2 .bc .td.off{background:#eef2ef;color:var(--mute)}
+.v2 .bc h3{font-size:16px;margin-top:12px;line-height:1.25}.v2 .bc .mk{color:var(--mute);font-size:12px}
+.v2 .bc .big{font-size:36px;font-weight:800;letter-spacing:-.02em;margin-top:auto;padding-top:12px;line-height:1.1}.v2 .bc .big .ny{font-size:13px;vertical-align:8px}
+.v2 .bc .rs{color:var(--mute);font-size:12px}
+
+/* 3: Bobler */
+.v3{padding:22px 20px 18px}
+.v3 .bub{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:14px 8px}
+.v3 .bb{border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px;padding:4px;border-radius:16px}
+.v3 .ring{width:74px;height:74px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--rc,var(--acc)) calc(var(--p)*1%),#e3ece6 0);transition:transform .15s}
+.v3 .ring .av{width:62px;height:62px;font-size:28px;box-shadow:0 0 0 3px #fff}
+.v3 .bb b{font-size:13px;margin-top:4px}.v3 .bb small{color:var(--mute);font-size:12px;font-weight:700}
+.v3 .bb:hover .ring{transform:scale(1.05)}.v3 .bb[aria-pressed=true]{background:#eef6f1}.v3 .bb[aria-pressed=true] b{color:#0b6b41}
+.v3 .info{margin-top:14px;padding:12px 16px;border-radius:16px;background:#f3f8f5;font-size:14px;min-height:48px}
+.v3 .info b{font-weight:800}
+
+/* 4: Dagens hold */
+.v4 .act{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.v4 .ab{padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+.v4 .ab .hd{display:flex;align-items:center;gap:12px}.v4 .ab .hd b{display:block;font-size:16px}.v4 .ab .hd small{color:var(--mute);font-size:12px}
+.v4 .ab .cnt{margin-left:auto;text-align:right;font-weight:800;font-size:24px;line-height:1}.v4 .ab .cnt small{display:block;font-size:11px;color:var(--mute);font-weight:600}
+.v4 .ab .bp{background:#f3f8f5;border-radius:14px;padding:10px 12px;font-size:13px}.v4 .ab .bp small{display:block;color:var(--mute);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.v4 .ab .bp b{font-size:15px}.v4 .ab .bp .od{float:right;font-weight:800;font-size:15px}
+.v4 .ab .rs{font-size:12px;color:var(--mute)}
+.v4 .off{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:14px;color:var(--mute);font-size:13px}
+.v4 .off span{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:99px;padding:3px 10px 3px 3px;font-weight:600;color:var(--ink);font-size:12px}
+.v4 .off span em{font-style:normal;color:var(--mute);font-weight:500}
+.v4 .none{padding:20px 22px}.v4 .none b{font-size:17px}.v4 .none p{color:var(--mute);font-size:14px;margin-top:2px}
+
+/* 5: Fold-ud */
+.v5{overflow:hidden}
+.v5 summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:16px;padding:14px 20px}.v5 summary::-webkit-details-marker{display:none}
+.v5 .stack{display:flex;flex:none}.v5 .stack .av{width:36px;height:36px;font-size:17px;box-shadow:0 0 0 3px #fff;margin-left:-9px}.v5 .stack .av:first-child{margin-left:0}
+.v5 .tx b{display:block;font-size:15px}.v5 .tx small{color:var(--mute);font-size:13px}
+.v5 .chev{margin-left:auto;flex:none;display:flex;align-items:center;gap:8px;font-weight:700;font-size:13px;color:var(--acc)}
+.v5 .chev:after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.v5[open] .chev:after{transform:translateY(2px) rotate(-135deg)}
+.v5 .tb{padding:0 20px 16px;border-top:1px solid var(--line)}
+.v5 .rw{display:grid;grid-template-columns:1fr 92px 92px 140px;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.v5 .rw.th{font-size:11px;font-weight:800;color:var(--mute);text-transform:uppercase;letter-spacing:.04em;padding:12px 0 8px}
+.v5 .rw .nm{display:flex;align-items:center;gap:10px}.v5 .rw .nm .av{width:32px;height:32px;font-size:16px}.v5 .rw .nm small{display:block;color:var(--mute);font-size:12px}
+.v5 .rw .n b{font-weight:800}.v5 .rw .n.up b{color:#0b6b38}.v5 .rw .n.dn b{color:#b35f0f}.v5 .rw .n small{color:var(--mute);font-size:12px;margin-left:4px}
+.v5 .bd{justify-self:start;font-size:12px;font-weight:800;border-radius:99px;padding:3px 10px}.v5 .bd.up{background:#d6f3e2;color:#0b6b38}.v5 .bd.dn{background:#fdebd6;color:#8a4a0c}.v5 .bd.nw{background:#eef2ef;color:var(--mute)}
+.v5 .note{color:var(--mute);font-size:12px;margin-top:10px}
+
+@media(max-width:720px){
+ .v1{columns:1;padding:4px 16px}.v1 .r{grid-template-columns:auto 1fr 60px;gap:2px 12px;padding:10px 0}.v1 .rk{display:none}.v1 .r>.av{grid-row:1/3}
+ .v1 .hb{grid-column:2/4;grid-row:2;display:flex;align-items:center;gap:10px}.v1 .hb .bar{flex:1}.v1 .hb small{margin:0;white-space:nowrap;text-align:left}.v1 .pc{grid-column:3;grid-row:1}
+ .navs{display:none}.v2 .bc{flex-basis:158px}
+ .v3{padding:16px 10px}.v3 .bub{grid-template-columns:repeat(3,1fr)}
+ .v4 .act{grid-template-columns:1fr}
+ .v5 summary{padding:12px 14px;gap:12px}.v5 .stack .av{width:30px;height:30px;font-size:14px;margin-left:-10px}.v5 .stack .av:nth-child(n+5){display:none}.v5 .chev span{display:none}
+ .v5 .tb{padding:0 14px 14px}.v5 .rw{grid-template-columns:1fr 64px 76px}.v5 .rw .bdc{display:none}.v5 .rw .n small{display:block;margin:0}
+}
+</style>
+</head>
+<body>
+<header class="gh"><div class="in">
+ <a class="bk" href="../">← Til forsiden</a>
+ <h1>5 bud på bot-sektionen</h1>
+ <p>Alle bruger de rigtige tal fra siden. Skift mellem fodbold og NBA for at se begge.</p>
+ <nav class="sw" aria-label="Vælg sport"><a href="?s=fodbold" data-s="fodbold">⚽ Fodbold</a><a href="?s=nba" data-s="nba">🏀 NBA</a></nav>
+</div></header>
+<main class="w">
+ <div class="ver"><div class="vl"><b>1</b><strong>Tabellen</strong><span>Alle bots i én tabel, bedst øverst. Grøn streg: botten rammer mindst så tit, som den selv regnede med. Orange: sjældnere.</span></div>
+  <section class="sec"><h2>Botterne bag spillene</h2><p class="sub">Hvor ofte deres spil er gået hjem, alle afgjorte spil talt med.</p><div class="card v1" id="v1"></div><div class="v1leg"><span><i></i>Rammer som forventet eller bedre</span><span><i class="lo"></i>Rammer sjældnere end forventet</span></div></section></div>
+
+ <div class="ver"><div class="vl"><b>2</b><strong>Bot-kort</strong><span>Et kort pr. bot, som man swiper igennem. Viser træfprocent og hvor mange spil hver bot har i dag.</span></div>
+  <section class="sec"><div class="v2h"><div><h2>Mød botterne</h2><p class="sub">Én bot pr. marked. Swipe for at se dem alle.</p></div><div class="navs"><button class="nav" aria-label="Tilbage" data-d="-1">‹</button><button class="nav" aria-label="Frem" data-d="1">›</button></div></div><div class="v2"><div class="sc" id="v2"></div></div></section></div>
+
+ <div class="ver"><div class="vl"><b>3</b><strong>Bobler</strong><span>Runde bots med en ring, der fyldes efter træfprocent. Tryk på en bot for at se mere. Fylder mindst af de store.</span></div>
+  <section class="sec"><h2>Botterne</h2><p class="sub">Ringen viser, hvor ofte deres spil er gået hjem.</p><div class="card v3"><div class="bub" id="v3"></div><p class="info" id="v3i" aria-live="polite"></p></div></section></div>
+
+ <div class="ver"><div class="vl"><b>4</b><strong>Dagens hold</strong><span>Viser de bots, der har spil i dag, med deres sikreste spil. De andre står som "holder fri".</span></div>
+  <section class="sec"><h2>Botterne i dag</h2><p class="sub" id="v4s"></p><div class="v4" id="v4"></div></section></div>
+
+ <div class="ver"><div class="vl"><b>5</b><strong>Fold-ud</strong><span>Én lille linje, der kan foldes ud til en tabel med ramt og forventet. Fylder næsten ingenting.</span></div>
+  <section class="sec"><details class="card v5" id="v5"></details></section></div>
+</main>
+<script src="core.js?v=20261222-7"></script>
+<script>
+// Frederik 22/12: 5 bud på bot-sektionen (forslag; forsiden er ikke ændret)
+const MK={hjorne:'Hjørnespark',resultat:'Resultat',mal:'Mål',skud:'Skud på mål',kort:'Kort',tackle:'Tacklinger',offside:'Offside',longshot:'Lange odds',chef:'Vælger de bedste',
+ point:'Point',rebound:'Rebounds',assist:'Assists',trepoint:'3-pointere',combo:'Point, rebounds og assists',forsvar:'Steals og blocks',handicap:'Handicap',total:'Kamptotal',vinder:'Kampvinder'};
+KK.load().then(d=>{
+ const{esc,dk}=KK;const $=i=>document.getElementById(i);const nba=d.sport=='nba';
+ document.querySelectorAll('.sw a').forEach(a=>a.classList.toggle('on',a.dataset.s==d.sport));
+ const rec=Object.fromEntries(d.bots.map(b=>[b.id,b]));
+ const ids=[...new Set([...d.roster.map(r=>r.id),...d.bots.map(b=>b.id)])];
+ const L=ids.map(id=>{const k=KK.bot({bot:id});const r=rec[id]||{n:0,w:0,pct:0,exp:0};
+   const tp=d.today.filter(p=>(p.bot||'chef')==id).sort((a,b)=>b.prob-a.prob);
+   return{id,name:k.name,first:k.name.split(/[- ]/).pop(),e:k.e,c:k.c=='#ffffff'?'#b9d6c5':k.c,mk:MK[id]||'',n:r.n,w:r.w,pct:r.pct,exp:r.exp,todayN:tp.length,best:tp[0]}})
+  .sort((a,b)=>(b.n>0)-(a.n>0)||b.pct-a.pct||b.n-a.n||b.todayN-a.todayN);
+ const av=(b,s)=>`<i class="av" style="--c:${b.c}${s?`;width:${s}px;height:${s}px;font-size:${Math.round(s*.48)}px`:''}" aria-hidden="true">${b.e}</i>`;
+ const ok=b=>b.pct>=b.exp;
+ const rs=b=>b.n?`${b.w} af ${b.n} ramt`:'Ingen afgjorte spil endnu';
+ const td=b=>b.todayN?`${b.todayN} spil i dag`:'Ingen spil i dag';
+
+ // 1: Tabellen
+ $('v1').innerHTML=L.map((b,i)=>`<div class="r"><span class="rk">${b.n?i+1:''}</span>${av(b,38)}<div class="nm"><b>${b.name}</b><small>${b.mk}</small></div>
+  <div class="hb">${b.n?`<div class="bar"><i class="${ok(b)?'':'lo'}" style="width:${b.pct}%"></i></div>`:''}<small>${b.n?rs(b):td(b)}</small></div><b class="pc">${b.n?b.pct+' %':'<span class="ny">Ny</span>'}</b></div>`).join('');
+
+ // 2: Bot-kort
+ $('v2').innerHTML=L.map(b=>`<article class="card bc" style="--c:${b.c}"><div class="tp">${av(b,52)}<span class="td ${b.todayN?'':'off'}">${b.todayN?b.todayN+' i dag':'Fri i dag'}</span></div>
+  <h3>${b.name}</h3><div class="mk">${b.mk}</div><div class="big">${b.n?b.pct+' %':'<span class="ny">Ny bot</span>'}</div><div class="rs">${rs(b)}</div></article>`).join('');
+ const nv=[...document.querySelectorAll('.navs .nav')],sc=$('v2');nv.forEach(x=>x.onclick=()=>sc.scrollBy({left:+x.dataset.d*400,behavior:'smooth'}));
+ const upd=()=>{nv[0].disabled=sc.scrollLeft<5;nv[1].disabled=sc.scrollLeft+sc.clientWidth>=sc.scrollWidth-5};sc.addEventListener('scroll',upd,{passive:true});upd();
+
+ // 3: Bobler
+ $('v3').innerHTML=L.map((b,i)=>`<button class="bb" data-i="${i}" aria-pressed="false"><span class="ring" style="--p:${b.n?b.pct:0};--rc:${b.n&&!ok(b)?'var(--org)':'var(--acc)'}">${av(b)}</span><b>${b.first}</b><small>${b.n?b.pct+' %':'ny'}</small></button>`).join('');
+ const v3=i=>{const b=L[i];document.querySelectorAll('.v3 .bb').forEach(x=>x.setAttribute('aria-pressed',x.dataset.i==i));
+  $('v3i').innerHTML=`${b.e} <b>${b.name}</b> spiller på ${b.mk.toLowerCase()}. `+(b.n?`${b.w} af ${b.n} spil er gået hjem (${b.pct} %). Den regnede selv med ${b.exp} %.`:'Den er ny og har ingen afgjorte spil endnu.')+` ${td(b)}.`};
+ document.querySelectorAll('.v3 .bb').forEach(x=>x.onclick=()=>v3(+x.dataset.i));v3(0);
+
+ // 4: Dagens hold
+ const act=L.filter(b=>b.todayN).sort((a,b)=>b.todayN-a.todayN),off=L.filter(b=>!b.todayN);
+ $('v4s').textContent=act.length?`${act.length} af ${L.length} bots har fundet spil i dag.`:'Ingen af botterne har spil i dag.';
+ $('v4').innerHTML=(act.length?`<div class="act">${act.map(b=>`<article class="card ab"><div class="hd">${av(b,44)}<div><b>${b.name}</b><small>${b.mk}</small></div><div class="cnt">${b.todayN}<small>spil i dag</small></div></div>
+  ${b.best?`<div class="bp"><small>Sikreste spil</small><span class="od">${dk(b.best.odds)}</span><b>${esc(b.best.sel)}</b><br>${esc(b.best.match)} · ${KK.pct(b.best)} chance</div>`:''}
+  <div class="rs">${b.n?`Indtil nu: ${b.pct} % ramt (${b.w} af ${b.n})`:'Ny bot: ingen afgjorte spil endnu'}</div></article>`).join('')}</div>`
+  :`<div class="card none"><b>${nba?'Ingen NBA-kampe i dag':'Ingen kampe i dag'}, så botterne holder fri.</b><p>De regner igen aftenen før næste kampdag.</p></div>`)
+  +(off.length?`<div class="off">${act.length?'Holder fri i dag:':'Sådan har de ramt indtil nu:'} ${off.map(b=>`<span>${av(b,24)}${b.first} <em>${b.n?b.pct+' %':'ny'}</em></span>`).join('')}</div>`:'');
+
+ // 5: Fold-ud
+ const best=L.find(b=>b.n);
+ $('v5').innerHTML=`<summary><span class="stack">${L.map(b=>av(b)).join('')}</span><span class="tx"><b>${L.length} bots regner på hver kamp</b><small>${best?`Bedst lige nu: ${best.name}, ${best.pct} % ramt`:'Alle er nye. De første resultater kommer, når kampene er spillet.'}</small></span><span class="chev"><span id="v5l">Se botterne</span></span></summary>
+  <div class="tb"><div class="rw th"><span>Bot</span><span>Ramt</span><span>Forventet</span><span class="bdc"></span></div>
+  ${L.map(b=>`<div class="rw"><div class="nm">${av(b)}<div><b>${b.name}</b><small>${b.mk}</small></div></div><div class="n ${b.n?(ok(b)?'up':'dn'):''}">${b.n?`<b>${b.pct} %</b><small>${b.w}/${b.n}</small>`:'–'}</div><div class="n">${b.n?b.exp+' %':'–'}</div>
+   <span class="bdc">${b.n?`<span class="bd ${ok(b)?'up':'dn'}">${b.pct>b.exp?'Over forventet':b.pct==b.exp?'Som forventet':'Under forventet'}</span>`:'<span class="bd nw">Ny</span>'}</span></div>`).join('')}
+  <p class="note">Forventet er den gennemsnitlige chance, botten selv gav sine spil. Rammer den oftere, er den bedre, end den selv troede.</p></div>`;
+ $('v5').addEventListener('toggle',()=>{$('v5l').textContent=$('v5').open?'Skjul':'Se botterne'});
+});
+</script>
+</body>
+</html>
