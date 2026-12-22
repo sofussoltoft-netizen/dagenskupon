@@ -1,7 +1,7 @@
 /* Lyskaster-stilen (design 19) i 5 farver. Hver lysN.html sætter window.T før denne fil. */
 (function(){
 const T=Object.assign({acc:'#7dffb2',acc2:'#ffd60a',ink:'#fff',mute:'#b9d4c6',bg:'#030814',ground:'#0f5a32',ground2:'#06281a',glass1:'#ffffff1c',glass2:'#ffffff08',line:'#ffffff2a',beam:'#fff6',onAcc:'#04140b',font:'Sora',title:'Aftenens 3 sikreste',rank:false,snow:false,grid:false,light:false},window.T||{});
-document.head.insertAdjacentHTML('beforeend',`<link href="https://fonts.googleapis.com/css2?family=${T.font.replace(/ /g,'+')}:wght@400;600;800&display=swap" rel="stylesheet"><style>
+document.head.insertAdjacentHTML('beforeend',`<link href="https://fonts.googleapis.com/css2?family=${T.font.replace(/ /g,'+')}:wght@400;600;800${T.hfont?'&family='+T.hfont.replace(/ /g,'+')+':wght@600;800':''}&display=swap" rel="stylesheet"><style>
 *{box-sizing:border-box}body{margin:0;color:${T.ink};font:15px/1.5 "${T.font}",system-ui,sans-serif;min-height:100vh;background:${T.bg};overflow-x:hidden}
 a{color:inherit}h1,h2,h3{margin:0}
 .sky{position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 120%,${T.ground} 0,${T.ground2} 30%,${T.bg} 65%)}
@@ -41,8 +41,10 @@ details.why dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:0
 .kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}.kpi div{padding:16px;text-align:center}.kpi b{display:block;font-size:32px;font-weight:800;color:${T.acc}}.kpi span{color:${T.mute};font-size:13px}
 .rg{color:${T.mute};font-size:12px;margin-top:20px}
 @media(max-width:820px){.three,.row2,.kpi{grid-template-columns:1fr}}
+${T.rank?'.c h3,.c .lg{padding-right:58px}':''}
+${T.css||''}
 </style>`);
-document.body.innerHTML=`<div class="sky">${T.light?'':'<div class="beam a"></div><div class="beam b"></div>'}${T.grid?'<div class="grid"></div>':'<div class="stand"></div>'}${T.snow?'<div class="snow">'+Array.from({length:40},(_,i)=>`<i style="left:${(i*37)%100}%;animation-duration:${6+(i%7)}s;animation-delay:-${i%9}s;opacity:${.3+(i%5)/10}"></i>`).join('')+'</div>':''}</div>
+document.body.innerHTML=`<div class="sky">${T.sky||''}${T.light?'':'<div class="beam a"></div><div class="beam b"></div>'}${T.grid?'<div class="grid"></div>':'<div class="stand"></div>'}${T.snow?'<div class="snow">'+Array.from({length:40},(_,i)=>`<i style="left:${(i*37)%100}%;animation-duration:${6+(i%7)}s;animation-delay:-${i%9}s;opacity:${.3+(i%5)/10}"></i>`).join('')+'</div>':''}</div>
 <div class="w"><div class="hd"><b>Kupon <span>Klubben</span></b><span class="age">18+</span></div><nav class="days" id="days"></nav>
 <div class="hero"><h1>${T.title}</h1><p id="hp"></p></div><div class="three" id="three"></div>
 <div class="row2"><div class="glass list" id="list"></div><div class="glass kup" id="kup"></div></div><div class="kpi" id="kpi"></div><div class="rg" id="rg"></div></div>`;
