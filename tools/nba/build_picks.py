@@ -1,0 +1,228 @@
+"""Byg NBA-spil til Kupon Klubben ud fra bet365's NBA-tabeller (22/12).
+Brug: python3 -I tools/nba/build_picks.py <parquet-mappe> <bet365-mappe> [--injuries fil] [--write data/picks.json]
+bet365-mappen har én fil pr. marked (point.txt, rebounds.txt, assists.txt, threes.txt, pra.txt, pr.txt, pa.txt, steals.txt, blocks.txt):
+  kamp#kamp...; kamp = "TOR Raptors @ WAS Wizards~Ons 23 dec 01:10~række;række"; række = "Navn|last5 (a.b.c.d.e)|k:odds,k:odds".
+Skadeliste (valgfri): én linje pr. spiller "Navn|status|Hold" (status out/doubtful/questionable). De får ingen spil.
+Kamplinjer (valgfri, --games fil): kamp#kamp; kamp = "Ons 23 dec|01:10|TOR Raptors|WAS Wizards|+1.5:1.86|-1.5:1.96|O 220.5:1.86|U 220.5:1.95|1.92|1.89"
+  (ude-hold først, som bet365 viser dem: handicap ude/hjemme, total over/under, vinder ude/hjemme).
+"""
+import sys, os, re, json, unicodedata, datetime as dt
+import numpy as np, pandas as pd
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import model as M, features as F
+
+MK = {  # fil -> (stat, bot, markedsnavn hos bet365, ord i spillet)
+    'point': ('points', 'point', 'Point', 'point'), 'rebounds': ('rebounds', 'rebound', 'Rebounds', 'rebounds'),
+    'assists': ('assists', 'assist', 'Assists', 'assists'), 'threes': ('threes', 'trepoint', '3-point scoret', 'trepoint'),
+    'pra': ('pra', 'combo', 'Point, assists & rebounds', 'point, assists & rebounds'), 'pr': ('pr', 'combo', 'Point & rebounds', 'point & rebounds'),
+    'pa': ('pa', 'combo', 'Point & assists', 'point & assists'), 'steals': ('steals', 'forsvar', 'Steals', 'steals'),
+    'blocks': ('blocks', 'forsvar', 'Blocks', 'blocks')}
+DA_MON = {'jan': 1, 'feb': 2, 'mar': 3, 'apr': 4, 'maj': 5, 'jun': 6, 'jul': 7, 'aug': 8, 'sep': 9, 'okt': 10, 'nov': 11, 'dec': 12}
+MARGIN = 1.06   # bet365's avance på ensidede spillerspil (samme som fodbold)
+GL = {'spread': ('handicap', 'Handicap', 'Handicap-Hans'), 'total': ('total', 'Kamptotal', 'Total-Tine'),
+      'ml': ('vinder', 'Vinder (inkl. forlænget spilletid)', 'Vinder-Vera')}
+
+
+def game_lines(path, year, inj_team):
+    """Kamplinjer: chancen er bet365's egen pris uden avance (ingen model slår bet365 på hovedmarkederne, jf. fodbold-testen)."""
+    picks = []
+    for g in filter(None, open(path).read().strip().split('#')):
+        day, tm, a, h, sa, sh, ov, un, ma, mh = g.split('|')
+        away, home = ' '.join(a.split()[1:]), ' '.join(h.split()[1:])
+        t, night, usd = kickoff(f'{day} {tm}', year)
+        match = f'{away} @ {home}'
+        inj = '; '.join(f"{tn} mangler {', '.join(inj_team[tn])}" for tn in (away, home) if inj_team.get(tn))
+        base = dict(date=str(usd), league='NBA', match=match, time=t.strftime('%H:%M'), night=bool(night), ts=int(t.timestamp() * 1000),
+                    conf='Mellem', status='open', pick=False, value=False)
+        sides = {'spread': ((f'{away} {sa.split(":")[0]}', float(sa.split(':')[1])), (f'{home} {sh.split(":")[0]}', float(sh.split(':')[1]))),
+                 'total': ((f'Over {ov.split(":")[0][2:]} point', float(ov.split(':')[1])), (f'Under {un.split(":")[0][2:]} point', float(un.split(':')[1]))),
+                 'ml': ((f'{away} vinder', float(ma)), (f'{home} vinder', float(mh)))}
+        for kind, ((s1, o1), (s2, o2)) in sides.items():
+            q1, q2 = 1 / o1, 1 / o2
+            for sel, o, p, so, oo in ((s1, o1, q1 / (q1 + q2), s2, o2), (s2, o2, q2 / (q1 + q2), s1, o1)):
+                if not (p >= 0.60 and 1.15 <= o <= 2.20): continue
+                bot, mkt, bname = GL[kind]
+                why = (f"bet365 giver {sel} til {o:.2f} og {so} til {oo:.2f}. Uden bet365's avance svarer det til {100 * p:.0f} % for {sel}. "
+                       f"Kamplinjer i NBA er meget præcist prissat, så {bname} bruger bet365's egen chance i stedet for at gætte bedre end markedet. "
+                       + (f"Skader: {inj}." if inj else ''))
+                pid = re.sub(r'[^a-z0-9]+', '-', f'{usd}-nba-{away}-{home}-{kind}-{sel}'.lower())
+                picks.append(dict(base, id=pid, bot=bot, mkt=mkt, sel=sel, odds=o, prob=round(100 * p, 1), model=round(100 * p, 1), why=why))
+    return picks
+
+
+W_MODEL = 0.5   # chance = halvt model, halvt bet365 (uden avance), indtil NBA-bottene har vist sig live
+RET = [(1, 2, 0.91), (3, 6, 0.90), (7, 999, 0.86)]  # backtest 22/12: 1. kamp efter fravær giver 9-14 % færre point end ventet (2. kamp normal)
+F_ABSENT = 0.2  # backtest 22/12: spillere får ca. 20 % af de minutter, nye skadede holdkammerater efterlader (+2 min ved 40+ min savnet)
+
+
+def norm(s):
+    s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
+    s = re.sub(r"[^a-z ]", '', s.replace('-', ' '))
+    return ' '.join(w for w in s.split() if w not in ('jr', 'sr', 'ii', 'iii', 'iv'))
+
+
+def parse_b365(folder):
+    games = {}
+    for f, (stat, bot, mname, word) in MK.items():
+        p = os.path.join(folder, f + '.txt')
+        if not os.path.exists(p): continue
+        txt = open(p).read().strip()
+        for g in filter(None, txt.split('#')):
+            title, when, rows = g.split('~', 2)
+            gm = games.setdefault(title, {'title': title, 'when': when, 'lines': []})
+            for r in filter(None, rows.split(';')):
+                nm, l5, ls = r.split('|')
+                for kv in filter(None, ls.split(',')):
+                    k, o = kv.split(':')
+                    gm['lines'].append({'file': f, 'stat': stat, 'bot': bot, 'mkt': mname, 'word': word, 'name': nm, 'l5': l5, 'k': int(k), 'odds': float(o)})
+    return list(games.values())
+
+
+def kickoff(when, year):
+    # "Ons 23 dec 01:10" (dansk tid)
+    m = re.search(r'(\d{1,2})\s+([a-zæøå]{3})\w*\s+(\d{1,2}):(\d{2})', when.lower())
+    d, mon, hh, mm = int(m.group(1)), DA_MON[m.group(2)], int(m.group(3)), int(m.group(4))
+    t = pd.Timestamp(year=year, month=mon, day=d, hour=hh, minute=mm, tz='Europe/Copenhagen')
+    night = hh < 12
+    us_date = (t - pd.Timedelta(days=1)).date() if night else t.date()
+    return t, night, us_date
+
+
+def main(argv):
+    src, b365 = argv[0], argv[1]
+    inj = argv[argv.index('--injuries') + 1] if '--injuries' in argv else None
+    out = argv[argv.index('--write') + 1] if '--write' in argv else None
+    year = int(argv[argv.index('--year') + 1]) if '--year' in argv else dt.date.today().year
+    prm = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'params.json')))
+    out_names, out_only, inj_team = set(), set(), {}
+    if inj and os.path.exists(inj):
+        for line in open(inj):
+            if '|' in line:
+                nm, st, *tm_ = line.strip().split('|')
+                if tm_ and st.lower() in ('out', 'ude'): inj_team.setdefault(tm_[0], []).append(nm)
+                if st.lower() in ('out', 'doubtful', 'questionable', 'ude', 'tvivlsom'): out_names.add(norm(nm))
+                if st.lower() in ('out', 'ude'): out_only.add(norm(nm))
+    d = F.load(src, [2025, 2026, 2027])
+    cur = d[d.season == d.season.max()]
+    last = cur.sort_values('ts').groupby('athlete_id').tail(1)
+    teams = cur.groupby('team_name')['team_id'].first().to_dict()
+    games = parse_b365(b365)
+    glp = game_lines(argv[argv.index('--games') + 1], year, inj_team) if '--games' in argv else []
+    fut, meta = [], {}
+    for gi, g in enumerate(games):
+        away_t, home_t = [' '.join(x.strip().split()[1:]) for x in g['title'].split('@')]
+        t, night, usd = kickoff(g['when'], year)
+        ha = {teams[away_t]: 'away', teams[home_t]: 'home'}
+        opp = {teams[away_t]: teams[home_t], teams[home_t]: teams[away_t]}
+        cand = last[last.team_id.isin(ha)]
+        gid = f'F{gi}'
+        meta[gid] = dict(match=f'{away_t} @ {home_t}', time=t.strftime('%H:%M'), night=bool(night), ts=int(t.timestamp() * 1000), date=str(usd),
+                         home=home_t, away=away_t)
+        for nm in sorted({l['name'] for l in g['lines']}):
+            n = norm(nm)
+            hit = cand[cand.athlete_display_name.map(norm) == n]
+            if hit.empty:  # efternavn + første bogstav
+                ln = n.split()[-1]; fi = n[0]
+                hit = cand[cand.athlete_display_name.map(lambda s: norm(s).split()[-1] == ln and norm(s)[0] == fi)]
+            if len(hit) != 1:
+                print('  ingen sikker match for', nm, 'i', g['title']); continue
+            r = hit.iloc[0].copy()
+            r['game_id'] = gid; r['ts'] = t.tz_convert('UTC'); r['gdate'] = pd.Timestamp(usd); r['game_date'] = usd
+            r['opponent_team_id'] = opp[r.team_id]; r['home'] = int(ha[r.team_id] == 'home')
+            for s in F.STATS: r[s] = np.nan
+            r['minutes'] = np.nan; r['b365name'] = nm
+            fut.append(r)
+    if not fut: print('ingen spillere'); return glp
+    F_ = pd.DataFrame(fut)
+    allr = pd.concat([d.assign(b365name=None), F_], ignore_index=True)
+    allr['played'] = allr['played'].astype(bool) | allr['b365name'].notna()
+    feat = F.player_features(allr)
+    feat = feat[feat.b365name.notna()].copy()
+    feat['pg'] = feat['athlete_position_abbreviation'].map(M.pos_group)
+    for c, parts in M.COMBOS.items(): pass
+    mus = {s: M.mu(feat, s, prm['minutes'], prm['stats'], prm['league']).values for s in M.BASE + list(M.COMBOS)}
+    mins = M.minutes_hat(feat, prm['minutes']).values
+    # nye fravær: spillere der er meldt ude i aften, men spillede mindst 15 min i holdets seneste kamp
+    lastgame = cur.sort_values('ts').groupby('team_id')['game_id'].last()
+    lg = cur[cur.game_id.isin(lastgame.values) & cur.played]
+    missmin = {}
+    for r in lg.itertuples():
+        if lastgame.get(r.team_id) == r.game_id and norm(r.athlete_display_name) in out_only and r.minutes >= 15:
+            missmin[r.team_id] = missmin.get(r.team_id, 0) + r.minutes
+    # første kamp efter fravær: hvor mange af holdets kampe har spilleren misset lige før i aften?
+    tg = cur[['team_id', 'game_id', 'ts']].drop_duplicates(['team_id', 'game_id']).sort_values('ts')
+    tg['tgn'] = tg.groupby('team_id').cumcount()
+    tgl = tg.groupby('team_id')['tgn'].max().to_dict()
+    pl = cur[cur.played].merge(tg[['team_id', 'game_id', 'tgn']], on=['team_id', 'game_id']).sort_values('ts')
+    plast = pl.groupby('athlete_id').tail(1).set_index('athlete_id')
+    gaps = np.array([int(tgl[r.team_id] - plast.loc[r.athlete_id, 'tgn']) if r.athlete_id in plast.index and plast.loc[r.athlete_id, 'team_id'] == r.team_id else 0
+                     for r in feat.itertuples()])
+    retf = np.array([next((f_ for lo, hi, f_ in RET if lo <= g <= hi), 1.0) for g in gaps])
+    mins = mins * retf
+    for s_ in mus: mus[s_] = mus[s_] * retf
+    feat['mh'] = mins
+    avail = feat[~feat.b365name.map(norm).isin(out_names)]
+    tot = avail.groupby(['game_id', 'team_id'])['mh'].sum().to_dict()
+    boost = np.array([1 + F_ABSENT * missmin.get(r.team_id, 0) * (r.mh / max(tot.get((r.game_id, r.team_id), 1), 1)) / max(r.mh, 1)
+                      for r in feat.itertuples()])
+    mins = mins * boost
+    for s_ in mus: mus[s_] = mus[s_] * boost
+    dk1 = lambda x: f'{x:.1f}'.replace('.', ',')
+    idx = {(r.game_id, r.b365name): i for i, r in enumerate(feat.itertuples())}
+    picks = []
+    for gi, g in enumerate(games):
+        gid = f'F{gi}'; mt = meta[gid]
+        for l in g['lines']:
+            i = idx.get((gid, l['name']))
+            if i is None: continue
+            f = feat.iloc[i]
+            if norm(l['name']) in out_names: continue
+            m = mus[l['stat']][i]
+            pm = float(M.p_atleast(l['stat'], l['k'], np.array([m]), prm['dist'][l['stat']])[0])
+            pmk = 1 / (l['odds'] * MARGIN)
+            prob = W_MODEL * pm + (1 - W_MODEL) * pmk
+            if not (prob >= 0.60 and 1.15 <= l['odds'] <= 2.20): continue
+            st = l['stat']; base = M.COMBOS.get(st, [st])
+            gp = int(f.gp); avg = sum(f[f'{b}_cum'] for b in base) / max(gp, 1); mpg = f.min_cum / max(gp, 1)
+            l10 = sum(f[f'{b}_l10'] for b in base) / max(f.gp_l10, 1) if f.gp_l10 == f.gp_l10 else avg
+            oppn = mt['home'] if f.home == 0 else mt['away']
+            oa = [f[f'alc_{b}'] / f[f'cum_{b}'] for b in base if f[f'cum_{b}'] == f[f'cum_{b}']]
+            opp_txt = f'{oppn} giver {"" if not oa else ("%+d %%" % round(100 * (np.mean(oa) - 1)))} i forhold til ligasnittet' if oa else ''
+            word = l['word']
+            gap = gaps[i]
+            why = (f"{l['name']} har snittet {dk1(avg)} {word} på {mpg:.0f} minutter i {gp} kampe i år og {dk1(l10)} i de sidste {int(f.gp_l10 or 0)}. "
+                   f"Sidste 5 hos bet365 (nyeste sidst): {l['l5'].replace('.', ', ')}. "
+                   + (f"Han har ikke spillet i holdets sidste {gap} kamp{'e' if gap > 1 else ''}, og i første kamp tilbage scorer spillere i vores test ca. {round(100 * (1 - retf[i]))} % mindre end normalt, så det er trukket fra. " if gap else '')
+                   + f"Vi forventer ca. {mins[i]:.0f} minutter og {dk1(m)} {word} i nat. "
+                   + (f"{opp_txt}. " if opp_txt else '') + ("Holdet spiller to dage i træk. " if f.rest == 1 else '')
+                   + (f"Holdet mangler i nat spillere, der stod for {missmin[f.team_id]:.0f} minutter i sidste kamp, så der er mere spilletid at hente. " if missmin.get(f.team_id) else '')
+                   + f"Modellen giver {100 * pm:.0f} % for {l['k']}+, bet365's pris svarer til {100 * pmk:.0f} %.")
+            pid = re.sub(r'[^a-z0-9]+', '-', f"{mt['date']}-nba-{mt['away']}-{mt['home']}-{l['file']}-{l['name']}-{l['k']}".lower())
+            picks.append(dict(id=pid, date=mt['date'], league='NBA', match=mt['match'], time=mt['time'], night=mt['night'], ts=mt['ts'],
+                              bot=l['bot'], mkt=l['mkt'], sel=f"{l['name']} {l['k']}+ {word}", odds=l['odds'], prob=round(100 * prob, 1),
+                              model=round(100 * pm, 1), conf='Mellem', status='open', pick=False, value=False, why=why))
+    # pick (Chef-Bent for NBA): det sikreste spil pr. kamp med odds 1,20-1,60, mindst 70 % og fair pris
+    for m in {p['match'] for p in picks}:
+        c = [p for p in picks if p['match'] == m and 1.2 <= p['odds'] <= 1.6 and p['prob'] >= 70 and p['prob'] / 100 * p['odds'] >= 0.99]
+        if c: max(c, key=lambda p: p['prob'])['pick'] = True
+    if missmin: print('  nye fravær (min):', {k: round(v) for k, v in missmin.items()})
+    days = {m['date'] for m in meta.values()}
+    return picks + [p for p in glp if p['date'] in days]  # kamplinjer kun for de dage, hvor spillerspillene også er læst
+
+
+if __name__ == '__main__':
+    P = main(sys.argv[1:])
+    print(len(P), 'spil')
+    for p in sorted(P, key=lambda x: -x['prob'])[:25]:
+        print(f"{p['prob']:5.1f} (model {p['model']:5.1f}) {p['odds']:.2f} edge {100*(p['prob']/100*p['odds']-1):+5.1f}% | {p['match']} | {p['sel']}{'  <- PICK' if p['pick'] else ''}")
+    if '--write' in sys.argv:
+        fpath = sys.argv[sys.argv.index('--write') + 1]
+        old = json.load(open(fpath))
+        now = int(dt.datetime.now().timestamp() * 1000)
+        prev = {x['id']: x for x in old}
+        for p in P: p.update(book='bet365', n=1, stake=1, createdAt=prev.get(p['id'], {}).get('createdAt', now))
+        # åbne NBA-spil i de kampe, der er læst igen, erstattes helt (så gamle linjer, som bet365 har fjernet, ikke bliver hængende)
+        redo = {(p['date'], p['match']) for p in P}
+        new = [x for x in old if not (x.get('league') == 'NBA' and (x['date'], x['match']) in redo and x.get('status') == 'open')] + P
+        json.dump(new, open(fpath, 'w'), ensure_ascii=False, indent=0)
+        print('skrev', len(P), 'NBA-spil til', fpath)

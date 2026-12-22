@@ -44,7 +44,7 @@ function compute(all,date){
   let k2=add(add([],safeP.slice(0,1)),[...mix,...safeP.slice(1)],2.5);
   if(k1.length==k2.length&&k1.every(p=>k2.includes(p)))k2=[];
   // stor sikker kupon: de sikreste spil fra alle kampe, ingen vinduer (højst ét spil pr. hold pr. marked)
-  const big=[];const key=p=>{const m=p.sel.match(/^(.*?)\s*(over|under)/i);return p.match+'|'+p.mkt+'|'+(m?m[1].trim().toLowerCase():p.sel)};
+  const big=[];const key=p=>{const m=p.sel.match(/^(.*?)\s*(over|under|\d+\+)/i);return p.match+'|'+p.mkt+'|'+(m?m[1].trim().toLowerCase():p.sel)};
   for(const p of today.filter(p=>p.prob>=70&&p.odds>=1.15&&p.odds<=1.7).sort((a,b)=>b.prob-a.prob)){if(big.length>=8)break;if(big.some(x=>key(x)==key(p)))continue;big.push(p)}
   const rest=today.filter(p=>!top.some(t=>t.id==p.id)&&!mix.includes(p)).sort((a,b)=>b.prob-a.prob);
   const kick=tm(today.slice().sort(byTime)[0]||{});
