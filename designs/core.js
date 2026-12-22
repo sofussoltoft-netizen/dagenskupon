@@ -57,7 +57,7 @@ function weekKup(all,locks){const T=ymd(new Date());const L=all.filter(p=>LEAGUE
   if(!ws){const n=wkStart(T);const d=pd(n);if(L.some(p=>wkStart(p.date)==n))d.setDate(d.getDate()+7);return{start:ymd(d),end:wkEnd(ymd(d)),legs:[],locked:false,days:[]}}
   const W=L.filter(p=>wkStart(p.date)==ws);let legs=[];const lock=locks&&locks[ws];
   if(lock)legs=lock.map(id=>W.find(p=>p.id==id)).filter(Boolean);
-  else{for(const p of W.filter(p=>p.prob>=70&&p.odds>=1.2&&p.odds<=1.6&&edge(p)>=-0.07).sort((a,b)=>safeRank(b)-safeRank(a))){if(legs.length>=6)break;if(!sameMatch(legs,p))legs.push(p)}}
+  else{const ep=p=>p.model!=null?Math.min(p.prob,p.model):p.prob;const sr=p=>ep(p)+50*Math.min(edge(p),0.05);for(const p of W.filter(p=>ep(p)>=70&&p.odds>=1.2&&p.odds<=1.6&&edge(p)>=-0.07).sort((a,b)=>sr(b)-sr(a))){if(legs.length>=6)break;if(!sameMatch(legs,p))legs.push(p)}}
   legs.sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
   return{start:ws,end:wkEnd(ws),legs,fair:legs.every(p=>edge(p)>=-0.01),locked:!!lock,days:[...new Set(W.map(p=>p.date))].sort()}}
 function kStatus(l){if(!l.length)return'';if(l.some(p=>p.status=='lost'))return'lost';if(l.every(p=>p.status=='won'||p.status=='void'))return'won';return'open'}
