@@ -78,6 +78,8 @@ footer{margin-top:30px;padding:20px 16px 34px;background:#0a4f31;color:#cdeedb;f
   <section class="card pad sm"><h2 id="mixH">Flere sikre spil</h2><p class="sub">Mindst 65 % chance og fair pris. Ét spil pr. kamp.</p><div id="mix"></div></section>
   <section class="card pad sm" id="kupBox"><h2>Dagens kuponer</h2><div class="tabs" id="tabs"></div><p class="kdesc" id="kdesc"></p><div id="legs"></div></section>
  </div>
+ <section class="card pad sm" id="wkBox" style="margin-top:16px"><h2>Ugens kupon</h2><p class="sub" id="wkSub"></p><div id="wkLegs"></div></section>
+
  <section class="sec"><h2>Vores resultater</h2><p class="sub">Kun de sikre spil tæller. Alle afgjorte spil er med, også de tabte.</p>
   <div class="kpi" id="kpi"></div><div class="strip" id="strip"></div></section>
  <section class="sec sm"><h2>Andre spil i dag</h2><p class="sub">Resten af dagens spil. Tryk "Hvorfor?" for at se begrundelsen.</p>
@@ -115,6 +117,13 @@ const drawK=()=>{if(!K.length){$('kupBox').innerHTML='<h2>Dagens kuponer</h2><p 
  `<div class="tot"><div><b>${dk(KK.kOdds(l))}</b><br><small>ca. ${Math.round(KK.kProb(l)*100)} % chance · 10 kr giver ${dk(10*KK.kOdds(l),0)} kr</small>${s=='won'||s=='lost'?`<div class="st ${s}">${s=='won'?'✓ Kuponen gik hjem':'✗ Kuponen tabte'}</div>`:''}</div><button class="cp" id="cp">Kopiér</button></div><p class="kdesc">Kopiér og byg den under "Byg væddemål" hos bet365.</p>`;
  $('cp').onclick=e=>KK.copy(l,e.target)};
 $('tabs').onclick=e=>{const b=e.target.closest('button');if(b){cur=+b.dataset.i;drawK()}};drawK();
+// ugens kupon
+{const w=d.week;const span=`${KK.dayName(w.start).split(' ').slice(0,3).join(' ')} – ${KK.dayName(w.end).split(' ').slice(0,3).join(' ')}`;
+ if(w.legs.length<3){$('wkSub').textContent=span;$('wkLegs').innerHTML=`<p class="empty">Ugens kupon kommer, så snart vi har regnet ugens kampe igennem. Den samler ugens sikreste spil fra alle dage i én kupon.</p>`}
+ else{const s=KK.kStatus(w.legs);$('wkSub').textContent=`${span}. De ${w.legs.length} sikreste spil fra hele ugen, ét pr. kamp, alle til fair pris. ${w.locked?'Kuponen er låst.':'Foreløbig: den kan ændre sig, indtil den låses før første kamp.'}`;
+ $('wkLegs').innerHTML=w.legs.map(p=>`<div class="leg"><div class="t"><span>${esc(KK.b365(p))}<small style="display:block;color:var(--mute)">${esc(KK.shortDay(p.date))} ${esc(p.time)} · ${esc(p.match)} · ${KK.pct(p)}</small></span><b>${dk(p.odds)} ${p.status=='won'?'✓':p.status=='lost'?'✗':''}</b></div>${warn(p)}${why(p)}</div>`).join('')+
+ `<div class="tot"><div><b>${dk(KK.kOdds(w.legs))}</b><br><small>ca. ${Math.round(KK.kProb(w.legs)*100)} % chance · 10 kr giver ${dk(10*KK.kOdds(w.legs),0)} kr</small>${s=='won'||s=='lost'?`<div class="st ${s}">${s=='won'?'✓ Ugens kupon gik hjem':'✗ Ugens kupon tabte'}</div>`:''}</div><button class="cp" id="wkCp">Kopiér</button></div><p class="kdesc">Spillene ligger på forskellige dage, så læg dem som en almindelig kombination (ikke "Byg væddemål") før første kamp.</p>`;
+ $('wkCp').onclick=e=>KK.copy(w.legs,e.target)}}
 $('kpi').innerHTML=`<div class="card"><b>${d.safeAll.w}/${d.safeAll.n}</b><span>De 3 sikreste gik hjem (${d.safeAll.pct} %)</span></div><div class="card"><b>${d.mixAll.n?d.mixAll.pct+' %':'–'}</b><span>Sikre spil ramt (${d.mixAll.w}/${d.mixAll.n})</span></div><div class="card"><b>${d.trygW}/${d.trygN}</b><span>Dage hvor den trygge kupon gik hjem</span></div>`;
 $('strip').innerHTML=d.hist.slice(-10).map(h=>`<i class="${h.tryg}">${KK.shortDay(h.date)} ${h.tryg=='won'?'✓':h.tryg=='lost'?'✗':'·'}</i>`).join('');
 // andre spil
