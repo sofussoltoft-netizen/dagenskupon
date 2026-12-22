@@ -2,8 +2,16 @@
    Samme regler som forsiden: 3 sikreste, op til 6 bedste sikre spil, tryg + balance-kupon.
    Værdi-spil måles ikke længere og vises ikke. */
 (function(){
-const BOTS={hjorne:['Hjørne-Henning','🚩','#8fd3ff'],resultat:['Resultat-Rikke','🏆','#ffd60a'],mal:['Mål-Mads','⚽','#3ddc84'],skud:['Skarpe Søren','🎯','#ff9f1c'],kort:['Kort-Karl','🟨','#f4c430'],tackle:['Tackle-Tage','🦵','#e5383b'],offside:['Offside-Ole','🚫','#b28dff'],longshot:['Lucky Lotte','🚀','#ff6bcb'],chef:['Chef-Bent','🧠','#ffffff']};
+const BOTS={hjorne:['Hjørne-Henning','🚩','#8fd3ff'],resultat:['Resultat-Rikke','🏆','#ffd60a'],mal:['Mål-Mads','⚽','#3ddc84'],skud:['Skarpe Søren','🎯','#ff9f1c'],kort:['Kort-Karl','🟨','#f4c430'],tackle:['Tackle-Tage','🦵','#e5383b'],offside:['Offside-Ole','🚫','#b28dff'],longshot:['Lucky Lotte','🚀','#ff6bcb'],chef:['Chef-Bent','🧠','#ffffff'],
+  point:['Point-Peter','🏀','#ff8c42','nba'],rebound:['Rebound-Rasmus','🧲','#4cc9f0','nba'],assist:['Assist-Asger','🤝','#80ed99','nba'],trepoint:['Trepoint-Tobias','👌','#f72585','nba'],
+  combo:['Combo-Carl','➕','#ffd166','nba'],forsvar:['Forsvars-Frede','🛡️','#9b5de5','nba'],handicap:['Handicap-Hans','⚖️','#00bbf9','nba'],total:['Total-Tine','🔢','#f15bb5','nba'],vinder:['Vinder-Vera','🥇','#fee440','nba']};
+// Sport: ?s=nba / ?s=fodbold (huskes i browseren). Fodbold er standard.
+const SPORT=(()=>{const q=new URLSearchParams(location.search).get('s');try{if(q=='nba'||q=='fodbold'){localStorage.kk_sport=q;return q}return localStorage.kk_sport=='nba'?'nba':'fodbold'}catch(e){return q=='nba'?'nba':'fodbold'}})();;
 const LEAGUES=['Premier League','La Liga','Serie A','Bundesliga','Ligue 1','Champions League','Europa League','Conference League'];
+const LG=SPORT=='nba'?['NBA']:LEAGUES;
+// NBA: date = kampdagen i USA (aftenen), time = dansk tid; ts = kampstart i ms. Kampe efter midnat får night:true.
+const tkey=p=>p.ts||p.time||'';const byTime=(a,b)=>{const x=tkey(a),y=tkey(b);return x<y?-1:x>y?1:0};
+const tm=p=>p.night?`${p.time} (nat)`:(p.time||'');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const dk=(x,d=2)=>Number(x).toFixed(d).replace('.',',');
 const edge=p=>p.prob/100*p.odds-1;
@@ -25,7 +33,7 @@ function b365(p){
   return s;
 }
 function compute(all,date){
-  const today=all.filter(p=>p.date==date&&LEAGUES.includes(p.league));
+  const today=all.filter(p=>p.date==date&&LG.includes(p.league));
   let top=today.filter(p=>p.pick).sort((a,b)=>b.prob-a.prob).slice(0,3);
   for(const p of today.filter(p=>!top.includes(p)&&p.odds>=1.2&&p.odds<=1.6&&edge(p)>=-0.01).sort((a,b)=>b.prob-a.prob)){if(top.length>=3)break;if(!sameMatch(top,p))top.push(p)}
   for(const p of today.filter(p=>!top.includes(p)&&p.odds>=1.2&&p.odds<=1.6).sort((a,b)=>b.prob-a.prob)){if(top.length>=3)break;if(!sameMatch(top,p))top.push(p.fill?p:Object.assign({},p,{fill:true}))}
@@ -39,8 +47,8 @@ function compute(all,date){
   const big=[];const key=p=>{const m=p.sel.match(/^(.*?)\s*(over|under)/i);return p.match+'|'+p.mkt+'|'+(m?m[1].trim().toLowerCase():p.sel)};
   for(const p of today.filter(p=>p.prob>=70&&p.odds>=1.15&&p.odds<=1.7).sort((a,b)=>b.prob-a.prob)){if(big.length>=8)break;if(big.some(x=>key(x)==key(p)))continue;big.push(p)}
   const rest=today.filter(p=>!top.some(t=>t.id==p.id)&&!mix.includes(p)).sort((a,b)=>b.prob-a.prob);
-  const kick=today.map(p=>p.time).filter(Boolean).sort()[0]||'';
-  const matches=[...new Set(today.map(p=>p.match))].map(m=>{const b=today.filter(p=>p.match==m).sort((a,c)=>c.prob-a.prob);return{match:m,league:b[0].league,time:b[0].time,bets:b}}).sort((a,b)=>(a.time||'').localeCompare(b.time||''));
+  const kick=tm(today.slice().sort(byTime)[0]||{});
+  const matches=[...new Set(today.map(p=>p.match))].map(m=>{const b=today.filter(p=>p.match==m).sort((a,c)=>c.prob-a.prob);return{match:m,league:b[0].league,time:b[0].time,ts:b[0].ts,bets:b}}).sort(byTime);
   // score 1-10 (samme som forsiden)
   const safe=today.filter(p=>p.prob>=65&&p.odds>=1.2&&p.odds<=2.2&&edge(p)>=-0.01);const best=safe.slice().sort((a,b)=>b.prob-a.prob).slice(0,6);const avg=best.length?best.reduce((a,p)=>a+p.prob,0)/best.length:0;
   let sc=1+9*Math.max(0,Math.min(1,(avg-60)/30))*Math.min(1,best.length/6);sc=Math.max(1,Math.min(10,Math.round(sc)));
@@ -53,11 +61,14 @@ function kProb(l){return l.reduce((a,p)=>a*p.prob/100,1)}
 function record(list){const s=list.filter(settled);const w=s.filter(p=>p.status=='won').length;const u=s.reduce((a,p)=>a+(p.status=='won'?p.odds-1:-1),0);return{n:s.length,w,u,pct:s.length?Math.round(100*w/s.length):0}}
 async function load(){
   const base=location.pathname.includes('/designs/')?'../':'';
-  const [all,cards]=await Promise.all(['picks','cards'].map(f=>fetch(base+'data/'+f+'.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).catch(()=>[])));
-  const dates=[...new Set(all.filter(p=>LEAGUES.includes(p.league)).map(p=>p.date))].sort();
+  const [raw,cards]=await Promise.all(['picks','cards'].map(f=>fetch(base+'data/'+f+'.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).catch(()=>[])));
+  const all=raw.filter(p=>LG.includes(p.league));
+  const dates=[...new Set(all.map(p=>p.date))].sort();
   const T=ymd(new Date()),tomorrow=ymd(new Date(Date.now()+864e5));
   const q=new URLSearchParams(location.search).get('d');
   let date=q&&dates.includes(q)?q:(dates.includes(T)&&all.some(p=>p.date==T&&p.status=='open'))?T:dates.includes(tomorrow)?tomorrow:dates.filter(d=>d<=tomorrow).pop();
+  // NBA: nattens kampe hører til gårsdagens dato (USA). Er de stadig i gang, så vis dem.
+  const Y=ymd(new Date(Date.now()-864e5));if(SPORT=='nba'&&!(q&&dates.includes(q))&&all.some(p=>p.date==Y&&p.status=='open'))date=Y;
   const days=dates.map(d=>compute(all,d));
   const cur=days.find(d=>d.date==date)||compute(all,date);
   const past=days.filter(d=>d.date<date||d.today.every(settled));
@@ -65,14 +76,15 @@ async function load(){
   const safeAll=record(days.flatMap(d=>d.top));const mixAll=record(days.flatMap(d=>d.mix));
   const trygDays=hist.filter(h=>h.tryg=='won'||h.tryg=='lost');const trygW=trygDays.filter(h=>h.tryg=='won').length;
   const botRec={};for(const p of all.filter(settled)){const b=p.bot||'chef';(botRec[b]=botRec[b]||[]).push(p)}
-  const bots=Object.entries(BOTS).map(([id,b])=>{const r=record(botRec[id]||[]);const ex=(botRec[id]||[]).reduce((a,p)=>a+p.prob/100,0);return{id,name:b[0],e:b[1],c:b[2],...r,exp:r.n?Math.round(100*ex/r.n):0,todayN:cur.today.filter(p=>p.bot==id).length}}).filter(b=>b.n||b.todayN);
-  const yellow=cards.filter(c=>c.date==date).sort((a,b)=>b.prob-a.prob).slice(0,10);
-  return{...cur,dates,days,hist,safeAll,mixAll,trygW,trygN:trygDays.length,bots,yellow,all};
+  const bots=Object.entries(BOTS).filter(([id,b])=>id=='chef'||(b[3]||'fodbold')==SPORT).map(([id,b])=>{const r=record(botRec[id]||[]);const ex=(botRec[id]||[]).reduce((a,p)=>a+p.prob/100,0);return{id,name:b[0],e:b[1],c:b[2],...r,exp:r.n?Math.round(100*ex/r.n):0,todayN:cur.today.filter(p=>p.bot==id).length}}).filter(b=>b.n||b.todayN);
+  const roster=Object.entries(BOTS).filter(([id,b])=>(b[3]||'fodbold')==SPORT).map(([id,b])=>({id,name:b[0],e:b[1]}));
+  const yellow=SPORT=='nba'?[]:cards.filter(c=>c.date==date).sort((a,b)=>b.prob-a.prob).slice(0,10);
+  return{...cur,sport:SPORT,dates,days,hist,safeAll,mixAll,trygW,trygN:trygDays.length,bots,roster,yellow,all};
 }
 function betText(l){return l.map((p,i)=>`${i+1}. ${p.match}: ${b365(p)} @ ${dk(p.odds)}`).join('\n')}
 function copy(l,btn){const t=betText(l);(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{if(btn){const o=btn.textContent;btn.textContent='Kopieret ✓';setTimeout(()=>btn.textContent=o,1600)}}).catch(()=>prompt('Kopiér kuponen:',t))}
 const RES={won:'✓ Vundet',lost:'✗ Tabt',void:'Annulleret',open:''};
-window.KK={load,esc,dk,edge,bot,b365,dayName,shortDay,kStatus,kOdds,kProb,record,copy,betText,RES,
+window.KK={load,esc,dk,edge,bot,b365,dayName,shortDay,kStatus,kOdds,kProb,record,copy,betText,RES,SPORT,tm,
   pct:p=>Math.round(p.prob)+' %',val:p=>{const e=edge(p);return(e>=0?'+':'')+dk(e*100,1)+' %'},
   fair:p=>dk(100/p.prob),
   rg:'18+ · Spil ansvarligt. Vi giver statistik, ikke garantier. Brug for hjælp: StopSpillet 70 22 28 25 (gratis og anonymt) · <a href="https://www.spillemyndigheden.dk/rofus">ROFUS</a>'};
