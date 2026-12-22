@@ -91,7 +91,7 @@ footer{margin-top:30px;padding:20px 16px 34px;background:#0a4f31;color:#cdeedb;f
  <section class="sec"><h2 style="font-size:18px">Botterne bag spillene</h2><p class="sub">Ni bots regner på hver kamp hver aften. Tallet er, hvor ofte deres spil er gået hjem.</p><div class="bots" id="bots"></div></section>
 </div>
 <footer><div class="in"><p><b>18+ · Spil ansvarligt.</b> Vi giver statistik og vurderinger, ikke garantier for gevinst.</p><p>Brug for hjælp? Ring til StopSpillet på 70 22 28 25 (gratis og anonymt), eller luk dig ude af alt spil i <a href="https://www.spillemyndigheden.dk/rofus">ROFUS</a>.</p></div></footer>
-<script src="designs/core.js"></script>
+<!-- Skift ?v= hver gang designs/core.js ændres, så browsere ikke bruger en gammel kopi --><script src="designs/core.js?v=20261222-2"></script>
 <script>
 KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);
 $('days').innerHTML=d.dates.slice(-8).map(x=>`<a href="?d=${x}" class="${x==d.date?'on':''}">${KK.shortDay(x)}</a>`).join('');
