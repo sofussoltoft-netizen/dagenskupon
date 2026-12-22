@@ -83,6 +83,9 @@ def kickoff(when, year):
     m = re.search(r'(\d{1,2})\s+([a-zæøå]{3})\w*\s+(\d{1,2}):(\d{2})', when.lower())
     d, mon, hh, mm = int(m.group(1)), DA_MON[m.group(2)], int(m.group(3)), int(m.group(4))
     t = pd.Timestamp(year=year, month=mon, day=d, hour=hh, minute=mm, tz='Europe/Copenhagen')
+    now = pd.Timestamp.now(tz='Europe/Copenhagen')
+    if (t - now).days < -180: t = t.replace(year=year + 1)  # januar-kampe læst i december (fx nytårsnat)
+    elif (t - now).days > 180: t = t.replace(year=year - 1)
     night = hh < 12
     us_date = (t - pd.Timedelta(days=1)).date() if night else t.date()
     return t, night, us_date
