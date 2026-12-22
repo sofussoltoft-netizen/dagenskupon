@@ -55,6 +55,7 @@ details.why dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:0
 .kdesc{font-size:13px;color:var(--mute);margin:4px 0}
 .leg{padding:8px 0;border-bottom:1px solid var(--line)}.leg .t{display:flex;justify-content:space-between;gap:10px}
 .tot{display:flex;justify-content:space-between;align-items:center;margin-top:12px}.tot b{font-size:38px;font-weight:800;line-height:1}.tot small{color:var(--mute)}
+.wk2{display:grid;grid-template-columns:1fr 1fr;gap:28px}.wkp h3{font-size:17px;margin:12px 0 2px}
 .cp{border:0;border-radius:14px;background:var(--acc);color:#fff;font-weight:800;padding:12px 18px;cursor:pointer}
 .kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}.kpi div{padding:16px;text-align:center}.kpi b{display:block;font-size:32px;font-weight:800;color:var(--acc)}.kpi span{color:var(--mute);font-size:13px}
 .strip{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:10px}.strip i{font-style:normal;font-size:12px;font-weight:700;padding:5px 10px;border-radius:99px;background:#e6eee9;color:var(--mute)}.strip i.won{background:#d6f3e2;color:#0b6b38}.strip i.lost{background:#fbe0e0;color:#9a1b1b}
@@ -64,7 +65,7 @@ details.why dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:0
 .ycard{display:inline-block;width:10px;height:14px;background:#ffd60a;border-radius:2px;vertical-align:-2px;margin-right:6px}
 .bots{display:flex;flex-wrap:wrap;gap:8px}.bots span{background:#fff;border:1px solid var(--line);border-radius:99px;padding:6px 12px;font-size:13px;font-weight:600}.bots small{color:var(--mute);font-weight:500}
 footer{margin-top:30px;padding:20px 16px 34px;background:#0a4f31;color:#cdeedb;font-size:14px}footer .in{max-width:1100px;margin:0 auto}footer b{color:#fff}footer a{color:#fff}
-@media(max-width:820px){.band{height:360px}.three,.row2{grid-template-columns:1fr}.kpi{gap:8px}.kpi div{padding:12px 6px}.kpi b{font-size:24px}.kpi span{font-size:11px;display:block;line-height:1.3}}
+@media(max-width:820px){.band{height:360px}.three,.row2,.wk2{grid-template-columns:1fr}.wk2{gap:6px}.kpi{gap:8px}.kpi div{padding:12px 6px}.kpi b{font-size:24px}.kpi span{font-size:11px;display:block;line-height:1.3}}
 </style>
 </head>
 <body>
@@ -120,10 +121,14 @@ $('tabs').onclick=e=>{const b=e.target.closest('button');if(b){cur=+b.dataset.i;
 // ugens kupon
 {const w=d.week;const span=`${KK.dayName(w.start).split(' ').slice(0,3).join(' ')} – ${KK.dayName(w.end).split(' ').slice(0,3).join(' ')}`;
  if(w.legs.length<3){$('wkSub').textContent=span;$('wkLegs').innerHTML=`<p class="empty">Ugens kupon kommer, så snart vi har regnet ugens kampe igennem. Den samler ugens sikreste spil fra alle dage i én kupon.</p>`}
- else{const s=KK.kStatus(w.legs);$('wkSub').textContent=`${span}. De ${w.legs.length} sikreste spil fra hele ugen, ét pr. kamp${w.fair?', alle til fair pris':', til bet365\'s pris'}. ${w.locked?'Kuponen er låst.':'Foreløbig: den kan ændre sig, indtil den låses før første kamp.'}`;
- $('wkLegs').innerHTML=w.legs.map(p=>`<div class="leg"><div class="t"><span>${esc(KK.b365(p))}<small style="display:block;color:var(--mute)">${esc(KK.shortDay(p.date))} ${esc(p.time)} · ${esc(p.match)} · ${KK.pct(p)}</small></span><b>${dk(p.odds)} ${p.status=='won'?'✓':p.status=='lost'?'✗':''}</b></div>${warn(p)}${why(p)}</div>`).join('')+
- `<div class="tot"><div><b>${dk(KK.kOdds(w.legs))}</b><br><small>ca. ${Math.round(KK.kProb(w.legs)*100)} % chance · 10 kr giver ${dk(10*KK.kOdds(w.legs),0)} kr</small>${s=='won'||s=='lost'?`<div class="st ${s}">${s=='won'?'✓ Ugens kupon gik hjem':'✗ Ugens kupon tabte'}</div>`:''}</div><button class="cp" id="wkCp">Kopiér</button></div><p class="kdesc">Spillene ligger på forskellige dage, så læg dem som en almindelig kombination (ikke "Byg væddemål") før første kamp.</p>`;
- $('wkCp').onclick=e=>KK.copy(w.legs,e.target)}}
+ else{const P=w.parts&&w.parts.length?w.parts:[w.legs],two=P.length>1;
+ document.querySelector('#wkBox h2').textContent=two?'Ugens kuponer':'Ugens kupon';
+ $('wkSub').textContent=`${span}. Ugens ${w.legs.length} sikreste spil, ét pr. kamp${two?', delt i 2 kuponer':''}${w.fair?', alle til fair pris':', til bet365\'s pris'}. ${w.locked?(two?'Kuponerne er låst.':'Kuponen er låst.'):(two?'Foreløbige: de kan ændre sig, indtil de låses før første kamp.':'Foreløbig: den kan ændre sig, indtil den låses før første kamp.')}`;
+ const dn=x=>KK.dayName(x).split(' ')[0],ttl=(l,i)=>{const ds=[...new Set(l.map(p=>p.date))];return ds.length==1?`${dn(ds[0])}skupon`:`Kupon ${i+1} · ${ds.map(x=>dn(x).toLowerCase()).join(' og ')}`};
+ $('wkLegs').innerHTML=`<div class="${two?'wk2':''}">`+P.map((l,i)=>{const s=KK.kStatus(l);return `<div class="wkp">${two?`<h3>${esc(ttl(l,i))}</h3>`:''}`+l.map(p=>`<div class="leg"><div class="t"><span>${esc(KK.b365(p))}<small style="display:block;color:var(--mute)">${esc(KK.shortDay(p.date))} ${esc(p.time)} · ${esc(p.match)} · ${KK.pct(p)}</small></span><b>${dk(p.odds)} ${p.status=='won'?'✓':p.status=='lost'?'✗':''}</b></div>${warn(p)}${why(p)}</div>`).join('')+
+ `<div class="tot"><div><b>${dk(KK.kOdds(l))}</b><br><small>ca. ${Math.round(KK.kProb(l)*100)} % chance · 10 kr giver ${dk(10*KK.kOdds(l),0)} kr</small>${s=='won'||s=='lost'?`<div class="st ${s}">${s=='won'?`✓ ${two?'Kuponen':'Ugens kupon'} gik hjem`:`✗ ${two?'Kuponen':'Ugens kupon'} tabte`}</div>`:''}</div><button class="cp" id="wkCp${i}">Kopiér</button></div></div>`}).join('')+
+ `</div><p class="kdesc">${two?'Hver kupon er en almindelig kombination af spil fra forskellige kampe (ikke "Byg væddemål"). Læg hver kupon før dens første kamp.':'Spillene ligger på forskellige dage, så læg dem som en almindelig kombination (ikke "Byg væddemål") før første kamp.'}</p>`;
+ P.forEach((l,i)=>$('wkCp'+i).onclick=e=>KK.copy(l,e.target))}}
 $('kpi').innerHTML=`<div class="card"><b>${d.safeAll.w}/${d.safeAll.n}</b><span>De 3 sikreste gik hjem (${d.safeAll.pct} %)</span></div><div class="card"><b>${d.mixAll.n?d.mixAll.pct+' %':'–'}</b><span>Sikre spil ramt (${d.mixAll.w}/${d.mixAll.n})</span></div><div class="card"><b>${d.trygW}/${d.trygN}</b><span>Dage hvor den trygge kupon gik hjem</span></div>`;
 $('strip').innerHTML=d.hist.slice(-10).map(h=>`<i class="${h.tryg}">${KK.shortDay(h.date)} ${h.tryg=='won'?'✓':h.tryg=='lost'?'✗':'·'}</i>`).join('');
 // andre spil
