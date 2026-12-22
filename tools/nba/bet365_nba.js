@@ -3,7 +3,7 @@
 // Spillerspil: åbn NBA-siden (#/AC/B18/C20604387/D48/E1453/F10/), klik fanen (Point, Rebounds, Assists, 3-point scoret,
 //   "Point, assists & rebounds", Steals, Blocks, "Point & assists", "Point & rebounds"), vent 4 s, og kør
 //   eval(localStorage.kkNS); nbaStore('point')   -> localStorage['kkNR_point'] (kamp#kamp; kamp = titel~tid~række;række)
-//   Læs i bidder på 980 tegn og gem som /tmp/nba_work/b365/<point|rebounds|assists|threes|pra|steals|blocks|pa|pr>.txt
+//   Læs i bidder på 980 tegn og gem som /tmp/nba_work/b365/<point|rebounds|assists|threes|pra|steals|blocks|pa|pr|ra>.txt (ra = assists & rebounds)
 // Kamplinjer: på Matchkupon-fanen: eval(localStorage.kkNGc); nbaGames() -> localStorage.kkNG -> /tmp/nba_work/gamelines.txt
 // "Denne side er desværre ikke længere tilgængelig" = markedet er ikke åbent endnu (reload hjælper ikke). Sig det, spring ikke over i stilhed.
 // Kampsiderne (fundet 22/12 kl. 18): når NBA-sidens fane er lukket, så klik på holdnavnet på NBA-siden. Kampens egen side har fanen

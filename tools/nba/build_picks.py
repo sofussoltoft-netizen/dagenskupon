@@ -1,6 +1,6 @@
 """Byg NBA-spil til Kupon Klubben ud fra bet365's NBA-tabeller (22/12).
 Brug: python3 -I tools/nba/build_picks.py <parquet-mappe> <bet365-mappe> [--injuries fil] [--write data/picks.json]
-bet365-mappen har én fil pr. marked (point.txt, rebounds.txt, assists.txt, threes.txt, pra.txt, pr.txt, pa.txt, steals.txt, blocks.txt):
+bet365-mappen har én fil pr. marked (point.txt, rebounds.txt, assists.txt, threes.txt, pra.txt, pr.txt, pa.txt, ra.txt (assists & rebounds), steals.txt, blocks.txt):
   kamp#kamp...; kamp = "TOR Raptors @ WAS Wizards~Ons 23 dec 01:10~række;række"; række = "Navn|last5 (a.b.c.d.e)|k:odds,k:odds".
 Skadeliste (valgfri): én linje pr. spiller "Navn|status|Hold" (status out/doubtful/questionable). De får ingen spil.
 Kamplinjer (valgfri, --games fil): kamp#kamp; kamp = "Ons 23 dec|01:10|TOR Raptors|WAS Wizards|+1.5:1.86|-1.5:1.96|O 220.5:1.86|U 220.5:1.95|1.92|1.89"
@@ -15,7 +15,8 @@ MK = {  # fil -> (stat, bot, markedsnavn hos bet365, ord i spillet)
     'point': ('points', 'point', 'Point', 'point'), 'rebounds': ('rebounds', 'rebound', 'Rebounds', 'rebounds'),
     'assists': ('assists', 'assist', 'Assists', 'assists'), 'threes': ('threes', 'trepoint', '3-point scoret', 'trepoint'),
     'pra': ('pra', 'combo', 'Point, assists & rebounds', 'point, assists & rebounds'), 'pr': ('pr', 'combo', 'Point & rebounds', 'point & rebounds'),
-    'pa': ('pa', 'combo', 'Point & assists', 'point & assists'), 'steals': ('steals', 'forsvar', 'Steals', 'steals'),
+    'pa': ('pa', 'combo', 'Point & assists', 'point & assists'), 'ra': ('ra', 'combo', 'Assists & rebounds', 'assists & rebounds'),
+    'steals': ('steals', 'forsvar', 'Steals', 'steals'),
     'blocks': ('blocks', 'forsvar', 'Blocks', 'blocks')}
 DA_MON = {'jan': 1, 'feb': 2, 'mar': 3, 'apr': 4, 'maj': 5, 'jun': 6, 'jul': 7, 'aug': 8, 'sep': 9, 'okt': 10, 'nov': 11, 'dec': 12}
 MARGIN = 1.06   # bet365's avance på ensidede spillerspil (samme som fodbold)

@@ -10,7 +10,8 @@ import os, sys
 
 SEC = {'point': 'point', 'points': 'point', '3-point scoret': 'threes', 'threes made': 'threes', 'rebounds': 'rebounds',
        'assists': 'assists', 'point, assists & rebounds': 'pra', 'points, assists & rebounds': 'pra', 'steals': 'steals',
-       'blocks': 'blocks', 'point & assists': 'pa', 'points & assists': 'pa', 'point & rebounds': 'pr', 'points & rebounds': 'pr'}
+       'blocks': 'blocks', 'point & assists': 'pa', 'points & assists': 'pa', 'point & rebounds': 'pr', 'points & rebounds': 'pr',
+       'assists & rebounds': 'ra', 'rebounds & assists': 'ra'}
 
 
 def read(fp):
