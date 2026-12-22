@@ -47,27 +47,13 @@ function compute(all,date){
   const scoreLbl=sc<=3?'Svag dag':sc<=6?'Middel dag':sc<=8?'God dag':'Topdag';
   return{date,today,top,mix,k1,k2,big,rest,matches,kick,score:sc,scoreLbl,safeN:safe.length,avg};
 }
-
-// Ugens kupon: uger løber fredag-torsdag. Låses via data/weeks.json {fredag:[ids]}, ellers foreløbig.
-function wkStart(s){const d=pd(s);d.setDate(d.getDate()-((d.getDay()+2)%7));return ymd(d)}
-function wkEnd(s){const d=pd(s);d.setDate(d.getDate()+6);return ymd(d)}
-function weekKup(all,locks){const T=ymd(new Date());const L=all.filter(p=>LEAGUES.includes(p.league));
-  const starts=[...new Set(L.map(p=>wkStart(p.date)))].sort();
-  let ws=starts.find(w=>wkEnd(w)>=T&&L.some(p=>wkStart(p.date)==w&&(p.status=='open'||p.date>=T)));
-  if(!ws){const n=wkStart(T);const d=pd(n);if(L.some(p=>wkStart(p.date)==n))d.setDate(d.getDate()+7);return{start:ymd(d),end:wkEnd(ymd(d)),legs:[],parts:[],locked:false,days:[]}}
-  const W=L.filter(p=>wkStart(p.date)==ws);let legs=[];const lock=locks&&locks[ws];
-  if(lock)legs=lock.map(id=>W.find(p=>p.id==id)).filter(Boolean);
-  else{const ep=p=>p.model!=null?Math.min(p.prob,p.model):p.prob;const sr=p=>ep(p)+50*Math.min(edge(p),0.05);for(const p of W.filter(p=>ep(p)>=70&&p.odds>=1.2&&p.odds<=1.6&&edge(p)>=-0.07).sort((a,b)=>sr(b)-sr(a))){if(legs.length>=6)break;if(!sameMatch(legs,p))legs.push(p)}}
-  legs.sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
-  const h=Math.ceil(legs.length/2);
-  return{start:ws,end:wkEnd(ws),legs,parts:legs.length>=4?[legs.slice(0,h),legs.slice(h)]:[legs],fair:legs.every(p=>edge(p)>=-0.01),locked:!!lock,days:[...new Set(W.map(p=>p.date))].sort()}}
 function kStatus(l){if(!l.length)return'';if(l.some(p=>p.status=='lost'))return'lost';if(l.every(p=>p.status=='won'||p.status=='void'))return'won';return'open'}
 function kOdds(l){return l.reduce((a,p)=>a*p.odds,1)}
 function kProb(l){return l.reduce((a,p)=>a*p.prob/100,1)}
 function record(list){const s=list.filter(settled);const w=s.filter(p=>p.status=='won').length;const u=s.reduce((a,p)=>a+(p.status=='won'?p.odds-1:-1),0);return{n:s.length,w,u,pct:s.length?Math.round(100*w/s.length):0}}
 async function load(){
   const base=location.pathname.includes('/designs/')?'../':'';
-  const [all,cards,locks]=await Promise.all(['picks','cards','weeks'].map(f=>fetch(base+'data/'+f+'.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():(f=='weeks'?{}:[])).catch(()=>f=='weeks'?{}:[])));
+  const [all,cards]=await Promise.all(['picks','cards'].map(f=>fetch(base+'data/'+f+'.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).catch(()=>[])));
   const dates=[...new Set(all.filter(p=>LEAGUES.includes(p.league)).map(p=>p.date))].sort();
   const T=ymd(new Date()),tomorrow=ymd(new Date(Date.now()+864e5));
   const q=new URLSearchParams(location.search).get('d');
@@ -81,8 +67,7 @@ async function load(){
   const botRec={};for(const p of all.filter(settled)){const b=p.bot||'chef';(botRec[b]=botRec[b]||[]).push(p)}
   const bots=Object.entries(BOTS).map(([id,b])=>{const r=record(botRec[id]||[]);const ex=(botRec[id]||[]).reduce((a,p)=>a+p.prob/100,0);return{id,name:b[0],e:b[1],c:b[2],...r,exp:r.n?Math.round(100*ex/r.n):0,todayN:cur.today.filter(p=>p.bot==id).length}}).filter(b=>b.n||b.todayN);
   const yellow=cards.filter(c=>c.date==date).sort((a,b)=>b.prob-a.prob).slice(0,10);
-  const week=weekKup(all,locks);
-  return{...cur,week,dates,days,hist,safeAll,mixAll,trygW,trygN:trygDays.length,bots,yellow,all};
+  return{...cur,dates,days,hist,safeAll,mixAll,trygW,trygN:trygDays.length,bots,yellow,all};
 }
 function betText(l){return l.map((p,i)=>`${i+1}. ${p.match}: ${b365(p)} @ ${dk(p.odds)}`).join('\n')}
 function copy(l,btn){const t=betText(l);(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{if(btn){const o=btn.textContent;btn.textContent='Kopieret ✓';setTimeout(()=>btn.textContent=o,1600)}}).catch(()=>prompt('Kopiér kuponen:',t))}
