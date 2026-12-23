@@ -49,7 +49,9 @@ function compute(all,date){
   // stor sikker kupon: de sikreste spil fra alle kampe, ingen vinduer (højst ét spil pr. hold pr. marked)
   const big=[];const key=p=>{const m=p.sel.match(/^(.*?)\s*(over|under|\d+\+)/i);return p.match+'|'+p.mkt+'|'+(m?m[1].trim().toLowerCase():p.sel)};
   // Frederik 22/12: den store kupon må ikke have de samme spil som den trygge kupon (heller ikke samme spiller/hold i samme marked)
-  // Frederik 24/12: flere spil fra samme kamp er fint, så længe to spil ikke går imod hinanden:
+  // Frederik 24/12 00:22: bet365 lader ikke to spil fra samme kamp stå på samme kupon, så Stor sikker har højst ét spil pr. kamp.
+  // Gælder fra 23/12; tidligere dage beholder den kupon, siden viste dengang. (against() bruges ikke længere her.)
+  // Tidligere regel 24/12 00:02: flere spil fra samme kamp er fint, så længe to spil ikke går imod hinanden:
   // højst ét spil pr. spiller/hold pr. marked (key), resultat-/handicapspil i samme kamp skal holde med samme hold,
   // og et over-spil og et under-spil i samme marked og kamp må ikke blandes, når det ene gælder hele kampen.
   const fam=p=>p.mkt.replace(/^Alternativ[t]? /i,'').toLowerCase();
@@ -58,7 +60,7 @@ function compute(all,date){
   const dir=p=>/\bunder\b|: nej$/i.test(p.sel)?'u':/\bover\b|\d\+|: ja$/i.test(p.sel)?'o':'';
   const subj=p=>{const m=p.sel.match(/^(.*?)\s*(over|under|\d+\+)/i);const w=m?m[1].trim().toLowerCase():'';return !w||/^begge hold/.test(w)?'':w};
   const against=(a,b)=>a.match==b.match&&(SIDE.test(fam(a))&&SIDE.test(fam(b))?(side(a.sel)!=side(b.sel)||side(a.sel)=='*'):fam(a)==fam(b)&&dir(a)&&dir(b)&&dir(a)!=dir(b)&&(subj(a)==''||subj(b)==''||subj(a)==subj(b)));
-  for(const p of today.filter(p=>p.prob>=70&&p.odds>=1.15&&p.odds<=1.7).sort((a,b)=>b.prob-a.prob)){if(big.length>=8)break;if(big.some(x=>key(x)==key(p)||against(x,p))||k1.some(x=>x.id==p.id||key(x)==key(p)))continue;big.push(p)}
+  for(const p of today.filter(p=>p.prob>=70&&p.odds>=1.15&&p.odds<=1.7).sort((a,b)=>b.prob-a.prob)){if(big.length>=8)break;if((date>='2026-12-23'?sameMatch(big,p):big.some(x=>key(x)==key(p)))||k1.some(x=>x.id==p.id||key(x)==key(p)))continue;big.push(p)}
   if(big.length<3)big.length=0;  // under 3 spil er det ikke en stor kupon
   const rest=today.filter(p=>!top.some(t=>t.id==p.id)&&!mix.includes(p)).sort((a,b)=>b.prob-a.prob);
   const kick=tm(today.slice().sort(byTime)[0]||{});
