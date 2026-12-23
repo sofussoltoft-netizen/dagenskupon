@@ -9,7 +9,7 @@ Kamplinjer (valgfri, --games fil): kamp#kamp; kamp = "Ons 23 dec|01:10|TOR Rapto
 import sys, os, re, json, unicodedata, datetime as dt
 import numpy as np, pandas as pd
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import model as M, features as F
+import model as M, features as F, context as C
 
 MK = {  # fil -> (stat, bot, markedsnavn hos bet365, ord i spillet)
     'point': ('points', 'point', 'Point', 'point'), 'rebounds': ('rebounds', 'rebound', 'Rebounds', 'rebounds'),
@@ -98,7 +98,7 @@ def main(argv):
     out = argv[argv.index('--write') + 1] if '--write' in argv else None
     year = int(argv[argv.index('--year') + 1]) if '--year' in argv else dt.date.today().year
     prm = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'params.json')))
-    out_names, out_only, inj_team = set(), set(), {}
+    out_names, out_only, inj_team, quest_names = set(), set(), {}, set()
     if inj and os.path.exists(inj):
         for line in open(inj):
             if '|' in line:
@@ -106,6 +106,7 @@ def main(argv):
                 if tm_ and st.lower() in ('out', 'ude'): inj_team.setdefault(tm_[0], []).append(nm)
                 if st.lower() in ('out', 'doubtful', 'questionable', 'ude', 'tvivlsom'): out_names.add(norm(nm))
                 if st.lower() in ('out', 'ude'): out_only.add(norm(nm))
+                if st.lower() == 'questionable': quest_names.add(norm(nm))
     d = F.load(src, [2025, 2026, 2027])
     cur = d[d.season == d.season.max()]
     last = cur.sort_values('ts').groupby('athlete_id').tail(1)
@@ -146,6 +147,18 @@ def main(argv):
     for c, parts in M.COMBOS.items(): pass
     mus = {s: M.mu(feat, s, prm['minutes'], prm['stats'], prm['league']).values for s in M.BASE + list(M.COMBOS)}
     mins = M.minutes_hat(feat, prm['minutes']).values
+    # rolle-tjek (23/12): minutter i kampe med nattens faste holdkammerater (ikke meldt ude/tvivlsom)
+    absent = out_names - quest_names
+    ctxs = C.live_ctx(cur, feat[['athlete_id', 'team_id']], absent, norm)
+    m_ctx = C.adjust_minutes(mins, np.array([c['n_ctx'] for c in ctxs], float), np.array([c['ctx_mean'] for c in ctxs], float),
+                             np.array([c['ctx_ewm'] for c in ctxs], float), prm['minutes']['a'], C.K_CTX)
+    cfac = m_ctx / np.maximum(mins, 1e-6)
+    mins = mins * cfac
+    rfs = {b: np.array([C.rate_factor(c['sums'], b, C.K_R) for c in ctxs]) for b in M.BASE}
+    for b in M.BASE: mus[b] = mus[b] * cfac * rfs[b]
+    for c_, parts in M.COMBOS.items(): mus[c_] = sum(mus[b] for b in parts)
+    mus0 = {s_: M.mu(feat, s_, prm['minutes'], prm['stats'], prm['league']).values for s_ in mus}
+    lastg = [C.last_game(cur, r.athlete_id, r.team_id) for r in feat.itertuples()]
     # nye fravær: spillere der er meldt ude i aften, men spillede mindst 15 min i holdets seneste kamp
     lastgame = cur.sort_values('ts').groupby('team_id')['game_id'].last()
     lg = cur[cur.game_id.isin(lastgame.values) & cur.played]
@@ -194,9 +207,14 @@ def main(argv):
             opp_txt = f'{oppn} giver {"" if not oa else ("%+d %%" % round(100 * (np.mean(oa) - 1)))} i forhold til ligasnittet' if oa else ''
             word = l['word']
             gap = gaps[i]
+            lowtxt, unexplained = C.low_reason(lastg[i], ctxs[i], base, l['k'], word, dk1) if not gap else ('', False)
             why = (f"{l['name']} har snittet {dk1(avg)} {word} på {mpg:.0f} minutter i {gp} kampe i år og {dk1(l10)} i de sidste {int(f.gp_l10 or 0)}. "
                    f"Sidste 5 hos bet365 (nyeste sidst): {l['l5'].replace('.', ', ')}. "
                    + (f"Han har ikke spillet i holdets sidste {gap} kamp{'e' if gap > 1 else ''}, og i første kamp tilbage scorer spillere i vores test ca. {round(100 * (1 - retf[i]))} % mindre end normalt, så det er trukket fra. " if gap else '')
+                   + (f"I de {ctxs[i]['n_ctx']} kampe, hvor nattens faste holdkammerater ({', '.join(ctxs[i]['key'])}) alle spillede, fik han {ctxs[i]['ctx_mean']:.0f} minutter i snit mod {mpg:.0f} i alle kampe"
+                      + (f" og lavede {'færre' if mus[st][i] / max(mus0[st][i] * cfac[i], 1e-6) < 1 else 'flere'} {word} pr. minut" if abs(mus[st][i] / max(mus0[st][i] * cfac[i], 1e-6) - 1) >= 0.04 else '')
+                      + f", så vores forventning er sat {'ned' if mus[st][i] < mus0[st][i] else 'op'}. " if (abs(cfac[i] - 1) >= 0.04 or abs(mus[st][i] / max(mus0[st][i], 1e-6) - 1) >= 0.05) and ctxs[i]['n_ctx'] else '')
+                   + lowtxt
                    + f"Vi forventer ca. {mins[i]:.0f} minutter og {dk1(m)} {word} i nat. "
                    + (f"{opp_txt}. " if opp_txt else '') + ("Holdet spiller to dage i træk. " if f.rest == 1 else '')
                    + (f"Holdet mangler i nat spillere, der stod for {missmin[f.team_id]:.0f} minutter i sidste kamp, så der er mere spilletid at hente. " if missmin.get(f.team_id) else '')
@@ -204,11 +222,12 @@ def main(argv):
             pid = re.sub(r'[^a-z0-9]+', '-', f"{mt['date']}-nba-{mt['away']}-{mt['home']}-{l['file']}-{l['name']}-{l['k']}".lower())
             picks.append(dict(id=pid, date=mt['date'], league='NBA', match=mt['match'], time=mt['time'], night=mt['night'], ts=mt['ts'],
                               bot=l['bot'], mkt=l['mkt'], sel=f"{l['name']} {l['k']}+ {word}", odds=l['odds'], prob=round(100 * prob, 1),
-                              model=round(100 * pm, 1), conf='Mellem', status='open', pick=False, value=False, why=why))
+                              model=round(100 * pm, 1), conf='Mellem', status='open', pick=False, value=False, why=why, nopick=unexplained))
     # pick (Chef-Bent for NBA): det sikreste spil pr. kamp med odds 1,20-1,60, mindst 70 % og fair pris
     for m in {p['match'] for p in picks}:
-        c = [p for p in picks if p['match'] == m and 1.2 <= p['odds'] <= 1.6 and p['prob'] >= 70 and p['prob'] / 100 * p['odds'] >= 0.99]
+        c = [p for p in picks if p['match'] == m and 1.2 <= p['odds'] <= 1.6 and p['prob'] >= 70 and p['prob'] / 100 * p['odds'] >= 0.99 and not p['nopick']]
         if c: max(c, key=lambda p: p['prob'])['pick'] = True
+    for p in picks: p.pop('nopick', None)
     if missmin: print('  nye fravær (min):', {k: round(v) for k, v in missmin.items()})
     days = {m['date'] for m in meta.values()}
     return picks + [p for p in glp if p['date'] in days]  # kamplinjer kun for de dage, hvor spillerspillene også er læst
