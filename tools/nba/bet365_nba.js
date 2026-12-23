@@ -62,3 +62,12 @@ for(const lab of leaves().filter(e=>LB.test(e.textContent.trim()))){
  out.push(sec+'~'+rows.map((r,i)=>{const f=cols.map(c=>c.c[i]?c.k+':'+c.c[i]:'').filter(z=>z&&+z.split(':')[1]>=1.05&&+z.split(':')[1]<=3.0).join(',');return f?r.name+'|'+r.l5+'|'+f:''}).filter(Boolean).join(';'));
 }
 localStorage['kkNM_'+key]=out.join('#');return key+': '+out.length+' tabeller ('+out.map(s=>s.split('~')[0]+'/'+(s.split('~')[1]||'').split(';').filter(Boolean).length).join(', ')+'), '+localStorage['kkNM_'+key].length+' tegn'}
+
+// nbaAlt (23/12): alternative handicap-/totallinjer på konkurrencesiden (.../D47/E181285/F47/N0/ handicap, .../D47/E181286/F47/N0/ total).
+// Gem som localStorage.kkALT og kør eval(localStorage.kkALT); nbaAlt(). Giver "titel~tid~Etiket|linje:odds,...~Etiket|linje:odds,..." pr. kamp, adskilt af '#'.
+nbaAlt=()=>{const L=document.body.innerText.split('\n').map(s=>s.trim()).filter(Boolean);const num=s=>/^[+-]?\d+(\.\d+)?$/.test(s);const out=[];for(let i=0;i<L.length;i++){if(/ @ /.test(L[i])&&/^\S+ \d+ \S+ \d\d:\d\d$/.test(L[i+1]||'')){const g={t:L[i],w:L[i+1],s:[]};let j=i+2;while(j<L.length&&!(/ @ /.test(L[j])&&/^\S+ \d+ \S+ \d\d:\d\d$/.test(L[j+1]||''))){if(num(L[j])&&num(L[j+1]||'')&&g.s.length){g.s[g.s.length-1][1].push(L[j]+':'+L[j+1]);j+=2;continue}if(!num(L[j]))g.s.push([L[j],[]]);j++}out.push(g.t+'~'+g.w+'~'+g.s.filter(x=>x[1].length).map(x=>x[0]+'|'+x[1].join(',')).join('~'));i=j-1}}return out.join('#')}
+
+// kkdiff (23/12): ved genlæsning af en fane. Gem først localStorage['kkOLD_'+f]=localStorage['kkNR_'+f], kør nbaStore(f), og så kkdiff(gammel, ny).
+// Giver linjer: G<i> (gammel kampoverskrift nr. i), H<overskrift> (ny), o<kamp>.<a>[-<b>] (uændrede rækker), n<række> (ny række).
+// Byg filen igen med python3 -I /tmp/nba_scripts/rowpatch.py <gammel fil> <ny fil> (scriptet ligger også i tools/nba/rowpatch.py).
+kkdiff=(o,n)=>{const P=s=>s.split('#').filter(Boolean).map(g=>{const i=g.indexOf('~'),j=g.indexOf('~',i+1);return {h:g.slice(0,j),r:g.slice(j+1).split(';').filter(Boolean)}});const O=P(o),N=P(n);const idx={},gidx={};O.forEach((g,gi)=>{gidx[g.h]=gi;g.r.forEach((r,ri)=>idx[r]=[gi,ri])});const out=[];N.forEach(g=>{out.push(gidx[g.h]!==undefined?'G'+gidx[g.h]:'H'+g.h);let run=null;const fl=()=>{if(run){out.push('o'+run[0]+'.'+run[1]+(run[2]>run[1]?'-'+run[2]:''));run=null}};g.r.forEach(r=>{const k=idx[r];if(k){if(run&&run[0]==k[0]&&run[2]+1==k[1])run[2]=k[1];else{fl();run=[k[0],k[1],k[1]]}}else{fl();out.push('n'+r)}});fl()});return out.join('\n')}
