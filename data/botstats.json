@@ -61,5 +61,59 @@
   "roi": -44.7,
   "clv": null,
   "weight": 0.67
+ },
+ "point": {
+  "n": 22,
+  "won": 16,
+  "expected": 15.5,
+  "brier": 0.195,
+  "roi": -5.3,
+  "clv": null,
+  "weight": 1.02
+ },
+ "rebound": {
+  "n": 25,
+  "won": 17,
+  "expected": 17.7,
+  "brier": 0.219,
+  "roi": -11.2,
+  "clv": null,
+  "weight": 0.97
+ },
+ "assist": {
+  "n": 11,
+  "won": 7,
+  "expected": 7.8,
+  "brier": 0.205,
+  "roi": -19.5,
+  "clv": null,
+  "weight": 0.94
+ },
+ "trepoint": {
+  "n": 23,
+  "won": 17,
+  "expected": 16.3,
+  "brier": 0.181,
+  "roi": -4.0,
+  "clv": null,
+  "weight": 1.03
+ },
+ "combo": {
+  "n": 58,
+  "won": 45,
+  "expected": 41.1,
+  "brier": 0.181,
+  "roi": 0.0,
+  "clv": null,
+  "weight": 1.08
+ },
+ "forsvar": {
+  "n": 28,
+  "won": 23,
+  "expected": 18.8,
+  "brier": 0.164,
+  "roi": 13.5,
+  "clv": null,
+  "weight": 1.18
  }
 }
