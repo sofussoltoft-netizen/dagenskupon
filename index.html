@@ -127,7 +127,7 @@ footer{margin-top:30px;padding:20px 16px 34px;background:#0a4f31;color:#cdeedb;f
  <section class="sec" id="botSec"><details class="card bt" id="bots"></details></section>
 </div>
 <footer><div class="in"><p><b>18+ · Spil ansvarligt.</b> Vi giver statistik og vurderinger, ikke garantier for gevinst.</p><p>Brug for hjælp? Ring til StopSpillet på 70 22 28 25 (gratis og anonymt), eller luk dig ude af alt spil i <a href="https://www.spillemyndigheden.dk/rofus">ROFUS</a>.</p></div></footer>
-<!-- Skift ?v= hver gang designs/core.js ændres, så browsere ikke bruger en gammel kopi --><script src="designs/core.js?v=20261222-9"></script>
+<!-- Skift ?v= hver gang designs/core.js ændres, så browsere ikke bruger en gammel kopi --><script src="designs/core.js?v=20261224-1"></script>
 <script>
 [...document.querySelectorAll('#sport a')].forEach(a=>{if(a.dataset.s==KK.SPORT){a.classList.add('on');a.setAttribute('aria-current','page')}});
 KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);const nba=d.sport=='nba';
@@ -135,7 +135,7 @@ KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);const 
 if(nba&&!d.dates.length){document.querySelector('.hero h1').textContent='NBA kommer snart';$('hp').textContent='Vores NBA-bots bliver testet på tidligere kampe lige nu. Først når de har vist, at de rammer, får de lov at give spil her.';
  ['resSec','restSec','ySec','botSec'].forEach(i=>$(i).hidden=true);document.querySelector('.row2').hidden=true;
  $('three').innerHTML=`<div class="card c" style="grid-column:1/-1"><h3>${d.roster.length} NBA-bots på vej</h3><p class="mt">Én bot pr. marked, ligesom i fodbold. De regner på spillernes minutter og form, modstanderens forsvar og tempo og på skader.</p><div class="bots" style="margin-top:14px">${d.roster.map(b=>`<span>${b.e} ${b.name} <small>under test</small></span>`).join('')}</div></div>`;return}
-const T0=(x=>`${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}-${String(x.getDate()).padStart(2,'0')}`)(new Date());
+const T0=KK.dayNow();  // NBA-dagen skifter kl. 12 dansk tid
 // dagvælger: i dag er altid med, også uden kampe
 const nk=n=>n?`${n} ${n==1?'kamp':'kampe'}`:'ingen kampe';
 $('dpS').textContent=`📅 ${KK.shortDay(d.date)}`;

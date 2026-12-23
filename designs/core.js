@@ -18,7 +18,10 @@ const edge=p=>p.prob/100*p.odds-1;
 const ymd=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
 const dayName=s=>pd(s).toLocaleDateString('da-DK',{weekday:'long',day:'numeric',month:'long'}).replace(/^./,c=>c.toUpperCase());
-const shortDay=s=>{const t=ymd(new Date()),y=ymd(new Date(Date.now()-864e5)),m=ymd(new Date(Date.now()+864e5));return s==t?'I dag':s==y?'I går':s==m?'I morgen':pd(s).toLocaleDateString('da-DK',{weekday:'short',day:'numeric',month:'short'}).replace('.','').replace(/^./,c=>c.toUpperCase())};
+// Frederik 24/12 00:03: NBA-kampene (amerikansk dato) skal stå under "i dag" hele natten. NBA-dagen skifter derfor først kl. 12 dansk tid.
+const dayNow=()=>ymd(new Date(Date.now()-(SPORT=='nba'?12*36e5:0)));
+const addDay=(s,n)=>{const d=pd(s);d.setDate(d.getDate()+n);return ymd(d)};
+const shortDay=s=>{const t=dayNow(),y=addDay(t,-1),m=addDay(t,1);return s==t?'I dag':s==y?'I går':s==m?'I morgen':pd(s).toLocaleDateString('da-DK',{weekday:'short',day:'numeric',month:'short'}).replace('.','').replace(/^./,c=>c.toUpperCase())};
 const bot=p=>{const b=BOTS[p.bot]||BOTS.chef;return{id:p.bot||'chef',name:b[0],e:b[1],c:b[2]}};
 const sameMatch=(l,p)=>l.some(x=>x.match==p.match);
 const safeRank=p=>p.prob+50*Math.min(edge(p),0.05);
@@ -46,7 +49,16 @@ function compute(all,date){
   // stor sikker kupon: de sikreste spil fra alle kampe, ingen vinduer (højst ét spil pr. hold pr. marked)
   const big=[];const key=p=>{const m=p.sel.match(/^(.*?)\s*(over|under|\d+\+)/i);return p.match+'|'+p.mkt+'|'+(m?m[1].trim().toLowerCase():p.sel)};
   // Frederik 22/12: den store kupon må ikke have de samme spil som den trygge kupon (heller ikke samme spiller/hold i samme marked)
-  for(const p of today.filter(p=>p.prob>=70&&p.odds>=1.15&&p.odds<=1.7).sort((a,b)=>b.prob-a.prob)){if(big.length>=8)break;if(big.some(x=>key(x)==key(p))||k1.some(x=>x.id==p.id||key(x)==key(p)))continue;big.push(p)}
+  // Frederik 24/12: flere spil fra samme kamp er fint, så længe to spil ikke går imod hinanden:
+  // højst ét spil pr. spiller/hold pr. marked (key), resultat-/handicapspil i samme kamp skal holde med samme hold,
+  // og et over-spil og et under-spil i samme marked og kamp må ikke blandes, når det ene gælder hele kampen.
+  const fam=p=>p.mkt.replace(/^Alternativ[t]? /i,'').toLowerCase();
+  const SIDE=/^(resultat|kampresultat|dobbeltchance|vinder|handicap)/;
+  const side=s=>/ eller .+ vinder$/i.test(s)?'*':s.replace(/\s+(vinder|eller uafgjort|[+-]\d+(?:[.,]\d+)?)$/i,'').trim().toLowerCase();
+  const dir=p=>/\bunder\b|: nej$/i.test(p.sel)?'u':/\bover\b|\d\+|: ja$/i.test(p.sel)?'o':'';
+  const subj=p=>{const m=p.sel.match(/^(.*?)\s*(over|under|\d+\+)/i);const w=m?m[1].trim().toLowerCase():'';return !w||/^begge hold/.test(w)?'':w};
+  const against=(a,b)=>a.match==b.match&&(SIDE.test(fam(a))&&SIDE.test(fam(b))?(side(a.sel)!=side(b.sel)||side(a.sel)=='*'):fam(a)==fam(b)&&dir(a)&&dir(b)&&dir(a)!=dir(b)&&(subj(a)==''||subj(b)==''||subj(a)==subj(b)));
+  for(const p of today.filter(p=>p.prob>=70&&p.odds>=1.15&&p.odds<=1.7).sort((a,b)=>b.prob-a.prob)){if(big.length>=8)break;if(big.some(x=>key(x)==key(p)||against(x,p))||k1.some(x=>x.id==p.id||key(x)==key(p)))continue;big.push(p)}
   if(big.length<3)big.length=0;  // under 3 spil er det ikke en stor kupon
   const rest=today.filter(p=>!top.some(t=>t.id==p.id)&&!mix.includes(p)).sort((a,b)=>b.prob-a.prob);
   const kick=tm(today.slice().sort(byTime)[0]||{});
@@ -66,7 +78,7 @@ async function load(){
   const [raw,cards]=await Promise.all(['picks','cards'].map(f=>fetch(base+'data/'+f+'.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).catch(()=>[])));
   const all=raw.filter(p=>LG.includes(p.league));
   const dates=[...new Set(all.map(p=>p.date))].sort();
-  const T=ymd(new Date()),tomorrow=ymd(new Date(Date.now()+864e5));
+  const T=dayNow(),tomorrow=addDay(T,1);
   const q=new URLSearchParams(location.search).get('d');
   // Frederik 22/12: siden starter altid på i dag (fodbold og NBA); andre dage vælges i dagvælgeren
   const date=q&&/^\d{4}-\d{2}-\d{2}$/.test(q)&&q<=T?q:T;  // ingen dage frem i tiden
@@ -87,7 +99,7 @@ async function load(){
 function betText(l){return l.map((p,i)=>`${i+1}. ${p.match}: ${b365(p)} @ ${dk(p.odds)}`).join('\n')}
 function copy(l,btn){const t=betText(l);(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{if(btn){const o=btn.textContent;btn.textContent='Kopieret ✓';setTimeout(()=>btn.textContent=o,1600)}}).catch(()=>prompt('Kopiér kuponen:',t))}
 const RES={won:'✓ Vundet',lost:'✗ Tabt',void:'Annulleret',open:''};
-window.KK={load,esc,dk,edge,bot,b365,dayName,shortDay,kStatus,kOdds,kProb,record,copy,betText,RES,SPORT,tm,
+window.KK={dayNow,load,esc,dk,edge,bot,b365,dayName,shortDay,kStatus,kOdds,kProb,record,copy,betText,RES,SPORT,tm,
   pct:p=>Math.round(p.prob)+' %',val:p=>{const e=edge(p);return(e>=0?'+':'')+dk(e*100,1)+' %'},
   fair:p=>dk(100/p.prob),
   rg:'18+ · Spil ansvarligt. Vi giver statistik, ikke garantier. Brug for hjælp: StopSpillet 70 22 28 25 (gratis og anonymt) · <a href="https://www.spillemyndigheden.dk/rofus">ROFUS</a>'};
