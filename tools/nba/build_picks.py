@@ -88,7 +88,7 @@ def alt_lines(path, kind, year, inj_team):
                 why = (f"bet365 giver {sel} til {oo:.2f} og {osel} til {ooo:.2f}. Uden bet365's avance svarer det til {100 * p:.0f} % for {sel}. "
                        f"Alternative linjer er prissat ud fra samme kampmarked, så {bname} bruger bet365's egen chance i stedet for at gætte bedre end markedet. "
                        + (f"Skader: {inj}." if inj else ''))
-                pid = re.sub(r'[^a-z0-9]+', '-', f'{usd}-nba-{a}-{h}-alt{kind}-{sel}'.lower())
+                pid = re.sub(r'[^a-z0-9]+', '-', (f'{usd}-nba-{a}-{h}-alt{kind}-' + sel.replace('+', 'plus').replace('-', 'minus')).lower())
                 picks.append(dict(base, id=pid, bot=bot, mkt=mkt, sel=sel, odds=oo, prob=round(100 * p, 1), model=round(100 * p, 1), why=why))
     return picks
 

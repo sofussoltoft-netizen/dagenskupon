@@ -36,7 +36,9 @@ def minutes_hat(f, P):
     season_mpg = (f['min_cum'] + P['km'] * base) / (f['gp'] + P['km'])
     ewm = f['min_ewm'].fillna(season_mpg)
     m = P['a'] * ewm + (1 - P['a']) * season_mpg
-    m = m * np.where(f['rest'] == 1, P['b2b'], 1.0)
+    # anden dag i træk (23/12): faste spillere (24+ min) spiller som normalt, bænkspillere får flere minutter, når stjerner hviles
+    b2b = np.where(season_mpg >= 24, P['b2b'], P.get('b2b_b', P['b2b']))
+    m = m * np.where(f['rest'] == 1, b2b, 1.0)
     return np.clip(m, 1, 48)
 
 

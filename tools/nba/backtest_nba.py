@@ -28,11 +28,11 @@ def prep(p):
 
 def fit_minutes(tr):
     def loss(v):
-        P = dict(zip(['a', 'km', 'm0', 'b2b'], v))
-        if not (0 <= P['a'] <= 1 and P['km'] > 0 and 0.8 < P['b2b'] < 1.1): return 1e12
+        P = dict(zip(['a', 'km', 'm0', 'b2b', 'b2b_b'], v))
+        if not (0 <= P['a'] <= 1 and P['km'] > 0 and 0.8 < P['b2b'] < 1.2 and 0.8 < P['b2b_b'] < 1.2): return 1e12
         return np.mean((tr['minutes'] - M.minutes_hat(tr, P)) ** 2)
-    r = minimize(loss, [0.4, 3, 15, 0.97], method='Nelder-Mead', options={'maxiter': 800})
-    return {k: float(v) for k, v in zip(['a', 'km', 'm0', 'b2b'], r.x)}
+    r = minimize(loss, [0.4, 3, 15, 0.97, 1.0], method='Nelder-Mead', options={'maxiter': 1200})
+    return {k: float(v) for k, v in zip(['a', 'km', 'm0', 'b2b', 'b2b_b'], r.x)}
 
 
 def fit_base(tr, s, Pm, L):
