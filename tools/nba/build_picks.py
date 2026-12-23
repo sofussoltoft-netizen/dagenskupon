@@ -1,6 +1,6 @@
 """Byg NBA-spil til Kupon Klubben ud fra bet365's NBA-tabeller (22/12).
-Brug: python3 -I tools/nba/build_picks.py <parquet-mappe> <bet365-mappe> [--injuries fil] [--write data/picks.json]
-bet365-mappen har én fil pr. marked (point.txt, rebounds.txt, assists.txt, threes.txt, pra.txt, pr.txt, pa.txt, ra.txt (assists & rebounds), steals.txt, blocks.txt):
+Brug: python3 -I tools/nba/build_picks.py <parquet-mappe> <bet365-mappe> [--injuries fil] [--games fil] [--alt-hc fil] [--alt-tot fil] [--write data/picks.json]
+bet365-mappen har én fil pr. marked (point.txt, rebounds.txt, assists.txt, threes.txt, pra.txt, pr.txt, pa.txt, ra.txt (assists & rebounds), steals.txt, blocks.txt, sb.txt (steals & blocks)):
   kamp#kamp...; kamp = "TOR Raptors @ WAS Wizards~Ons 23 dec 01:10~række;række"; række = "Navn|last5 (a.b.c.d.e)|k:odds,k:odds".
 Skadeliste (valgfri): én linje pr. spiller "Navn|status|Hold" (status out/doubtful/questionable). De får ingen spil.
 Kamplinjer (valgfri, --games fil): kamp#kamp; kamp = "Ons 23 dec|01:10|TOR Raptors|WAS Wizards|+1.5:1.86|-1.5:1.96|O 220.5:1.86|U 220.5:1.95|1.92|1.89"
@@ -17,7 +17,8 @@ MK = {  # fil -> (stat, bot, markedsnavn hos bet365, ord i spillet)
     'pra': ('pra', 'combo', 'Point, assists & rebounds', 'point, assists & rebounds'), 'pr': ('pr', 'combo', 'Point & rebounds', 'point & rebounds'),
     'pa': ('pa', 'combo', 'Point & assists', 'point & assists'), 'ra': ('ra', 'combo', 'Assists & rebounds', 'assists & rebounds'),
     'steals': ('steals', 'forsvar', 'Steals', 'steals'),
-    'blocks': ('blocks', 'forsvar', 'Blocks', 'blocks')}
+    'blocks': ('blocks', 'forsvar', 'Blocks', 'blocks'),
+    'sb': ('sb', 'forsvar', 'Steals & blocks', 'steals & blocks')}
 DA_MON = {'jan': 1, 'feb': 2, 'mar': 3, 'apr': 4, 'maj': 5, 'jun': 6, 'jul': 7, 'aug': 8, 'sep': 9, 'okt': 10, 'nov': 11, 'dec': 12}
 MARGIN = 1.06   # bet365's avance på ensidede spillerspil (samme som fodbold)
 GL = {'spread': ('handicap', 'Handicap', 'Handicap-Hans'), 'total': ('total', 'Kamptotal', 'Total-Tine'),
@@ -48,6 +49,47 @@ def game_lines(path, year, inj_team):
                        + (f"Skader: {inj}." if inj else ''))
                 pid = re.sub(r'[^a-z0-9]+', '-', f'{usd}-nba-{away}-{home}-{kind}-{sel}'.lower())
                 picks.append(dict(base, id=pid, bot=bot, mkt=mkt, sel=sel, odds=o, prob=round(100 * p, 1), model=round(100 * p, 1), why=why))
+    return picks
+
+
+def alt_lines(path, kind, year, inj_team):
+    """Alternative handicap-/totallinjer (23/12). Fil: kamp#kamp; kamp = "titel~tid~Etiket|linje:odds,...~Etiket|linje:odds,..."
+    Handicap: etiketterne er holdene (ude først), og linje L for ude-holdet parres med -L for hjemmeholdet.
+    Total: etiketterne er Over og Under, og samme linje parres. Chancen er bet365's pris uden avance (som hovedlinjerne)."""
+    picks = []
+    if not path or not os.path.exists(path): return picks
+    bot, mkt, bname = ('handicap', 'Alternativt handicap', 'Handicap-Hans') if kind == 'hc' else ('total', 'Alternativ kamptotal', 'Total-Tine')
+    for g in filter(None, open(path).read().strip().split('#')):
+        title, when, *secs = g.split('~')
+        a, h = [' '.join(x.strip().split()[1:]) for x in title.split('@')]
+        t, night, usd = kickoff(when, year)
+        match = f'{a} @ {h}'
+        S = []
+        for sec in secs:
+            lab, lst = sec.split('|', 1)
+            S.append((lab.strip(), {ln: float(o) for ln, o in (kv.split(':') for kv in lst.split(',') if kv)}))
+        if len(S) != 2: continue
+        (l1, d1), (l2, d2) = S
+        inj = '; '.join(f"{tn} mangler {', '.join(inj_team[tn])}" for tn in (a, h) if inj_team.get(tn))
+        base = dict(date=str(usd), league='NBA', match=match, time=t.strftime('%H:%M'), night=bool(night), ts=int(t.timestamp() * 1000),
+                    conf='Mellem', status='open', pick=False, value=False)
+        for ln, o in d1.items():
+            if kind == 'hc':
+                opp = ('-' + ln[1:]) if ln.startswith('+') else ('+' + ln[1:])
+                if opp not in d2: continue
+                sides = ((f'{a} {ln}', o, f'{h} {opp}', d2[opp]), (f'{h} {opp}', d2[opp], f'{a} {ln}', o))
+            else:
+                if ln not in d2: continue
+                n1, n2 = ('Over', 'Under') if l1.lower().startswith('o') else ('Under', 'Over')
+                sides = ((f'{n1} {ln} point', o, f'{n2} {ln} point', d2[ln]), (f'{n2} {ln} point', d2[ln], f'{n1} {ln} point', o))
+            for sel, oo, osel, ooo in sides:
+                q1, q2 = 1 / oo, 1 / ooo; p = q1 / (q1 + q2)
+                if not (p >= 0.60 and 1.15 <= oo <= 2.20): continue
+                why = (f"bet365 giver {sel} til {oo:.2f} og {osel} til {ooo:.2f}. Uden bet365's avance svarer det til {100 * p:.0f} % for {sel}. "
+                       f"Alternative linjer er prissat ud fra samme kampmarked, så {bname} bruger bet365's egen chance i stedet for at gætte bedre end markedet. "
+                       + (f"Skader: {inj}." if inj else ''))
+                pid = re.sub(r'[^a-z0-9]+', '-', f'{usd}-nba-{a}-{h}-alt{kind}-{sel}'.lower())
+                picks.append(dict(base, id=pid, bot=bot, mkt=mkt, sel=sel, odds=oo, prob=round(100 * p, 1), model=round(100 * p, 1), why=why))
     return picks
 
 
@@ -113,6 +155,8 @@ def main(argv):
     teams = cur.groupby('team_name')['team_id'].first().to_dict()
     games = parse_b365(b365)
     glp = game_lines(argv[argv.index('--games') + 1], year, inj_team) if '--games' in argv else []
+    for flag, kind in (('--alt-hc', 'hc'), ('--alt-tot', 'tot')):
+        if flag in argv: glp += alt_lines(argv[argv.index(flag) + 1], kind, year, inj_team)
     fut, meta = [], {}
     for gi, g in enumerate(games):
         away_t, home_t = [' '.join(x.strip().split()[1:]) for x in g['title'].split('@')]

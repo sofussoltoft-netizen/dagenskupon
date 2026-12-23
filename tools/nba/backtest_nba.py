@@ -9,7 +9,8 @@ import model as M, features as F
 
 THR = {'points': [5, 10, 15, 20, 25, 30, 35, 40], 'rebounds': [2, 4, 6, 8, 10, 12], 'assists': [2, 4, 6, 8, 10],
        'threes': [1, 2, 3, 4, 5], 'steals': [1, 2, 3], 'blocks': [1, 2, 3],
-       'pra': [10, 15, 20, 25, 30, 35, 40, 45], 'pr': [10, 15, 20, 25, 30, 35], 'pa': [10, 15, 20, 25, 30, 35], 'ra': [5, 10, 15, 20]}
+       'pra': [10, 15, 20, 25, 30, 35, 40, 45], 'pr': [10, 15, 20, 25, 30, 35], 'pa': [10, 15, 20, 25, 30, 35], 'ra': [5, 10, 15, 20],
+       'sb': [1, 2, 3, 4, 5]}
 ALL = M.BASE + list(M.COMBOS)
 
 
@@ -63,6 +64,10 @@ def fit_all(tr, L):
         if s in M.NB_STATS: dist[s] = {'theta': th}
     for s in M.EMP_STATS:
         dist[s] = fit_emp(trm[s].values, M.mu(trm, s, Pm, Ps, L).values, M.EMP_BINS[s])
+    # steals & blocks (23/12): NB med egen theta på summen
+    from scipy.optimize import minimize_scalar
+    msb = M.mu(trm, 'sb', Pm, Ps, L).values
+    dist['sb'] = {'theta': float(minimize_scalar(lambda th: -np.mean(M.nb_ll(trm['sb'].values, msb, th)), bounds=(0.5, 200), method='bounded').x)}
     return {'minutes': Pm, 'stats': Ps, 'dist': dist, 'league': L}
 
 

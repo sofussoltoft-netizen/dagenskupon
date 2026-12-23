@@ -14,7 +14,8 @@ from scipy.special import gammaln
 from scipy.stats import nbinom
 
 BASE = ['points', 'rebounds', 'assists', 'threes', 'steals', 'blocks']
-COMBOS = {'pra': ['points', 'rebounds', 'assists'], 'pr': ['points', 'rebounds'], 'pa': ['points', 'assists'], 'ra': ['rebounds', 'assists']}
+COMBOS = {'pra': ['points', 'rebounds', 'assists'], 'pr': ['points', 'rebounds'], 'pa': ['points', 'assists'], 'ra': ['rebounds', 'assists'],
+          'sb': ['steals', 'blocks']}  # sb (23/12): steals & blocks, negativ binomial (theta fittet i backtest, velkalibreret 60-95 %)
 NB_STATS = ['rebounds', 'assists', 'threes', 'steals', 'blocks']
 EMP_STATS = ['points', 'pra', 'pr', 'pa', 'ra']
 EMP_BINS = {'points': [0, 10, 18, 999], 'pra': [0, 15, 27, 999], 'pr': [0, 13, 23, 999], 'pa': [0, 12, 22, 999], 'ra': [0, 5, 9, 999]}
