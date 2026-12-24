@@ -17,7 +17,14 @@ LGA = 4.5          # league average cards per match (top-10 leagues); pass lga f
 W_MODEL = 0.5      # blend with bet365 no-vig
 # Live calibration 21/12: on 32 top-5 league matches (19-20/12) the model said 3.97 cards/match, Sofascore
 # incidents showed 4.72 (all leagues under). Card-under picks hit 49 % vs 63 % expected. Scale until re-fitted.
-CAL = 1.19
+# 24/12 re-check on 503 top-5 matches of 2026-27 (football-data.co.uk, rounds 6+): the model says 3.89 cards,
+# the matches had 4.26 (Nov-Dec 3.91 vs 4.29), so the scale is 1.10, not 1.19 (32 matches was too few).
+# A refit with this season's data (ewma team rates, recent league level, refs, fouls) was a bit better in the
+# backtest, but on the 94 settled live Kort-Karl bets bet365's own price was more precise than every model version
+# (Brier 0.189 vs 0.196 for this model and 0.210 for the refit; refit better in only 3 % of match bootstraps),
+# and the more the model disagreed with bet365, the worse the bets did. So Kort-Karl keeps prob = bet365 no-vig;
+# this model only gives the expected number of cards in the "why" text. Scripts: tools/backtest/kort_karl_2412/.
+CAL = 1.10
 
 def _lam(par, f):
     z = par['intercept']
