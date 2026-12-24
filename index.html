@@ -94,6 +94,11 @@ details.why dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:0
 .bt .note{color:var(--mute);font-size:12px;margin-top:10px}
 @media(max-width:720px){.bt summary{padding:12px 14px;gap:12px}.bt .stack .av{width:30px;height:30px;font-size:14px;margin-left:-10px}.bt .stack .av:nth-child(n+5){display:none}.bt .chev span{display:none}
  .bt .tb{padding:0 14px 14px}.bt .rw{grid-template-columns:1fr 64px 76px}.bt .rw .bdc{display:none}.bt .rw .n small{display:block;margin:0}}
+/* Kampene: hver kamp har sin egen side (Frederik 24/12 13:00) */
+.kms{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.km{position:relative;display:block;padding:14px 40px 14px 16px;text-decoration:none;color:var(--ink);border-radius:18px;transition:box-shadow .15s}.km:hover{box-shadow:0 0 0 2px var(--acc),0 20px 40px #0b4f3122}
+.km small{display:block;color:var(--mute);font-size:12px}.km b{display:block;font-size:16px;font-weight:800;margin:2px 0}
+.km i{position:absolute;right:18px;top:50%;width:9px;height:9px;border-right:2px solid var(--acc);border-top:2px solid var(--acc);transform:translateY(-50%) rotate(45deg)}
 footer{margin-top:30px;padding:20px 16px 34px;background:#0a4f31;color:#cdeedb;font-size:14px}footer .in{max-width:1100px;margin:0 auto}footer b{color:#fff}footer a{color:#fff}
 @media(max-width:420px){.logo{font-size:19px}.rofus{padding:5px 7px}.rofus svg{height:11px}}
 /* mobil: logo i midten, ROFUS til venstre, 18+ til højre, Fodbold/NBA som menulinje i bunden (Frederik 22/12) */
@@ -117,6 +122,7 @@ footer{margin-top:30px;padding:20px 16px 34px;background:#0a4f31;color:#cdeedb;f
  <div class="row2">
   <section class="card pad sm" id="kupBox"><h2>Dagens kuponer</h2><div class="tabs" id="tabs"></div><p class="kdesc" id="kdesc"></p><div id="legs"></div></section>
  </div>
+ <section class="sec" id="kampSec"><h2 id="kampH">Kampene i dag</h2><p class="sub">Tryk på en kamp for at se alle botternes spil på kampen og en færdig kamp-kupon.</p><div class="kms" id="kampe"></div></section>
  <section class="sec" id="resSec"><h2>Vores resultater</h2><p class="sub">Kun de sikre spil tæller. Alle afgjorte spil er med, også de tabte.</p>
   <div class="kpi" id="kpi"></div><div class="strip" id="strip"></div></section>
  <section class="sec sm" id="restSec"><h2>Andre spil i dag</h2><p class="sub">Resten af dagens spil. Tryk "Hvorfor?" for at se begrundelsen.</p>
@@ -127,13 +133,13 @@ footer{margin-top:30px;padding:20px 16px 34px;background:#0a4f31;color:#cdeedb;f
  <section class="sec" id="botSec"><details class="card bt" id="bots"></details></section>
 </div>
 <footer><div class="in"><p><b>18+ · Spil ansvarligt.</b> Vi giver statistik og vurderinger, ikke garantier for gevinst.</p><p>Brug for hjælp? Ring til StopSpillet på 70 22 28 25 (gratis og anonymt), eller luk dig ude af alt spil i <a href="https://www.spillemyndigheden.dk/rofus">ROFUS</a>.</p></div></footer>
-<!-- Skift ?v= hver gang designs/core.js ændres, så browsere ikke bruger en gammel kopi --><script src="designs/core.js?v=20261224-5"></script>
+<!-- Skift ?v= hver gang designs/core.js eller designs/kamp.js ændres, så browsere ikke bruger en gammel kopi --><script src="designs/core.js?v=20261224-5"></script><script src="designs/kamp.js?v=20261224-2"></script>
 <script>
 [...document.querySelectorAll('#sport a')].forEach(a=>{if(a.dataset.s==KK.SPORT){a.classList.add('on');a.setAttribute('aria-current','page')}});
 KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);const nba=d.sport=='nba';
 // NBA uden spil endnu: vis botterne, der er på vej
 if(nba&&!d.dates.length){document.querySelector('.hero h1').textContent='NBA kommer snart';$('hp').textContent='Vores NBA-bots bliver testet på tidligere kampe lige nu. Først når de har vist, at de rammer, får de lov at give spil her.';
- ['resSec','restSec','ySec','botSec'].forEach(i=>$(i).hidden=true);document.querySelector('.row2').hidden=true;
+ ['resSec','restSec','ySec','botSec','kampSec'].forEach(i=>$(i).hidden=true);document.querySelector('.row2').hidden=true;
  $('three').innerHTML=`<div class="card c" style="grid-column:1/-1"><h3>${d.roster.length} NBA-bots på vej</h3><p class="mt">Én bot pr. marked, ligesom i fodbold. De regner på spillernes minutter og form, modstanderens forsvar og tempo og på skader.</p><div class="bots" style="margin-top:14px">${d.roster.map(b=>`<span>${b.e} ${b.name} <small>under test</small></span>`).join('')}</div></div>`;return}
 const T0=KK.dayNow();  // NBA-dagen skifter kl. 12 dansk tid
 // dagvælger: i dag er altid med, også uden kampe
@@ -167,6 +173,10 @@ const drawK=()=>{if(!K.length){$('kupBox').innerHTML='<h2>Dagens kuponer</h2><p 
  `<div class="tot"><div><b>${dk(KK.kOdds(l))}</b><br><small>ca. ${Math.round(KK.kProb(l)*100)} % chance · 10 kr giver ${dk(10*KK.kOdds(l),0)} kr</small>${s=='won'||s=='lost'?`<div class="st ${s}">${s=='won'?'✓ Kuponen gik hjem':'✗ Kuponen tabte'}</div>`:''}</div><button class="cp" id="cp">Kopiér</button></div><p class="kdesc">Kopiér og byg den under "Byg væddemål" hos bet365.</p>`;
  $('cp').onclick=e=>KK.copy(l,e.target)};
 $('tabs').onclick=e=>{const b=e.target.closest('button');if(b){cur=+b.dataset.i;drawK()}};drawK();
+// kampene: hver kamp kan åbnes på sin egen side med alle spil og en kamp-kupon (Frederik 24/12 13:00)
+$('kampH').textContent=d.date==T0?'Kampene i dag':'Kampene';
+$('kampe').innerHTML=d.matches.map(m=>KAMP.card(m,`kamp.html?s=${d.sport}&d=${d.date}&m=${encodeURIComponent(m.match)}`)).join('');
+if(!d.matches.length)$('kampSec').hidden=true;
 $('kpi').innerHTML=`<div class="card"><b>${d.safeAll.w}/${d.safeAll.n}</b><span>De 3 sikreste gik hjem (${d.safeAll.pct} %)</span></div><div class="card"><b>${d.trygW}/${d.trygN}</b><span>Dage hvor den trygge kupon gik hjem</span></div>`;
 $('strip').innerHTML=d.hist.slice(-10).map(h=>`<i class="${h.tryg}">${KK.shortDay(h.date)} ${h.tryg=='won'?'✓':h.tryg=='lost'?'✗':'·'}</i>`).join('');
 // andre spil
