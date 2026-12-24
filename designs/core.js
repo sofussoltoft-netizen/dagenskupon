@@ -35,7 +35,7 @@ function b365(p){
     return mk=='mål'&&!who?`Antal mål: ${line}`:`${mkt}${who?' '+who:' begge hold'}: ${line}`;}
   return s;
 }
-function compute(all,date){
+function compute(all,date,lines){
   const today=all.filter(p=>p.date==date&&LG.includes(p.league));
   let top=today.filter(p=>p.pick).sort((a,b)=>b.prob-a.prob).slice(0,3);
   for(const p of today.filter(p=>!top.includes(p)&&p.odds>=1.2&&p.odds<=1.6&&edge(p)>=-0.01).sort((a,b)=>b.prob-a.prob)){if(top.length>=3)break;if(!sameMatch(top,p))top.push(p)}
@@ -81,15 +81,82 @@ function compute(all,date){
   for(const p of today.filter(p=>p.prob>=70&&p.odds>=1.15&&p.odds<=1.7).sort((a,b)=>b.prob-a.prob)){if(big.length>=8)break;if((date>='2026-12-23'?sameMatch(big,p):big.some(x=>key(x)==key(p)))||k1.some(x=>x.id==p.id||key(x)==key(p)))continue;big.push(p)}
   if(big.length<3)big.length=0;  // under 3 spil er det ikke en stor kupon
   const rest=today.filter(p=>!top.some(t=>t.id==p.id)&&!mix.includes(p)).sort((a,b)=>b.prob-a.prob);
+  // Frederik 25/12 00:11: "Andre spil i dag" må ikke have spil, der går imod hinanden (fx både Aston Villa vinder og Chelsea vinder,
+  // det viser bare at vi ingen ide har om hvem der vinder). Det sikreste af to modstridende spil bliver stående, det andet fjernes.
+  // Samme regel som against(): resultat-/handicapspil i samme kamp skal holde med samme hold, og over og under i samme marked må ikke blandes.
+  const others=[];for(const p of [...mix,...rest].sort((a,b)=>b.prob-a.prob))if(!others.some(x=>against(x,p)))others.push(p);
   // "Andre spil i dag" viser højst 20 spil; med standardsorteringen (sikreste) er det disse 20
-  const andre=[...mix,...rest].sort((a,b)=>b.prob-a.prob).slice(0,20);
+  const andre=others.slice(0,20);
+
+  // ---- Frederik 25/12 00:11: flere kuponer. Gælder fra 25/12; tidligere dage beholder de kuponer, siden viste dengang. ----
+  const NEWK=date>='2026-12-25';
+  const legOK=p=>p.status!='void'&&!/^Starter ikke/.test(p.warn||'')&&p.odds>=1.15&&p.prob>0;
+  // Højst ét spil pr. kamp (bet365 tillader ikke to spil fra samme kamp på en almindelig kupon). Vælger de spil, der giver størst
+  // samlet chance (chancerne ganget), med samlet odds mellem lo og hi og nmin-nmax spil. Dynamisk programmering over kampene.
+  const accaDP=(cands,lo,hi,nmin,nmax)=>{
+    const by={};for(const p of cands)(by[p.match]=by[p.match]||[]).push(p);
+    // pr. kamp kun spil, hvor intet andet spil har både højere odds og højere chance
+    // (højst 10 pr. kamp, jævnt fordelt på odds, så siden ikke bliver langsom på NBA-dage med 1.000+ spil)
+    const thin=f=>f.length<=10?f:Array.from({length:10},(_,i)=>f[Math.round(i*(f.length-1)/9)]);
+    const G=Object.values(by).map(l=>{l.sort((a,b)=>b.odds-a.odds||b.prob-a.prob);const f=[];let mp=-1;for(const p of l)if(p.prob>mp){f.push(p);mp=p.prob}return thin(f)});
+    nmax=Math.min(nmax,G.length);if(nmax<nmin)return[];
+    const R=0.004,B=Math.floor(Math.log(hi)/R)+2,NEG=-1e18;let dp=new Float64Array((nmax+1)*B).fill(NEG);dp[0]=0;const back=[];
+    for(const g of G){const nd=dp.slice(),bk=new Int16Array((nmax+1)*B);const lb=g.map(p=>Math.round(Math.log(p.odds)/R)),lp=g.map(p=>Math.log(p.prob/100));
+      for(let n=0;n<nmax;n++)for(let b=0;b<B;b++){const v=dp[n*B+b];if(v<=NEG/2)continue;
+        for(let i=0;i<g.length;i++){const b2=b+lb[i];if(b2>=B)continue;const w=v+lp[i],k=(n+1)*B+b2;if(w>nd[k]){nd[k]=w;bk[k]=i+1}}}
+      back.push(bk);dp=nd}
+    const fin=[],b0=Math.max(0,Math.ceil(Math.log(lo)/R)-3);
+    for(let n=nmin;n<=nmax;n++)for(let b=b0;b<B;b++){const v=dp[n*B+b];if(v>NEG/2)fin.push([v,n,b])}
+    fin.sort((x,y)=>y[0]-x[0]);
+    for(const [,n0,bb0] of fin.slice(0,200)){let n=n0,b=bb0;const l=[];
+      for(let gi=G.length-1;gi>=0;gi--){const i=back[gi][n*B+b];if(i){const p=G[gi][i-1];l.push(p);n--;b-=Math.round(Math.log(p.odds)/R)}}
+      const o=kOdds(l);if(o>=lo-1e-9&&o<=hi+1e-9)return l.reverse()}
+    return[]};
+  // Balance (Frederik 25/12): ca. 3 spil, samlet odds 3,50-4,00, så sikker som muligt
+  let bal=[];
+  if(NEWK){const c=today.filter(p=>legOK(p)&&p.bot!='longshot');bal=accaDP(c,3.5,4.0,3,4);if(!bal.length)bal=accaDP(c,3.5,4.0,2,5)}
+  // Lucky Lotte (Frederik 25/12): samlet odds 200+, "men stadig så sikker som muligt ift til oddset". Bruger også alle de linjer,
+  // aftenkørslen har læst (data/lines/{dato}.json), så der er spil med højere odds at vælge imellem.
+  let lucky=[];
+  if(NEWK){const seen=new Set(today.map(p=>p.match+'|'+p.sel));
+    const L=(lines||[]).filter(x=>x&&x.match&&x.sel&&x.odds&&x.prob&&!seen.has(x.match+'|'+x.sel)).map((x,i)=>Object.assign({},x,{id:'line-'+date+'-'+i,date,league:x.league||'',status:x.y===1?'won':x.y===0?'lost':'open',
+      why:x.why||`${(BOTS[x.bot]||BOTS.chef)[0]} giver ${Math.round(x.prob)} % for dette spil, og bet365 giver odds ${dk(x.odds)}.`}));
+    lucky=accaDP([...today,...L].filter(p=>legOK(p)&&LG.includes(p.league||LG[0])),200,300,2,15)}
+  // Kamp-kuponer (Frederik 25/12): til dagens største kampe, så man kan se én kamp og følge med. Samlet ca. 3+, spil fra samme kamp,
+  // som bygges under "Byg væddemål". Ingen spil der går imod hinanden. Fodbold: højst ét spil pr. marked (bot), NBA: højst to pr. bot og
+  // aldrig samme spiller to gange. NBA's Byg væddemål har kun point, rebounds, assists, 3'ere og kamp-/holdspil (tjekket 24/12).
+  const NBA_BB=new Set(['point','rebound','assist','trepoint','vinder','handicap','total']);
+  const bbOK=p=>legOK(p)&&p.bot!='longshot'&&(SPORT!='nba'||(NBA_BB.has(p.bot)&&!/^Alternativ/i.test(p.mkt)))&&!(SPORT!='nba'&&p.bot=='offside');
+  // samme regler som against()/key()/subj(), men regnet én gang pr. spil (NBA-dage har 100+ spil pr. kamp)
+  const MC=new Map(),mt=p=>{let m=MC.get(p);if(!m){const f=fam(p);m={k:key(p),f,sd:SIDE.test(f),si:side(p.sel),d:dir(p),sj:subj(p),b:p.bot||'chef'};MC.set(p,m)}return m};
+  const agM=(a,b)=>a.sd&&b.sd?(a.si!=b.si||a.si=='*'):a.f==b.f&&a.d&&b.d&&a.d!=b.d&&(a.sj==''||b.sj==''||a.sj==b.sj);
+  const clash=(l,p)=>{const q=mt(p);let nb=0;for(const x of l){const m=mt(x);if(x.id==p.id||m.k==q.k||agM(m,q)||(m.sd&&q.sd)||(m.sj&&m.sj==q.sj))return true;if(m.b==q.b)nb++}
+    return nb>=(SPORT=='nba'?2:1)};
+  const bestIn=(c,mn,mx,lo,hi)=>{let b=null;const l=[];
+    const rec=(i,o,ch)=>{if(l.length>=mn&&o>=lo-1e-9&&o<=hi+1e-9&&(!b||ch>b.ch+1e-9||(Math.abs(ch-b.ch)<=1e-9&&o>b.o)))b={l:l.slice(),o,ch};
+      if(l.length>=mx||o>hi||(b&&ch<=b.ch))return;for(let j=i;j<c.length;j++){const p=c[j];if(clash(l,p))continue;l.push(p);rec(j+1,o*p.odds,ch*p.prob/100);l.pop()}};
+    rec(0,1,1);return b?b.l:[]};
+  const BIG=SPORT=='nba'?['lakers','warriors','celtics','knicks','nuggets','thunder','cavaliers','76ers','bucks','mavericks','spurs','rockets','timberwolves','heat','suns','clippers']
+    :['real madrid','barcelona','atlético','atletico','man city','manchester city','arsenal','liverpool','chelsea','man utd','manchester united','tottenham','newcastle','aston villa','bayern','dortmund','leverkusen','inter','milan','juventus','napoli','roma','psg','paris','marseille'];
+  const LGW={'Champions League':6,'Premier League':5,'La Liga':4,'Serie A':3,'Bundesliga':3,'Europa League':2,'Ligue 1':2,'Conference League':1,'NBA':3};
+  let kamp=[];
+  if(NEWK){const ms=[...new Set(today.map(p=>p.match))].map(m=>{const b=today.filter(p=>p.match==m);const lm=m.toLowerCase();
+      return{match:m,league:b[0].league,time:b[0].time,ts:b[0].ts,bets:b,score:2*BIG.filter(t=>lm.includes(t)).length+(LGW[b[0].league]||1)+b.length/100}}).sort((x,y)=>y.score-x.score);
+    // de største kampe først; stop ved 3 kamp-kuponer
+    for(const k of ms){if(kamp.length>=3)break;
+      const c=k.bets.filter(p=>bbOK(p)&&p.prob>=55&&p.odds<=2.5).sort((x,y)=>y.prob-x.prob).slice(0,24);
+      let l=bestIn(c,2,4,3.0,4.0);if(!l.length)l=bestIn(c,2,4,2.8,4.5);
+      if(l.length)kamp.push({match:k.match,league:k.league,time:k.time,ts:k.ts,legs:l,score:k.score})}
+    kamp.sort(byTime)}
   const kick=tm(today.slice().sort(byTime)[0]||{});
   const matches=[...new Set(today.map(p=>p.match))].map(m=>{const b=today.filter(p=>p.match==m).sort((a,c)=>c.prob-a.prob);return{match:m,league:b[0].league,time:b[0].time,ts:b[0].ts,bets:b}}).sort(byTime);
   // score 1-10 (samme som forsiden)
   const safe=today.filter(p=>p.prob>=65&&p.odds>=1.2&&p.odds<=2.2&&edge(p)>=-0.01);const best=safe.slice().sort((a,b)=>b.prob-a.prob).slice(0,6);const avg=best.length?best.reduce((a,p)=>a+p.prob,0)/best.length:0;
   let sc=1+9*Math.max(0,Math.min(1,(avg-60)/30))*Math.min(1,best.length/6);sc=Math.max(1,Math.min(10,Math.round(sc)));
   const scoreLbl=sc<=3?'Svag dag':sc<=6?'Middel dag':sc<=8?'God dag':'Topdag';
-  return{date,today,top,mix,k1,k2,big,rest,andre,matches,kick,score:sc,scoreLbl,safeN:safe.length,avg};
+  // fra 25/12 er Balance den nye 3,50-4,00-kupon
+  if(NEWK){k2=bal;if(k1.length==k2.length&&k1.every(p=>k2.includes(p)))k2=[]}
+  return{date,today,top,mix,k1,k2,big,rest,others,andre,lucky,kamp,matches,kick,score:sc,scoreLbl,safeN:safe.length,avg};
 }
 function kStatus(l){if(!l.length)return'';if(l.some(p=>p.status=='lost'))return'lost';if(l.every(p=>p.status=='won'||p.status=='void'))return'won';return'open'}
 function kOdds(l){return l.reduce((a,p)=>a*p.odds,1)}
@@ -104,8 +171,10 @@ async function load(){
   const q=new URLSearchParams(location.search).get('d');
   // Frederik 22/12: siden starter altid på i dag (fodbold og NBA); andre dage vælges i dagvælgeren
   const date=q&&/^\d{4}-\d{2}-\d{2}$/.test(q)&&q<=T?q:T;  // ingen dage frem i tiden
-  const days=dates.map(d=>compute(all,d));
-  const cur=days.find(d=>d.date==date)||compute(all,date);
+  // Lucky Lotte kan også bruge alle de linjer, aftenkørslen har læst for dagen (data/lines/{dato}.json, fodbold fra 25/12)
+  const lines=await fetch(base+'data/lines/'+date+'.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).catch(()=>[]);
+  const days=dates.map(d=>compute(all,d,d==date?lines:null));
+  const cur=days.find(d=>d.date==date)||compute(all,date,lines);
   const past=days.filter(d=>d.date<date||d.today.every(settled));
   const hist=days.filter(d=>d.today.some(settled)).map(d=>({date:d.date,safe:record(d.top),mix:record(d.mix),tryg:kStatus(d.k1),big:kStatus(d.big),bigOdds:kOdds(d.big),trygOdds:kOdds(d.k1)}));
   const safeAll=record(days.flatMap(d=>d.top));const mixAll=record(days.flatMap(d=>d.mix));
@@ -115,7 +184,7 @@ async function load(){
   // Frederik 24/12 09:52: botterne vurderes kun på de spil, der faktisk kom på forsiden
   // (Dagens 3 sikreste, bedste sikre spil, kuponerne Tryg, Balance og Stor sikker, og de 20 i "Andre spil i dag" (24/12 09:59)),
   // ikke på alle spil de har regnet på.
-  const shown=new Set();for(const d of days)for(const p of [...d.top,...d.mix,...d.k1,...d.k2,...d.big,...d.andre])shown.add(p.id);
+  const shown=new Set();for(const d of days)for(const p of [...d.top,...d.mix,...d.k1,...d.k2,...d.big,...d.andre,...d.lucky,...d.kamp.flatMap(k=>k.legs)])shown.add(p.id);
   const botRec={},botAll={};for(const p of all.filter(settled)){const b=p.bot||'chef';botAll[b]=(botAll[b]||0)+1;if(shown.has(p.id))(botRec[b]=botRec[b]||[]).push(p)}
   const bots=Object.entries(BOTS).filter(([id,b])=>id=='chef'||(b[3]||'fodbold')==SPORT).map(([id,b])=>{const r=record(botRec[id]||[]);const ex=(botRec[id]||[]).reduce((a,p)=>a+p.prob/100,0);return{id,name:b[0],e:b[1],c:b[2],...r,allN:botAll[id]||0,exp:r.n?Math.round(100*ex/r.n):0,todayN:cur.today.filter(p=>p.bot==id).length}}).filter(b=>b.n||b.todayN||b.allN);
   const roster=Object.entries(BOTS).filter(([id,b])=>(b[3]||'fodbold')==SPORT).map(([id,b])=>({id,name:b[0],e:b[1]}));
