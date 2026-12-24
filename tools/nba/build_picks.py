@@ -134,6 +134,15 @@ def kickoff(when, year):
     return t, night, us_date
 
 
+def role_txt(s5, p0, p1):
+    """Forklaring til rolle-kalibreringen (24/12)."""
+    n = int(round(5 * (0 if s5 != s5 else s5)))
+    if n == 0: hvem = 'Han er kommet ind fra bænken i sine sidste 5 kampe, og bænkspillere'
+    elif n == 5: hvem = 'Han er startet i alle sine sidste 5 kampe, og faste startere'
+    else: hvem = f'Han er startet i {n} af sine sidste 5 kampe, og spillere med skiftende rolle'
+    return f"{hvem} rammer i vores test lidt {'oftere' if p1 > p0 else 'sjældnere'} end den rå model, så modellens chance er sat {'op' if p1 > p0 else 'ned'} fra {100 * p0:.0f} % til {100 * p1:.0f} %. "
+
+
 def main(argv):
     src, b365 = argv[0], argv[1]
     inj = argv[argv.index('--injuries') + 1] if '--injuries' in argv else None
@@ -240,6 +249,9 @@ def main(argv):
             if norm(l['name']) in out_names: continue
             m = mus[l['stat']][i]
             pm = float(M.p_atleast(l['stat'], l['k'], np.array([m]), prm['dist'][l['stat']])[0])
+            # rolle-kalibrering (24/12): bænkspillere rammer lidt sjældnere og faste startere lidt oftere end den rå model (backtest 2026-27)
+            pm_raw = pm
+            if 'cal' in prm: pm = float(M.calibrate([pm], [f.start_l5], prm['cal'])[0])
             pmk = 1 / (l['odds'] * MARGIN)
             prob = W_MODEL * pm + (1 - W_MODEL) * pmk
             if not (prob >= 0.60 and 1.15 <= l['odds'] <= 2.20): continue
@@ -262,6 +274,7 @@ def main(argv):
                    + f"Vi forventer ca. {mins[i]:.0f} minutter og {dk1(m)} {word} i nat. "
                    + (f"{opp_txt}. " if opp_txt else '') + ("Holdet spiller to dage i træk. " if f.rest == 1 else '')
                    + (f"Holdet mangler i nat spillere, der stod for {missmin[f.team_id]:.0f} minutter i sidste kamp, så der er mere spilletid at hente. " if missmin.get(f.team_id) else '')
+                   + (role_txt(f.start_l5, pm_raw, pm) if (pm_raw - pm >= 0.01 or pm - pm_raw >= 0.02) else '')
                    + f"Modellen giver {100 * pm:.0f} % for {l['k']}+, bet365's pris svarer til {100 * pmk:.0f} %.")
             pid = re.sub(r'[^a-z0-9]+', '-', f"{mt['date']}-nba-{mt['away']}-{mt['home']}-{l['file']}-{l['name']}-{l['k']}".lower())
             picks.append(dict(id=pid, date=mt['date'], league='NBA', match=mt['match'], time=mt['time'], night=mt['night'], ts=mt['ts'],

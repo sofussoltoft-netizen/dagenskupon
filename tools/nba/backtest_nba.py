@@ -77,9 +77,22 @@ def pairs(df, s, prm, col='model'):
     for k in THR[s]:
         p = M.p_atleast(s, k, m, prm['dist'][s])
         l5 = np.array([np.mean([v >= k for v in t if v == v]) if any(v == v for v in t) else np.nan for t in df[f'{s}_last5']])
-        rows.append(pd.DataFrame({'p': p, 'y': (df[s].values >= k).astype(float), 'k': k, 'l5': l5, 'game': df['game_id'].values,
+        rows.append(pd.DataFrame({'p': p, 'y': (df[s].values >= k).astype(float), 'k': k, 'l5': l5, 'game': df['game_id'].values, 'start_l5': df['start_l5'].values,
                                   'date': df['game_date'].values, 'player': df['athlete_display_name'].values, 'stat': s, 'mu': m}))
     return pd.concat(rows, ignore_index=True)
+
+
+def fit_cal(c):
+    """Kalibrering pr. rolle (faste startere / bænk / skiftende) på ude-af-sample-forudsigelser (24/12)."""
+    c = c[(c.p > 0.02) & (c.p < 0.995)]
+    lg = np.log(c.p / (1 - c.p)); g = M.role_group(c.start_l5.values); out = {}
+    for grp in ('fast', 'bench', 'mix'):
+        m = g == grp; x, y = lg[m].values, c.y[m].values
+        def loss(v):
+            q = np.clip(1 / (1 + np.exp(-(v[0] + v[1] * x))), 1e-9, 1 - 1e-9)
+            return -np.mean(y * np.log(q) + (1 - y) * np.log(1 - q))
+        out[grp] = [round(float(v), 4) for v in minimize(loss, [0, 1], method='Nelder-Mead').x]
+    return out
 
 
 def table(c, col='p'):
@@ -119,8 +132,17 @@ if __name__ == '__main__':
     S = pd.DataFrame(sel)
     print(f'\n== Simuleret "3 sikreste pr. dag" (ét pr. kamp): {len(S)} spil, forventet {S.p.mean():.3f}, ramt {S.y.mean():.3f}')
     print(S.groupby('stat').agg(n=('y', 'size'), pred=('p', 'mean'), hit=('y', 'mean')).round(3).to_string())
+    # kalibrering pr. rolle (24/12): fit på okt-nov, test på december, til sidst fit på hele testsæsonen
+    C['dt'] = pd.to_datetime(C.date); tr_, ts_ = C[C.dt < '2026-12-01'], C[C.dt >= '2026-12-01'].copy()
+    cal_tr = fit_cal(tr_); ts_['q'] = M.calibrate(ts_.p.values, ts_.start_l5.values, cal_tr); ts_['grp'] = M.role_group(ts_.start_l5.values)
+    for col in ('p', 'q'):
+        z = ts_[(ts_[col] >= 0.7) & (ts_[col] <= 0.9)]
+        print(f'\n== december, sikker zone 70-90 % ({"rå" if col == "p" else "kalibreret"})')
+        print(z.groupby('grp').agg(n=('y', 'size'), pred=(col, 'mean'), hit=('y', 'mean')).round(3).to_string())
+    cal = fit_cal(C)
     # refit på begge sæsoner til live-brug
     L2 = M.league_rates(p[p.season.isin([2025, 2026])])
     live = fit_all(sub(p[p.season.isin([2026, 2027])]), L2)
+    live['cal'] = cal
     json.dump(live, open(outp, 'w'))
     print('\nGemt live-parametre i', outp)

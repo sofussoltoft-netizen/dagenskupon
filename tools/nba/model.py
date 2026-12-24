@@ -85,3 +85,20 @@ def p_atleast(s, k, m, par):
         zz = np.broadcast_to(z, m.shape)[sel]
         out[sel] = 1 - np.interp(zz, q, np.linspace(0, 1, len(q)), left=0.0, right=1.0)
     return out
+
+
+def role_group(start_l5):
+    """Rolle ud fra de sidste 5 kampe: 'fast' (startede alle), 'bench' (startede ingen), 'mix' (nogle)."""
+    s5 = np.nan_to_num(np.asarray(start_l5, float), nan=0.0)
+    return np.where(s5 >= 0.999, 'fast', np.where(s5 <= 0.001, 'bench', 'mix'))
+
+
+def calibrate(p, start_l5, cal):
+    """Kalibrering pr. rolle (24/12, efter gennemgang af tabene): logit(p') = a + b*logit(p).
+    Backtest 2026-27 (ude af sample): bænkspillere sagde 78,8 % og ramte 75,6 %, faste startere sagde 80,6 % og ramte 81,6 %.
+    cal = params['cal'] = {'fast': [a, b], 'bench': [a, b], 'mix': [a, b]} (fittet i backtest_nba.fit_cal)."""
+    p = np.clip(np.asarray(p, float), 1e-4, 1 - 1e-4)
+    g = role_group(start_l5)
+    a = np.vectorize(lambda x: cal[x][0])(g); b = np.vectorize(lambda x: cal[x][1])(g)
+    return 1 / (1 + np.exp(-(a + b * np.log(p / (1 - p)))))
+
