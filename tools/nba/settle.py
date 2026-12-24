@@ -9,7 +9,7 @@ import sys, json, re, time, unicodedata
 STAT = {'Point': ['points'], 'Rebounds': ['rebounds'], 'Assists': ['assists'], '3-point scoret': ['threes'], 'Steals': ['steals'], 'Blocks': ['blocks'],
         'Point, assists & rebounds': ['points', 'rebounds', 'assists'], 'Point & rebounds': ['points', 'rebounds'],
         'Point & assists': ['points', 'assists'], 'Rebounds & assists': ['rebounds', 'assists'],
-        'Assists & rebounds': ['assists', 'rebounds']}
+        'Assists & rebounds': ['assists', 'rebounds'], 'Steals & blocks': ['steals', 'blocks']}
 COLS = ['sec', 'points', 'rebounds', 'assists', 'threes', 'steals', 'blocks']
 
 

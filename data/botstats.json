@@ -63,57 +63,75 @@
   "weight": 0.67
  },
  "point": {
-  "n": 22,
-  "won": 16,
-  "expected": 15.5,
-  "brier": 0.195,
-  "roi": -5.3,
+  "n": 166,
+  "won": 108,
+  "expected": 116.8,
+  "brier": 0.232,
+  "roi": -13.8,
   "clv": null,
-  "weight": 1.02
+  "weight": 0.93
  },
  "rebound": {
-  "n": 25,
-  "won": 17,
-  "expected": 17.7,
+  "n": 148,
+  "won": 97,
+  "expected": 106.1,
   "brier": 0.219,
-  "roi": -11.2,
+  "roi": -16.1,
+  "clv": null,
+  "weight": 0.92
+ },
+ "assist": {
+  "n": 75,
+  "won": 50,
+  "expected": 51.8,
+  "brier": 0.214,
+  "roi": -11.6,
   "clv": null,
   "weight": 0.97
  },
- "assist": {
-  "n": 11,
-  "won": 7,
-  "expected": 7.8,
-  "brier": 0.205,
-  "roi": -19.5,
-  "clv": null,
-  "weight": 0.94
- },
  "trepoint": {
-  "n": 23,
-  "won": 17,
-  "expected": 16.3,
-  "brier": 0.181,
-  "roi": -4.0,
+  "n": 153,
+  "won": 112,
+  "expected": 108.9,
+  "brier": 0.192,
+  "roi": -4.5,
   "clv": null,
   "weight": 1.03
  },
  "combo": {
-  "n": 58,
-  "won": 45,
-  "expected": 41.1,
-  "brier": 0.181,
-  "roi": 0.0,
+  "n": 700,
+  "won": 475,
+  "expected": 497.6,
+  "brier": 0.216,
+  "roi": -11.7,
   "clv": null,
-  "weight": 1.08
+  "weight": 0.96
  },
  "forsvar": {
-  "n": 28,
-  "won": 23,
-  "expected": 18.8,
-  "brier": 0.164,
-  "roi": 13.5,
+  "n": 288,
+  "won": 192,
+  "expected": 200.2,
+  "brier": 0.223,
+  "roi": -10.6,
   "clv": null,
-  "weight": 1.18
+  "weight": 0.96
+ },
+ "vinder": {
+  "n": 10,
+  "won": 7,
+  "expected": 7.2,
+  "brier": 0.189,
+  "roi": -9.1,
+  "clv": null,
+  "weight": 0.98
+ },
+ "handicap": {
+  "n": 122,
+  "won": 78,
+  "expected": 81.6,
+  "brier": 0.226,
+  "roi": -11.5,
+  "clv": null,
+  "weight": 0.96
  }
 }
