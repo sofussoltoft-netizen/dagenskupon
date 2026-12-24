@@ -63,13 +63,15 @@ function compute(all,date){
   for(const p of today.filter(p=>p.prob>=70&&p.odds>=1.15&&p.odds<=1.7).sort((a,b)=>b.prob-a.prob)){if(big.length>=8)break;if((date>='2026-12-23'?sameMatch(big,p):big.some(x=>key(x)==key(p)))||k1.some(x=>x.id==p.id||key(x)==key(p)))continue;big.push(p)}
   if(big.length<3)big.length=0;  // under 3 spil er det ikke en stor kupon
   const rest=today.filter(p=>!top.some(t=>t.id==p.id)&&!mix.includes(p)).sort((a,b)=>b.prob-a.prob);
+  // "Andre spil i dag" viser højst 20 spil; med standardsorteringen (sikreste) er det disse 20
+  const andre=[...mix,...rest].sort((a,b)=>b.prob-a.prob).slice(0,20);
   const kick=tm(today.slice().sort(byTime)[0]||{});
   const matches=[...new Set(today.map(p=>p.match))].map(m=>{const b=today.filter(p=>p.match==m).sort((a,c)=>c.prob-a.prob);return{match:m,league:b[0].league,time:b[0].time,ts:b[0].ts,bets:b}}).sort(byTime);
   // score 1-10 (samme som forsiden)
   const safe=today.filter(p=>p.prob>=65&&p.odds>=1.2&&p.odds<=2.2&&edge(p)>=-0.01);const best=safe.slice().sort((a,b)=>b.prob-a.prob).slice(0,6);const avg=best.length?best.reduce((a,p)=>a+p.prob,0)/best.length:0;
   let sc=1+9*Math.max(0,Math.min(1,(avg-60)/30))*Math.min(1,best.length/6);sc=Math.max(1,Math.min(10,Math.round(sc)));
   const scoreLbl=sc<=3?'Svag dag':sc<=6?'Middel dag':sc<=8?'God dag':'Topdag';
-  return{date,today,top,mix,k1,k2,big,rest,matches,kick,score:sc,scoreLbl,safeN:safe.length,avg};
+  return{date,today,top,mix,k1,k2,big,rest,andre,matches,kick,score:sc,scoreLbl,safeN:safe.length,avg};
 }
 function kStatus(l){if(!l.length)return'';if(l.some(p=>p.status=='lost'))return'lost';if(l.every(p=>p.status=='won'||p.status=='void'))return'won';return'open'}
 function kOdds(l){return l.reduce((a,p)=>a*p.odds,1)}
@@ -93,8 +95,9 @@ async function load(){
   // Frederik 22/12: botternes resultater tæller kun deres sikre spil (mindst 60 % chance, odds 1,20-2,20, NBA fra 1,15). Værdispil og lange odds er ikke med.
   const SAFE_LO=SPORT=='nba'?1.15:1.2,safeBet=p=>!p.value&&p.bot!='longshot'&&p.prob>=60&&p.odds>=SAFE_LO&&p.odds<=2.2;
   // Frederik 24/12 09:52: botterne vurderes kun på de spil, der faktisk kom på forsiden
-  // (Dagens 3 sikreste, bedste sikre spil og kuponerne Tryg, Balance og Stor sikker), ikke på alle spil de har regnet på.
-  const shown=new Set();for(const d of days)for(const p of [...d.top,...d.mix,...d.k1,...d.k2,...d.big])shown.add(p.id);
+  // (Dagens 3 sikreste, bedste sikre spil, kuponerne Tryg, Balance og Stor sikker, og de 20 i "Andre spil i dag" (24/12 09:59)),
+  // ikke på alle spil de har regnet på.
+  const shown=new Set();for(const d of days)for(const p of [...d.top,...d.mix,...d.k1,...d.k2,...d.big,...d.andre])shown.add(p.id);
   const botRec={},botAll={};for(const p of all.filter(settled)){const b=p.bot||'chef';botAll[b]=(botAll[b]||0)+1;if(shown.has(p.id))(botRec[b]=botRec[b]||[]).push(p)}
   const bots=Object.entries(BOTS).filter(([id,b])=>id=='chef'||(b[3]||'fodbold')==SPORT).map(([id,b])=>{const r=record(botRec[id]||[]);const ex=(botRec[id]||[]).reduce((a,p)=>a+p.prob/100,0);return{id,name:b[0],e:b[1],c:b[2],...r,allN:botAll[id]||0,exp:r.n?Math.round(100*ex/r.n):0,todayN:cur.today.filter(p=>p.bot==id).length}}).filter(b=>b.n||b.todayN||b.allN);
   const roster=Object.entries(BOTS).filter(([id,b])=>(b[3]||'fodbold')==SPORT).map(([id,b])=>({id,name:b[0],e:b[1]}));
