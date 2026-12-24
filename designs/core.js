@@ -92,7 +92,10 @@ async function load(){
   const trygDays=hist.filter(h=>h.tryg=='won'||h.tryg=='lost');const trygW=trygDays.filter(h=>h.tryg=='won').length;
   // Frederik 22/12: botternes resultater tæller kun deres sikre spil (mindst 60 % chance, odds 1,20-2,20, NBA fra 1,15). Værdispil og lange odds er ikke med.
   const SAFE_LO=SPORT=='nba'?1.15:1.2,safeBet=p=>!p.value&&p.bot!='longshot'&&p.prob>=60&&p.odds>=SAFE_LO&&p.odds<=2.2;
-  const botRec={},botAll={};for(const p of all.filter(settled)){const b=p.bot||'chef';botAll[b]=(botAll[b]||0)+1;if(safeBet(p))(botRec[b]=botRec[b]||[]).push(p)}
+  // Frederik 24/12 09:52: botterne vurderes kun på de spil, der faktisk kom på forsiden
+  // (Dagens 3 sikreste, bedste sikre spil og kuponerne Tryg, Balance og Stor sikker), ikke på alle spil de har regnet på.
+  const shown=new Set();for(const d of days)for(const p of [...d.top,...d.mix,...d.k1,...d.k2,...d.big])shown.add(p.id);
+  const botRec={},botAll={};for(const p of all.filter(settled)){const b=p.bot||'chef';botAll[b]=(botAll[b]||0)+1;if(shown.has(p.id))(botRec[b]=botRec[b]||[]).push(p)}
   const bots=Object.entries(BOTS).filter(([id,b])=>id=='chef'||(b[3]||'fodbold')==SPORT).map(([id,b])=>{const r=record(botRec[id]||[]);const ex=(botRec[id]||[]).reduce((a,p)=>a+p.prob/100,0);return{id,name:b[0],e:b[1],c:b[2],...r,allN:botAll[id]||0,exp:r.n?Math.round(100*ex/r.n):0,todayN:cur.today.filter(p=>p.bot==id).length}}).filter(b=>b.n||b.todayN||b.allN);
   const roster=Object.entries(BOTS).filter(([id,b])=>(b[3]||'fodbold')==SPORT).map(([id,b])=>({id,name:b[0],e:b[1]}));
   const yellow=SPORT=='nba'?[]:cards.filter(c=>c.date==date).sort((a,b)=>b.prob-a.prob).slice(0,10);

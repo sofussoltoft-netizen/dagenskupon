@@ -127,7 +127,7 @@ footer{margin-top:30px;padding:20px 16px 34px;background:#0a4f31;color:#cdeedb;f
  <section class="sec" id="botSec"><details class="card bt" id="bots"></details></section>
 </div>
 <footer><div class="in"><p><b>18+ · Spil ansvarligt.</b> Vi giver statistik og vurderinger, ikke garantier for gevinst.</p><p>Brug for hjælp? Ring til StopSpillet på 70 22 28 25 (gratis og anonymt), eller luk dig ude af alt spil i <a href="https://www.spillemyndigheden.dk/rofus">ROFUS</a>.</p></div></footer>
-<!-- Skift ?v= hver gang designs/core.js ændres, så browsere ikke bruger en gammel kopi --><script src="designs/core.js?v=20261224-2"></script>
+<!-- Skift ?v= hver gang designs/core.js ændres, så browsere ikke bruger en gammel kopi --><script src="designs/core.js?v=20261224-3"></script>
 <script>
 [...document.querySelectorAll('#sport a')].forEach(a=>{if(a.dataset.s==KK.SPORT){a.classList.add('on');a.setAttribute('aria-current','page')}});
 KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);const nba=d.sport=='nba';
@@ -191,8 +191,8 @@ const bav=b=>`<i class="av" style="--c:${b.c}" aria-hidden="true">${b.e}</i>`,bo
 $('bots').innerHTML=`<summary><span class="stack">${BL.map(bav).join('')}</span><span class="tx"><b>${BL.length} bots regner på hver kamp</b><small>${bbest?`Bedst lige nu: ${bbest.name}, ${bbest.pct}&nbsp;% ramt`:'De første resultater kommer, når kampene er spillet.'}</small></span><span class="chev"><span id="botsL">Se botterne</span></span></summary>
  <div class="tb"><div class="rw th"><span>Bot</span><span>Ramt</span><span>Forventet</span><span class="bdc"></span></div>
  ${BL.map(b=>`<div class="rw"><div class="nm">${bav(b)}<div><b>${b.name}</b><small>${b.mk}</small></div></div><div class="n ${b.n?(bok(b)?'up':'dn'):''}">${b.n?`<b>${b.pct} %</b><small>${b.w}/${b.n}</small>`:'–'}</div><div class="n">${b.n?b.exp+' %':'–'}</div>
-  <span class="bdc">${b.n?`<span class="bd ${bok(b)?'up':'dn'}">${b.pct>b.exp?'Over forventet':b.pct==b.exp?'Som forventet':'Under forventet'}</span>`:`<span class="bd nw">${b.allN?'Ingen sikre spil':'Ny'}</span>`}</span></div>`).join('')}
- <p class="note">Kun sikre spil tæller: mindst 60 % chance og odds ${nba?'1,15':'1,20'} til 2,20. Værdispil og lange odds er ikke med. Forventet er den gennemsnitlige chance, botten selv gav sine spil.</p></div>`;
+  <span class="bdc">${b.n?`<span class="bd ${bok(b)?'up':'dn'}">${b.pct>b.exp?'Over forventet':b.pct==b.exp?'Som forventet':'Under forventet'}</span>`:`<span class="bd nw">${b.allN?'Ingen spil på forsiden':'Ny'}</span>`}</span></div>`).join('')}
+ <p class="note">Kun de spil, botten fik på forsiden, tæller: Dagens 3 sikreste, bedste sikre spil og kuponerne. Forventet er den gennemsnitlige chance, botten selv gav de spil.</p></div>`;
 $('bots').addEventListener('toggle',()=>{$('botsL').textContent=$('bots').open?'Skjul':'Se botterne'});
 });
 </script>
