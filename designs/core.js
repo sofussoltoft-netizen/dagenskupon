@@ -43,7 +43,25 @@ function compute(all,date){
   const mix=[];for(const p of today.filter(p=>p.prob>=65&&p.odds>=1.2&&p.odds<=2.2&&edge(p)>=-0.01&&!top.some(t=>t.id==p.id)&&!sameMatch(top,p)).sort((a,b)=>safeRank(b)-safeRank(a))){if(mix.length>=6)break;if(!sameMatch(mix,p))mix.push(p)}
   const add=(l,arr,maxO)=>{for(const p of arr){if(l.length>=3)break;if(sameMatch(l,p)||l.includes(p))continue;if(maxO&&l.reduce((a,x)=>a*x.odds,1)>=maxO)break;l.push(p)}return l};
   const safeP=top.slice().sort((a,b)=>b.prob-a.prob);
-  const k1=add([],safeP,1.8);
+  // Frederik 24/12 10:30: Tryg skal ramme med så stor chance som muligt, kun med de allersikreste spil, og samlet lande omkring odds 1,70-2,00.
+  // Fra 24/12: spillene skal være en bots udvalgte spil for kampen (pick, mindst 72 %) eller have mindst 78 % (NBA: botten selv mindst 80 %),
+  // odds 1,15-1,40 (udvalgte op til 1,60), højst ét spil pr. kamp. Af dem vælges de 2-4 spil med størst samlet chance og samlet odds 1,70-2,00
+  // (ellers 1,60-2,10). Findes ingen, bruges den gamle regel. Tidligere dage beholder den kupon, siden viste dengang.
+  const strictK1=()=>{
+    const okB=p=>p.bot!='longshot'&&!p.value&&p.status!='void'&&!/^Starter ikke/.test(p.warn||'');
+    const sure=p=>p.prob>=78&&p.odds<=1.4&&(p.model==null?SPORT!='nba':p.model>=80);
+    const c0=today.filter(p=>okB(p)&&p.odds>=1.15&&((p.pick&&!p.fill&&p.prob>=72&&p.odds<=1.6)||sure(p)));
+    const by={};for(const p of c0)(by[p.match]=by[p.match]||[]).push(p);
+    const c=[];for(const l of Object.values(by)){let b=-1;for(const p of l.sort((a,b)=>b.odds-a.odds||b.prob-a.prob))if(p.prob>b){c.push(p);b=p.prob}}
+    c.sort((a,b)=>b.prob-a.prob);
+    for(const [lo,hi] of [[1.7,2.0],[1.6,2.1]]){
+      let best=null;const l=[];
+      const rec=(i,o,ch)=>{if(l.length>=2&&o>=lo-1e-9&&o<=hi+1e-9&&(!best||ch>best.ch+1e-9||(Math.abs(ch-best.ch)<=1e-9&&o>best.o)))best={l:l.slice(),o,ch};
+        if(l.length>=4||o>=lo-1e-9)return;for(let j=i;j<c.length;j++){const p=c[j];if(sameMatch(l,p))continue;l.push(p);rec(j+1,o*p.odds,ch*p.prob/100);l.pop()}};
+      rec(0,1,1);if(best)return best.l;
+    }
+    return null};
+  const k1=(date>='2026-12-24'&&strictK1())||add([],safeP,1.8);
   let k2=add(add([],safeP.slice(0,1)),[...mix,...safeP.slice(1)],2.5);
   if(k1.length==k2.length&&k1.every(p=>k2.includes(p)))k2=[];
   // stor sikker kupon: de sikreste spil fra alle kampe, ingen vinduer (højst ét spil pr. hold pr. marked)

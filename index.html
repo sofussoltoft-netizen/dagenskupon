@@ -127,7 +127,7 @@ footer{margin-top:30px;padding:20px 16px 34px;background:#0a4f31;color:#cdeedb;f
  <section class="sec" id="botSec"><details class="card bt" id="bots"></details></section>
 </div>
 <footer><div class="in"><p><b>18+ · Spil ansvarligt.</b> Vi giver statistik og vurderinger, ikke garantier for gevinst.</p><p>Brug for hjælp? Ring til StopSpillet på 70 22 28 25 (gratis og anonymt), eller luk dig ude af alt spil i <a href="https://www.spillemyndigheden.dk/rofus">ROFUS</a>.</p></div></footer>
-<!-- Skift ?v= hver gang designs/core.js ændres, så browsere ikke bruger en gammel kopi --><script src="designs/core.js?v=20261224-4"></script>
+<!-- Skift ?v= hver gang designs/core.js ændres, så browsere ikke bruger en gammel kopi --><script src="designs/core.js?v=20261224-5"></script>
 <script>
 [...document.querySelectorAll('#sport a')].forEach(a=>{if(a.dataset.s==KK.SPORT){a.classList.add('on');a.setAttribute('aria-current','page')}});
 KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);const nba=d.sport=='nba';
@@ -159,7 +159,7 @@ $('three').innerHTML=d.top.map(p=>`<article class="card c ${p.status}"><div clas
  ||`<div class="card c" style="grid-column:1/-1;text-align:center"><h3>Ingen kampe i dag</h3><p class="mt">Der spilles ingen kampe i vores ligaer i dag. Vælg en anden dag ovenfor.</p></div>`;
 const li=p=>`<div class="li"><div class="t"><span>${esc(p.sel)}<small>${esc(p.match)} · ${esc(KK.tm(p))} · ${KK.pct(p)}</small></span><b>${dk(p.odds)} ${p.status=='won'?'✓':p.status=='lost'?'✗':''}</b></div>${warn(p)}${why(p)}</div>`;
 // kuponer
-const K=[['Tryg','De sikreste spil samlet. Lav gevinst, men den går oftest hjem.',d.k1],['Balance','Det sikreste spil plus de sikre spil, der betaler bedst.',d.k2],['Stor sikker','Op til 8 af dagens sikreste spil fra alle bots, uden spillene fra den trygge kupon. Ingen modstridende spil.',d.big]].filter(k=>k[2].length);let cur=0;
+const K=[['Tryg','Kun dagens allersikreste spil, samlet odds ca. 1,70-2,00. Lav gevinst, men den største chance for at gå hjem.',d.k1],['Balance','Det sikreste spil plus de sikre spil, der betaler bedst.',d.k2],['Stor sikker','Op til 8 af dagens sikreste spil fra alle bots, uden spillene fra den trygge kupon. Ingen modstridende spil.',d.big]].filter(k=>k[2].length);let cur=0;
 const drawK=()=>{if(!K.length){$('kupBox').innerHTML='<h2>Dagens kuponer</h2><p class="empty">Ingen kuponer i dag.</p>';return}
  $('tabs').innerHTML=K.map((k,i)=>`<button class="${i==cur?'on':''}" data-i="${i}">${k[0]}</button>`).join('');const[,txt,l]=K[cur];const s=KK.kStatus(l);
  $('kdesc').textContent=txt;
