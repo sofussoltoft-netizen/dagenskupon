@@ -12,7 +12,7 @@ import json, math, sys, os
 P = json.load(open(os.path.join(os.path.dirname(__file__), 'corners_params.json')))
 VAR = P['var_total']          # measured variance/mean for match total (about 1.16)
 VAR_TEAM = 1.41               # measured on 28,150 team-matches
-W_MODEL = 0.4                 # model vs bet365 no-vig (corner odds not in backtest, so market keeps most weight)
+W_MODEL = 0.6                 # model vs bet365 no-vig. 24/12: 0.4 -> 0.6 (model calibrated on 5,547 test matches; on 70 live bets it beat bet365, Brier 0.157 vs 0.171)
 LG = 4.93
 
 def _lam(side, f):
