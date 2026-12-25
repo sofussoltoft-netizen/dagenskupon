@@ -41,6 +41,12 @@ function compute(all,date,lines){
   let top=today.filter(p=>p.pick&&!p.doubt).sort((a,b)=>b.prob-a.prob).slice(0,3);
   for(const p of today.filter(p=>!top.includes(p)&&!p.doubt&&p.odds>=1.2&&p.odds<=1.6&&edge(p)>=-0.01).sort((a,b)=>b.prob-a.prob)){if(top.length>=3)break;if(!sameMatch(top,p))top.push(p)}
   for(const p of today.filter(p=>!top.includes(p)&&!p.doubt&&p.odds>=1.2&&p.odds<=1.6).sort((a,b)=>b.prob-a.prob)){if(top.length>=3)break;if(!sameMatch(top,p))top.push(p.fill?p:Object.assign({},p,{fill:true}))}
+  // Frederik 25/12 15:57: "de sikreste skal vel være dem med højest chance og tryg kuponen skal vel bare være de 3 sikreste lagt sammen".
+  // Fra 25/12 (fodbold og NBA): de 3 spil med højest chance, højst ét pr. kamp (så de kan ligge på samme kupon), uden longshot-/værdispil,
+  // annullerede spil, spillere der ikke starter og spil der afhænger af en tvivlsom spiller. Ved lige chance vælges den højeste odds.
+  const HC=date>='2026-12-25';
+  if(HC){top=[];const ok=p=>p.bot!='longshot'&&!p.value&&!p.doubt&&p.status!='void'&&!/^Starter ikke/.test(p.warn||'')&&p.odds>=1.15;
+    for(const p of today.filter(ok).sort((a,b)=>b.prob-a.prob||b.odds-a.odds)){if(top.length>=3)break;if(!sameMatch(top,p))top.push(p)}}
   const mix=[];for(const p of today.filter(p=>p.prob>=65&&p.odds>=1.2&&p.odds<=2.2&&edge(p)>=-0.01&&!top.some(t=>t.id==p.id)&&!sameMatch(top,p)).sort((a,b)=>safeRank(b)-safeRank(a))){if(mix.length>=6)break;if(!sameMatch(mix,p))mix.push(p)}
   const add=(l,arr,maxO)=>{for(const p of arr){if(l.length>=3)break;if(sameMatch(l,p)||l.includes(p))continue;if(maxO&&l.reduce((a,x)=>a*x.odds,1)>=maxO)break;l.push(p)}return l};
   const safeP=top.slice().sort((a,b)=>b.prob-a.prob);
@@ -62,7 +68,7 @@ function compute(all,date,lines){
       rec(0,1,1);if(best)return best.l;
     }
     return null};
-  const k1=(date>='2026-12-24'&&strictK1())||add([],safeP,1.8);
+  const k1=HC?(top.length>=2?top.slice():[]):(date>='2026-12-24'&&strictK1())||add([],safeP,1.8);
   let k2=add(add([],safeP.slice(0,1)),[...mix,...safeP.slice(1)],2.5);
   if(k1.length==k2.length&&k1.every(p=>k2.includes(p)))k2=[];
   // stor sikker kupon: de sikreste spil fra alle kampe, ingen vinduer (højst ét spil pr. hold pr. marked)
