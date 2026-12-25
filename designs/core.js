@@ -68,7 +68,9 @@ function compute(all,date,lines){
       rec(0,1,1);if(best)return best.l;
     }
     return null};
-  const k1=HC?(top.length>=2?top.slice():[]):(date>='2026-12-24'&&strictK1())||add([],safeP,1.8);
+  // Frederik 25/12 22:10: "så gå tilbage til den gamle. den virkede bedre": Tryg bruger igen reglen fra 24/12 10:30 (samlet odds ca. 1,70-2,00)
+  // på alle dage. De 3 sikreste er stadig de 3 spil med højest chance (HC ovenfor), så Tryg er ikke længere bare de 3 lagt sammen.
+  const k1=(date>='2026-12-24'&&strictK1())||add([],safeP,1.8);
   let k2=add(add([],safeP.slice(0,1)),[...mix,...safeP.slice(1)],2.5);
   if(k1.length==k2.length&&k1.every(p=>k2.includes(p)))k2=[];
   // stor sikker kupon: de sikreste spil fra alle kampe, ingen vinduer (højst ét spil pr. hold pr. marked)
