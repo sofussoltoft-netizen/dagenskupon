@@ -25,6 +25,17 @@ GL = {'spread': ('handicap', 'Handicap', 'Handicap-Hans'), 'total': ('total', 'K
       'ml': ('vinder', 'Vinder (inkl. forlænget spilletid)', 'Vinder-Vera')}
 
 
+DOUBT_MIN = 20
+
+
+def set_doubt(p, names):
+    """Markér et spil som usikkert, når det afhænger af en vigtig tvivlsom spiller (core.js holder det ude af de 3 sikreste, Tryg og Balance)."""
+    if not names: return
+    p['doubt'] = ', '.join(names)
+    p['why'] += (f" Usikkert: {' og '.join(names)} er meldt tvivlsom{'me' if len(names) > 1 else ''}, og spillet afhænger af, om "
+                 f"{'de' if len(names) > 1 else 'han'} spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance.")
+
+
 def game_lines(path, year, inj_team):
     """Kamplinjer: chancen er bet365's egen pris uden avance (ingen model slår bet365 på hovedmarkederne, jf. fodbold-testen)."""
     picks = []
@@ -160,6 +171,7 @@ def main(argv):
     year = int(argv[argv.index('--year') + 1]) if '--year' in argv else dt.date.today().year
     prm = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'params.json')))
     out_names, out_only, inj_team, quest_names = set(), set(), {}, set()
+    doubt_raw = []
     if inj and os.path.exists(inj):
         for line in open(inj):
             if '|' in line:
@@ -168,10 +180,20 @@ def main(argv):
                 if st.lower() in ('out', 'doubtful', 'questionable', 'ude', 'tvivlsom'): out_names.add(norm(nm))
                 if st.lower() in ('out', 'ude'): out_only.add(norm(nm))
                 if st.lower() == 'questionable': quest_names.add(norm(nm))
+                if tm_ and st.lower() in ('doubtful', 'questionable', 'tvivlsom'): doubt_raw.append((nm, tm_[0]))
     d = F.load(src, [2025, 2026, 2027])
     cur = d[d.season == d.season.max()]
     last = cur.sort_values('ts').groupby('athlete_id').tail(1)
     teams = cur.groupby('team_name')['team_id'].first().to_dict()
+    # Frederik 25/12 15:46: et spil, der afhænger af om en tvivlsom spiller spiller, er ikke sikkert og må ikke på de sikre kuponer.
+    # Vigtig tvivlsom spiller = mindst DOUBT_MIN minutter i snit i år eller i de sidste 5 kampe.
+    pl_ = cur[cur.played].sort_values('ts')
+    key_doubt = {}
+    for nm, tn in doubt_raw:
+        r_ = pl_[pl_.athlete_display_name.map(norm) == norm(nm)]
+        if len(r_) and max(r_.minutes.mean(), r_.minutes.tail(5).mean()) >= DOUBT_MIN: key_doubt.setdefault(tn, []).append(nm)
+    if key_doubt: print('  vigtige tvivlsomme:', key_doubt)
+    tname = {v: k for k, v in teams.items()}
     games = parse_b365(b365)
     glp = game_lines(argv[argv.index('--games') + 1], year, inj_team) if '--games' in argv else []
     for flag, kind in (('--alt-hc', 'hc'), ('--alt-tot', 'tot')):
@@ -290,10 +312,13 @@ def main(argv):
             pid = re.sub(r'[^a-z0-9]+', '-', f"{mt['date']}-nba-{mt['away']}-{mt['home']}-{l['file']}-{l['name']}-{l['k']}".lower())
             picks.append(dict(id=pid, date=mt['date'], league='NBA', match=mt['match'], time=mt['time'], night=mt['night'], ts=mt['ts'],
                               bot=l['bot'], mkt=l['mkt'], sel=f"{l['name']} {l['k']}+ {word}", odds=l['odds'], prob=round(100 * prob, 1),
-                              model=round(100 * pm, 1), conf='Mellem', status='open', pick=False, value=False, why=why, nopick=unexplained, _main=mk))
+                              model=round(100 * pm, 1), conf='Mellem', status='open', pick=False, value=False, why=why, nopick=unexplained, _main=mk,
+                              _team=tname.get(f.team_id, '')))
+    for p in picks: set_doubt(p, key_doubt.get(p.pop('_team'), []))  # tvivlsomme spillere får selv ingen spil (out_names)
+    for p in glp: set_doubt(p, [n for tn in p['match'].split(' @ ') for n in key_doubt.get(tn, [])])
     # pick (Chef-Bent for NBA): det sikreste spil pr. kamp med odds 1,20-1,60, mindst 70 % og fair pris
     for m in {p['match'] for p in picks}:
-        c = [p for p in picks if p['match'] == m and 1.2 <= p['odds'] <= 1.6 and p['prob'] >= 70 and p['prob'] / 100 * p['odds'] >= 0.99 and not p['nopick'] and p['_main']]
+        c = [p for p in picks if p['match'] == m and 1.2 <= p['odds'] <= 1.6 and p['prob'] >= 70 and p['prob'] / 100 * p['odds'] >= 0.99 and not p['nopick'] and p['_main'] and not p.get('doubt')]
         if c: max(c, key=lambda p: p['prob'])['pick'] = True
     for p in picks: p.pop('nopick', None)
     if missmin: print('  nye fravær (min):', {k: round(v) for k, v in missmin.items()})
