@@ -51814,14 +51814,15 @@
 "prob": 73.1,
 "model": 71.9,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Victor Wembanyama har snittet 31,6 point på 32 minutter i 30 kampe i år og 33,0 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 39, 26, 28, 27, 25. Vi forventer ca. 33 minutter og 29,8 point i nat. Knicks giver -5 % i forhold til ligasnittet. Modellen giver 72 % for 25+, bet365's pris svarer til 74 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 41
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-point-jalen-brunson-20",
@@ -51838,14 +51839,15 @@
 "prob": 73.0,
 "model": 68.7,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Jalen Brunson har snittet 25,5 point på 35 minutter i 29 kampe i år og 24,2 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 24, 17, 25, 28, 29. Vi forventer ca. 37 minutter og 23,6 point i nat. Spurs giver -6 % i forhold til ligasnittet. Modellen giver 69 % for 20+, bet365's pris svarer til 77 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 32
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-point-dylan-harper-15",
@@ -51862,14 +51864,15 @@
 "prob": 71.5,
 "model": 68.8,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Dylan Harper har snittet 19,0 point på 31 minutter i 26 kampe i år og 20,5 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 17, 25, 13, 30, 21. Vi forventer ca. 31 minutter og 18,2 point i nat. Knicks giver -5 % i forhold til ligasnittet. Modellen giver 69 % for 15+, bet365's pris svarer til 74 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 4
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-point-karl-anthony-towns-15",
@@ -51886,14 +51889,15 @@
 "prob": 73.5,
 "model": 75.5,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Karl-Anthony Towns har snittet 21,4 point på 33 minutter i 28 kampe i år og 21,8 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 17, 16, 23, 22, 22. Vi forventer ca. 34 minutter og 19,9 point i nat. Spurs giver -6 % i forhold til ligasnittet. Modellen giver 76 % for 15+, bet365's pris svarer til 71 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 15
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-point-stephon-castle-15",
@@ -51910,14 +51914,15 @@
 "prob": 62.2,
 "model": 62.4,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Stephon Castle har snittet 17,8 point på 32 minutter i 32 kampe i år og 18,0 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 21, 15, 16, 25, 14. Sidste kamp gav kun 14 point på 33 minutter (normalt 32). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 33 minutter og 17,0 point i nat. Knicks giver -5 % i forhold til ligasnittet. Modellen giver 62 % for 15+, bet365's pris svarer til 62 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 4
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-point-og-anunoby-10",
@@ -51934,14 +51939,15 @@
 "prob": 79.3,
 "model": 77.4,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "OG Anunoby har snittet 16,1 point på 33 minutter i 24 kampe i år og 15,7 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 17, 20, 10, 15, 12. Vi forventer ca. 33 minutter og 14,5 point i nat. Spurs giver -6 % i forhold til ligasnittet. Modellen giver 77 % for 10+, bet365's pris svarer til 81 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 8
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-point-mikal-bridges-10",
@@ -51958,14 +51964,15 @@
 "prob": 75.1,
 "model": 77.2,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Mikal Bridges har snittet 11,8 point på 30 minutter i 30 kampe i år og 17,9 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 30, 5, 18, 14, 27. Vi forventer ca. 35 minutter og 14,4 point i nat. Spurs giver -6 % i forhold til ligasnittet. Modellen giver 77 % for 10+, bet365's pris svarer til 73 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 0
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-point-devin-vassell-10",
@@ -51982,14 +51989,15 @@
 "prob": 60.3,
 "model": 61.6,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Devin Vassell har snittet 12,0 point på 32 minutter i 30 kampe i år og 12,8 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 16, 13, 8, 21, 5. Sidste kamp gav kun 5 point på 32 minutter (normalt 32). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 32 minutter og 11,5 point i nat. Knicks giver -5 % i forhold til ligasnittet. Modellen giver 62 % for 10+, bet365's pris svarer til 59 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 15
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-point-josh-hart-5",
@@ -52006,14 +52014,15 @@
 "prob": 80.0,
 "model": 78.7,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Josh Hart har snittet 8,2 point på 32 minutter i 25 kampe i år og 9,8 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 4, 18, 5, 9, 11. Vi forventer ca. 34 minutter og 9,0 point i nat. Spurs giver -6 % i forhold til ligasnittet. Modellen giver 79 % for 5+, bet365's pris svarer til 81 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 17
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-rebounds-karl-anthony-towns-10",
@@ -52030,14 +52039,15 @@
 "prob": 76.5,
 "model": 75.7,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Karl-Anthony Towns har snittet 13,5 rebounds på 33 minutter i 28 kampe i år og 13,5 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 13, 11, 15, 19, 15. Vi forventer ca. 34 minutter og 13,3 rebounds i nat. Spurs giver +1 % i forhold til ligasnittet. Modellen giver 76 % for 10+, bet365's pris svarer til 77 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 11
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-rebounds-victor-wembanyama-10",
@@ -52054,14 +52064,15 @@
 "prob": 72.7,
 "model": 72.3,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Victor Wembanyama har snittet 12,7 rebounds på 32 minutter i 30 kampe i år og 13,0 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 12, 16, 13, 12, 16. Vi forventer ca. 33 minutter og 12,7 rebounds i nat. Knicks giver -2 % i forhold til ligasnittet. Modellen giver 72 % for 10+, bet365's pris svarer til 73 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 13
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-rebounds-josh-hart-5",
@@ -52078,14 +52089,15 @@
 "prob": 79.8,
 "model": 78.3,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Josh Hart har snittet 6,5 rebounds på 32 minutter i 25 kampe i år og 6,2 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 7, 4, 7, 8, 7. Vi forventer ca. 34 minutter og 7,2 rebounds i nat. Spurs giver +1 % i forhold til ligasnittet. Modellen giver 78 % for 5+, bet365's pris svarer til 81 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 10
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-rebounds-tobias-harris-3",
@@ -52102,14 +52114,15 @@
 "prob": 79.9,
 "model": 81.3,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Tobias Harris har snittet 6,6 rebounds på 22 minutter i 5 kampe i år og 6,6 i de sidste 5. Sidste 5 hos bet365 (nyeste sidst): 4, 6, 12, 3, 8. Vi forventer ca. 23 minutter og 5,2 rebounds i nat. Knicks giver -2 % i forhold til ligasnittet. Han er kommet ind fra bænken i sine sidste 5 kampe, og bænkspillere rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 84 % til 81 %. Modellen giver 81 % for 3+, bet365's pris svarer til 79 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 8
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-rebounds-mikal-bridges-3",
@@ -52126,14 +52139,15 @@
 "prob": 72.7,
 "model": 71.8,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Mikal Bridges har snittet 3,7 rebounds på 30 minutter i 30 kampe i år og 3,6 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 3, 1, 5, 6, 1. Sidste kamp gav kun 1 rebounds på 40 minutter (normalt 30). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 35 minutter og 3,9 rebounds i nat. Spurs giver +1 % i forhold til ligasnittet. Modellen giver 72 % for 3+, bet365's pris svarer til 74 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 6
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-rebounds-devin-vassell-3",
@@ -52150,14 +52164,15 @@
 "prob": 68.3,
 "model": 69.7,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Devin Vassell har snittet 3,8 rebounds på 32 minutter i 30 kampe i år og 3,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 2, 2, 3, 6, 2. Sidste kamp gav kun 2 rebounds på 32 minutter (normalt 32). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 32 minutter og 3,8 rebounds i nat. Knicks giver -2 % i forhold til ligasnittet. Modellen giver 70 % for 3+, bet365's pris svarer til 67 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 7
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-assists-stephon-castle-5",
@@ -52174,14 +52189,15 @@
 "prob": 78.8,
 "model": 76.3,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Stephon Castle har snittet 6,8 assists på 32 minutter i 32 kampe i år og 7,3 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 8, 10, 9, 6, 7. Vi forventer ca. 33 minutter og 6,9 assists i nat. Knicks giver -4 % i forhold til ligasnittet. Modellen giver 76 % for 5+, bet365's pris svarer til 81 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798214230900
+"createdAt": 1798214230900,
+"actual": 7
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-assists-jalen-brunson-5",
@@ -52198,14 +52214,15 @@
 "prob": 69.9,
 "model": 69.4,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Jalen Brunson har snittet 6,1 assists på 35 minutter i 29 kampe i år og 6,2 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 6, 3, 12, 4, 7. Vi forventer ca. 37 minutter og 6,2 assists i nat. Spurs giver -5 % i forhold til ligasnittet. Modellen giver 69 % for 5+, bet365's pris svarer til 70 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 5
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-assists-karl-anthony-towns-3",
@@ -52222,14 +52239,15 @@
 "prob": 71.7,
 "model": 71.3,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Karl-Anthony Towns har snittet 4,1 assists på 33 minutter i 28 kampe i år og 3,9 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 2, 4, 4, 6, 3. Vi forventer ca. 34 minutter og 3,9 assists i nat. Spurs giver -5 % i forhold til ligasnittet. Modellen giver 71 % for 3+, bet365's pris svarer til 72 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 2
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-assists-mikal-bridges-3",
@@ -52246,14 +52264,15 @@
 "prob": 65.3,
 "model": 61.3,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Mikal Bridges har snittet 2,9 assists på 30 minutter i 30 kampe i år og 4,2 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 3, 3, 4, 5, 4. I de 22 kampe, hvor nattens faste holdkammerater (Josh Hart, Karl-Anthony Towns, Jalen Brunson) alle spillede, fik han 31 minutter i snit mod 30 i alle kampe og lavede færre assists pr. minut, så vores forventning er sat ned. Vi forventer ca. 35 minutter og 3,3 assists i nat. Spurs giver -5 % i forhold til ligasnittet. Modellen giver 61 % for 3+, bet365's pris svarer til 69 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 5
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-threes-og-anunoby-2",
@@ -52270,14 +52289,15 @@
 "prob": 62.5,
 "model": 60.8,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "OG Anunoby har snittet 2,2 trepoint på 33 minutter i 24 kampe i år og 2,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 4, 2, 1, 3, 2. Vi forventer ca. 33 minutter og 2,1 trepoint i nat. Spurs giver -7 % i forhold til ligasnittet. Modellen giver 61 % for 2+, bet365's pris svarer til 64 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 0
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-threes-victor-wembanyama-2",
@@ -52294,14 +52314,15 @@
 "prob": 61.7,
 "model": 61.3,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Victor Wembanyama har snittet 2,1 trepoint på 32 minutter i 30 kampe i år og 2,2 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 2, 2, 3, 0, 1. Sidste kamp gav kun 1 trepoint på 34 minutter (normalt 32). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 33 minutter og 2,2 trepoint i nat. Knicks giver +3 % i forhold til ligasnittet. Modellen giver 61 % for 2+, bet365's pris svarer til 62 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 2
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-threes-jalen-brunson-2",
@@ -52318,14 +52339,15 @@
 "prob": 61.0,
 "model": 60.8,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Jalen Brunson har snittet 2,4 trepoint på 35 minutter i 29 kampe i år og 1,5 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 2, 1, 1, 2, 2. Vi forventer ca. 37 minutter og 2,1 trepoint i nat. Spurs giver -7 % i forhold til ligasnittet. Modellen giver 61 % for 2+, bet365's pris svarer til 61 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 1
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-threes-stephon-castle-2",
@@ -52342,14 +52364,15 @@
 "prob": 61.8,
 "model": 64.0,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Stephon Castle har snittet 2,4 trepoint på 32 minutter i 32 kampe i år og 2,3 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 0, 2, 2, 4, 3. Vi forventer ca. 33 minutter og 2,3 trepoint i nat. Knicks giver +3 % i forhold til ligasnittet. Modellen giver 64 % for 2+, bet365's pris svarer til 60 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 1
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-threes-mikal-bridges-1",
@@ -52366,14 +52389,15 @@
 "prob": 85.2,
 "model": 88.4,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Mikal Bridges har snittet 1,8 trepoint på 30 minutter i 30 kampe i år og 3,2 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 6, 1, 4, 2, 7. Vi forventer ca. 35 minutter og 2,4 trepoint i nat. Spurs giver -7 % i forhold til ligasnittet. Modellen giver 88 % for 1+, bet365's pris svarer til 82 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 0
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-threes-mikal-bridges-2",
@@ -52390,14 +52414,15 @@
 "prob": 61.4,
 "model": 65.2,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Mikal Bridges har snittet 1,8 trepoint på 30 minutter i 30 kampe i år og 3,2 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 6, 1, 4, 2, 7. Vi forventer ca. 35 minutter og 2,4 trepoint i nat. Spurs giver -7 % i forhold til ligasnittet. Modellen giver 65 % for 2+, bet365's pris svarer til 58 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 0
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-threes-josh-hart-1",
@@ -52414,14 +52439,15 @@
 "prob": 77.2,
 "model": 77.1,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Josh Hart har snittet 1,5 trepoint på 32 minutter i 25 kampe i år og 1,9 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 0, 5, 1, 2, 1. I de 22 kampe, hvor nattens faste holdkammerater (Karl-Anthony Towns, Mikal Bridges, Jalen Brunson) alle spillede, fik han 31 minutter i snit mod 32 i alle kampe og lavede færre trepoint pr. minut, så vores forventning er sat ned. Vi forventer ca. 34 minutter og 1,6 trepoint i nat. Spurs giver -7 % i forhold til ligasnittet. Modellen giver 77 % for 1+, bet365's pris svarer til 77 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 3
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-threes-karl-anthony-towns-1",
@@ -52438,14 +52464,15 @@
 "prob": 76.3,
 "model": 77.1,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Karl-Anthony Towns har snittet 1,8 trepoint på 33 minutter i 28 kampe i år og 1,3 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 0, 1, 2, 2, 0. Sidste kamp gav kun 0 trepoint på 38 minutter (normalt 33). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 34 minutter og 1,6 trepoint i nat. Spurs giver -7 % i forhold til ligasnittet. Modellen giver 77 % for 1+, bet365's pris svarer til 75 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 1
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-threes-dylan-harper-1",
@@ -52462,14 +52489,15 @@
 "prob": 69.2,
 "model": 66.3,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Dylan Harper har snittet 1,0 trepoint på 31 minutter i 26 kampe i år og 1,0 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 1, 1, 0, 2, 1. Vi forventer ca. 31 minutter og 1,1 trepoint i nat. Knicks giver +3 % i forhold til ligasnittet. Modellen giver 66 % for 1+, bet365's pris svarer til 72 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 0
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-threes-carter-bryant-1",
@@ -52486,14 +52514,15 @@
 "prob": 67.8,
 "model": 66.2,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Carter Bryant har snittet 1,1 trepoint på 16 minutter i 32 kampe i år og 1,2 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 2, 1, 1, 4, 1. I de 26 kampe, hvor nattens faste holdkammerater (Devin Vassell, Julian Champagnie, Stephon Castle, Victor Wembanyama) alle spillede, fik han 16 minutter i snit mod 16 i alle kampe og lavede færre trepoint pr. minut, så vores forventning er sat ned. Vi forventer ca. 22 minutter og 1,3 trepoint i nat. Knicks giver +3 % i forhold til ligasnittet. Han er startet i 1 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 69 % til 66 %. Modellen giver 66 % for 1+, bet365's pris svarer til 69 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 1
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pra-jalen-brunson-30",
@@ -52510,14 +52539,15 @@
 "prob": 66.2,
 "model": 60.4,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Jalen Brunson har snittet 34,4 point, assists & rebounds på 35 minutter i 29 kampe i år og 32,7 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 33, 23, 38, 33, 38. Vi forventer ca. 37 minutter og 32,4 point, assists & rebounds i nat. Spurs giver -4 % i forhold til ligasnittet. Modellen giver 60 % for 30+, bet365's pris svarer til 72 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 44
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pra-stephon-castle-25",
@@ -52534,14 +52564,15 @@
 "prob": 68.3,
 "model": 67.8,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Stephon Castle har snittet 29,7 point, assists & rebounds på 32 minutter i 32 kampe i år og 29,7 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 31, 29, 29, 34, 22. Sidste kamp gav kun 22 point, assists & rebounds på 33 minutter (normalt 32). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 33 minutter og 28,9 point, assists & rebounds i nat. Knicks giver -4 % i forhold til ligasnittet. Modellen giver 68 % for 25+, bet365's pris svarer til 69 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 14
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pra-dylan-harper-25",
@@ -52558,14 +52589,15 @@
 "prob": 67.0,
 "model": 61.5,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Dylan Harper har snittet 28,6 point, assists & rebounds på 31 minutter i 26 kampe i år og 29,7 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 28, 32, 27, 42, 31. Vi forventer ca. 31 minutter og 27,5 point, assists & rebounds i nat. Knicks giver -4 % i forhold til ligasnittet. Modellen giver 61 % for 25+, bet365's pris svarer til 73 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 16
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pra-karl-anthony-towns-30",
@@ -52582,14 +52614,15 @@
 "prob": 74.0,
 "model": 77.5,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": true,
 "value": false,
 "why": "Karl-Anthony Towns har snittet 38,9 point, assists & rebounds på 33 minutter i 28 kampe i år og 39,2 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 32, 31, 42, 47, 40. Vi forventer ca. 34 minutter og 37,1 point, assists & rebounds i nat. Spurs giver -4 % i forhold til ligasnittet. Modellen giver 78 % for 30+, bet365's pris svarer til 70 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 28
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pra-victor-wembanyama-40",
@@ -52606,14 +52639,15 @@
 "prob": 70.0,
 "model": 69.5,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Victor Wembanyama har snittet 47,2 point, assists & rebounds på 32 minutter i 30 kampe i år og 48,5 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 52, 45, 44, 40, 41. Vi forventer ca. 33 minutter og 45,3 point, assists & rebounds i nat. Knicks giver -4 % i forhold til ligasnittet. Modellen giver 70 % for 40+, bet365's pris svarer til 70 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 54
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pra-og-anunoby-20",
@@ -52630,14 +52664,15 @@
 "prob": 63.6,
 "model": 61.7,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "OG Anunoby har snittet 23,8 point, assists & rebounds på 33 minutter i 24 kampe i år og 24,1 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 25, 32, 14, 23, 19. Sidste kamp gav kun 19 point, assists & rebounds på 31 minutter (normalt 33). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 33 minutter og 22,1 point, assists & rebounds i nat. Spurs giver -4 % i forhold til ligasnittet. Modellen giver 62 % for 20+, bet365's pris svarer til 66 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 17
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pra-mikal-bridges-15",
@@ -52654,14 +52689,15 @@
 "prob": 82.1,
 "model": 82.2,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Mikal Bridges har snittet 18,4 point, assists & rebounds på 30 minutter i 30 kampe i år og 25,7 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 36, 9, 27, 25, 32. Vi forventer ca. 35 minutter og 21,7 point, assists & rebounds i nat. Spurs giver -4 % i forhold til ligasnittet. Modellen giver 82 % for 15+, bet365's pris svarer til 82 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 11
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pra-josh-hart-15",
@@ -52678,14 +52714,15 @@
 "prob": 81.2,
 "model": 81.0,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Josh Hart har snittet 19,5 point, assists & rebounds på 32 minutter i 25 kampe i år og 21,3 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 20, 24, 20, 21, 27. Vi forventer ca. 34 minutter og 21,3 point, assists & rebounds i nat. Spurs giver -4 % i forhold til ligasnittet. Modellen giver 81 % for 15+, bet365's pris svarer til 81 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 30
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pra-devin-vassell-15",
@@ -52702,14 +52739,15 @@
 "prob": 66.8,
 "model": 67.2,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Devin Vassell har snittet 18,8 point, assists & rebounds på 32 minutter i 30 kampe i år og 18,9 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 18, 18, 13, 32, 10. Sidste kamp gav kun 10 point, assists & rebounds på 32 minutter (normalt 32). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 32 minutter og 18,0 point, assists & rebounds i nat. Knicks giver -4 % i forhold til ligasnittet. Modellen giver 67 % for 15+, bet365's pris svarer til 66 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 23
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pra-tobias-harris-10",
@@ -52726,14 +52764,15 @@
 "prob": 81.5,
 "model": 81.0,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Tobias Harris har snittet 18,2 point, assists & rebounds på 22 minutter i 5 kampe i år og 18,2 i de sidste 5. Sidste 5 hos bet365 (nyeste sidst): 11, 19, 23, 21, 17. Vi forventer ca. 23 minutter og 16,9 point, assists & rebounds i nat. Knicks giver -4 % i forhold til ligasnittet. Han er kommet ind fra bænken i sine sidste 5 kampe, og bænkspillere rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 83 % til 81 %. Modellen giver 81 % for 10+, bet365's pris svarer til 82 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 17
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pr-jalen-brunson-25",
@@ -52750,14 +52789,15 @@
 "prob": 61.8,
 "model": 55.1,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Jalen Brunson har snittet 28,3 point & rebounds på 35 minutter i 29 kampe i år og 26,5 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 27, 20, 26, 29, 31. Vi forventer ca. 37 minutter og 26,2 point & rebounds i nat. Spurs giver -3 % i forhold til ligasnittet. Modellen giver 55 % for 25+, bet365's pris svarer til 68 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 39
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pr-karl-anthony-towns-25",
@@ -52774,14 +52814,15 @@
 "prob": 79.5,
 "model": 82.4,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Karl-Anthony Towns har snittet 34,8 point & rebounds på 33 minutter i 28 kampe i år og 35,3 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 30, 27, 38, 41, 37. Vi forventer ca. 34 minutter og 33,2 point & rebounds i nat. Spurs giver -3 % i forhold til ligasnittet. Modellen giver 82 % for 25+, bet365's pris svarer til 77 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 26
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pr-karl-anthony-towns-30",
@@ -52798,14 +52839,15 @@
 "prob": 60.3,
 "model": 63.0,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Karl-Anthony Towns har snittet 34,8 point & rebounds på 33 minutter i 28 kampe i år og 35,3 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 30, 27, 38, 41, 37. Vi forventer ca. 34 minutter og 33,2 point & rebounds i nat. Spurs giver -3 % i forhold til ligasnittet. Modellen giver 63 % for 30+, bet365's pris svarer til 58 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 26
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pr-victor-wembanyama-35",
@@ -52822,14 +52864,15 @@
 "prob": 77.5,
 "model": 77.6,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Victor Wembanyama har snittet 44,3 point & rebounds på 32 minutter i 30 kampe i år og 46,0 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 51, 42, 41, 39, 41. Vi forventer ca. 33 minutter og 42,5 point & rebounds i nat. Knicks giver -3 % i forhold til ligasnittet. Modellen giver 78 % for 35+, bet365's pris svarer til 77 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 54
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pr-dylan-harper-20",
@@ -52846,14 +52889,15 @@
 "prob": 68.3,
 "model": 65.6,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Dylan Harper har snittet 24,0 point & rebounds på 31 minutter i 26 kampe i år og 24,9 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 21, 28, 20, 35, 29. Vi forventer ca. 31 minutter og 23,1 point & rebounds i nat. Knicks giver -3 % i forhold til ligasnittet. Modellen giver 66 % for 20+, bet365's pris svarer til 71 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 7
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pr-og-anunoby-15",
@@ -52870,14 +52914,15 @@
 "prob": 77.5,
 "model": 76.5,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "OG Anunoby har snittet 21,6 point & rebounds på 33 minutter i 24 kampe i år og 21,6 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 22, 30, 12, 20, 16. Vi forventer ca. 33 minutter og 20,0 point & rebounds i nat. Spurs giver -3 % i forhold til ligasnittet. Modellen giver 76 % for 15+, bet365's pris svarer til 79 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 14
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pr-stephon-castle-15",
@@ -52894,14 +52939,15 @@
 "prob": 81.8,
 "model": 83.7,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Stephon Castle har snittet 22,9 point & rebounds på 32 minutter i 32 kampe i år og 22,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 23, 19, 20, 28, 15. Vi forventer ca. 33 minutter og 22,0 point & rebounds i nat. Knicks giver -3 % i forhold til ligasnittet. Modellen giver 84 % for 15+, bet365's pris svarer til 80 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 7
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pr-mikal-bridges-15",
@@ -52918,14 +52964,15 @@
 "prob": 66.1,
 "model": 69.4,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Mikal Bridges har snittet 15,4 point & rebounds på 30 minutter i 30 kampe i år og 21,5 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 33, 6, 23, 20, 28. Vi forventer ca. 35 minutter og 18,4 point & rebounds i nat. Spurs giver -3 % i forhold til ligasnittet. Modellen giver 69 % for 15+, bet365's pris svarer til 63 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 6
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pr-tobias-harris-10",
@@ -52942,14 +52989,15 @@
 "prob": 76.0,
 "model": 74.7,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Tobias Harris har snittet 16,2 point & rebounds på 22 minutter i 5 kampe i år og 16,2 i de sidste 5. Sidste 5 hos bet365 (nyeste sidst): 10, 17, 22, 19, 13. Vi forventer ca. 23 minutter og 14,9 point & rebounds i nat. Knicks giver -3 % i forhold til ligasnittet. Han er kommet ind fra bænken i sine sidste 5 kampe, og bænkspillere rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 78 % til 75 %. Modellen giver 75 % for 10+, bet365's pris svarer til 77 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 16
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pa-jalen-brunson-25",
@@ -52966,14 +53014,15 @@
 "prob": 76.3,
 "model": 72.6,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Jalen Brunson har snittet 31,6 point & assists på 35 minutter i 29 kampe i år og 30,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 30, 20, 37, 32, 36. Vi forventer ca. 37 minutter og 29,8 point & assists i nat. Spurs giver -6 % i forhold til ligasnittet. Modellen giver 73 % for 25+, bet365's pris svarer til 80 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 37
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pa-victor-wembanyama-30",
@@ -52990,14 +53039,15 @@
 "prob": 62.9,
 "model": 61.7,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Victor Wembanyama har snittet 34,5 point & assists på 32 minutter i 30 kampe i år og 35,5 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 40, 29, 31, 28, 25. Sidste kamp gav kun 25 point & assists på 34 minutter (normalt 32). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 33 minutter og 32,5 point & assists i nat. Knicks giver -4 % i forhold til ligasnittet. Modellen giver 62 % for 30+, bet365's pris svarer til 64 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 41
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pa-dylan-harper-20",
@@ -53014,14 +53064,15 @@
 "prob": 68.7,
 "model": 64.2,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Dylan Harper har snittet 23,6 point & assists på 31 minutter i 26 kampe i år og 25,3 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 24, 29, 20, 37, 23. Vi forventer ca. 31 minutter og 22,6 point & assists i nat. Knicks giver -4 % i forhold til ligasnittet. Modellen giver 64 % for 20+, bet365's pris svarer til 73 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 13
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pa-stephon-castle-20",
@@ -53038,14 +53089,15 @@
 "prob": 69.3,
 "model": 70.3,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Stephon Castle har snittet 24,6 point & assists på 32 minutter i 32 kampe i år og 25,3 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 29, 25, 25, 31, 21. Vi forventer ca. 33 minutter og 23,9 point & assists i nat. Knicks giver -4 % i forhold til ligasnittet. Modellen giver 70 % for 20+, bet365's pris svarer til 68 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 11
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pa-karl-anthony-towns-20",
@@ -53062,14 +53114,15 @@
 "prob": 66.2,
 "model": 69.5,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Karl-Anthony Towns har snittet 25,4 point & assists på 33 minutter i 28 kampe i år og 25,7 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 19, 20, 27, 28, 25. Vi forventer ca. 34 minutter og 23,7 point & assists i nat. Spurs giver -6 % i forhold til ligasnittet. Modellen giver 69 % for 20+, bet365's pris svarer til 63 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 17
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pa-og-anunoby-15",
@@ -53086,14 +53139,15 @@
 "prob": 64.2,
 "model": 60.0,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "OG Anunoby har snittet 18,3 point & assists på 33 minutter i 24 kampe i år og 18,2 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 20, 22, 12, 18, 15. Vi forventer ca. 33 minutter og 16,6 point & assists i nat. Spurs giver -6 % i forhold til ligasnittet. Modellen giver 60 % for 15+, bet365's pris svarer til 68 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 11
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pa-mikal-bridges-15",
@@ -53110,14 +53164,15 @@
 "prob": 64.7,
 "model": 66.5,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Mikal Bridges har snittet 14,7 point & assists på 30 minutter i 30 kampe i år og 22,1 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 33, 8, 22, 19, 31. Vi forventer ca. 35 minutter og 17,7 point & assists i nat. Spurs giver -6 % i forhold til ligasnittet. Modellen giver 66 % for 15+, bet365's pris svarer til 63 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 5
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pa-devin-vassell-10",
@@ -53134,14 +53189,15 @@
 "prob": 76.3,
 "model": 75.8,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Devin Vassell har snittet 15,0 point & assists på 32 minutter i 30 kampe i år og 15,5 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 16, 16, 10, 26, 8. Sidste kamp gav kun 8 point & assists på 32 minutter (normalt 32). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 32 minutter og 14,2 point & assists i nat. Knicks giver -4 % i forhold til ligasnittet. Modellen giver 76 % for 10+, bet365's pris svarer til 77 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 16
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pa-josh-hart-10",
@@ -53158,14 +53214,15 @@
 "prob": 75.3,
 "model": 75.7,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Josh Hart har snittet 13,0 point & assists på 32 minutter i 25 kampe i år og 15,1 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 13, 20, 13, 13, 20. Vi forventer ca. 34 minutter og 14,1 point & assists i nat. Spurs giver -6 % i forhold til ligasnittet. Modellen giver 76 % for 10+, bet365's pris svarer til 75 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 20
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-pa-tobias-harris-10",
@@ -53182,14 +53239,15 @@
 "prob": 60.3,
 "model": 55.1,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Tobias Harris har snittet 11,6 point & assists på 22 minutter i 5 kampe i år og 11,6 i de sidste 5. Sidste 5 hos bet365 (nyeste sidst): 7, 13, 11, 18, 9. Sidste kamp gav kun 9 point & assists på 23 minutter (normalt 22). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 23 minutter og 11,7 point & assists i nat. Knicks giver -4 % i forhold til ligasnittet. Han er kommet ind fra bænken i sine sidste 5 kampe, og bænkspillere rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 58 % til 55 %. Modellen giver 55 % for 10+, bet365's pris svarer til 66 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 9
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-ra-stephon-castle-10",
@@ -53206,14 +53264,15 @@
 "prob": 74.4,
 "model": 70.1,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Stephon Castle har snittet 12,0 assists & rebounds på 32 minutter i 32 kampe i år og 11,7 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 10, 14, 13, 9, 8. Sidste kamp gav kun 8 assists & rebounds på 33 minutter (normalt 32). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 33 minutter og 11,9 assists & rebounds i nat. Knicks giver -3 % i forhold til ligasnittet. Modellen giver 70 % for 10+, bet365's pris svarer til 79 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 10
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-ra-karl-anthony-towns-12",
@@ -53230,14 +53289,15 @@
 "prob": 85.1,
 "model": 88.2,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Karl-Anthony Towns har snittet 17,5 assists & rebounds på 33 minutter i 28 kampe i år og 17,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 15, 15, 19, 25, 18. Vi forventer ca. 34 minutter og 17,2 assists & rebounds i nat. Spurs giver -2 % i forhold til ligasnittet. Modellen giver 88 % for 12+, bet365's pris svarer til 82 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 13
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-ra-karl-anthony-towns-14",
@@ -53254,14 +53314,15 @@
 "prob": 73.1,
 "model": 76.8,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Karl-Anthony Towns har snittet 17,5 assists & rebounds på 33 minutter i 28 kampe i år og 17,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 15, 15, 19, 25, 18. Vi forventer ca. 34 minutter og 17,2 assists & rebounds i nat. Spurs giver -2 % i forhold til ligasnittet. Modellen giver 77 % for 14+, bet365's pris svarer til 69 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 13
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-ra-victor-wembanyama-12",
@@ -53278,14 +53339,15 @@
 "prob": 76.1,
 "model": 79.7,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Victor Wembanyama har snittet 15,6 assists & rebounds på 32 minutter i 30 kampe i år og 15,5 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 13, 19, 16, 13, 16. Vi forventer ca. 33 minutter og 15,5 assists & rebounds i nat. Knicks giver -3 % i forhold til ligasnittet. Modellen giver 80 % for 12+, bet365's pris svarer til 73 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 13
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-ra-josh-hart-10",
@@ -53302,14 +53364,15 @@
 "prob": 71.7,
 "model": 73.5,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Josh Hart har snittet 11,3 assists & rebounds på 32 minutter i 25 kampe i år og 11,5 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 16, 6, 15, 12, 16. Vi forventer ca. 34 minutter og 12,3 assists & rebounds i nat. Spurs giver -2 % i forhold til ligasnittet. Modellen giver 73 % for 10+, bet365's pris svarer til 70 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 13
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-ra-dylan-harper-8",
@@ -53326,14 +53389,15 @@
 "prob": 72.6,
 "model": 66.6,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Dylan Harper har snittet 9,5 assists & rebounds på 31 minutter i 26 kampe i år og 9,2 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 11, 7, 14, 12, 10. Vi forventer ca. 31 minutter og 9,3 assists & rebounds i nat. Knicks giver -3 % i forhold til ligasnittet. Modellen giver 67 % for 8+, bet365's pris svarer til 79 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 12
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-ra-jalen-brunson-8",
@@ -53350,14 +53414,15 @@
 "prob": 63.7,
 "model": 61.9,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Jalen Brunson har snittet 8,9 assists & rebounds på 35 minutter i 29 kampe i år og 8,5 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 9, 6, 13, 5, 9. Vi forventer ca. 37 minutter og 8,8 assists & rebounds i nat. Spurs giver -2 % i forhold til ligasnittet. Modellen giver 62 % for 8+, bet365's pris svarer til 66 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 12
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-ra-mikal-bridges-6",
@@ -53374,14 +53439,15 @@
 "prob": 71.5,
 "model": 68.2,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Mikal Bridges har snittet 6,6 assists & rebounds på 30 minutter i 30 kampe i år og 7,8 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 6, 4, 9, 11, 5. I de 22 kampe, hvor nattens faste holdkammerater (Josh Hart, Karl-Anthony Towns, Jalen Brunson) alle spillede, fik han 31 minutter i snit mod 30 i alle kampe og lavede færre assists & rebounds pr. minut, så vores forventning er sat ned. Sidste kamp gav kun 5 assists & rebounds på 40 minutter (normalt 30). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 35 minutter og 7,2 assists & rebounds i nat. Spurs giver -2 % i forhold til ligasnittet. Modellen giver 68 % for 6+, bet365's pris svarer til 75 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 11
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-ra-og-anunoby-6",
@@ -53398,14 +53464,15 @@
 "prob": 72.1,
 "model": 71.6,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "OG Anunoby har snittet 7,8 assists & rebounds på 33 minutter i 24 kampe i år og 8,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 8, 12, 4, 8, 7. Vi forventer ca. 33 minutter og 7,6 assists & rebounds i nat. Spurs giver -2 % i forhold til ligasnittet. Modellen giver 72 % for 6+, bet365's pris svarer til 73 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 9
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-ra-tobias-harris-4",
@@ -53422,14 +53489,15 @@
 "prob": 82.9,
 "model": 83.8,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Tobias Harris har snittet 8,6 assists & rebounds på 22 minutter i 5 kampe i år og 8,6 i de sidste 5. Sidste 5 hos bet365 (nyeste sidst): 5, 8, 13, 5, 12. Vi forventer ca. 23 minutter og 7,1 assists & rebounds i nat. Knicks giver -3 % i forhold til ligasnittet. Han er kommet ind fra bænken i sine sidste 5 kampe, og bænkspillere rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 86 % til 84 %. Modellen giver 84 % for 4+, bet365's pris svarer til 82 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 9
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-ra-tobias-harris-6",
@@ -53446,14 +53514,15 @@
 "prob": 60.4,
 "model": 62.5,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Tobias Harris har snittet 8,6 assists & rebounds på 22 minutter i 5 kampe i år og 8,6 i de sidste 5. Sidste 5 hos bet365 (nyeste sidst): 5, 8, 13, 5, 12. Vi forventer ca. 23 minutter og 7,1 assists & rebounds i nat. Knicks giver -3 % i forhold til ligasnittet. Han er kommet ind fra bænken i sine sidste 5 kampe, og bænkspillere rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 66 % til 63 %. Modellen giver 63 % for 6+, bet365's pris svarer til 58 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 9
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-steals-devin-vassell-1",
@@ -53470,14 +53539,15 @@
 "prob": 67.9,
 "model": 64.4,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Devin Vassell har snittet 1,6 steals på 32 minutter i 30 kampe i år og 1,3 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 0, 2, 1, 2, 0. I de 27 kampe, hvor nattens faste holdkammerater (Julian Champagnie, Stephon Castle, Victor Wembanyama) alle spillede, fik han 31 minutter i snit mod 32 i alle kampe og lavede færre steals pr. minut, så vores forventning er sat ned. Sidste kamp gav kun 0 steals på 32 minutter (normalt 32). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 32 minutter og 1,1 steals i nat. Knicks giver -18 % i forhold til ligasnittet. Modellen giver 64 % for 1+, bet365's pris svarer til 71 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 1
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-steals-victor-wembanyama-1",
@@ -53494,14 +53564,15 @@
 "prob": 66.7,
 "model": 64.0,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Victor Wembanyama har snittet 1,3 steals på 32 minutter i 30 kampe i år og 1,1 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 2, 0, 1, 0, 2. Vi forventer ca. 33 minutter og 1,1 steals i nat. Knicks giver -18 % i forhold til ligasnittet. Modellen giver 64 % for 1+, bet365's pris svarer til 69 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 2
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-steals-josh-hart-1",
@@ -53518,14 +53589,15 @@
 "prob": 67.5,
 "model": 66.7,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Josh Hart har snittet 1,3 steals på 32 minutter i 25 kampe i år og 0,9 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 1, 0, 2, 2, 1. Vi forventer ca. 34 minutter og 1,1 steals i nat. Spurs giver -15 % i forhold til ligasnittet. Modellen giver 67 % for 1+, bet365's pris svarer til 68 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 1
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-steals-stephon-castle-1",
@@ -53542,14 +53614,15 @@
 "prob": 66.5,
 "model": 66.2,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Stephon Castle har snittet 1,2 steals på 32 minutter i 32 kampe i år og 1,6 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 1, 3, 2, 1, 2. Vi forventer ca. 33 minutter og 1,1 steals i nat. Knicks giver -18 % i forhold til ligasnittet. Modellen giver 66 % for 1+, bet365's pris svarer til 67 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 2
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-steals-og-anunoby-1",
@@ -53566,14 +53639,15 @@
 "prob": 62.3,
 "model": 60.5,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "OG Anunoby har snittet 1,2 steals på 33 minutter i 24 kampe i år og 1,3 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 1, 0, 1, 0, 0. I de 17 kampe, hvor nattens faste holdkammerater (Josh Hart, Karl-Anthony Towns, Mikal Bridges, Jalen Brunson) alle spillede, fik han 34 minutter i snit mod 33 i alle kampe og lavede færre steals pr. minut, så vores forventning er sat ned. Sidste kamp gav kun 0 steals på 31 minutter (normalt 33). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 33 minutter og 1,0 steals i nat. Spurs giver -15 % i forhold til ligasnittet. Modellen giver 60 % for 1+, bet365's pris svarer til 64 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 1
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-steals-mikal-bridges-1",
@@ -53590,14 +53664,15 @@
 "prob": 63.7,
 "model": 63.1,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Mikal Bridges har snittet 1,1 steals på 30 minutter i 30 kampe i år og 1,3 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 0, 1, 2, 3, 1. I de 22 kampe, hvor nattens faste holdkammerater (Josh Hart, Karl-Anthony Towns, Jalen Brunson) alle spillede, fik han 31 minutter i snit mod 30 i alle kampe og lavede færre steals pr. minut, så vores forventning er sat ned. Vi forventer ca. 35 minutter og 1,0 steals i nat. Spurs giver -15 % i forhold til ligasnittet. Modellen giver 63 % for 1+, bet365's pris svarer til 64 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 1
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-blocks-victor-wembanyama-3",
@@ -53614,14 +53689,15 @@
 "prob": 64.7,
 "model": 62.1,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Victor Wembanyama har snittet 3,6 blocks på 32 minutter i 30 kampe i år og 2,9 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 0, 8, 5, 4, 2. Sidste kamp gav kun 2 blocks på 34 minutter (normalt 32). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 33 minutter og 3,5 blocks i nat. Knicks giver +8 % i forhold til ligasnittet. Modellen giver 62 % for 3+, bet365's pris svarer til 67 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": 2
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-sb-victor-wembanyama-3",
@@ -53638,14 +53714,15 @@
 "prob": 77.4,
 "model": 78.1,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Victor Wembanyama har snittet 4,9 steals & blocks på 32 minutter i 30 kampe i år og 4,0 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 2, 8, 6, 4, 4. Vi forventer ca. 33 minutter og 4,6 steals & blocks i nat. Knicks giver -5 % i forhold til ligasnittet. Modellen giver 78 % for 3+, bet365's pris svarer til 77 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 4
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-sb-victor-wembanyama-4",
@@ -53662,14 +53739,15 @@
 "prob": 60.9,
 "model": 62.2,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Victor Wembanyama har snittet 4,9 steals & blocks på 32 minutter i 30 kampe i år og 4,0 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 2, 8, 6, 4, 4. Vi forventer ca. 33 minutter og 4,6 steals & blocks i nat. Knicks giver -5 % i forhold til ligasnittet. Modellen giver 62 % for 4+, bet365's pris svarer til 60 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 4
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-sb-devin-vassell-1",
@@ -53686,14 +53764,15 @@
 "prob": 79.5,
 "model": 77.0,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Devin Vassell har snittet 2,1 steals & blocks på 32 minutter i 30 kampe i år og 1,8 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 1, 2, 1, 2, 0. I de 27 kampe, hvor nattens faste holdkammerater (Julian Champagnie, Stephon Castle, Victor Wembanyama) alle spillede, fik han 31 minutter i snit mod 32 i alle kampe og lavede færre steals & blocks pr. minut, så vores forventning er sat ned. Sidste kamp gav kun 0 steals & blocks på 32 minutter (normalt 32). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 32 minutter og 1,5 steals & blocks i nat. Knicks giver -5 % i forhold til ligasnittet. Modellen giver 77 % for 1+, bet365's pris svarer til 82 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 1
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-sb-og-anunoby-1",
@@ -53710,14 +53789,15 @@
 "prob": 79.0,
 "model": 78.1,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "OG Anunoby har snittet 2,0 steals & blocks på 33 minutter i 24 kampe i år og 2,1 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 1, 0, 1, 0, 0. I de 17 kampe, hvor nattens faste holdkammerater (Josh Hart, Karl-Anthony Towns, Mikal Bridges, Jalen Brunson) alle spillede, fik han 34 minutter i snit mod 33 i alle kampe og lavede færre steals & blocks pr. minut, så vores forventning er sat ned. Sidste kamp gav kun 0 steals & blocks på 31 minutter (normalt 33). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 33 minutter og 1,6 steals & blocks i nat. Spurs giver -20 % i forhold til ligasnittet. Modellen giver 78 % for 1+, bet365's pris svarer til 80 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 2
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-sb-stephon-castle-1",
@@ -53734,14 +53814,15 @@
 "prob": 77.5,
 "model": 77.6,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Stephon Castle har snittet 1,6 steals & blocks på 32 minutter i 32 kampe i år og 2,2 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 2, 4, 3, 1, 2. Vi forventer ca. 33 minutter og 1,6 steals & blocks i nat. Knicks giver -5 % i forhold til ligasnittet. Modellen giver 78 % for 1+, bet365's pris svarer til 77 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 3
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-sb-mikal-bridges-1",
@@ -53758,14 +53839,15 @@
 "prob": 76.2,
 "model": 75.8,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Mikal Bridges har snittet 1,7 steals & blocks på 30 minutter i 30 kampe i år og 1,9 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 0, 1, 2, 4, 1. I de 22 kampe, hvor nattens faste holdkammerater (Josh Hart, Karl-Anthony Towns, Jalen Brunson) alle spillede, fik han 31 minutter i snit mod 30 i alle kampe og lavede færre steals & blocks pr. minut, så vores forventning er sat ned. Vi forventer ca. 35 minutter og 1,5 steals & blocks i nat. Spurs giver -20 % i forhold til ligasnittet. Modellen giver 76 % for 1+, bet365's pris svarer til 77 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 3
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-sb-karl-anthony-towns-1",
@@ -53782,14 +53864,15 @@
 "prob": 76.4,
 "model": 76.1,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Karl-Anthony Towns har snittet 1,7 steals & blocks på 33 minutter i 28 kampe i år og 1,5 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 0, 1, 0, 1, 4. Vi forventer ca. 34 minutter og 1,5 steals & blocks i nat. Spurs giver -20 % i forhold til ligasnittet. Modellen giver 76 % for 1+, bet365's pris svarer til 77 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 2
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-sb-josh-hart-1",
@@ -53806,14 +53889,15 @@
 "prob": 73.7,
 "model": 72.0,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Josh Hart har snittet 1,6 steals & blocks på 32 minutter i 25 kampe i år og 1,1 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 1, 0, 2, 3, 1. I de 22 kampe, hvor nattens faste holdkammerater (Karl-Anthony Towns, Mikal Bridges, Jalen Brunson) alle spillede, fik han 31 minutter i snit mod 32 i alle kampe, så vores forventning er sat ned. Vi forventer ca. 34 minutter og 1,3 steals & blocks i nat. Spurs giver -20 % i forhold til ligasnittet. Modellen giver 72 % for 1+, bet365's pris svarer til 75 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 1
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-sb-jalen-brunson-1",
@@ -53830,14 +53914,15 @@
 "prob": 67.7,
 "model": 65.5,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Jalen Brunson har snittet 1,1 steals & blocks på 35 minutter i 29 kampe i år og 1,0 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 2, 2, 0, 0, 1. I de 22 kampe, hvor nattens faste holdkammerater (Josh Hart, Karl-Anthony Towns, Mikal Bridges) alle spillede, fik han 36 minutter i snit mod 35 i alle kampe og lavede flere steals & blocks pr. minut, så vores forventning er sat op. Vi forventer ca. 37 minutter og 1,1 steals & blocks i nat. Spurs giver -20 % i forhold til ligasnittet. Modellen giver 66 % for 1+, bet365's pris svarer til 70 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 0
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-sb-dylan-harper-1",
@@ -53854,14 +53939,15 @@
 "prob": 63.0,
 "model": 58.7,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Dylan Harper har snittet 0,8 steals & blocks på 31 minutter i 26 kampe i år og 0,6 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 1, 2, 0, 1, 0. I de 22 kampe, hvor nattens faste holdkammerater (Devin Vassell, Julian Champagnie, Stephon Castle, Victor Wembanyama) alle spillede, fik han 31 minutter i snit mod 31 i alle kampe og lavede færre steals & blocks pr. minut, så vores forventning er sat ned. Sidste kamp gav kun 0 steals & blocks på 35 minutter (normalt 31). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 31 minutter og 0,9 steals & blocks i nat. Knicks giver -5 % i forhold til ligasnittet. Modellen giver 59 % for 1+, bet365's pris svarer til 67 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 0
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-sb-tobias-harris-1",
@@ -53878,14 +53964,15 @@
 "prob": 65.5,
 "model": 63.6,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "why": "Tobias Harris har snittet 1,6 steals & blocks på 22 minutter i 5 kampe i år og 1,6 i de sidste 5. Sidste 5 hos bet365 (nyeste sidst): 2, 2, 2, 2, 0. Sidste kamp gav kun 0 steals & blocks på 23 minutter (normalt 22). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 23 minutter og 1,2 steals & blocks i nat. Knicks giver -5 % i forhold til ligasnittet. Han er kommet ind fra bænken i sine sidste 5 kampe, og bænkspillere rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 67 % til 64 %. Modellen giver 64 % for 1+, bet365's pris svarer til 67 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 3
 },
 {
 "id": "2026-12-25-nba-spurs-knicks-sb-carter-bryant-1",
@@ -53902,14 +53989,15 @@
 "prob": 61.8,
 "model": 61.5,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "why": "Carter Bryant har snittet 1,0 steals & blocks på 16 minutter i 32 kampe i år og 1,8 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 2, 1, 4, 5, 1. Vi forventer ca. 22 minutter og 1,1 steals & blocks i nat. Knicks giver -5 % i forhold til ligasnittet. Han er startet i 1 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 65 % til 61 %. Modellen giver 61 % for 1+, bet365's pris svarer til 62 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 0
 },
 {
 "id": "2026-12-25-nba-heat-celtics-point-jayson-tatum-25",
@@ -56343,7 +56431,7 @@
 "night": false,
 "ts": 1798218000000,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "id": "2026-12-25-nba-spurs-knicks-ml-spurs-vinder",
@@ -56357,7 +56445,8 @@
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"actual": "Spurs 93-91 Knicks"
 },
 {
 "date": "2026-12-25",
@@ -56391,7 +56480,7 @@
 "night": false,
 "ts": 1798218000000,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "id": "2026-12-25-nba-spurs-knicks-althc-knicks-plus11-5",
@@ -56405,7 +56494,8 @@
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": "Spurs 93-91 Knicks"
 },
 {
 "date": "2026-12-25",
@@ -56415,7 +56505,7 @@
 "night": false,
 "ts": 1798218000000,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "id": "2026-12-25-nba-spurs-knicks-althc-knicks-plus10-5",
@@ -56429,7 +56519,8 @@
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": "Spurs 93-91 Knicks"
 },
 {
 "date": "2026-12-25",
@@ -56439,7 +56530,7 @@
 "night": false,
 "ts": 1798218000000,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "id": "2026-12-25-nba-spurs-knicks-althc-knicks-plus9-5",
@@ -56453,7 +56544,8 @@
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": "Spurs 93-91 Knicks"
 },
 {
 "date": "2026-12-25",
@@ -56463,7 +56555,7 @@
 "night": false,
 "ts": 1798218000000,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "id": "2026-12-25-nba-spurs-knicks-althc-knicks-plus8-5",
@@ -56477,7 +56569,8 @@
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": "Spurs 93-91 Knicks"
 },
 {
 "date": "2026-12-25",
@@ -56487,7 +56580,7 @@
 "night": false,
 "ts": 1798218000000,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "id": "2026-12-25-nba-spurs-knicks-althc-spurs-minus1-5",
@@ -56501,7 +56594,8 @@
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": "Spurs 93-91 Knicks"
 },
 {
 "date": "2026-12-25",
@@ -56511,7 +56605,7 @@
 "night": false,
 "ts": 1798218000000,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "id": "2026-12-25-nba-spurs-knicks-althc-spurs-plus1-5",
@@ -56525,7 +56619,8 @@
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": "Spurs 93-91 Knicks"
 },
 {
 "date": "2026-12-25",
@@ -56535,7 +56630,7 @@
 "night": false,
 "ts": 1798218000000,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "id": "2026-12-25-nba-spurs-knicks-althc-spurs-plus2-5",
@@ -56549,7 +56644,8 @@
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": "Spurs 93-91 Knicks"
 },
 {
 "date": "2026-12-25",
@@ -56751,7 +56847,7 @@
 "night": false,
 "ts": 1798218000000,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "id": "2026-12-25-nba-spurs-knicks-alttot-over-206-5-point",
@@ -56765,7 +56861,8 @@
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 184
 },
 {
 "date": "2026-12-25",
@@ -56775,7 +56872,7 @@
 "night": false,
 "ts": 1798218000000,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "id": "2026-12-25-nba-spurs-knicks-alttot-over-207-5-point",
@@ -56789,7 +56886,8 @@
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 184
 },
 {
 "date": "2026-12-25",
@@ -56799,7 +56897,7 @@
 "night": false,
 "ts": 1798218000000,
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "id": "2026-12-25-nba-spurs-knicks-alttot-over-208-5-point",
@@ -56813,7 +56911,8 @@
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 184
 },
 {
 "date": "2026-12-25",
@@ -56823,7 +56922,7 @@
 "night": false,
 "ts": 1798218000000,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "id": "2026-12-25-nba-spurs-knicks-alttot-under-218-5-point",
@@ -56837,7 +56936,8 @@
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 184
 },
 {
 "date": "2026-12-25",
@@ -56847,7 +56947,7 @@
 "night": false,
 "ts": 1798218000000,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "id": "2026-12-25-nba-spurs-knicks-alttot-under-219-5-point",
@@ -56861,7 +56961,8 @@
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 184
 },
 {
 "date": "2026-12-25",
@@ -56871,7 +56972,7 @@
 "night": false,
 "ts": 1798218000000,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "id": "2026-12-25-nba-spurs-knicks-alttot-under-220-5-point",
@@ -56885,7 +56986,8 @@
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 184
 },
 {
 "date": "2026-12-25",
@@ -56895,7 +56997,7 @@
 "night": false,
 "ts": 1798218000000,
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "id": "2026-12-25-nba-spurs-knicks-alttot-under-221-5-point",
@@ -56909,7 +57011,8 @@
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798209414672
+"createdAt": 1798209414672,
+"actual": 184
 },
 {
 "date": "2026-12-25",
@@ -57361,13 +57464,13 @@
 "mkt": "Rebounds",
 "sel": "Quentin Grimes 3+ rebounds",
 "odds": 1.25,
-"prob": 62.3,
-"model": 49.2,
+"prob": 61.4,
+"model": 47.2,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Quentin Grimes har snittet 3,1 rebounds på 29 minutter i 28 kampe i år og 3,0 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 4, 2, 3, 3, 4. I de 22 kampe, hvor nattens faste holdkammerater (Austin Reaves, Walker Kessler, Jake LaRavia) alle spillede, fik han 27 minutter i snit mod 29 i alle kampe og lavede færre rebounds pr. minut, så vores forventning er sat ned. Vi forventer ca. 28 minutter og 2,8 rebounds i nat. 76ers giver +6 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 24 minutter i sidste kamp, så der er mere spilletid at hente. Han er startet i 1 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 52 % til 49 %. Modellen giver 49 % for 3+, bet365's pris svarer til 75 %.",
+"why": "Quentin Grimes har snittet 3,1 rebounds på 29 minutter i 28 kampe i år og 3,0 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 4, 2, 3, 3, 4. I de 22 kampe, hvor nattens faste holdkammerater (Austin Reaves, Walker Kessler, Jake LaRavia) alle spillede, fik han 27 minutter i snit mod 29 i alle kampe og lavede færre rebounds pr. minut, så vores forventning er sat ned. Vi forventer ca. 28 minutter og 2,8 rebounds i nat. 76ers giver +6 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 24 minutter i sidste kamp, så der er mere spilletid at hente. Han er startet i 1 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 52 % til 47 %. Vores test af 3 sæsoner viser, at spil rammer lidt sjældnere, når hans minutter svinger meget fra kamp til kamp (spredning 8 min), så chancen er sat ned fra 49 % til 47 %. Modellen giver 47 % for 3+, bet365's pris svarer til 75 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
@@ -57459,13 +57562,13 @@
 "mkt": "Assists",
 "sel": "Quentin Grimes 3+ assists",
 "odds": 1.25,
-"prob": 62.5,
-"model": 49.6,
+"prob": 61.6,
+"model": 47.7,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Quentin Grimes har snittet 3,0 assists på 29 minutter i 28 kampe i år og 3,1 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 1, 3, 7, 0, 2. Sidste kamp gav kun 2 assists på 22 minutter (normalt 29). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 28 minutter og 2,9 assists i nat. 76ers giver +2 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 24 minutter i sidste kamp, så der er mere spilletid at hente. Han er startet i 1 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 53 % til 50 %. Modellen giver 50 % for 3+, bet365's pris svarer til 75 %.",
+"why": "Quentin Grimes har snittet 3,0 assists på 29 minutter i 28 kampe i år og 3,1 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 1, 3, 7, 0, 2. Sidste kamp gav kun 2 assists på 22 minutter (normalt 29). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 28 minutter og 2,9 assists i nat. 76ers giver +2 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 24 minutter i sidste kamp, så der er mere spilletid at hente. Han er startet i 1 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 53 % til 48 %. Vores test af 3 sæsoner viser, at spil rammer lidt sjældnere, når hans minutter svinger meget fra kamp til kamp (spredning 8 min), så chancen er sat ned fra 50 % til 48 %. Modellen giver 48 % for 3+, bet365's pris svarer til 75 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
@@ -57681,13 +57784,13 @@
 "mkt": "3-point scoret",
 "sel": "Matisse Thybulle 1+ trepoint",
 "odds": 1.31,
-"prob": 66.6,
-"model": 61.1,
+"prob": 65.6,
+"model": 59.2,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Matisse Thybulle har snittet 1,3 trepoint på 23 minutter i 29 kampe i år og 0,7 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 1, 0, 0, 1, 0. I de 21 kampe, hvor nattens faste holdkammerater (Austin Reaves, Quentin Grimes, Walker Kessler, Jake LaRavia) alle spillede, fik han 22 minutter i snit mod 23 i alle kampe og lavede færre trepoint pr. minut, så vores forventning er sat ned. Sidste kamp gav kun 0 trepoint på 16 minutter (normalt 23). Årsag: kampen blev afgjort tidligt (tabt med 22), så de faste spillere sad ude til sidst. Vi forventer ca. 20 minutter og 1,0 trepoint i nat. 76ers giver -3 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 24 minutter i sidste kamp, så der er mere spilletid at hente. Modellen giver 61 % for 1+, bet365's pris svarer til 72 %.",
+"why": "Matisse Thybulle har snittet 1,3 trepoint på 23 minutter i 29 kampe i år og 0,7 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 1, 0, 0, 1, 0. I de 21 kampe, hvor nattens faste holdkammerater (Austin Reaves, Quentin Grimes, Walker Kessler, Jake LaRavia) alle spillede, fik han 22 minutter i snit mod 23 i alle kampe og lavede færre trepoint pr. minut, så vores forventning er sat ned. Sidste kamp gav kun 0 trepoint på 16 minutter (normalt 23). Årsag: kampen blev afgjort tidligt (tabt med 22), så de faste spillere sad ude til sidst. Vi forventer ca. 20 minutter og 1,0 trepoint i nat. 76ers giver -3 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 24 minutter i sidste kamp, så der er mere spilletid at hente. Vores test af 3 sæsoner viser, at spil rammer lidt sjældnere, når hans minutter svinger meget fra kamp til kamp (spredning 7 min), så chancen er sat ned fra 61 % til 59 %. Modellen giver 59 % for 1+, bet365's pris svarer til 72 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
@@ -57999,13 +58102,13 @@
 "mkt": "Point & rebounds",
 "sel": "Quentin Grimes 15+ point & rebounds",
 "odds": 1.16,
-"prob": 62.8,
-"model": 44.3,
+"prob": 61.9,
+"model": 42.4,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Quentin Grimes har snittet 15,5 point & rebounds på 29 minutter i 28 kampe i år og 16,2 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 18, 11, 28, 6, 8. I de 22 kampe, hvor nattens faste holdkammerater (Austin Reaves, Walker Kessler, Jake LaRavia) alle spillede, fik han 27 minutter i snit mod 29 i alle kampe og lavede færre point & rebounds pr. minut, så vores forventning er sat ned. Sidste kamp gav kun 8 point & rebounds på 22 minutter (normalt 29). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 28 minutter og 14,1 point & rebounds i nat. 76ers giver +3 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 24 minutter i sidste kamp, så der er mere spilletid at hente. bet365 venter en tæt kamp (ca. 1,5 point), og i tætte kampe spiller de faste spillere lidt mere, så modellens chance er sat op fra 46 % til 47 %. Han er startet i 1 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 47 % til 44 %. Modellen giver 44 % for 15+, bet365's pris svarer til 81 %.",
+"why": "Quentin Grimes har snittet 15,5 point & rebounds på 29 minutter i 28 kampe i år og 16,2 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 18, 11, 28, 6, 8. I de 22 kampe, hvor nattens faste holdkammerater (Austin Reaves, Walker Kessler, Jake LaRavia) alle spillede, fik han 27 minutter i snit mod 29 i alle kampe og lavede færre point & rebounds pr. minut, så vores forventning er sat ned. Sidste kamp gav kun 8 point & rebounds på 22 minutter (normalt 29). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 28 minutter og 14,1 point & rebounds i nat. 76ers giver +3 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 24 minutter i sidste kamp, så der er mere spilletid at hente. bet365 venter en tæt kamp (ca. 1,5 point), og i tætte kampe spiller de faste spillere lidt mere, så modellens chance er sat op fra 46 % til 47 %. Han er startet i 1 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 47 % til 42 %. Vores test af 3 sæsoner viser, at spil rammer lidt sjældnere, når hans minutter svinger meget fra kamp til kamp (spredning 8 min), så chancen er sat ned fra 44 % til 42 %. Modellen giver 42 % for 15+, bet365's pris svarer til 81 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
@@ -58368,13 +58471,13 @@
 "mkt": "Assists & rebounds",
 "sel": "Quentin Grimes 6+ assists & rebounds",
 "odds": 1.23,
-"prob": 61.5,
-"model": 46.4,
+"prob": 60.6,
+"model": 44.5,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Quentin Grimes har snittet 6,0 assists & rebounds på 29 minutter i 28 kampe i år og 6,1 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 5, 5, 10, 3, 6. I de 22 kampe, hvor nattens faste holdkammerater (Austin Reaves, Walker Kessler, Jake LaRavia) alle spillede, fik han 27 minutter i snit mod 29 i alle kampe og lavede færre assists & rebounds pr. minut, så vores forventning er sat ned. Vi forventer ca. 28 minutter og 5,7 assists & rebounds i nat. 76ers giver +4 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 24 minutter i sidste kamp, så der er mere spilletid at hente. Han er startet i 1 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 49 % til 46 %. Modellen giver 46 % for 6+, bet365's pris svarer til 77 %.",
+"why": "Quentin Grimes har snittet 6,0 assists & rebounds på 29 minutter i 28 kampe i år og 6,1 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 5, 5, 10, 3, 6. I de 22 kampe, hvor nattens faste holdkammerater (Austin Reaves, Walker Kessler, Jake LaRavia) alle spillede, fik han 27 minutter i snit mod 29 i alle kampe og lavede færre assists & rebounds pr. minut, så vores forventning er sat ned. Vi forventer ca. 28 minutter og 5,7 assists & rebounds i nat. 76ers giver +4 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 24 minutter i sidste kamp, så der er mere spilletid at hente. Han er startet i 1 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 49 % til 44 %. Vores test af 3 sæsoner viser, at spil rammer lidt sjældnere, når hans minutter svinger meget fra kamp til kamp (spredning 8 min), så chancen er sat ned fra 46 % til 44 %. Modellen giver 44 % for 6+, bet365's pris svarer til 77 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
@@ -58491,13 +58594,13 @@
 "mkt": "Steals",
 "sel": "Matisse Thybulle 1+ steals",
 "odds": 1.16,
-"prob": 78.2,
-"model": 75.0,
+"prob": 77.4,
+"model": 73.5,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Matisse Thybulle har snittet 2,2 steals på 23 minutter i 29 kampe i år og 2,0 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 4, 2, 2, 2, 1. Vi forventer ca. 20 minutter og 1,4 steals i nat. 76ers giver -22 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 24 minutter i sidste kamp, så der er mere spilletid at hente. Modellen giver 75 % for 1+, bet365's pris svarer til 81 %.",
+"why": "Matisse Thybulle har snittet 2,2 steals på 23 minutter i 29 kampe i år og 2,0 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 4, 2, 2, 2, 1. Vi forventer ca. 20 minutter og 1,4 steals i nat. 76ers giver -22 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 24 minutter i sidste kamp, så der er mere spilletid at hente. Vores test af 3 sæsoner viser, at spil rammer lidt sjældnere, når hans minutter svinger meget fra kamp til kamp (spredning 7 min), så chancen er sat ned fra 75 % til 74 %. Modellen giver 74 % for 1+, bet365's pris svarer til 81 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
@@ -58638,13 +58741,13 @@
 "mkt": "Steals & blocks",
 "sel": "Matisse Thybulle 2+ steals & blocks",
 "odds": 1.42,
-"prob": 62.0,
-"model": 57.5,
+"prob": 61.0,
+"model": 55.6,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Matisse Thybulle har snittet 3,0 steals & blocks på 23 minutter i 29 kampe i år og 2,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 4, 2, 2, 3, 2. Vi forventer ca. 20 minutter og 2,0 steals & blocks i nat. 76ers giver -10 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 24 minutter i sidste kamp, så der er mere spilletid at hente. Modellen giver 57 % for 2+, bet365's pris svarer til 66 %.",
+"why": "Matisse Thybulle har snittet 3,0 steals & blocks på 23 minutter i 29 kampe i år og 2,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 4, 2, 2, 3, 2. Vi forventer ca. 20 minutter og 2,0 steals & blocks i nat. 76ers giver -10 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 24 minutter i sidste kamp, så der er mere spilletid at hente. Han er startet i alle sine sidste 5 kampe, og faste startere rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 57 % til 56 %. Vores test af 3 sæsoner viser, at spil rammer lidt sjældnere, når hans minutter svinger meget fra kamp til kamp (spredning 7 min), så chancen er sat ned fra 57 % til 56 %. Modellen giver 56 % for 2+, bet365's pris svarer til 66 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
@@ -58761,13 +58864,13 @@
 "mkt": "Steals & blocks",
 "sel": "Quentin Grimes 1+ steals & blocks",
 "odds": 1.43,
-"prob": 61.4,
-"model": 56.8,
+"prob": 60.5,
+"model": 54.9,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Quentin Grimes har snittet 0,9 steals & blocks på 29 minutter i 28 kampe i år og 0,8 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 2, 0, 1, 0, 0. I de 22 kampe, hvor nattens faste holdkammerater (Austin Reaves, Walker Kessler, Jake LaRavia) alle spillede, fik han 27 minutter i snit mod 29 i alle kampe og lavede flere steals & blocks pr. minut, så vores forventning er sat op. Sidste kamp gav kun 0 steals & blocks på 22 minutter (normalt 29). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 28 minutter og 1,0 steals & blocks i nat. 76ers giver -10 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 24 minutter i sidste kamp, så der er mere spilletid at hente. Han er startet i 1 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 60 % til 57 %. Modellen giver 57 % for 1+, bet365's pris svarer til 66 %.",
+"why": "Quentin Grimes har snittet 0,9 steals & blocks på 29 minutter i 28 kampe i år og 0,8 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 2, 0, 1, 0, 0. I de 22 kampe, hvor nattens faste holdkammerater (Austin Reaves, Walker Kessler, Jake LaRavia) alle spillede, fik han 27 minutter i snit mod 29 i alle kampe og lavede flere steals & blocks pr. minut, så vores forventning er sat op. Sidste kamp gav kun 0 steals & blocks på 22 minutter (normalt 29). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 28 minutter og 1,0 steals & blocks i nat. 76ers giver -10 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 24 minutter i sidste kamp, så der er mere spilletid at hente. Han er startet i 1 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 60 % til 55 %. Vores test af 3 sæsoner viser, at spil rammer lidt sjældnere, når hans minutter svinger meget fra kamp til kamp (spredning 8 min), så chancen er sat ned fra 57 % til 55 %. Modellen giver 55 % for 1+, bet365's pris svarer til 66 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
@@ -59001,13 +59104,13 @@
 "mkt": "Point",
 "sel": "Alex Caruso 5+ point",
 "odds": 1.27,
-"prob": 72.4,
-"model": 70.5,
+"prob": 71.6,
+"model": 68.9,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Alex Caruso har snittet 8,8 point på 21 minutter i 20 kampe i år og 10,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 19, 9, 5, 11, 4. Han har ikke spillet i holdets sidste 4 kampe, og i første kamp tilbage scorer spillere i vores test ca. 10 % mindre end normalt, så det er trukket fra. I de 18 kampe, hvor nattens faste holdkammerater (Kenrich Williams, Isaiah Hartenstein, Shai Gilgeous-Alexander, Jared McCain) alle spillede, fik han 22 minutter i snit mod 21 i alle kampe og lavede færre point pr. minut, så vores forventning er sat ned. Vi forventer ca. 22 minutter og 8,7 point i nat. Timberwolves giver -4 % i forhold til ligasnittet. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe får bænkspillerne færre minutter, så modellens chance er sat ned fra 76 % til 73 %. Han er startet i 4 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 73 % til 71 %. Modellen giver 71 % for 5+, bet365's pris svarer til 74 %.",
+"why": "Alex Caruso har snittet 8,8 point på 21 minutter i 20 kampe i år og 10,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 19, 9, 5, 11, 4. Han har ikke spillet i holdets sidste 4 kampe, og i første kamp tilbage scorer spillere i vores test ca. 10 % mindre end normalt, så det er trukket fra. I de 18 kampe, hvor nattens faste holdkammerater (Kenrich Williams, Isaiah Hartenstein, Shai Gilgeous-Alexander, Jared McCain) alle spillede, fik han 22 minutter i snit mod 21 i alle kampe og lavede færre point pr. minut, så vores forventning er sat ned. Vi forventer ca. 22 minutter og 8,7 point i nat. Timberwolves giver -4 % i forhold til ligasnittet. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe får bænkspillerne færre minutter, så modellens chance er sat ned fra 76 % til 73 %. Han er startet i 4 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 73 % til 69 %. Vores test af 3 sæsoner viser, at spil rammer lidt sjældnere, når hans minutter svinger meget fra kamp til kamp (spredning 8 min), så chancen er sat ned fra 71 % til 69 %. Modellen giver 69 % for 5+, bet365's pris svarer til 74 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
@@ -59230,30 +59333,6 @@
 "createdAt": 1798205259216
 },
 {
-"id": "2026-12-25-nba-thunder-timberwolves-rebounds-alex-caruso-3",
-"date": "2026-12-25",
-"league": "NBA",
-"match": "Thunder @ Timberwolves",
-"time": "02:00",
-"night": true,
-"ts": 1798246800000,
-"bot": "rebound",
-"mkt": "Rebounds",
-"sel": "Alex Caruso 3+ rebounds",
-"odds": 1.42,
-"prob": 60.5,
-"model": 54.6,
-"conf": "Mellem",
-"status": "open",
-"pick": false,
-"value": false,
-"why": "Alex Caruso har snittet 3,6 rebounds på 21 minutter i 20 kampe i år og 3,0 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 4, 2, 4, 7, 3. Han har ikke spillet i holdets sidste 4 kampe, og i første kamp tilbage scorer spillere i vores test ca. 10 % mindre end normalt, så det er trukket fra. I de 18 kampe, hvor nattens faste holdkammerater (Kenrich Williams, Isaiah Hartenstein, Shai Gilgeous-Alexander, Jared McCain) alle spillede, fik han 22 minutter i snit mod 21 i alle kampe og lavede færre rebounds pr. minut, så vores forventning er sat ned. Vi forventer ca. 22 minutter og 3,1 rebounds i nat. Timberwolves giver -2 % i forhold til ligasnittet. Han er startet i 4 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 58 % til 55 %. Modellen giver 55 % for 3+, bet365's pris svarer til 66 %.",
-"book": "bet365",
-"n": 1,
-"stake": 1,
-"createdAt": 1798205259216
-},
-{
 "id": "2026-12-25-nba-thunder-timberwolves-assists-lamelo-ball-7",
 "date": "2026-12-25",
 "league": "NBA",
@@ -59457,13 +59536,13 @@
 "mkt": "3-point scoret",
 "sel": "Alex Caruso 1+ trepoint",
 "odds": 1.26,
-"prob": 72.2,
-"model": 69.5,
+"prob": 71.4,
+"model": 67.8,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Alex Caruso har snittet 1,6 trepoint på 21 minutter i 20 kampe i år og 1,5 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 2, 1, 1, 1, 0. Han har ikke spillet i holdets sidste 4 kampe, og i første kamp tilbage scorer spillere i vores test ca. 10 % mindre end normalt, så det er trukket fra. I de 18 kampe, hvor nattens faste holdkammerater (Kenrich Williams, Isaiah Hartenstein, Shai Gilgeous-Alexander, Jared McCain) alle spillede, fik han 22 minutter i snit mod 21 i alle kampe og lavede færre trepoint pr. minut, så vores forventning er sat op. Vi forventer ca. 22 minutter og 1,4 trepoint i nat. Timberwolves giver -11 % i forhold til ligasnittet. Han er startet i 4 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 72 % til 69 %. Modellen giver 69 % for 1+, bet365's pris svarer til 75 %.",
+"why": "Alex Caruso har snittet 1,6 trepoint på 21 minutter i 20 kampe i år og 1,5 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 2, 1, 1, 1, 0. Han har ikke spillet i holdets sidste 4 kampe, og i første kamp tilbage scorer spillere i vores test ca. 10 % mindre end normalt, så det er trukket fra. I de 18 kampe, hvor nattens faste holdkammerater (Kenrich Williams, Isaiah Hartenstein, Shai Gilgeous-Alexander, Jared McCain) alle spillede, fik han 22 minutter i snit mod 21 i alle kampe og lavede færre trepoint pr. minut, så vores forventning er sat op. Vi forventer ca. 22 minutter og 1,4 trepoint i nat. Timberwolves giver -11 % i forhold til ligasnittet. Han er startet i 4 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 72 % til 68 %. Vores test af 3 sæsoner viser, at spil rammer lidt sjældnere, når hans minutter svinger meget fra kamp til kamp (spredning 8 min), så chancen er sat ned fra 69 % til 68 %. Modellen giver 68 % for 1+, bet365's pris svarer til 75 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
@@ -59697,13 +59776,13 @@
 "mkt": "Point, assists & rebounds",
 "sel": "Alex Caruso 10+ point, assists & rebounds",
 "odds": 1.22,
-"prob": 71.1,
-"model": 64.9,
+"prob": 70.2,
+"model": 63.1,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Alex Caruso har snittet 15,2 point, assists & rebounds på 21 minutter i 20 kampe i år og 16,0 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 27, 16, 11, 22, 8. Han har ikke spillet i holdets sidste 4 kampe, og i første kamp tilbage scorer spillere i vores test ca. 10 % mindre end normalt, så det er trukket fra. I de 18 kampe, hvor nattens faste holdkammerater (Kenrich Williams, Isaiah Hartenstein, Shai Gilgeous-Alexander, Jared McCain) alle spillede, fik han 22 minutter i snit mod 21 i alle kampe og lavede færre point, assists & rebounds pr. minut, så vores forventning er sat ned. Vi forventer ca. 22 minutter og 14,2 point, assists & rebounds i nat. Timberwolves giver -5 % i forhold til ligasnittet. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe får bænkspillerne færre minutter, så modellens chance er sat ned fra 70 % til 68 %. Han er startet i 4 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 68 % til 65 %. Modellen giver 65 % for 10+, bet365's pris svarer til 77 %.",
+"why": "Alex Caruso har snittet 15,2 point, assists & rebounds på 21 minutter i 20 kampe i år og 16,0 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 27, 16, 11, 22, 8. Han har ikke spillet i holdets sidste 4 kampe, og i første kamp tilbage scorer spillere i vores test ca. 10 % mindre end normalt, så det er trukket fra. I de 18 kampe, hvor nattens faste holdkammerater (Kenrich Williams, Isaiah Hartenstein, Shai Gilgeous-Alexander, Jared McCain) alle spillede, fik han 22 minutter i snit mod 21 i alle kampe og lavede færre point, assists & rebounds pr. minut, så vores forventning er sat ned. Vi forventer ca. 22 minutter og 14,2 point, assists & rebounds i nat. Timberwolves giver -5 % i forhold til ligasnittet. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe får bænkspillerne færre minutter, så modellens chance er sat ned fra 70 % til 68 %. Han er startet i 4 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 68 % til 63 %. Vores test af 3 sæsoner viser, at spil rammer lidt sjældnere, når hans minutter svinger meget fra kamp til kamp (spredning 8 min), så chancen er sat ned fra 65 % til 63 %. Modellen giver 63 % for 10+, bet365's pris svarer til 77 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
@@ -60393,13 +60472,13 @@
 "mkt": "Assists & rebounds",
 "sel": "Alex Caruso 4+ assists & rebounds",
 "odds": 1.2,
-"prob": 73.4,
-"model": 68.2,
+"prob": 72.5,
+"model": 66.5,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Alex Caruso har snittet 6,4 assists & rebounds på 21 minutter i 20 kampe i år og 5,6 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 8, 7, 6, 11, 4. Han har ikke spillet i holdets sidste 4 kampe, og i første kamp tilbage scorer spillere i vores test ca. 10 % mindre end normalt, så det er trukket fra. I de 18 kampe, hvor nattens faste holdkammerater (Kenrich Williams, Isaiah Hartenstein, Shai Gilgeous-Alexander, Jared McCain) alle spillede, fik han 22 minutter i snit mod 21 i alle kampe og lavede færre assists & rebounds pr. minut, så vores forventning er sat ned. Vi forventer ca. 22 minutter og 5,5 assists & rebounds i nat. Timberwolves giver -6 % i forhold til ligasnittet. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe får bænkspillerne færre minutter, så modellens chance er sat ned fra 72 % til 71 %. Han er startet i 4 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 71 % til 68 %. Modellen giver 68 % for 4+, bet365's pris svarer til 79 %.",
+"why": "Alex Caruso har snittet 6,4 assists & rebounds på 21 minutter i 20 kampe i år og 5,6 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 8, 7, 6, 11, 4. Han har ikke spillet i holdets sidste 4 kampe, og i første kamp tilbage scorer spillere i vores test ca. 10 % mindre end normalt, så det er trukket fra. I de 18 kampe, hvor nattens faste holdkammerater (Kenrich Williams, Isaiah Hartenstein, Shai Gilgeous-Alexander, Jared McCain) alle spillede, fik han 22 minutter i snit mod 21 i alle kampe og lavede færre assists & rebounds pr. minut, så vores forventning er sat ned. Vi forventer ca. 22 minutter og 5,5 assists & rebounds i nat. Timberwolves giver -6 % i forhold til ligasnittet. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe får bænkspillerne færre minutter, så modellens chance er sat ned fra 72 % til 71 %. Han er startet i 4 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 71 % til 66 %. Vores test af 3 sæsoner viser, at spil rammer lidt sjældnere, når hans minutter svinger meget fra kamp til kamp (spredning 8 min), så chancen er sat ned fra 68 % til 66 %. Modellen giver 66 % for 4+, bet365's pris svarer til 79 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
@@ -60465,13 +60544,13 @@
 "mkt": "Steals",
 "sel": "Alex Caruso 1+ steals",
 "odds": 1.3,
-"prob": 70.1,
-"model": 67.7,
+"prob": 69.3,
+"model": 66.0,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Alex Caruso har snittet 1,2 steals på 21 minutter i 20 kampe i år og 1,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 0, 1, 0, 1, 1. Han har ikke spillet i holdets sidste 4 kampe, og i første kamp tilbage scorer spillere i vores test ca. 10 % mindre end normalt, så det er trukket fra. I de 18 kampe, hvor nattens faste holdkammerater (Kenrich Williams, Isaiah Hartenstein, Shai Gilgeous-Alexander, Jared McCain) alle spillede, fik han 22 minutter i snit mod 21 i alle kampe og lavede færre steals pr. minut, så vores forventning er sat ned. Vi forventer ca. 22 minutter og 1,3 steals i nat. Timberwolves giver +2 % i forhold til ligasnittet. Han er startet i 4 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 71 % til 68 %. Modellen giver 68 % for 1+, bet365's pris svarer til 73 %.",
+"why": "Alex Caruso har snittet 1,2 steals på 21 minutter i 20 kampe i år og 1,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 0, 1, 0, 1, 1. Han har ikke spillet i holdets sidste 4 kampe, og i første kamp tilbage scorer spillere i vores test ca. 10 % mindre end normalt, så det er trukket fra. I de 18 kampe, hvor nattens faste holdkammerater (Kenrich Williams, Isaiah Hartenstein, Shai Gilgeous-Alexander, Jared McCain) alle spillede, fik han 22 minutter i snit mod 21 i alle kampe og lavede færre steals pr. minut, så vores forventning er sat ned. Vi forventer ca. 22 minutter og 1,3 steals i nat. Timberwolves giver +2 % i forhold til ligasnittet. Han er startet i 4 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 71 % til 66 %. Vores test af 3 sæsoner viser, at spil rammer lidt sjældnere, når hans minutter svinger meget fra kamp til kamp (spredning 8 min), så chancen er sat ned fra 68 % til 66 %. Modellen giver 66 % for 1+, bet365's pris svarer til 73 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
@@ -61241,13 +61320,13 @@
 "mkt": "Assists",
 "sel": "Kris Dunn 3+ assists",
 "odds": 1.34,
-"prob": 63.7,
-"model": 56.9,
+"prob": 63.2,
+"model": 56.1,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Kris Dunn har snittet 3,8 assists på 23 minutter i 28 kampe i år og 3,2 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 1, 3, 2, 7, 5. Vi forventer ca. 20 minutter og 3,5 assists i nat. Warriors giver +9 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe får bænkspillerne færre minutter, så modellens chance er sat ned fra 63 % til 60 %. Han er kommet ind fra bænken i sine sidste 5 kampe, og bænkspillere rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 60 % til 57 %. Modellen giver 57 % for 3+, bet365's pris svarer til 70 %.",
+"why": "Kris Dunn har snittet 3,8 assists på 23 minutter i 28 kampe i år og 3,2 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 1, 3, 2, 7, 5. Vi forventer ca. 20 minutter og 3,5 assists i nat. Warriors giver +9 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe får bænkspillerne færre minutter, så modellens chance er sat ned fra 63 % til 60 %. Han er kommet ind fra bænken i sine sidste 5 kampe, og bænkspillere rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 60 % til 56 %. Vores test af 3 sæsoner viser, at spil rammer lidt sjældnere, når han har kun spillet 3 kampe for holdet, så chancen er sat ned fra 57 % til 56 %. Modellen giver 56 % for 3+, bet365's pris svarer til 70 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
@@ -61412,13 +61491,13 @@
 "mkt": "3-point scoret",
 "sel": "Derrick Jones Jr 1+ trepoint",
 "odds": 1.27,
-"prob": 70.3,
-"model": 66.3,
+"prob": 69.9,
+"model": 65.6,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Derrick Jones Jr har snittet 1,5 trepoint på 27 minutter i 27 kampe i år og 1,3 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 4, 0, 2, 1, 1. Vi forventer ca. 24 minutter og 1,3 trepoint i nat. Warriors giver +4 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. Han er startet i 2 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 69 % til 66 %. Modellen giver 66 % for 1+, bet365's pris svarer til 74 %.",
+"why": "Derrick Jones Jr har snittet 1,5 trepoint på 27 minutter i 27 kampe i år og 1,3 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 4, 0, 2, 1, 1. Vi forventer ca. 24 minutter og 1,3 trepoint i nat. Warriors giver +4 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. Han er startet i 2 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 69 % til 66 %. Vores test af 3 sæsoner viser, at spil rammer lidt sjældnere, når han har kun spillet 3 kampe for holdet, så chancen er sat ned fra 66 % til 66 %. Modellen giver 66 % for 1+, bet365's pris svarer til 74 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
@@ -61658,13 +61737,13 @@
 "mkt": "Point, assists & rebounds",
 "sel": "Kris Dunn 10+ point, assists & rebounds",
 "odds": 1.26,
-"prob": 62.9,
-"model": 50.9,
+"prob": 62.5,
+"model": 50.0,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Kris Dunn har snittet 13,6 point, assists & rebounds på 23 minutter i 28 kampe i år og 10,5 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 5, 5, 8, 14, 18. Vi forventer ca. 20 minutter og 11,6 point, assists & rebounds i nat. Warriors giver +2 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe får bænkspillerne færre minutter, så modellens chance er sat ned fra 56 % til 54 %. Han er kommet ind fra bænken i sine sidste 5 kampe, og bænkspillere rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 54 % til 51 %. Modellen giver 51 % for 10+, bet365's pris svarer til 75 %.",
+"why": "Kris Dunn har snittet 13,6 point, assists & rebounds på 23 minutter i 28 kampe i år og 10,5 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 5, 5, 8, 14, 18. Vi forventer ca. 20 minutter og 11,6 point, assists & rebounds i nat. Warriors giver +2 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe får bænkspillerne færre minutter, så modellens chance er sat ned fra 56 % til 54 %. Han er kommet ind fra bænken i sine sidste 5 kampe, og bænkspillere rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 54 % til 50 %. Vores test af 3 sæsoner viser, at spil rammer lidt sjældnere, når han har kun spillet 3 kampe for holdet, så chancen er sat ned fra 51 % til 50 %. Modellen giver 50 % for 10+, bet365's pris svarer til 75 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
@@ -62049,13 +62128,13 @@
 "mkt": "Point & assists",
 "sel": "Derrick Jones Jr 10+ point & assists",
 "odds": 1.38,
-"prob": 62.0,
-"model": 55.7,
+"prob": 61.6,
+"model": 54.9,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Derrick Jones Jr har snittet 11,9 point & assists på 27 minutter i 27 kampe i år og 13,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 16, 8, 13, 9, 13. Vi forventer ca. 24 minutter og 11,5 point & assists i nat. Warriors giver +5 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe spiller de faste spillere lidt mere, så modellens chance er sat op fra 57 % til 59 %. Han er startet i 2 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 59 % til 56 %. Modellen giver 56 % for 10+, bet365's pris svarer til 68 %.",
+"why": "Derrick Jones Jr har snittet 11,9 point & assists på 27 minutter i 27 kampe i år og 13,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 16, 8, 13, 9, 13. Vi forventer ca. 24 minutter og 11,5 point & assists i nat. Warriors giver +5 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe spiller de faste spillere lidt mere, så modellens chance er sat op fra 57 % til 59 %. Han er startet i 2 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 59 % til 55 %. Vores test af 3 sæsoner viser, at spil rammer lidt sjældnere, når han har kun spillet 3 kampe for holdet, så chancen er sat ned fra 56 % til 55 %. Modellen giver 55 % for 10+, bet365's pris svarer til 68 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
@@ -62294,13 +62373,13 @@
 "mkt": "Steals",
 "sel": "Kris Dunn 1+ steals",
 "odds": 1.2,
-"prob": 75.2,
-"model": 71.8,
+"prob": 74.9,
+"model": 71.1,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Kris Dunn har snittet 1,9 steals på 23 minutter i 28 kampe i år og 2,0 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 0, 1, 1, 6, 5. Vi forventer ca. 20 minutter og 1,5 steals i nat. Warriors giver +11 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. Han er kommet ind fra bænken i sine sidste 5 kampe, og bænkspillere rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 75 % til 72 %. Modellen giver 72 % for 1+, bet365's pris svarer til 79 %.",
+"why": "Kris Dunn har snittet 1,9 steals på 23 minutter i 28 kampe i år og 2,0 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 0, 1, 1, 6, 5. Vi forventer ca. 20 minutter og 1,5 steals i nat. Warriors giver +11 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. Han er kommet ind fra bænken i sine sidste 5 kampe, og bænkspillere rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 75 % til 71 %. Vores test af 3 sæsoner viser, at spil rammer lidt sjældnere, når han har kun spillet 3 kampe for holdet, så chancen er sat ned fra 72 % til 71 %. Modellen giver 71 % for 1+, bet365's pris svarer til 79 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
@@ -62414,13 +62493,13 @@
 "mkt": "Steals",
 "sel": "Derrick Jones Jr 1+ steals",
 "odds": 1.4,
-"prob": 62.4,
-"model": 57.4,
+"prob": 62.0,
+"model": 56.5,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Derrick Jones Jr har snittet 1,1 steals på 27 minutter i 27 kampe i år og 1,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 1, 0, 1, 2, 0. Sidste kamp gav kun 0 steals på 23 minutter (normalt 21). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 24 minutter og 1,0 steals i nat. Warriors giver +11 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. Han er startet i 2 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 60 % til 57 %. Modellen giver 57 % for 1+, bet365's pris svarer til 67 %.",
+"why": "Derrick Jones Jr har snittet 1,1 steals på 27 minutter i 27 kampe i år og 1,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 1, 0, 1, 2, 0. Sidste kamp gav kun 0 steals på 23 minutter (normalt 21). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 24 minutter og 1,0 steals i nat. Warriors giver +11 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. Han er startet i 2 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 60 % til 57 %. Vores test af 3 sæsoner viser, at spil rammer lidt sjældnere, når han har kun spillet 3 kampe for holdet, så chancen er sat ned fra 57 % til 57 %. Modellen giver 57 % for 1+, bet365's pris svarer til 67 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
@@ -62487,13 +62566,13 @@
 "mkt": "Steals & blocks",
 "sel": "Kris Dunn 1+ steals & blocks",
 "odds": 1.15,
-"prob": 79.4,
-"model": 76.8,
+"prob": 79.1,
+"model": 76.2,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Kris Dunn har snittet 2,3 steals & blocks på 23 minutter i 28 kampe i år og 2,3 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 0, 1, 1, 8, 5. Vi forventer ca. 20 minutter og 1,7 steals & blocks i nat. Warriors giver +5 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. Han er kommet ind fra bænken i sine sidste 5 kampe, og bænkspillere rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 79 % til 77 %. Modellen giver 77 % for 1+, bet365's pris svarer til 82 %.",
+"why": "Kris Dunn har snittet 2,3 steals & blocks på 23 minutter i 28 kampe i år og 2,3 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 0, 1, 1, 8, 5. Vi forventer ca. 20 minutter og 1,7 steals & blocks i nat. Warriors giver +5 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. Han er kommet ind fra bænken i sine sidste 5 kampe, og bænkspillere rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 79 % til 76 %. Vores test af 3 sæsoner viser, at spil rammer lidt sjældnere, når han har kun spillet 3 kampe for holdet, så chancen er sat ned fra 77 % til 76 %. Modellen giver 76 % for 1+, bet365's pris svarer til 82 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,

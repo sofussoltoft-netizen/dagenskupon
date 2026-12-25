@@ -115,6 +115,7 @@ def keep(p, o):
 W_MODEL = 0.5   # chance = halvt model, halvt bet365 (uden avance), indtil NBA-bottene har vist sig live
 RET = [(1, 2, 0.91), (3, 6, 0.90), (7, 999, 0.86)]  # backtest 22/12: 1. kamp efter fravær giver 9-14 % færre point end ventet (2. kamp normal)
 W_MODEL_HI = 0.25  # 25/12: når modellen er mere optimistisk end bet365, ramte 240 live-spil kun 62,5 % mod 74 % sagt -> stol mest på bet365 dér
+RISK = {'msd': -0.077, 'team5_9': -0.062, 'team0_4': -0.033, 'rest4': -0.088, 'mpg36': -0.117}  # 25/12: logit-justeringer fittet samlet på 40.000 spil i sikker-zonen 2026-27 (alle pegede samme vej i okt-nov og december)
 LOWMIN = 20  # 25/12: bænkspillere med under 20 forventede minutter ramte 53 % mod 69 % sagt (75 live-spil) -> ikke på de sikre kuponer
 F_ABSENT = 0.2  # backtest 22/12: spillere får ca. 20 % af de minutter, nye skadede holdkammerater efterlader (+2 min ved 40+ min savnet)
 
@@ -309,6 +310,21 @@ def main(argv):
     mins = mins * boost
     for s_ in mus: mus[s_] = mus[s_] * boost
     dk1 = lambda x: f'{x:.1f}'.replace('.', ',')
+    # små risikofaktorer (25/12): svingende minutter, ny i holdet, lang pause, meget store minuttal
+    pl2 = cur[cur.played].sort_values('ts')
+    risk = []
+    for r in feat.itertuples():
+        h_ = pl2[pl2.athlete_id == r.athlete_id]
+        msd = float(h_.minutes.tail(10).std()) if len(h_) >= 5 else 0.0
+        gpt = int((h_.team_id == r.team_id).sum())
+        mpg_ = float(h_.minutes.mean()) if len(h_) else 0.0
+        why_, z = [], 0.0
+        if msd > 7: z += RISK['msd']; why_.append(f'hans minutter svinger meget fra kamp til kamp (spredning {msd:.0f} min)')
+        if gpt <= 4: z += RISK['team0_4']; why_.append(f'han har kun spillet {gpt} kampe for holdet')
+        elif gpt <= 9: z += RISK['team5_9']; why_.append(f'han har kun spillet {gpt} kampe for holdet')
+        if r.rest == r.rest and r.rest >= 4: z += RISK['rest4']; why_.append(f'holdet har haft {int(r.rest) - 1} dages pause')
+        if mpg_ >= 36: z += RISK['mpg36']; why_.append(f'han spiller {mpg_:.0f} minutter i snit, og så store minuttal holder sjældent')
+        risk.append((z, why_))
     idx = {(r.game_id, r.b365name): i for i, r in enumerate(feat.itertuples())}
     picks = []
     for gi, g in enumerate(games):
@@ -327,6 +343,9 @@ def main(argv):
             # rolle-kalibrering (24/12): bænkspillere rammer lidt sjældnere og faste startere lidt oftere end den rå model (backtest 2026-27)
             pm_raw = pm
             if 'cal' in prm: pm = float(M.calibrate([pm], [f.start_l5], prm['cal'])[0])
+            pm_cal = pm
+            if risk[i][0]:
+                pm = float(1 / (1 + np.exp(-(np.log(pm / (1 - pm)) + risk[i][0]))))
             pmk = 1 / (l['odds'] * MARGIN)
             prob = W_MODEL * pm + (1 - W_MODEL) * pmk if pm <= pmk else W_MODEL_HI * pm + (1 - W_MODEL_HI) * pmk
             mk, lk = keep(prob, l['odds'])
@@ -352,6 +371,7 @@ def main(argv):
                    + (f"Holdet mangler i nat spillere, der stod for {missmin[f.team_id]:.0f} minutter i sidste kamp, så der er mere spilletid at hente. " if missmin.get(f.team_id) else '')
                    + (blow_txt(sp_, mins[i], pm_nob, pm_raw, dk1) if sp_ is not None and abs(pm_raw - pm_nob) >= 0.01 else '')
                    + (role_txt(f.start_l5, pm_raw, pm) if (pm_raw - pm >= 0.01 or pm - pm_raw >= 0.02) else '')
+                   + (f"Vores test af 3 sæsoner viser, at spil rammer lidt sjældnere, når {' og '.join(risk[i][1])}, så chancen er sat ned fra {100 * pm_cal:.0f} % til {100 * pm:.0f} %. " if pm_cal - pm >= 0.005 else '')
                    + (f"Han ventes kun at spille ca. {mins[i]:.0f} minutter, og bænkspillere under {LOWMIN} minutter har ramt for sjældent hos os, så spillet kommer ikke på de sikre kuponer. " if mins[i] < LOWMIN else '')
                    + f"Modellen giver {100 * pm:.0f} % for {l['k']}+, bet365's pris svarer til {100 * pmk:.0f} %."
                    + (" Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest." if pm > pmk + 0.005 else ''))

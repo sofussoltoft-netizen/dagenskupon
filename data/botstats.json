@@ -63,75 +63,84 @@
   "weight": 0.67
  },
  "point": {
-  "n": 166,
-  "won": 108,
-  "expected": 116.8,
-  "brier": 0.232,
-  "roi": -13.8,
-  "clv": null,
-  "weight": 0.93
- },
- "rebound": {
-  "n": 148,
-  "won": 97,
-  "expected": 106.1,
-  "brier": 0.219,
-  "roi": -16.1,
+  "n": 175,
+  "won": 113,
+  "expected": 123.3,
+  "brier": 0.235,
+  "roi": -14.5,
   "clv": null,
   "weight": 0.92
  },
+ "rebound": {
+  "n": 154,
+  "won": 103,
+  "expected": 110.6,
+  "brier": 0.213,
+  "roi": -14.5,
+  "clv": null,
+  "weight": 0.93
+ },
  "assist": {
-  "n": 75,
-  "won": 50,
-  "expected": 51.8,
-  "brier": 0.214,
-  "roi": -11.6,
+  "n": 79,
+  "won": 53,
+  "expected": 54.7,
+  "brier": 0.213,
+  "roi": -11.2,
   "clv": null,
   "weight": 0.97
  },
  "trepoint": {
-  "n": 153,
-  "won": 112,
-  "expected": 108.9,
-  "brier": 0.192,
-  "roi": -4.5,
+  "n": 163,
+  "won": 116,
+  "expected": 115.7,
+  "brier": 0.199,
+  "roi": -7.0,
   "clv": null,
-  "weight": 1.03
+  "weight": 1.0
  },
  "combo": {
-  "n": 700,
-  "won": 475,
-  "expected": 497.6,
-  "brier": 0.216,
-  "roi": -11.7,
+  "n": 740,
+  "won": 498,
+  "expected": 526.2,
+  "brier": 0.218,
+  "roi": -12.5,
   "clv": null,
-  "weight": 0.96
+  "weight": 0.95
  },
  "forsvar": {
-  "n": 288,
-  "won": 192,
-  "expected": 200.2,
-  "brier": 0.223,
-  "roi": -10.6,
+  "n": 307,
+  "won": 207,
+  "expected": 213.3,
+  "brier": 0.219,
+  "roi": -9.6,
   "clv": null,
-  "weight": 0.96
+  "weight": 0.97
  },
  "vinder": {
-  "n": 10,
-  "won": 7,
-  "expected": 7.2,
-  "brier": 0.189,
-  "roi": -9.1,
+  "n": 11,
+  "won": 8,
+  "expected": 7.9,
+  "brier": 0.184,
+  "roi": -3.6,
   "clv": null,
-  "weight": 0.98
+  "weight": 1.01
  },
  "handicap": {
-  "n": 122,
-  "won": 78,
-  "expected": 81.6,
-  "brier": 0.226,
-  "roi": -11.5,
+  "n": 129,
+  "won": 85,
+  "expected": 86.1,
+  "brier": 0.22,
+  "roi": -8.6,
   "clv": null,
-  "weight": 0.96
+  "weight": 0.99
+ },
+ "total": {
+  "n": 7,
+  "won": 4,
+  "expected": 4.5,
+  "brier": 0.243,
+  "roi": -18.3,
+  "clv": null,
+  "weight": 0.95
  }
 }
