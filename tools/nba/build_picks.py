@@ -141,6 +141,17 @@ def blow_p(stat, k, mus_i, mins_i, spread, prm):
     return float(np.sum(w * M.p_atleast(stat, k, tot * r, prm['dist'][stat])))
 
 
+def blow_txt(sp, mi, p0, p1, dk1):
+    """Forklaring af udblæsningsjusteringen (p0 = før, p1 = efter, begge før rolle-kalibreringen)."""
+    fra = f"fra {100 * p0:.0f} % til {100 * p1:.0f} %"
+    tat = abs(sp) < 6
+    if mi >= 24:
+        if p1 < p0: return f"bet365 venter en forskel på ca. {dk1(abs(sp))} point, og når en kamp bliver skæv, sidder de faste spillere ude i 4. quarter, så modellens chance er sat ned {fra} (udblæsningsrisiko). "
+        return f"bet365 venter en tæt kamp (ca. {dk1(abs(sp))} point), og i tætte kampe spiller de faste spillere lidt mere, så modellens chance er sat op {fra}. "
+    if p1 < p0: return f"bet365 venter en {'tæt' if tat else 'ret tæt'} kamp (ca. {dk1(abs(sp))} point), og i tætte kampe får bænkspillerne færre minutter, så modellens chance er sat ned {fra}. "
+    return f"bet365 venter en forskel på ca. {dk1(abs(sp))} point, og i skæve kampe får bænkspillerne flere minutter, så modellens chance er sat op {fra}. "
+
+
 def norm(s):
     s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
     s = re.sub(r"[^a-z ]", '', s.replace('-', ' '))
@@ -339,10 +350,8 @@ def main(argv):
                    + f"Vi forventer ca. {mins[i]:.0f} minutter og {dk1(m)} {word} i nat. "
                    + (f"{opp_txt}. " if opp_txt else '') + ("Holdet spiller to dage i træk. " if f.rest == 1 else '')
                    + (f"Holdet mangler i nat spillere, der stod for {missmin[f.team_id]:.0f} minutter i sidste kamp, så der er mere spilletid at hente. " if missmin.get(f.team_id) else '')
+                   + (blow_txt(sp_, mins[i], pm_nob, pm_raw, dk1) if sp_ is not None and abs(pm_raw - pm_nob) >= 0.01 else '')
                    + (role_txt(f.start_l5, pm_raw, pm) if (pm_raw - pm >= 0.01 or pm - pm_raw >= 0.02) else '')
-                   + ((f"bet365 venter en forskel på ca. {dk1(abs(sp_))} point, og når en kamp bliver skæv, sidder de faste spillere ude i 4. quarter, så modellens chance er sat ned fra {100 * pm_nob:.0f} % til {100 * pm:.0f} % (udblæsningsrisiko). "
-                       if pm < pm_nob else f"bet365 venter en tæt kamp (ca. {dk1(abs(sp_))} point), og i tætte kampe spiller de faste spillere lidt mere, så modellens chance er sat op fra {100 * pm_nob:.0f} % til {100 * pm:.0f} %. ")
-                      if sp_ is not None and abs(pm - pm_nob) >= 0.01 else '')
                    + (f"Han ventes kun at spille ca. {mins[i]:.0f} minutter, og bænkspillere under {LOWMIN} minutter har ramt for sjældent hos os, så spillet kommer ikke på de sikre kuponer. " if mins[i] < LOWMIN else '')
                    + f"Modellen giver {100 * pm:.0f} % for {l['k']}+, bet365's pris svarer til {100 * pmk:.0f} %."
                    + (" Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest." if pm > pmk + 0.005 else ''))
