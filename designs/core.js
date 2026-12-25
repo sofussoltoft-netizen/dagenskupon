@@ -38,14 +38,15 @@ function b365(p){
 function compute(all,date,lines){
   const today=all.filter(p=>p.date==date&&LG.includes(p.league));
   // Frederik 25/12 15:46: spil der afhænger af en tvivlsom spiller (p.doubt, NBA fra 25/12) er ikke sikre: ikke i de 3 sikreste, Tryg eller Balance
-  let top=today.filter(p=>p.pick&&!p.doubt).sort((a,b)=>b.prob-a.prob).slice(0,3);
-  for(const p of today.filter(p=>!top.includes(p)&&!p.doubt&&p.odds>=1.2&&p.odds<=1.6&&edge(p)>=-0.01).sort((a,b)=>b.prob-a.prob)){if(top.length>=3)break;if(!sameMatch(top,p))top.push(p)}
-  for(const p of today.filter(p=>!top.includes(p)&&!p.doubt&&p.odds>=1.2&&p.odds<=1.6).sort((a,b)=>b.prob-a.prob)){if(top.length>=3)break;if(!sameMatch(top,p))top.push(p.fill?p:Object.assign({},p,{fill:true}))}
+  // 25/12 23:00 (hans "gøre dem endnu sikrere"): heller ikke bænkspillere med under 20 forventede minutter (p.lowmin, NBA), som ramte 53 % mod 69 % sagt
+  let top=today.filter(p=>p.pick&&!p.doubt&&!p.lowmin).sort((a,b)=>b.prob-a.prob).slice(0,3);
+  for(const p of today.filter(p=>!top.includes(p)&&!p.doubt&&!p.lowmin&&p.odds>=1.2&&p.odds<=1.6&&edge(p)>=-0.01).sort((a,b)=>b.prob-a.prob)){if(top.length>=3)break;if(!sameMatch(top,p))top.push(p)}
+  for(const p of today.filter(p=>!top.includes(p)&&!p.doubt&&!p.lowmin&&p.odds>=1.2&&p.odds<=1.6).sort((a,b)=>b.prob-a.prob)){if(top.length>=3)break;if(!sameMatch(top,p))top.push(p.fill?p:Object.assign({},p,{fill:true}))}
   // Frederik 25/12 15:57: "de sikreste skal vel være dem med højest chance og tryg kuponen skal vel bare være de 3 sikreste lagt sammen".
   // Fra 25/12 (fodbold og NBA): de 3 spil med højest chance, højst ét pr. kamp (så de kan ligge på samme kupon), uden longshot-/værdispil,
   // annullerede spil, spillere der ikke starter og spil der afhænger af en tvivlsom spiller. Ved lige chance vælges den højeste odds.
   const HC=date>='2026-12-25';
-  if(HC){top=[];const ok=p=>p.bot!='longshot'&&!p.value&&!p.doubt&&p.status!='void'&&!/^Starter ikke/.test(p.warn||'')&&p.odds>=1.15;
+  if(HC){top=[];const ok=p=>p.bot!='longshot'&&!p.value&&!p.doubt&&!p.lowmin&&p.status!='void'&&!/^Starter ikke/.test(p.warn||'')&&p.odds>=1.15;
     for(const p of today.filter(ok).sort((a,b)=>b.prob-a.prob||b.odds-a.odds)){if(top.length>=3)break;if(!sameMatch(top,p))top.push(p)}}
   const mix=[];for(const p of today.filter(p=>p.prob>=65&&p.odds>=1.2&&p.odds<=2.2&&edge(p)>=-0.01&&!top.some(t=>t.id==p.id)&&!sameMatch(top,p)).sort((a,b)=>safeRank(b)-safeRank(a))){if(mix.length>=6)break;if(!sameMatch(mix,p))mix.push(p)}
   const add=(l,arr,maxO)=>{for(const p of arr){if(l.length>=3)break;if(sameMatch(l,p)||l.includes(p))continue;if(maxO&&l.reduce((a,x)=>a*x.odds,1)>=maxO)break;l.push(p)}return l};
@@ -55,7 +56,7 @@ function compute(all,date,lines){
   // odds 1,15-1,40 (udvalgte op til 1,60), højst ét spil pr. kamp. Af dem vælges de 2-4 spil med størst samlet chance og samlet odds 1,70-2,00
   // (ellers 1,60-2,10). Findes ingen, bruges den gamle regel. Tidligere dage beholder den kupon, siden viste dengang.
   const strictK1=()=>{
-    const okB=p=>p.bot!='longshot'&&!p.doubt&&!p.value&&p.status!='void'&&!/^Starter ikke/.test(p.warn||'');
+    const okB=p=>p.bot!='longshot'&&!p.doubt&&!p.lowmin&&!p.value&&p.status!='void'&&!/^Starter ikke/.test(p.warn||'');
     const sure=p=>p.prob>=78&&p.odds<=1.4&&(p.model==null?SPORT!='nba':p.model>=80);
     const c0=today.filter(p=>okB(p)&&p.odds>=1.15&&((p.pick&&!p.fill&&p.prob>=72&&p.odds<=1.6)||sure(p)));
     const by={};for(const p of c0)(by[p.match]=by[p.match]||[]).push(p);
@@ -124,7 +125,7 @@ function compute(all,date,lines){
     return[]};
   // Balance (Frederik 25/12): ca. 3 spil, samlet odds 3,50-4,00, så sikker som muligt
   let bal=[];
-  if(NEWK){const c=today.filter(p=>legOK(p)&&p.bot!='longshot'&&!p.doubt);bal=accaDP(c,3.5,4.0,3,4);if(!bal.length)bal=accaDP(c,3.5,4.0,2,5)}
+  if(NEWK){const c=today.filter(p=>legOK(p)&&p.bot!='longshot'&&!p.doubt&&!p.lowmin);bal=accaDP(c,3.5,4.0,3,4);if(!bal.length)bal=accaDP(c,3.5,4.0,2,5)}
   // Lucky Lotte (Frederik 25/12): samlet odds 200+, "men stadig så sikker som muligt ift til oddset". Bruger også alle de linjer,
   // aftenkørslen har læst (data/lines/{dato}.json), så der er spil med højere odds at vælge imellem.
   let lucky=[];

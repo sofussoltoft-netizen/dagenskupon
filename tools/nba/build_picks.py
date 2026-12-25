@@ -114,7 +114,31 @@ def keep(p, o):
 
 W_MODEL = 0.5   # chance = halvt model, halvt bet365 (uden avance), indtil NBA-bottene har vist sig live
 RET = [(1, 2, 0.91), (3, 6, 0.90), (7, 999, 0.86)]  # backtest 22/12: 1. kamp efter fravær giver 9-14 % færre point end ventet (2. kamp normal)
+W_MODEL_HI = 0.25  # 25/12: når modellen er mere optimistisk end bet365, ramte 240 live-spil kun 62,5 % mod 74 % sagt -> stol mest på bet365 dér
+LOWMIN = 20  # 25/12: bænkspillere med under 20 forventede minutter ramte 53 % mod 69 % sagt (75 live-spil) -> ikke på de sikre kuponer
 F_ABSENT = 0.2  # backtest 22/12: spillere får ca. 20 % af de minutter, nye skadede holdkammerater efterlader (+2 min ved 40+ min savnet)
+
+
+def blow_weights(spread, B):
+    """Udblæsningsrisiko (25/12): sandsynlighed for hver endelig pointforskel (|margin| i B['edges']-spand), når margin ~ N(handicap, sigma)."""
+    from scipy.stats import norm as N_
+    e, sg, s = B['edges'], B['sigma'], abs(spread)
+    w = []
+    for a, b in zip(e[:-1], e[1:]):
+        lo, hi = a - 0.5, b - 0.5
+        if a == 0: w.append(N_.cdf((hi - s) / sg) - N_.cdf((-hi - s) / sg))
+        else: w.append(N_.cdf((hi - s) / sg) - N_.cdf((lo - s) / sg) + N_.cdf((-lo - s) / sg) - N_.cdf((-hi - s) / sg))
+    w = np.array(w); return w / w.sum()
+
+
+def blow_p(stat, k, mus_i, mins_i, spread, prm):
+    """Chance for k+ som blanding over kampens mulige pointforskelle: stjerner spiller færre minutter, når kampen bliver skæv,
+    og lidt flere i tætte kampe (3 sæsoners data: 30+ min-spillere -7 til -13 % ved 20+ point, +5 % ved 0-9 point)."""
+    B = prm['blow']; role = '30+' if mins_i >= 30 else '24-30' if mins_i >= 24 else '<24'
+    base = M.COMBOS.get(stat, [stat]); tot = sum(mus_i[b] for b in base)
+    r = np.array([sum(mus_i[b] * B['ratio'][b][role][j] for b in base) / max(tot, 1e-6) for j in range(len(B['edges']) - 1)])
+    w = blow_weights(spread, B)
+    return float(np.sum(w * M.p_atleast(stat, k, tot * r, prm['dist'][stat])))
 
 
 def norm(s):
@@ -198,6 +222,10 @@ def main(argv):
     glp = game_lines(argv[argv.index('--games') + 1], year, inj_team) if '--games' in argv else []
     for flag, kind in (('--alt-hc', 'hc'), ('--alt-tot', 'tot')):
         if flag in argv: glp += alt_lines(argv[argv.index(flag) + 1], kind, year, inj_team)
+    spreads = {}
+    if '--games' in argv:
+        for g_ in filter(None, open(argv[argv.index('--games') + 1]).read().strip().split('#')):
+            f_ = g_.split('|'); spreads[f"{' '.join(f_[2].split()[1:])} @ {' '.join(f_[3].split()[1:])}"] = float(f_[4].split(':')[0])
     fut, meta = [], {}
     for gi, g in enumerate(games):
         away_t, home_t = [' '.join(x.strip().split()[1:]) for x in g['title'].split('@')]
@@ -281,11 +309,15 @@ def main(argv):
             if norm(l['name']) in out_names: continue
             m = mus[l['stat']][i]
             pm = float(M.p_atleast(l['stat'], l['k'], np.array([m]), prm['dist'][l['stat']])[0])
+            sp_ = spreads.get(mt['match'])
+            pm_nob = pm
+            if sp_ is not None and 'blow' in prm:
+                pm = blow_p(l['stat'], l['k'], {b: mus[b][i] for b in M.BASE}, mins[i], sp_, prm)
             # rolle-kalibrering (24/12): bænkspillere rammer lidt sjældnere og faste startere lidt oftere end den rå model (backtest 2026-27)
             pm_raw = pm
             if 'cal' in prm: pm = float(M.calibrate([pm], [f.start_l5], prm['cal'])[0])
             pmk = 1 / (l['odds'] * MARGIN)
-            prob = W_MODEL * pm + (1 - W_MODEL) * pmk
+            prob = W_MODEL * pm + (1 - W_MODEL) * pmk if pm <= pmk else W_MODEL_HI * pm + (1 - W_MODEL_HI) * pmk
             mk, lk = keep(prob, l['odds'])
             if not (mk or lk): continue
             st = l['stat']; base = M.COMBOS.get(st, [st])
@@ -308,11 +340,17 @@ def main(argv):
                    + (f"{opp_txt}. " if opp_txt else '') + ("Holdet spiller to dage i træk. " if f.rest == 1 else '')
                    + (f"Holdet mangler i nat spillere, der stod for {missmin[f.team_id]:.0f} minutter i sidste kamp, så der er mere spilletid at hente. " if missmin.get(f.team_id) else '')
                    + (role_txt(f.start_l5, pm_raw, pm) if (pm_raw - pm >= 0.01 or pm - pm_raw >= 0.02) else '')
-                   + f"Modellen giver {100 * pm:.0f} % for {l['k']}+, bet365's pris svarer til {100 * pmk:.0f} %.")
+                   + ((f"bet365 venter en forskel på ca. {dk1(abs(sp_))} point, og når en kamp bliver skæv, sidder de faste spillere ude i 4. quarter, så modellens chance er sat ned fra {100 * pm_nob:.0f} % til {100 * pm:.0f} % (udblæsningsrisiko). "
+                       if pm < pm_nob else f"bet365 venter en tæt kamp (ca. {dk1(abs(sp_))} point), og i tætte kampe spiller de faste spillere lidt mere, så modellens chance er sat op fra {100 * pm_nob:.0f} % til {100 * pm:.0f} %. ")
+                      if sp_ is not None and abs(pm - pm_nob) >= 0.01 else '')
+                   + (f"Han ventes kun at spille ca. {mins[i]:.0f} minutter, og bænkspillere under {LOWMIN} minutter har ramt for sjældent hos os, så spillet kommer ikke på de sikre kuponer. " if mins[i] < LOWMIN else '')
+                   + f"Modellen giver {100 * pm:.0f} % for {l['k']}+, bet365's pris svarer til {100 * pmk:.0f} %."
+                   + (" Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest." if pm > pmk + 0.005 else ''))
             pid = re.sub(r'[^a-z0-9]+', '-', f"{mt['date']}-nba-{mt['away']}-{mt['home']}-{l['file']}-{l['name']}-{l['k']}".lower())
             picks.append(dict(id=pid, date=mt['date'], league='NBA', match=mt['match'], time=mt['time'], night=mt['night'], ts=mt['ts'],
                               bot=l['bot'], mkt=l['mkt'], sel=f"{l['name']} {l['k']}+ {word}", odds=l['odds'], prob=round(100 * prob, 1),
-                              model=round(100 * pm, 1), conf='Mellem', status='open', pick=False, value=False, why=why, nopick=unexplained, _main=mk,
+                              model=round(100 * pm, 1), conf='Mellem', status='open', pick=False, value=False, why=why, nopick=unexplained or mins[i] < LOWMIN, _main=mk,
+                              **({'lowmin': True} if mins[i] < LOWMIN else {}),
                               _team=tname.get(f.team_id, '')))
     for p in picks: set_doubt(p, key_doubt.get(p.pop('_team'), []))  # tvivlsomme spillere får selv ingen spil (out_names)
     for p in glp: set_doubt(p, [n for tn in p['match'].split(' @ ') for n in key_doubt.get(tn, [])])
