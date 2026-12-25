@@ -20,7 +20,7 @@ MK = {  # fil -> (stat, bot, markedsnavn hos bet365, ord i spillet)
     'blocks': ('blocks', 'forsvar', 'Blocks', 'blocks'),
     'sb': ('sb', 'forsvar', 'Steals & blocks', 'steals & blocks')}
 DA_MON = {'jan': 1, 'feb': 2, 'mar': 3, 'apr': 4, 'maj': 5, 'jun': 6, 'jul': 7, 'aug': 8, 'sep': 9, 'okt': 10, 'nov': 11, 'dec': 12}
-MARGIN = 1.06   # bet365's avance på ensidede spillerspil (samme som fodbold)
+MARGIN = 1.12   # bet365s avance på ensidede NBA-spillerspil: målt live 25/12 på 1.741 afgjorte spil (odds 1,10-1,35 ramte 11-12 % sjældnere end 1/odds); 1,06 gjorde de sikre spil 3-5 point for optimistiske
 GL = {'spread': ('handicap', 'Handicap', 'Handicap-Hans'), 'total': ('total', 'Kamptotal', 'Total-Tine'),
       'ml': ('vinder', 'Vinder (inkl. forlænget spilletid)', 'Vinder-Vera')}
 
