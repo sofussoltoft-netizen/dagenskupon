@@ -7429,7 +7429,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226r002",
@@ -7449,7 +7449,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226g001",
@@ -7461,15 +7461,15 @@
 "mkt": "Mål",
 "sel": "Over 1,5 mål",
 "odds": 1.25,
-"prob": 76.2,
+"prob": 73.4,
 "stake": 1,
 "bot": "mal",
-"why": "Aston Villa scorer 1,8 og lukker 1,4 ind pr. ligakamp (xG 1,6), Leeds scorer 1,4 og lukker 0,8 ind (xG 1,6). bet365 uden margin: 76 %. Aston Villa har VVUUVUTU i de seneste 8 (16-8 i mål), Leeds har VUVTVVVT (13-6). Indbyrdes: Aston Villa 5 sejre, 4 uafgjorte, Leeds 1 sejre. Mangler: Aston Villa: J. Gomes, A. Onana, L. Goretzka, V. Lindelöf; Leeds: E. Ampadu, A. Stach, B. Aaronson, G. Gudmundsson.",
-"conf": "Høj",
+"why": "Aston Villa scorer 1,8 og lukker 1,4 ind pr. ligakamp (xG 1,6), Leeds scorer 1,4 og lukker 0,8 ind (xG 1,6). bet365 uden margin, justeret: 73 %. Der mangler faste spillere, der står for 15 % af de to holds samlede xG, og i den situation er der historisk scoret færre mål end markedet regner med, så chancen for over er sat ned. Aston Villa har VVUUVUTU i de seneste 8 (16-8 i mål), Leeds har VUVTVVVT (13-6). Indbyrdes: Aston Villa 5 sejre, 4 uafgjorte, Leeds 1 sejre. Mangler: Aston Villa: J. Gomes, A. Onana, L. Goretzka, V. Lindelöf; Leeds: E. Ampadu, A. Stach, B. Aaronson, G. Gudmundsson.",
+"conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226g002",
@@ -7484,12 +7484,12 @@
 "prob": 70.2,
 "stake": 1,
 "bot": "mal",
-"why": "Aston Villa scorer 1,8 og lukker 1,4 ind pr. ligakamp (xG 1,6), Leeds scorer 1,4 og lukker 0,8 ind (xG 1,6). bet365 uden margin: 70 %. Aston Villa har VVUUVUTU i de seneste 8 (16-8 i mål), Leeds har VUVTVVVT (13-6). Indbyrdes: Aston Villa 5 sejre, 4 uafgjorte, Leeds 1 sejre. Mangler: Aston Villa: J. Gomes, A. Onana, L. Goretzka, V. Lindelöf; Leeds: E. Ampadu, A. Stach, B. Aaronson, G. Gudmundsson.",
+"why": "Aston Villa scorer 1,8 og lukker 1,4 ind pr. ligakamp (xG 1,6), Leeds scorer 1,4 og lukker 0,8 ind (xG 1,6). bet365 uden margin, justeret: 70 %. Der mangler faste spillere, der står for 15 % af de to holds samlede xG, og i den situation er der historisk scoret færre mål end markedet regner med, så chancen for over er sat ned. Aston Villa har VVUUVUTU i de seneste 8 (16-8 i mål), Leeds har VUVTVVVT (13-6). Indbyrdes: Aston Villa 5 sejre, 4 uafgjorte, Leeds 1 sejre. Mangler: Aston Villa: J. Gomes, A. Onana, L. Goretzka, V. Lindelöf; Leeds: E. Ampadu, A. Stach, B. Aaronson, G. Gudmundsson.",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226g003",
@@ -7501,15 +7501,15 @@
 "mkt": "Mål",
 "sel": "Aston Villa over 0,5 mål",
 "odds": 1.22,
-"prob": 76.6,
+"prob": 75.7,
 "stake": 1,
 "bot": "mal",
-"why": "Aston Villa scorer 1,8 og lukker 1,4 ind pr. ligakamp (xG 1,6), Leeds scorer 1,4 og lukker 0,8 ind (xG 1,6). bet365 uden margin: 77 %. Aston Villa har VVUUVUTU i de seneste 8 (16-8 i mål), Leeds har VUVTVVVT (13-6). Indbyrdes: Aston Villa 5 sejre, 4 uafgjorte, Leeds 1 sejre. Mangler: Aston Villa: J. Gomes, A. Onana, L. Goretzka, V. Lindelöf; Leeds: E. Ampadu, A. Stach, B. Aaronson, G. Gudmundsson.",
+"why": "Aston Villa scorer 1,8 og lukker 1,4 ind pr. ligakamp (xG 1,6), Leeds scorer 1,4 og lukker 0,8 ind (xG 1,6). bet365 uden margin, justeret: 76 %. Aston Villa mangler faste spillere, der står for 5 % af holdets xG, og hold i den situation har historisk fået færre mål, så modellen er justeret ned. Aston Villa har VVUUVUTU i de seneste 8 (16-8 i mål), Leeds har VUVTVVVT (13-6). Indbyrdes: Aston Villa 5 sejre, 4 uafgjorte, Leeds 1 sejre. Mangler: Aston Villa: J. Gomes, A. Onana, L. Goretzka, V. Lindelöf; Leeds: E. Ampadu, A. Stach, B. Aaronson, G. Gudmundsson.",
 "conf": "Høj",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226g004",
@@ -7524,12 +7524,12 @@
 "prob": 78.3,
 "stake": 1,
 "bot": "mal",
-"why": "Aston Villa scorer 1,8 og lukker 1,4 ind pr. ligakamp (xG 1,6), Leeds scorer 1,4 og lukker 0,8 ind (xG 1,6). bet365 uden margin: 78 %. Aston Villa har VVUUVUTU i de seneste 8 (16-8 i mål), Leeds har VUVTVVVT (13-6). Indbyrdes: Aston Villa 5 sejre, 4 uafgjorte, Leeds 1 sejre. Mangler: Aston Villa: J. Gomes, A. Onana, L. Goretzka, V. Lindelöf; Leeds: E. Ampadu, A. Stach, B. Aaronson, G. Gudmundsson.",
+"why": "Aston Villa scorer 1,8 og lukker 1,4 ind pr. ligakamp (xG 1,6), Leeds scorer 1,4 og lukker 0,8 ind (xG 1,6). bet365 uden margin, justeret: 78 %. Aston Villa mangler faste spillere, der står for 5 % af holdets xG, og hold i den situation har historisk fået færre mål, så modellen er justeret ned. Aston Villa har VVUUVUTU i de seneste 8 (16-8 i mål), Leeds har VUVTVVVT (13-6). Indbyrdes: Aston Villa 5 sejre, 4 uafgjorte, Leeds 1 sejre. Mangler: Aston Villa: J. Gomes, A. Onana, L. Goretzka, V. Lindelöf; Leeds: E. Ampadu, A. Stach, B. Aaronson, G. Gudmundsson.",
 "conf": "Høj",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226g005",
@@ -7541,15 +7541,15 @@
 "mkt": "Mål",
 "sel": "Leeds over 0,5 mål",
 "odds": 1.36,
-"prob": 68.8,
+"prob": 66.6,
 "stake": 1,
 "bot": "mal",
-"why": "Aston Villa scorer 1,8 og lukker 1,4 ind pr. ligakamp (xG 1,6), Leeds scorer 1,4 og lukker 0,8 ind (xG 1,6). bet365 uden margin: 69 %. Aston Villa har VVUUVUTU i de seneste 8 (16-8 i mål), Leeds har VUVTVVVT (13-6). Indbyrdes: Aston Villa 5 sejre, 4 uafgjorte, Leeds 1 sejre. Mangler: Aston Villa: J. Gomes, A. Onana, L. Goretzka, V. Lindelöf; Leeds: E. Ampadu, A. Stach, B. Aaronson, G. Gudmundsson.",
+"why": "Aston Villa scorer 1,8 og lukker 1,4 ind pr. ligakamp (xG 1,6), Leeds scorer 1,4 og lukker 0,8 ind (xG 1,6). bet365 uden margin, justeret: 67 %. Leeds mangler faste spillere, der står for 10 % af holdets xG, og hold i den situation har historisk fået færre mål, så modellen er justeret ned. Aston Villa har VVUUVUTU i de seneste 8 (16-8 i mål), Leeds har VUVTVVVT (13-6). Indbyrdes: Aston Villa 5 sejre, 4 uafgjorte, Leeds 1 sejre. Mangler: Aston Villa: J. Gomes, A. Onana, L. Goretzka, V. Lindelöf; Leeds: E. Ampadu, A. Stach, B. Aaronson, G. Gudmundsson.",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226g006",
@@ -7564,12 +7564,12 @@
 "prob": 64.5,
 "stake": 1,
 "bot": "mal",
-"why": "Aston Villa scorer 1,8 og lukker 1,4 ind pr. ligakamp (xG 1,6), Leeds scorer 1,4 og lukker 0,8 ind (xG 1,6). bet365 uden margin: 65 %. Aston Villa har VVUUVUTU i de seneste 8 (16-8 i mål), Leeds har VUVTVVVT (13-6). Indbyrdes: Aston Villa 5 sejre, 4 uafgjorte, Leeds 1 sejre. Mangler: Aston Villa: J. Gomes, A. Onana, L. Goretzka, V. Lindelöf; Leeds: E. Ampadu, A. Stach, B. Aaronson, G. Gudmundsson.",
+"why": "Aston Villa scorer 1,8 og lukker 1,4 ind pr. ligakamp (xG 1,6), Leeds scorer 1,4 og lukker 0,8 ind (xG 1,6). bet365 uden margin, justeret: 65 %. Leeds mangler faste spillere, der står for 10 % af holdets xG, og hold i den situation har historisk fået færre mål, så modellen er justeret ned. Aston Villa har VVUUVUTU i de seneste 8 (16-8 i mål), Leeds har VUVTVVVT (13-6). Indbyrdes: Aston Villa 5 sejre, 4 uafgjorte, Leeds 1 sejre. Mangler: Aston Villa: J. Gomes, A. Onana, L. Goretzka, V. Lindelöf; Leeds: E. Ampadu, A. Stach, B. Aaronson, G. Gudmundsson.",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226g007",
@@ -7589,7 +7589,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226h001",
@@ -7609,7 +7609,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 80.8
 },
 {
@@ -7630,7 +7630,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 70.3
 },
 {
@@ -7651,7 +7651,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 65.2
 },
 {
@@ -7672,7 +7672,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 75.0
 },
 {
@@ -7693,7 +7693,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 82.9
 },
 {
@@ -7714,7 +7714,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 71.7
 },
 {
@@ -7735,7 +7735,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 71.0
 },
 {
@@ -7756,7 +7756,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 80.9
 },
 {
@@ -7769,16 +7769,16 @@
 "mkt": "Hjørnespark",
 "sel": "Leeds over 2,5 hjørnespark",
 "odds": 1.25,
-"prob": 73.6,
+"prob": 70.4,
 "stake": 1,
 "bot": "hjorne",
-"why": "Aston Villa tager 4,7 og giver 4,8 hjørnespark væk pr. ligakamp (seneste 5: 6,8 / 4,4; hjemme 6,1 / 3,6). Leeds tager 4,4 og giver 4,0 væk (seneste 5: 5,0 / 4,0; ude 3,9 / 4,6). Modellen (testet på 14.075 kampe) forventer 5,2-4,2 hjørnespark. Leeds forventes at få 4,2. Modellen alene: 73 %, bet365 uden margin: 75 %, samlet 74 % (fair odds 1,36).",
+"why": "Aston Villa tager 4,7 og giver 4,8 hjørnespark væk pr. ligakamp (seneste 5: 6,8 / 4,4; hjemme 6,1 / 3,6). Leeds tager 4,4 og giver 4,0 væk (seneste 5: 5,0 / 4,0; ude 3,9 / 4,6). Modellen (testet på 14.075 kampe) forventer 5,2-4,2 hjørnespark. Leeds forventes at få 3,9. Leeds mangler faste spillere, der står for 26 % af holdets angrebsaktioner (indlæg, driblinger, nøgleafleveringer, skud), og hold i den situation har historisk fået færre hjørnespark, så modellen er justeret ned. Modellen alene: 70 %, bet365 uden margin: 75 %, samlet 70 % (fair odds 1,42).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
-"model": 73.4
+"createdAt": 1798242028262,
+"model": 69.6
 },
 {
 "id": "p20261226h010",
@@ -7798,7 +7798,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 73.8
 },
 {
@@ -7819,7 +7819,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 84.3
 },
 {
@@ -7840,7 +7840,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 63.5
 },
 {
@@ -7861,7 +7861,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 62.9
 },
 {
@@ -7882,7 +7882,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 75.3
 },
 {
@@ -7903,7 +7903,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 71.2
 },
 {
@@ -7924,7 +7924,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 82.7
 },
 {
@@ -7935,60 +7935,20 @@
 "book": "bet365",
 "match": "Aston Villa – Leeds",
 "mkt": "Skud på mål",
-"sel": "Nicolas Jackson 1+ skud på mål",
-"odds": 1.3,
-"prob": 68.7,
+"sel": "Dominic Calvert-Lewin 1+ skud på mål",
+"odds": 1.28,
+"prob": 62.8,
 "stake": 1,
 "bot": "skud",
-"why": "Nicolas Jackson (Aston Villa) har ramt 1+ skud på mål i 2 af de seneste 5 kampe hos bet365 (20030). Modstanderen lukker 3,9 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 69 %.",
+"why": "Dominic Calvert-Lewin (Leeds) har ramt 1+ skud på mål i 3 af de seneste 5 kampe hos bet365 (20204). Modstanderen lukker 4,4 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 70 %. Hans eget niveau i år (1,3 skud på mål pr. kamp som starter) har i 13.809 PL-spillerkampe givet 1+ i kun 63 % af kampene, så chancen er sat ned til det.",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226s002",
-"date": "2026-12-26",
-"time": "13:30",
-"league": "Premier League",
-"book": "bet365",
-"match": "Aston Villa – Leeds",
-"mkt": "Skud på mål",
-"sel": "Johan Manzambi 1+ skud på mål",
-"odds": 1.4,
-"prob": 63.8,
-"stake": 1,
-"bot": "skud",
-"why": "Johan Manzambi (Aston Villa) har ramt 1+ skud på mål i 3 af de seneste 5 kampe hos bet365 (11010). Modstanderen lukker 3,9 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 64 %.",
-"conf": "Mellem",
-"status": "open",
-"pick": false,
-"value": false,
-"createdAt": 1798239499010
-},
-{
-"id": "p20261226s003",
-"date": "2026-12-26",
-"time": "13:30",
-"league": "Premier League",
-"book": "bet365",
-"match": "Aston Villa – Leeds",
-"mkt": "Skud på mål",
-"sel": "Dominic Calvert-Lewin 1+ skud på mål",
-"odds": 1.28,
-"prob": 69.8,
-"stake": 1,
-"bot": "skud",
-"why": "Dominic Calvert-Lewin (Leeds) har ramt 1+ skud på mål i 3 af de seneste 5 kampe hos bet365 (20204). Modstanderen lukker 4,4 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 70 %.",
-"conf": "Mellem",
-"status": "open",
-"pick": false,
-"value": false,
-"createdAt": 1798239499010
-},
-{
-"id": "p20261226s004",
 "date": "2026-12-26",
 "time": "13:30",
 "league": "Premier League",
@@ -8005,7 +7965,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226t001",
@@ -8025,30 +7985,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226t002",
-"date": "2026-12-26",
-"time": "13:30",
-"league": "Premier League",
-"book": "bet365",
-"match": "Aston Villa – Leeds",
-"mkt": "Tacklinger",
-"sel": "Boubacar Kamara 2+ tacklinger",
-"odds": 1.33,
-"prob": 67.1,
-"stake": 1,
-"bot": "tackle",
-"why": "Boubacar Kamara (Aston Villa) har lavet 2+ tacklinger i 2 af de seneste 5 kampe hos bet365 (13012). Tackle-Tage er på prøve (bet365 ser ud til at tælle tacklinger anderledes end Sofascore), så chancen er bet365's pris uden avance: 67 %.",
-"conf": "Mellem",
-"status": "open",
-"pick": false,
-"value": false,
-"createdAt": 1798239499010
-},
-{
-"id": "p20261226t003",
 "date": "2026-12-26",
 "time": "13:30",
 "league": "Premier League",
@@ -8065,30 +8005,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t004",
-"date": "2026-12-26",
-"time": "13:30",
-"league": "Premier League",
-"book": "bet365",
-"match": "Aston Villa – Leeds",
-"mkt": "Tacklinger",
-"sel": "Emiliano Buendia 2+ tacklinger",
-"odds": 1.4,
-"prob": 63.8,
-"stake": 1,
-"bot": "tackle",
-"why": "Emiliano Buendia (Aston Villa) har lavet 2+ tacklinger i 1 af de seneste 5 kampe hos bet365 (13000). Tackle-Tage er på prøve (bet365 ser ud til at tælle tacklinger anderledes end Sofascore), så chancen er bet365's pris uden avance: 64 %.",
-"conf": "Mellem",
-"status": "open",
-"pick": false,
-"value": false,
-"createdAt": 1798239499010
-},
-{
-"id": "p20261226t005",
+"id": "p20261226t003",
 "date": "2026-12-26",
 "time": "13:30",
 "league": "Premier League",
@@ -8105,10 +8025,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t006",
+"id": "p20261226t004",
 "date": "2026-12-26",
 "time": "13:30",
 "league": "Premier League",
@@ -8125,30 +8045,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t007",
-"date": "2026-12-26",
-"time": "13:30",
-"league": "Premier League",
-"book": "bet365",
-"match": "Aston Villa – Leeds",
-"mkt": "Tacklinger",
-"sel": "Johan Manzambi 2+ tacklinger",
-"odds": 1.44,
-"prob": 62.0,
-"stake": 1,
-"bot": "tackle",
-"why": "Johan Manzambi (Aston Villa) har lavet 2+ tacklinger i 4 af de seneste 5 kampe hos bet365 (70223). Tackle-Tage er på prøve (bet365 ser ud til at tælle tacklinger anderledes end Sofascore), så chancen er bet365's pris uden avance: 62 %.",
-"conf": "Mellem",
-"status": "open",
-"pick": false,
-"value": false,
-"createdAt": 1798239499010
-},
-{
-"id": "p20261226t008",
+"id": "p20261226t005",
 "date": "2026-12-26",
 "time": "13:30",
 "league": "Premier League",
@@ -8157,18 +8057,18 @@
 "mkt": "Tacklinger",
 "sel": "Matty Cash 2+ tacklinger",
 "odds": 1.3,
-"prob": 68.7,
+"prob": 67.2,
 "stake": 1,
 "bot": "tackle",
-"why": "Matty Cash (Aston Villa) har lavet 2+ tacklinger i 3 af de seneste 5 kampe hos bet365 (14312). Tackle-Tage er på prøve (bet365 ser ud til at tælle tacklinger anderledes end Sofascore), så chancen er bet365's pris uden avance: 69 %.",
+"why": "Matty Cash (Aston Villa) har lavet 2+ tacklinger i 3 af de seneste 5 kampe hos bet365 (14312). Tackle-Tage er på prøve (bet365 ser ud til at tælle tacklinger anderledes end Sofascore), så chancen er bet365's pris uden avance: 69 %. Hans eget niveau i år (3,2 tacklinger pr. kamp som starter) har i 13.809 PL-spillerkampe givet 2+ i kun 67 % af kampene, så chancen er sat ned til det.",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t009",
+"id": "p20261226t006",
 "date": "2026-12-26",
 "time": "13:30",
 "league": "Premier League",
@@ -8185,30 +8085,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t010",
-"date": "2026-12-26",
-"time": "13:30",
-"league": "Premier League",
-"book": "bet365",
-"match": "Aston Villa – Leeds",
-"mkt": "Tacklinger",
-"sel": "Pau Torres 1+ tacklinger",
-"odds": 1.4,
-"prob": 63.8,
-"stake": 1,
-"bot": "tackle",
-"why": "Pau Torres (Aston Villa) har lavet 1+ tacklinger i 2 af de seneste 5 kampe hos bet365 (01003). Tackle-Tage er på prøve (bet365 ser ud til at tælle tacklinger anderledes end Sofascore), så chancen er bet365's pris uden avance: 64 %.",
-"conf": "Mellem",
-"status": "open",
-"pick": false,
-"value": false,
-"createdAt": 1798239499010
-},
-{
-"id": "p20261226t011",
+"id": "p20261226t007",
 "date": "2026-12-26",
 "time": "13:30",
 "league": "Premier League",
@@ -8217,35 +8097,15 @@
 "mkt": "Tacklinger",
 "sel": "Ross Barkley 1+ tacklinger",
 "odds": 1.16,
-"prob": 77.0,
+"prob": 70.8,
 "stake": 1,
 "bot": "tackle",
-"why": "Ross Barkley (Aston Villa) har lavet 1+ tacklinger i 1 af de seneste 5 kampe hos bet365 (00001). Tackle-Tage er på prøve (bet365 ser ud til at tælle tacklinger anderledes end Sofascore), så chancen er bet365's pris uden avance: 77 %.",
-"conf": "Høj",
-"status": "open",
-"pick": false,
-"value": false,
-"createdAt": 1798239499010
-},
-{
-"id": "p20261226t012",
-"date": "2026-12-26",
-"time": "13:30",
-"league": "Premier League",
-"book": "bet365",
-"match": "Aston Villa – Leeds",
-"mkt": "Tacklinger",
-"sel": "Taylor Harwood-Bellis 1+ tacklinger",
-"odds": 1.36,
-"prob": 65.7,
-"stake": 1,
-"bot": "tackle",
-"why": "Taylor Harwood-Bellis (Aston Villa) har lavet 1+ tacklinger i 4 af de seneste 5 kampe hos bet365 (12110). Tackle-Tage er på prøve (bet365 ser ud til at tælle tacklinger anderledes end Sofascore), så chancen er bet365's pris uden avance: 66 %.",
+"why": "Ross Barkley (Aston Villa) har lavet 1+ tacklinger i 1 af de seneste 5 kampe hos bet365 (00001). Tackle-Tage er på prøve (bet365 ser ud til at tælle tacklinger anderledes end Sofascore), så chancen er bet365's pris uden avance: 77 %. Hans eget niveau i år (1,3 tacklinger pr. kamp som starter) har i 13.809 PL-spillerkampe givet 1+ i kun 71 % af kampene, så chancen er sat ned til det.",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226o001",
@@ -8265,7 +8125,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226o002",
@@ -8285,7 +8145,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226o003",
@@ -8305,7 +8165,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226o004",
@@ -8325,7 +8185,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226o005",
@@ -8345,7 +8205,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226o006",
@@ -8365,7 +8225,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226o007",
@@ -8385,7 +8245,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226o008",
@@ -8405,7 +8265,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226o009",
@@ -8425,10 +8285,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t013",
+"id": "p20261226t008",
 "date": "2026-12-26",
 "time": "13:30",
 "league": "Premier League",
@@ -8445,10 +8305,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t014",
+"id": "p20261226t009",
 "date": "2026-12-26",
 "time": "13:30",
 "league": "Premier League",
@@ -8465,10 +8325,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t015",
+"id": "p20261226t010",
 "date": "2026-12-26",
 "time": "13:30",
 "league": "Premier League",
@@ -8485,10 +8345,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t016",
+"id": "p20261226t011",
 "date": "2026-12-26",
 "time": "13:30",
 "league": "Premier League",
@@ -8505,10 +8365,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t017",
+"id": "p20261226t012",
 "date": "2026-12-26",
 "time": "13:30",
 "league": "Premier League",
@@ -8525,10 +8385,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t018",
+"id": "p20261226t013",
 "date": "2026-12-26",
 "time": "13:30",
 "league": "Premier League",
@@ -8545,10 +8405,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t019",
+"id": "p20261226t014",
 "date": "2026-12-26",
 "time": "13:30",
 "league": "Premier League",
@@ -8565,10 +8425,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t020",
+"id": "p20261226t015",
 "date": "2026-12-26",
 "time": "13:30",
 "league": "Premier League",
@@ -8585,10 +8445,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t021",
+"id": "p20261226t016",
 "date": "2026-12-26",
 "time": "13:30",
 "league": "Premier League",
@@ -8605,10 +8465,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t022",
+"id": "p20261226t017",
 "date": "2026-12-26",
 "time": "13:30",
 "league": "Premier League",
@@ -8625,7 +8485,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226g008",
@@ -8645,7 +8505,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226g009",
@@ -8665,7 +8525,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226g010",
@@ -8685,7 +8545,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226g011",
@@ -8705,7 +8565,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226g012",
@@ -8725,7 +8585,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226g013",
@@ -8745,7 +8605,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226g014",
@@ -8765,7 +8625,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226h011",
@@ -8785,7 +8645,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 73.6
 },
 {
@@ -8806,7 +8666,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 62.2
 },
 {
@@ -8827,7 +8687,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 71.7
 },
 {
@@ -8848,7 +8708,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 80.2
 },
 {
@@ -8869,7 +8729,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 86.7
 },
 {
@@ -8890,7 +8750,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 74.7
 },
 {
@@ -8911,7 +8771,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 60.2
 },
 {
@@ -8932,7 +8792,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 78.2
 },
 {
@@ -8953,7 +8813,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 74.4
 },
 {
@@ -8974,7 +8834,7 @@
 "status": "open",
 "pick": false,
 "value": true,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 59.1
 },
 {
@@ -8995,7 +8855,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 72.8
 },
 {
@@ -9016,7 +8876,7 @@
 "status": "open",
 "pick": true,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 83.0
 },
 {
@@ -9037,7 +8897,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 82.6
 },
 {
@@ -9058,7 +8918,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 66.3
 },
 {
@@ -9079,7 +8939,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 64.6
 },
 {
@@ -9100,7 +8960,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 73.2
 },
 {
@@ -9121,7 +8981,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 73.6
 },
 {
@@ -9142,51 +9002,11 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 81.4
 },
 {
-"id": "p20261226s005",
-"date": "2026-12-26",
-"time": "16:00",
-"league": "Premier League",
-"book": "bet365",
-"match": "Tottenham – Bournemouth",
-"mkt": "Skud på mål",
-"sel": "Dominic Solanke 1+ skud på mål",
-"odds": 1.4,
-"prob": 63.8,
-"stake": 1,
-"bot": "skud",
-"why": "Dominic Solanke (Tottenham) har ramt 1+ skud på mål i 3 af de seneste 5 kampe hos bet365 (40021). Modstanderen lukker 3,5 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 64 %.",
-"conf": "Mellem",
-"status": "open",
-"pick": false,
-"value": false,
-"createdAt": 1798239499010
-},
-{
-"id": "p20261226s006",
-"date": "2026-12-26",
-"time": "16:00",
-"league": "Premier League",
-"book": "bet365",
-"match": "Tottenham – Bournemouth",
-"mkt": "Skud på mål",
-"sel": "Omar Marmoush 1+ skud på mål",
-"odds": 1.4,
-"prob": 63.8,
-"stake": 1,
-"bot": "skud",
-"why": "Omar Marmoush (Tottenham) har ramt 1+ skud på mål i 0 af de seneste 5 kampe hos bet365 (00000). Modstanderen lukker 3,5 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 64 %.",
-"conf": "Mellem",
-"status": "open",
-"pick": false,
-"value": false,
-"createdAt": 1798239499010
-},
-{
-"id": "p20261226s007",
+"id": "p20261226s003",
 "date": "2026-12-26",
 "time": "16:00",
 "league": "Premier League",
@@ -9203,10 +9023,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226s008",
+"id": "p20261226s004",
 "date": "2026-12-26",
 "time": "16:00",
 "league": "Premier League",
@@ -9223,10 +9043,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226s009",
+"id": "p20261226s005",
 "date": "2026-12-26",
 "time": "16:00",
 "league": "Premier League",
@@ -9243,10 +9063,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226s010",
+"id": "p20261226s006",
 "date": "2026-12-26",
 "time": "16:00",
 "league": "Premier League",
@@ -9263,10 +9083,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226s011",
+"id": "p20261226s007",
 "date": "2026-12-26",
 "time": "16:00",
 "league": "Premier League",
@@ -9283,7 +9103,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226g015",
@@ -9295,15 +9115,15 @@
 "mkt": "Mål",
 "sel": "Over 1,5 mål",
 "odds": 1.25,
-"prob": 76.2,
+"prob": 71.0,
 "stake": 1,
 "bot": "mal",
-"why": "Fulham scorer 0,9 og lukker 1,4 ind pr. ligakamp (xG 1,3), Brighton scorer 2,0 og lukker 0,7 ind (xG 2,0). bet365 uden margin: 76 %. Fulham har TTUUTUUU i de seneste 8 (7-13 i mål), Brighton har VUVUUUTV (13-5). Indbyrdes: Fulham 5 sejre, 4 uafgjorte, Brighton 1 sejre. Mangler: Fulham: A. Robinson, S. Charles, B. Lecomte, J. King; Brighton: K. Mitoma, L. Dunk, M. Yalcouyé, S. Tzimas.",
-"conf": "Høj",
+"why": "Fulham scorer 0,9 og lukker 1,4 ind pr. ligakamp (xG 1,3), Brighton scorer 2,0 og lukker 0,7 ind (xG 2,0). bet365 uden margin, justeret: 71 %. Der mangler faste spillere, der står for 27 % af de to holds samlede xG, og i den situation er der historisk scoret færre mål end markedet regner med, så chancen for over er sat ned. Fulham har TTUUTUUU i de seneste 8 (7-13 i mål), Brighton har VUVUUUTV (13-5). Indbyrdes: Fulham 5 sejre, 4 uafgjorte, Brighton 1 sejre. Mangler: Fulham: A. Robinson, S. Charles, B. Lecomte, J. King; Brighton: K. Mitoma, L. Dunk, M. Yalcouyé, S. Tzimas.",
+"conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226g016",
@@ -9318,35 +9138,15 @@
 "prob": 68.2,
 "stake": 1,
 "bot": "mal",
-"why": "Fulham scorer 0,9 og lukker 1,4 ind pr. ligakamp (xG 1,3), Brighton scorer 2,0 og lukker 0,7 ind (xG 2,0). bet365 uden margin: 68 %. Fulham har TTUUTUUU i de seneste 8 (7-13 i mål), Brighton har VUVUUUTV (13-5). Indbyrdes: Fulham 5 sejre, 4 uafgjorte, Brighton 1 sejre. Mangler: Fulham: A. Robinson, S. Charles, B. Lecomte, J. King; Brighton: K. Mitoma, L. Dunk, M. Yalcouyé, S. Tzimas.",
+"why": "Fulham scorer 0,9 og lukker 1,4 ind pr. ligakamp (xG 1,3), Brighton scorer 2,0 og lukker 0,7 ind (xG 2,0). bet365 uden margin, justeret: 68 %. Der mangler faste spillere, der står for 27 % af de to holds samlede xG, og i den situation er der historisk scoret færre mål end markedet regner med, så chancen for over er sat ned. Fulham har TTUUTUUU i de seneste 8 (7-13 i mål), Brighton har VUVUUUTV (13-5). Indbyrdes: Fulham 5 sejre, 4 uafgjorte, Brighton 1 sejre. Mangler: Fulham: A. Robinson, S. Charles, B. Lecomte, J. King; Brighton: K. Mitoma, L. Dunk, M. Yalcouyé, S. Tzimas.",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226g017",
-"date": "2026-12-26",
-"time": "16:00",
-"league": "Premier League",
-"book": "bet365",
-"match": "Fulham – Brighton",
-"mkt": "Mål",
-"sel": "Fulham over 0,5 mål",
-"odds": 1.44,
-"prob": 64.5,
-"stake": 1,
-"bot": "mal",
-"why": "Fulham scorer 0,9 og lukker 1,4 ind pr. ligakamp (xG 1,3), Brighton scorer 2,0 og lukker 0,7 ind (xG 2,0). bet365 uden margin: 65 %. Fulham har TTUUTUUU i de seneste 8 (7-13 i mål), Brighton har VUVUUUTV (13-5). Indbyrdes: Fulham 5 sejre, 4 uafgjorte, Brighton 1 sejre. Mangler: Fulham: A. Robinson, S. Charles, B. Lecomte, J. King; Brighton: K. Mitoma, L. Dunk, M. Yalcouyé, S. Tzimas.",
-"conf": "Mellem",
-"status": "open",
-"pick": false,
-"value": false,
-"createdAt": 1798239499010
-},
-{
-"id": "p20261226g018",
 "date": "2026-12-26",
 "time": "16:00",
 "league": "Premier League",
@@ -9358,15 +9158,15 @@
 "prob": 71.0,
 "stake": 1,
 "bot": "mal",
-"why": "Fulham scorer 0,9 og lukker 1,4 ind pr. ligakamp (xG 1,3), Brighton scorer 2,0 og lukker 0,7 ind (xG 2,0). bet365 uden margin: 71 %. Fulham har TTUUTUUU i de seneste 8 (7-13 i mål), Brighton har VUVUUUTV (13-5). Indbyrdes: Fulham 5 sejre, 4 uafgjorte, Brighton 1 sejre. Mangler: Fulham: A. Robinson, S. Charles, B. Lecomte, J. King; Brighton: K. Mitoma, L. Dunk, M. Yalcouyé, S. Tzimas.",
+"why": "Fulham scorer 0,9 og lukker 1,4 ind pr. ligakamp (xG 1,3), Brighton scorer 2,0 og lukker 0,7 ind (xG 2,0). bet365 uden margin, justeret: 71 %. Fulham mangler faste spillere, der står for 27 % af holdets xG, og hold i den situation har historisk fået færre mål, så modellen er justeret ned. Fulham har TTUUTUUU i de seneste 8 (7-13 i mål), Brighton har VUVUUUTV (13-5). Indbyrdes: Fulham 5 sejre, 4 uafgjorte, Brighton 1 sejre. Mangler: Fulham: A. Robinson, S. Charles, B. Lecomte, J. King; Brighton: K. Mitoma, L. Dunk, M. Yalcouyé, S. Tzimas.",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226g019",
+"id": "p20261226g018",
 "date": "2026-12-26",
 "time": "16:00",
 "league": "Premier League",
@@ -9383,10 +9183,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226g020",
+"id": "p20261226g019",
 "date": "2026-12-26",
 "time": "16:00",
 "league": "Premier League",
@@ -9403,7 +9203,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226h023",
@@ -9423,7 +9223,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 71.7
 },
 {
@@ -9444,7 +9244,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 60.0
 },
 {
@@ -9465,7 +9265,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 63.7
 },
 {
@@ -9486,7 +9286,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 73.7
 },
 {
@@ -9507,7 +9307,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 81.8
 },
 {
@@ -9520,16 +9320,16 @@
 "mkt": "Hjørnespark",
 "sel": "Fulham over 2,5 hjørnespark",
 "odds": 1.18,
-"prob": 75.8,
+"prob": 71.2,
 "stake": 1,
 "bot": "hjorne",
-"why": "Fulham tager 5,2 og giver 4,8 hjørnespark væk pr. ligakamp (seneste 5: 3,6 / 5,0; hjemme 5,7 / 3,9). Brighton tager 5,1 og giver 4,4 væk (seneste 5: 5,4 / 3,6; ude 4,2 / 4,6). Modellen (testet på 14.075 kampe) forventer 4,3-5,2 hjørnespark. Fulham forventes at få 4,3. Modellen alene: 75 %, bet365 uden margin: 79 %, samlet 76 % (fair odds 1,32).",
-"conf": "Høj",
+"why": "Fulham tager 5,2 og giver 4,8 hjørnespark væk pr. ligakamp (seneste 5: 3,6 / 5,0; hjemme 5,7 / 3,9). Brighton tager 5,1 og giver 4,4 væk (seneste 5: 5,4 / 3,6; ude 4,2 / 4,6). Modellen (testet på 14.075 kampe) forventer 4,3-5,2 hjørnespark. Fulham forventes at få 3,9. Fulham mangler faste spillere, der står for 37 % af holdets angrebsaktioner (indlæg, driblinger, nøgleafleveringer, skud), og hold i den situation har historisk fået færre hjørnespark, så modellen er justeret ned. Modellen alene: 70 %, bet365 uden margin: 79 %, samlet 71 % (fair odds 1,41).",
+"conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
-"model": 75.2
+"createdAt": 1798242028262,
+"model": 69.7
 },
 {
 "id": "p20261226h029",
@@ -9549,7 +9349,7 @@
 "status": "open",
 "pick": true,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 71.9
 },
 {
@@ -9570,7 +9370,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 82.3
 },
 {
@@ -9591,7 +9391,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 71.6
 },
 {
@@ -9612,7 +9412,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 71.1
 },
 {
@@ -9633,7 +9433,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 75.3
 },
 {
@@ -9654,7 +9454,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 75.7
 },
 {
@@ -9675,7 +9475,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 65.8
 },
 {
@@ -9696,7 +9496,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 60.5
 },
 {
@@ -9717,7 +9517,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 85.0
 },
 {
@@ -9738,11 +9538,11 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 76.0
 },
 {
-"id": "p20261226s012",
+"id": "p20261226s008",
 "date": "2026-12-26",
 "time": "16:00",
 "league": "Premier League",
@@ -9751,18 +9551,18 @@
 "mkt": "Skud på mål",
 "sel": "Georginio Rutter 1+ skud på mål",
 "odds": 1.44,
-"prob": 62.0,
+"prob": 60.6,
 "stake": 1,
 "bot": "skud",
-"why": "Georginio Rutter (Brighton) har ramt 1+ skud på mål i 1 af de seneste 5 kampe hos bet365 (40000). Modstanderen lukker 4,1 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 62 %.",
+"why": "Georginio Rutter (Brighton) har ramt 1+ skud på mål i 1 af de seneste 5 kampe hos bet365 (40000). Modstanderen lukker 4,1 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 62 %. Hans eget niveau i år (1,2 skud på mål pr. kamp som starter) har i 13.809 PL-spillerkampe givet 1+ i kun 61 % af kampene, så chancen er sat ned til det.",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226s013",
+"id": "p20261226s009",
 "date": "2026-12-26",
 "time": "16:00",
 "league": "Premier League",
@@ -9779,10 +9579,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226s014",
+"id": "p20261226s010",
 "date": "2026-12-26",
 "time": "16:00",
 "league": "Premier League",
@@ -9799,10 +9599,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226s015",
+"id": "p20261226s011",
 "date": "2026-12-26",
 "time": "16:00",
 "league": "Premier League",
@@ -9819,10 +9619,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226g021",
+"id": "p20261226g020",
 "date": "2026-12-26",
 "time": "16:00",
 "league": "Premier League",
@@ -9831,38 +9631,18 @@
 "mkt": "Mål",
 "sel": "Over 1,5 mål",
 "odds": 1.16,
-"prob": 81.2,
+"prob": 80.4,
 "stake": 1,
 "bot": "mal",
-"why": "Ipswich scorer 1,1 og lukker 2,2 ind pr. ligakamp (xG 1,1), Brentford scorer 1,8 og lukker 1,1 ind (xG 1,6). bet365 uden margin: 81 %. Ipswich har TTTTUTTU i de seneste 8 (6-19 i mål), Brentford har TVUUVVTV (15-8). Indbyrdes: Ipswich 1 sejre, 3 uafgjorte, Brentford 6 sejre. Mangler: Ipswich: D. Furlong, E. Palacios, L. Davis (tvivl); Brentford: C. Kelleher, A. Hickey, C. Wilson, J. Schuster.",
+"why": "Ipswich scorer 1,1 og lukker 2,2 ind pr. ligakamp (xG 1,1), Brentford scorer 1,8 og lukker 1,1 ind (xG 1,6). bet365 uden margin, justeret: 80 %. Der mangler faste spillere, der står for 5 % af de to holds samlede xG, og i den situation er der historisk scoret færre mål end markedet regner med, så chancen for over er sat ned. Ipswich har TTTTUTTU i de seneste 8 (6-19 i mål), Brentford har TVUUVVTV (15-8). Indbyrdes: Ipswich 1 sejre, 3 uafgjorte, Brentford 6 sejre. Mangler: Ipswich: D. Furlong, E. Palacios, L. Davis (tvivl); Brentford: C. Kelleher, A. Hickey, C. Wilson, J. Schuster.",
 "conf": "Høj",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226g022",
-"date": "2026-12-26",
-"time": "16:00",
-"league": "Premier League",
-"book": "bet365",
-"match": "Ipswich – Brentford",
-"mkt": "Mål",
-"sel": "Over 2,5 mål",
-"odds": 1.57,
-"prob": 60.2,
-"stake": 1,
-"bot": "mal",
-"why": "Ipswich scorer 1,1 og lukker 2,2 ind pr. ligakamp (xG 1,1), Brentford scorer 1,8 og lukker 1,1 ind (xG 1,6). bet365 uden margin: 60 %. Ipswich har TTTTUTTU i de seneste 8 (6-19 i mål), Brentford har TVUUVVTV (15-8). Indbyrdes: Ipswich 1 sejre, 3 uafgjorte, Brentford 6 sejre. Mangler: Ipswich: D. Furlong, E. Palacios, L. Davis (tvivl); Brentford: C. Kelleher, A. Hickey, C. Wilson, J. Schuster.",
-"conf": "Mellem",
-"status": "open",
-"pick": false,
-"value": false,
-"createdAt": 1798239499010
-},
-{
-"id": "p20261226g023",
+"id": "p20261226g021",
 "date": "2026-12-26",
 "time": "16:00",
 "league": "Premier League",
@@ -9874,15 +9654,15 @@
 "prob": 60.2,
 "stake": 1,
 "bot": "mal",
-"why": "Ipswich scorer 1,1 og lukker 2,2 ind pr. ligakamp (xG 1,1), Brentford scorer 1,8 og lukker 1,1 ind (xG 1,6). bet365 uden margin: 60 %. Ipswich har TTTTUTTU i de seneste 8 (6-19 i mål), Brentford har TVUUVVTV (15-8). Indbyrdes: Ipswich 1 sejre, 3 uafgjorte, Brentford 6 sejre. Mangler: Ipswich: D. Furlong, E. Palacios, L. Davis (tvivl); Brentford: C. Kelleher, A. Hickey, C. Wilson, J. Schuster.",
+"why": "Ipswich scorer 1,1 og lukker 2,2 ind pr. ligakamp (xG 1,1), Brentford scorer 1,8 og lukker 1,1 ind (xG 1,6). bet365 uden margin, justeret: 60 %. Der mangler faste spillere, der står for 5 % af de to holds samlede xG, og i den situation er der historisk scoret færre mål end markedet regner med, så chancen for over er sat ned. Ipswich har TTTTUTTU i de seneste 8 (6-19 i mål), Brentford har TVUUVVTV (15-8). Indbyrdes: Ipswich 1 sejre, 3 uafgjorte, Brentford 6 sejre. Mangler: Ipswich: D. Furlong, E. Palacios, L. Davis (tvivl); Brentford: C. Kelleher, A. Hickey, C. Wilson, J. Schuster.",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226g024",
+"id": "p20261226g022",
 "date": "2026-12-26",
 "time": "16:00",
 "league": "Premier League",
@@ -9894,15 +9674,15 @@
 "prob": 78.0,
 "stake": 1,
 "bot": "mal",
-"why": "Ipswich scorer 1,1 og lukker 2,2 ind pr. ligakamp (xG 1,1), Brentford scorer 1,8 og lukker 1,1 ind (xG 1,6). bet365 uden margin: 78 %. Ipswich har TTTTUTTU i de seneste 8 (6-19 i mål), Brentford har TVUUVVTV (15-8). Indbyrdes: Ipswich 1 sejre, 3 uafgjorte, Brentford 6 sejre. Mangler: Ipswich: D. Furlong, E. Palacios, L. Davis (tvivl); Brentford: C. Kelleher, A. Hickey, C. Wilson, J. Schuster.",
+"why": "Ipswich scorer 1,1 og lukker 2,2 ind pr. ligakamp (xG 1,1), Brentford scorer 1,8 og lukker 1,1 ind (xG 1,6). bet365 uden margin, justeret: 78 %. Der mangler faste spillere, der står for 5 % af de to holds samlede xG, og i den situation er der historisk scoret færre mål end markedet regner med, så chancen for over er sat ned. Ipswich har TTTTUTTU i de seneste 8 (6-19 i mål), Brentford har TVUUVVTV (15-8). Indbyrdes: Ipswich 1 sejre, 3 uafgjorte, Brentford 6 sejre. Mangler: Ipswich: D. Furlong, E. Palacios, L. Davis (tvivl); Brentford: C. Kelleher, A. Hickey, C. Wilson, J. Schuster.",
 "conf": "Høj",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226g025",
+"id": "p20261226g023",
 "date": "2026-12-26",
 "time": "16:00",
 "league": "Premier League",
@@ -9911,19 +9691,19 @@
 "mkt": "Mål",
 "sel": "Ipswich over 0,5 mål",
 "odds": 1.4,
-"prob": 66.3,
+"prob": 65.1,
 "stake": 1,
 "bot": "mal",
-"why": "Ipswich scorer 1,1 og lukker 2,2 ind pr. ligakamp (xG 1,1), Brentford scorer 1,8 og lukker 1,1 ind (xG 1,6). bet365 uden margin: 66 %. Ipswich har TTTTUTTU i de seneste 8 (6-19 i mål), Brentford har TVUUVVTV (15-8). Indbyrdes: Ipswich 1 sejre, 3 uafgjorte, Brentford 6 sejre. Mangler: Ipswich: D. Furlong, E. Palacios, L. Davis (tvivl); Brentford: C. Kelleher, A. Hickey, C. Wilson, J. Schuster.",
+"why": "Ipswich scorer 1,1 og lukker 2,2 ind pr. ligakamp (xG 1,1), Brentford scorer 1,8 og lukker 1,1 ind (xG 1,6). bet365 uden margin, justeret: 65 %. Ipswich mangler faste spillere, der står for 5 % af holdets xG, og hold i den situation har historisk fået færre mål, så modellen er justeret ned. Ipswich har TTTTUTTU i de seneste 8 (6-19 i mål), Brentford har TVUUVVTV (15-8). Indbyrdes: Ipswich 1 sejre, 3 uafgjorte, Brentford 6 sejre. Mangler: Ipswich: D. Furlong, E. Palacios, L. Davis (tvivl); Brentford: C. Kelleher, A. Hickey, C. Wilson, J. Schuster.",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "doubt": "Leif Davis"
 },
 {
-"id": "p20261226g026",
+"id": "p20261226g024",
 "date": "2026-12-26",
 "time": "16:00",
 "league": "Premier League",
@@ -9935,15 +9715,15 @@
 "prob": 68.8,
 "stake": 1,
 "bot": "mal",
-"why": "Ipswich scorer 1,1 og lukker 2,2 ind pr. ligakamp (xG 1,1), Brentford scorer 1,8 og lukker 1,1 ind (xG 1,6). bet365 uden margin: 69 %. Ipswich har TTTTUTTU i de seneste 8 (6-19 i mål), Brentford har TVUUVVTV (15-8). Indbyrdes: Ipswich 1 sejre, 3 uafgjorte, Brentford 6 sejre. Mangler: Ipswich: D. Furlong, E. Palacios, L. Davis (tvivl); Brentford: C. Kelleher, A. Hickey, C. Wilson, J. Schuster.",
+"why": "Ipswich scorer 1,1 og lukker 2,2 ind pr. ligakamp (xG 1,1), Brentford scorer 1,8 og lukker 1,1 ind (xG 1,6). bet365 uden margin, justeret: 69 %. Ipswich mangler faste spillere, der står for 5 % af holdets xG, og hold i den situation har historisk fået færre mål, så modellen er justeret ned. Ipswich har TTTTUTTU i de seneste 8 (6-19 i mål), Brentford har TVUUVVTV (15-8). Indbyrdes: Ipswich 1 sejre, 3 uafgjorte, Brentford 6 sejre. Mangler: Ipswich: D. Furlong, E. Palacios, L. Davis (tvivl); Brentford: C. Kelleher, A. Hickey, C. Wilson, J. Schuster.",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226g027",
+"id": "p20261226g025",
 "date": "2026-12-26",
 "time": "16:00",
 "league": "Premier League",
@@ -9960,7 +9740,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226h033",
@@ -9980,7 +9760,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 81.8
 },
 {
@@ -10001,7 +9781,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 71.6
 },
 {
@@ -10022,7 +9802,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 59.9
 },
 {
@@ -10043,7 +9823,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 63.7
 },
 {
@@ -10064,7 +9844,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 73.7
 },
 {
@@ -10085,7 +9865,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 81.8
 },
 {
@@ -10098,16 +9878,16 @@
 "mkt": "Hjørnespark",
 "sel": "Ipswich over 2,5 hjørnespark",
 "odds": 1.25,
-"prob": 72.2,
+"prob": 71.2,
 "stake": 1,
 "bot": "hjorne",
-"why": "Ipswich tager 3,3 og giver 5,6 hjørnespark væk pr. ligakamp (seneste 5: 3,8 / 6,0; hjemme 2,9 / 5,1). Brentford tager 4,1 og giver 5,2 væk (seneste 5: 4,0 / 5,6; ude 3,6 / 4,9). Modellen (testet på 14.075 kampe) forventer 4,1-5,5 hjørnespark. Ipswich forventes at få 4,1. Modellen alene: 72 %, bet365 uden margin: 74 %, samlet 72 % (fair odds 1,39).",
+"why": "Ipswich tager 3,3 og giver 5,6 hjørnespark væk pr. ligakamp (seneste 5: 3,8 / 6,0; hjemme 2,9 / 5,1). Brentford tager 4,1 og giver 5,2 væk (seneste 5: 4,0 / 5,6; ude 3,6 / 4,9). Modellen (testet på 14.075 kampe) forventer 4,1-5,5 hjørnespark. Ipswich forventes at få 4,0. Ipswich mangler faste spillere, der står for 8 % af holdets angrebsaktioner (indlæg, driblinger, nøgleafleveringer, skud), og hold i den situation har historisk fået færre hjørnespark, så modellen er justeret ned. Modellen alene: 71 %, bet365 uden margin: 74 %, samlet 71 % (fair odds 1,4).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
-"model": 71.8,
+"createdAt": 1798242028262,
+"model": 70.7,
 "doubt": "Leif Davis"
 },
 {
@@ -10128,7 +9908,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 62.1
 },
 {
@@ -10149,7 +9929,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 75.4
 },
 {
@@ -10170,7 +9950,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 74.6
 },
 {
@@ -10191,7 +9971,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 67.8
 },
 {
@@ -10212,7 +9992,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 78.3
 },
 {
@@ -10233,7 +10013,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 74.6
 },
 {
@@ -10254,7 +10034,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 56.1
 },
 {
@@ -10275,7 +10055,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 76.5
 },
 {
@@ -10296,7 +10076,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 86.7
 },
 {
@@ -10317,7 +10097,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 62.9
 },
 {
@@ -10338,7 +10118,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 83.2
 },
 {
@@ -10359,7 +10139,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 57.3
 },
 {
@@ -10380,7 +10160,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 87.1
 },
 {
@@ -10401,51 +10181,11 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 75.3
 },
 {
-"id": "p20261226s016",
-"date": "2026-12-26",
-"time": "16:00",
-"league": "Premier League",
-"book": "bet365",
-"match": "Ipswich – Brentford",
-"mkt": "Skud på mål",
-"sel": "Igor Thiago 1+ skud på mål",
-"odds": 1.36,
-"prob": 65.7,
-"stake": 1,
-"bot": "skud",
-"why": "Igor Thiago (Brentford) har ramt 1+ skud på mål i 3 af de seneste 5 kampe hos bet365 (10101). Modstanderen lukker 5,6 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 66 %.",
-"conf": "Mellem",
-"status": "open",
-"pick": false,
-"value": false,
-"createdAt": 1798239499010
-},
-{
-"id": "p20261226s017",
-"date": "2026-12-26",
-"time": "16:00",
-"league": "Premier League",
-"book": "bet365",
-"match": "Ipswich – Brentford",
-"mkt": "Skud på mål",
-"sel": "Kevin Schade 1+ skud på mål",
-"odds": 1.44,
-"prob": 62.0,
-"stake": 1,
-"bot": "skud",
-"why": "Kevin Schade (Brentford) har ramt 1+ skud på mål i 2 af de seneste 5 kampe hos bet365 (12000). Modstanderen lukker 5,6 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 62 %.",
-"conf": "Mellem",
-"status": "open",
-"pick": false,
-"value": false,
-"createdAt": 1798239499010
-},
-{
-"id": "p20261226s018",
+"id": "p20261226s012",
 "date": "2026-12-26",
 "time": "16:00",
 "league": "Premier League",
@@ -10462,10 +10202,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226s019",
+"id": "p20261226s013",
 "date": "2026-12-26",
 "time": "16:00",
 "league": "Premier League",
@@ -10482,10 +10222,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226s020",
+"id": "p20261226s014",
 "date": "2026-12-26",
 "time": "16:00",
 "league": "Premier League",
@@ -10502,7 +10242,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226r003",
@@ -10514,38 +10254,18 @@
 "mkt": "Resultat",
 "sel": "Liverpool vinder",
 "odds": 1.48,
-"prob": 68.3,
+"prob": 65.2,
 "stake": 1,
 "bot": "resultat",
-"why": "bet365 giver 64 % uden margin, men store favoritter har i 3.300 kampe (10 ligaer, 5 sæsoner) vundet 3-5 point oftere end prisen siger, så chancen er sat til 68 %. Ingen model har slået markedet på 13.604 kampe. Hull scorer 1,5 og lukker 0,8 ind pr. ligakamp hjemme, Liverpool scorer 1,6 og lukker 1,1 ind ude. Hull har TVVUVVTU i de seneste 8 (13-8 i mål), Liverpool har VVUTTVUV (13-10). Indbyrdes: Hull 3 sejre, 3 uafgjorte, Liverpool 4 sejre. Mangler: Hull: E. Matazo, E. Stroud, H. Morita, L. Coyle; Liverpool: G. Leoni, H. Ekitiké, W. Endo.",
+"why": "bet365 giver 64 % uden margin, men favoritter i Premier League har i 581 kampe (2021-26) vundet lidt oftere end prisen siger, så chancen er sat til 65 %. Ingen model har slået markedet på 13.604 kampe. Hull scorer 1,5 og lukker 0,8 ind pr. ligakamp hjemme, Liverpool scorer 1,6 og lukker 1,1 ind ude. Hull har TVVUVVTU i de seneste 8 (13-8 i mål), Liverpool har VVUTTVUV (13-10). Indbyrdes: Hull 3 sejre, 3 uafgjorte, Liverpool 4 sejre. Mangler: Hull: E. Matazo, E. Stroud, H. Morita, L. Coyle; Liverpool: G. Leoni, H. Ekitiké, W. Endo.",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226g028",
-"date": "2026-12-26",
-"time": "18:30",
-"league": "Premier League",
-"book": "bet365",
-"match": "Hull – Liverpool",
-"mkt": "Mål",
-"sel": "Over 2,5 mål",
-"odds": 1.5,
-"prob": 63.6,
-"stake": 1,
-"bot": "mal",
-"why": "Hull scorer 1,4 og lukker 1,0 ind pr. ligakamp (xG 1,1), Liverpool scorer 1,4 og lukker 1,0 ind (xG 1,8). bet365 uden margin: 64 %. Hull har TVVUVVTU i de seneste 8 (13-8 i mål), Liverpool har VVUTTVUV (13-10). Indbyrdes: Hull 3 sejre, 3 uafgjorte, Liverpool 4 sejre. Mangler: Hull: E. Matazo, E. Stroud, H. Morita, L. Coyle; Liverpool: G. Leoni, H. Ekitiké, W. Endo.",
-"conf": "Mellem",
-"status": "open",
-"pick": false,
-"value": false,
-"createdAt": 1798239499010
-},
-{
-"id": "p20261226g029",
+"id": "p20261226g026",
 "date": "2026-12-26",
 "time": "18:30",
 "league": "Premier League",
@@ -10557,35 +10277,15 @@
 "prob": 76.2,
 "stake": 1,
 "bot": "mal",
-"why": "Hull scorer 1,4 og lukker 1,0 ind pr. ligakamp (xG 1,1), Liverpool scorer 1,4 og lukker 1,0 ind (xG 1,8). bet365 uden margin: 76 %. Hull har TVVUVVTU i de seneste 8 (13-8 i mål), Liverpool har VVUTTVUV (13-10). Indbyrdes: Hull 3 sejre, 3 uafgjorte, Liverpool 4 sejre. Mangler: Hull: E. Matazo, E. Stroud, H. Morita, L. Coyle; Liverpool: G. Leoni, H. Ekitiké, W. Endo.",
+"why": "Hull scorer 1,4 og lukker 1,0 ind pr. ligakamp (xG 1,1), Liverpool scorer 1,4 og lukker 1,0 ind (xG 1,8). bet365 uden margin, justeret: 76 %. Der mangler faste spillere, der står for 33 % af de to holds samlede xG, og i den situation er der historisk scoret færre mål end markedet regner med, så chancen for over er sat ned. Hull har TVVUVVTU i de seneste 8 (13-8 i mål), Liverpool har VVUTTVUV (13-10). Indbyrdes: Hull 3 sejre, 3 uafgjorte, Liverpool 4 sejre. Mangler: Hull: E. Matazo, E. Stroud, H. Morita, L. Coyle; Liverpool: G. Leoni, H. Ekitiké, W. Endo.",
 "conf": "Høj",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226g030",
-"date": "2026-12-26",
-"time": "18:30",
-"league": "Premier League",
-"book": "bet365",
-"match": "Hull – Liverpool",
-"mkt": "Mål",
-"sel": "Hull over 0,5 mål",
-"odds": 1.5,
-"prob": 62.5,
-"stake": 1,
-"bot": "mal",
-"why": "Hull scorer 1,4 og lukker 1,0 ind pr. ligakamp (xG 1,1), Liverpool scorer 1,4 og lukker 1,0 ind (xG 1,8). bet365 uden margin: 62 %. Hull har TVVUVVTU i de seneste 8 (13-8 i mål), Liverpool har VVUTTVUV (13-10). Indbyrdes: Hull 3 sejre, 3 uafgjorte, Liverpool 4 sejre. Mangler: Hull: E. Matazo, E. Stroud, H. Morita, L. Coyle; Liverpool: G. Leoni, H. Ekitiké, W. Endo.",
-"conf": "Mellem",
-"status": "open",
-"pick": false,
-"value": false,
-"createdAt": 1798239499010
-},
-{
-"id": "p20261226g031",
+"id": "p20261226g027",
 "date": "2026-12-26",
 "time": "18:30",
 "league": "Premier League",
@@ -10597,15 +10297,15 @@
 "prob": 72.3,
 "stake": 1,
 "bot": "mal",
-"why": "Hull scorer 1,4 og lukker 1,0 ind pr. ligakamp (xG 1,1), Liverpool scorer 1,4 og lukker 1,0 ind (xG 1,8). bet365 uden margin: 72 %. Hull har TVVUVVTU i de seneste 8 (13-8 i mål), Liverpool har VVUTTVUV (13-10). Indbyrdes: Hull 3 sejre, 3 uafgjorte, Liverpool 4 sejre. Mangler: Hull: E. Matazo, E. Stroud, H. Morita, L. Coyle; Liverpool: G. Leoni, H. Ekitiké, W. Endo.",
+"why": "Hull scorer 1,4 og lukker 1,0 ind pr. ligakamp (xG 1,1), Liverpool scorer 1,4 og lukker 1,0 ind (xG 1,8). bet365 uden margin, justeret: 72 %. Hull mangler faste spillere, der står for 33 % af holdets xG, og hold i den situation har historisk fået færre mål, så modellen er justeret ned. Hull har TVVUVVTU i de seneste 8 (13-8 i mål), Liverpool har VVUTTVUV (13-10). Indbyrdes: Hull 3 sejre, 3 uafgjorte, Liverpool 4 sejre. Mangler: Hull: E. Matazo, E. Stroud, H. Morita, L. Coyle; Liverpool: G. Leoni, H. Ekitiké, W. Endo.",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226g032",
+"id": "p20261226g028",
 "date": "2026-12-26",
 "time": "18:30",
 "league": "Premier League",
@@ -10622,10 +10322,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226g033",
+"id": "p20261226g029",
 "date": "2026-12-26",
 "time": "18:30",
 "league": "Premier League",
@@ -10642,10 +10342,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226g034",
+"id": "p20261226g030",
 "date": "2026-12-26",
 "time": "18:30",
 "league": "Premier League",
@@ -10662,7 +10362,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226h045",
@@ -10682,7 +10382,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 79.6
 },
 {
@@ -10703,7 +10403,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 69.6
 },
 {
@@ -10724,7 +10424,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 64.2
 },
 {
@@ -10745,7 +10445,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 73.8
 },
 {
@@ -10766,7 +10466,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 81.6
 },
 {
@@ -10779,16 +10479,16 @@
 "mkt": "Hjørnespark",
 "sel": "Hull over 2,5 hjørnespark",
 "odds": 1.33,
-"prob": 69.1,
+"prob": 66.3,
 "stake": 1,
 "bot": "hjorne",
-"why": "Hull tager 4,2 og giver 6,4 hjørnespark væk pr. ligakamp (seneste 5: 4,8 / 7,4; hjemme 4,8 / 5,4). Liverpool tager 6,6 og giver 4,2 væk (seneste 5: 7,6 / 4,4; ude 5,7 / 4,0). Modellen (testet på 14.075 kampe) forventer 3,9-6,6 hjørnespark. Hull forventes at få 3,9. Modellen alene: 69 %, bet365 uden margin: 71 %, samlet 69 % (fair odds 1,45).",
+"why": "Hull tager 4,2 og giver 6,4 hjørnespark væk pr. ligakamp (seneste 5: 4,8 / 7,4; hjemme 4,8 / 5,4). Liverpool tager 6,6 og giver 4,2 væk (seneste 5: 7,6 / 4,4; ude 5,7 / 4,0). Modellen (testet på 14.075 kampe) forventer 3,9-6,6 hjørnespark. Hull forventes at få 3,6. Hull mangler faste spillere, der står for 22 % af holdets angrebsaktioner (indlæg, driblinger, nøgleafleveringer, skud), og hold i den situation har historisk fået færre hjørnespark, så modellen er justeret ned. Modellen alene: 66 %, bet365 uden margin: 71 %, samlet 66 % (fair odds 1,51).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
-"model": 68.9
+"createdAt": 1798242028262,
+"model": 65.5
 },
 {
 "id": "p20261226h051",
@@ -10808,7 +10508,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 65.5
 },
 {
@@ -10829,7 +10529,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 78.2
 },
 {
@@ -10850,7 +10550,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 73.6
 },
 {
@@ -10871,7 +10571,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 60.4
 },
 {
@@ -10892,7 +10592,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 65.3
 },
 {
@@ -10913,7 +10613,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 75.6
 },
 {
@@ -10934,7 +10634,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 83.6
 },
 {
@@ -10955,7 +10655,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 73.4
 },
 {
@@ -10976,7 +10676,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 77.7
 },
 {
@@ -10997,7 +10697,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 65.3
 },
 {
@@ -11018,7 +10718,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 81.3
 },
 {
@@ -11039,7 +10739,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 82.6
 },
 {
@@ -11060,7 +10760,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 74.5
 },
 {
@@ -11081,51 +10781,11 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 73.7
 },
 {
-"id": "p20261226s021",
-"date": "2026-12-26",
-"time": "18:30",
-"league": "Premier League",
-"book": "bet365",
-"match": "Hull – Liverpool",
-"mkt": "Skud på mål",
-"sel": "Florian Wirtz 1+ skud på mål",
-"odds": 1.3,
-"prob": 68.7,
-"stake": 1,
-"bot": "skud",
-"why": "Florian Wirtz (Liverpool) har ramt 1+ skud på mål i 5 af de seneste 5 kampe hos bet365 (22121). Modstanderen lukker 5,5 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 69 %.",
-"conf": "Mellem",
-"status": "open",
-"pick": false,
-"value": false,
-"createdAt": 1798239499010
-},
-{
-"id": "p20261226s022",
-"date": "2026-12-26",
-"time": "18:30",
-"league": "Premier League",
-"book": "bet365",
-"match": "Hull – Liverpool",
-"mkt": "Skud på mål",
-"sel": "Alexander Isak 1+ skud på mål",
-"odds": 1.33,
-"prob": 67.1,
-"stake": 1,
-"bot": "skud",
-"why": "Alexander Isak (Liverpool) har ramt 1+ skud på mål i 2 af de seneste 5 kampe hos bet365 (00013). Modstanderen lukker 5,5 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 67 %.",
-"conf": "Mellem",
-"status": "open",
-"pick": false,
-"value": false,
-"createdAt": 1798239499010
-},
-{
-"id": "p20261226s023",
+"id": "p20261226s015",
 "date": "2026-12-26",
 "time": "18:30",
 "league": "Premier League",
@@ -11142,30 +10802,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226s024",
-"date": "2026-12-26",
-"time": "18:30",
-"league": "Premier League",
-"book": "bet365",
-"match": "Hull – Liverpool",
-"mkt": "Skud på mål",
-"sel": "Bradley Barcola 1+ skud på mål",
-"odds": 1.4,
-"prob": 63.8,
-"stake": 1,
-"bot": "skud",
-"why": "Bradley Barcola (Liverpool) har ramt 1+ skud på mål i 1 af de seneste 5 kampe hos bet365 (00100). Modstanderen lukker 5,5 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 64 %.",
-"conf": "Mellem",
-"status": "open",
-"pick": false,
-"value": false,
-"createdAt": 1798239499010
-},
-{
-"id": "p20261226s025",
+"id": "p20261226s016",
 "date": "2026-12-26",
 "time": "18:30",
 "league": "Premier League",
@@ -11182,27 +10822,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
-},
-{
-"id": "p20261226s026",
-"date": "2026-12-26",
-"time": "18:30",
-"league": "Premier League",
-"book": "bet365",
-"match": "Hull – Liverpool",
-"mkt": "Skud på mål",
-"sel": "Rio Ngumoha 1+ skud på mål",
-"odds": 1.44,
-"prob": 62.0,
-"stake": 1,
-"bot": "skud",
-"why": "Rio Ngumoha (Liverpool) har ramt 1+ skud på mål i 0 af de seneste 5 kampe hos bet365 (00000). Modstanderen lukker 5,5 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 62 %.",
-"conf": "Mellem",
-"status": "open",
-"pick": false,
-"value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226o010",
@@ -11222,7 +10842,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226o011",
@@ -11242,7 +10862,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226o012",
@@ -11262,7 +10882,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226o013",
@@ -11282,7 +10902,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226o014",
@@ -11302,7 +10922,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226o015",
@@ -11322,7 +10942,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226o016",
@@ -11342,7 +10962,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226o017",
@@ -11362,7 +10982,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226o018",
@@ -11382,10 +11002,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t023",
+"id": "p20261226t018",
 "date": "2026-12-26",
 "time": "18:30",
 "league": "Premier League",
@@ -11402,10 +11022,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t024",
+"id": "p20261226t019",
 "date": "2026-12-26",
 "time": "18:30",
 "league": "Premier League",
@@ -11422,10 +11042,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t025",
+"id": "p20261226t020",
 "date": "2026-12-26",
 "time": "18:30",
 "league": "Premier League",
@@ -11442,10 +11062,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t026",
+"id": "p20261226t021",
 "date": "2026-12-26",
 "time": "18:30",
 "league": "Premier League",
@@ -11462,10 +11082,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t027",
+"id": "p20261226t022",
 "date": "2026-12-26",
 "time": "18:30",
 "league": "Premier League",
@@ -11482,10 +11102,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t028",
+"id": "p20261226t023",
 "date": "2026-12-26",
 "time": "18:30",
 "league": "Premier League",
@@ -11502,10 +11122,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t029",
+"id": "p20261226t024",
 "date": "2026-12-26",
 "time": "18:30",
 "league": "Premier League",
@@ -11522,10 +11142,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t030",
+"id": "p20261226t025",
 "date": "2026-12-26",
 "time": "18:30",
 "league": "Premier League",
@@ -11542,10 +11162,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t031",
+"id": "p20261226t026",
 "date": "2026-12-26",
 "time": "18:30",
 "league": "Premier League",
@@ -11562,10 +11182,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226s027",
+"id": "p20261226s017",
 "date": "2026-12-26",
 "time": "18:30",
 "league": "Premier League",
@@ -11582,10 +11202,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226s028",
+"id": "p20261226s018",
 "date": "2026-12-26",
 "time": "18:30",
 "league": "Premier League",
@@ -11602,10 +11222,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226s029",
+"id": "p20261226s019",
 "date": "2026-12-26",
 "time": "18:30",
 "league": "Premier League",
@@ -11622,10 +11242,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226g035",
+"id": "p20261226g031",
 "date": "2026-12-26",
 "time": "21:00",
 "league": "Premier League",
@@ -11634,38 +11254,18 @@
 "mkt": "Mål",
 "sel": "Over 1,5 mål",
 "odds": 1.16,
-"prob": 81.2,
+"prob": 78.1,
 "stake": 1,
 "bot": "mal",
-"why": "Newcastle scorer 1,6 og lukker 1,3 ind pr. ligakamp (xG 1,3), Man City scorer 2,0 og lukker 1,3 ind (xG 2,0). bet365 uden margin: 81 %. Newcastle har VVTVVUUT i de seneste 8 (13-7 i mål), Man City har VVUTUVUU (18-11). Indbyrdes: Newcastle 2 sejre, 1 uafgjorte, Man City 7 sejre. Mangler: Newcastle: Y. Wissa, E. Jaouen, T. Livramento, A. Dedić (tvivl); Man City: M. Kovačić.",
+"why": "Newcastle scorer 1,6 og lukker 1,3 ind pr. ligakamp (xG 1,3), Man City scorer 2,0 og lukker 1,3 ind (xG 2,0). bet365 uden margin, justeret: 78 %. Der mangler faste spillere, der står for 19 % af de to holds samlede xG, og i den situation er der historisk scoret færre mål end markedet regner med, så chancen for over er sat ned. Newcastle har VVTVVUUT i de seneste 8 (13-7 i mål), Man City har VVUTUVUU (18-11). Indbyrdes: Newcastle 2 sejre, 1 uafgjorte, Man City 7 sejre. Mangler: Newcastle: Y. Wissa, E. Jaouen, T. Livramento, A. Dedić (tvivl); Man City: M. Kovačić.",
 "conf": "Høj",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226g036",
-"date": "2026-12-26",
-"time": "21:00",
-"league": "Premier League",
-"book": "bet365",
-"match": "Newcastle – Man City",
-"mkt": "Mål",
-"sel": "Over 2,5 mål",
-"odds": 1.53,
-"prob": 62.0,
-"stake": 1,
-"bot": "mal",
-"why": "Newcastle scorer 1,6 og lukker 1,3 ind pr. ligakamp (xG 1,3), Man City scorer 2,0 og lukker 1,3 ind (xG 2,0). bet365 uden margin: 62 %. Newcastle har VVTVVUUT i de seneste 8 (13-7 i mål), Man City har VVUTUVUU (18-11). Indbyrdes: Newcastle 2 sejre, 1 uafgjorte, Man City 7 sejre. Mangler: Newcastle: Y. Wissa, E. Jaouen, T. Livramento, A. Dedić (tvivl); Man City: M. Kovačić.",
-"conf": "Mellem",
-"status": "open",
-"pick": false,
-"value": false,
-"createdAt": 1798239499010
-},
-{
-"id": "p20261226g037",
+"id": "p20261226g032",
 "date": "2026-12-26",
 "time": "21:00",
 "league": "Premier League",
@@ -11677,15 +11277,15 @@
 "prob": 76.2,
 "stake": 1,
 "bot": "mal",
-"why": "Newcastle scorer 1,6 og lukker 1,3 ind pr. ligakamp (xG 1,3), Man City scorer 2,0 og lukker 1,3 ind (xG 2,0). bet365 uden margin: 76 %. Newcastle har VVTVVUUT i de seneste 8 (13-7 i mål), Man City har VVUTUVUU (18-11). Indbyrdes: Newcastle 2 sejre, 1 uafgjorte, Man City 7 sejre. Mangler: Newcastle: Y. Wissa, E. Jaouen, T. Livramento, A. Dedić (tvivl); Man City: M. Kovačić.",
+"why": "Newcastle scorer 1,6 og lukker 1,3 ind pr. ligakamp (xG 1,3), Man City scorer 2,0 og lukker 1,3 ind (xG 2,0). bet365 uden margin, justeret: 76 %. Der mangler faste spillere, der står for 19 % af de to holds samlede xG, og i den situation er der historisk scoret færre mål end markedet regner med, så chancen for over er sat ned. Newcastle har VVTVVUUT i de seneste 8 (13-7 i mål), Man City har VVUTUVUU (18-11). Indbyrdes: Newcastle 2 sejre, 1 uafgjorte, Man City 7 sejre. Mangler: Newcastle: Y. Wissa, E. Jaouen, T. Livramento, A. Dedić (tvivl); Man City: M. Kovačić.",
 "conf": "Høj",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226g038",
+"id": "p20261226g033",
 "date": "2026-12-26",
 "time": "21:00",
 "league": "Premier League",
@@ -11694,18 +11294,18 @@
 "mkt": "Mål",
 "sel": "Newcastle over 0,5 mål",
 "odds": 1.28,
-"prob": 73.2,
+"prob": 69.3,
 "stake": 1,
 "bot": "mal",
-"why": "Newcastle scorer 1,6 og lukker 1,3 ind pr. ligakamp (xG 1,3), Man City scorer 2,0 og lukker 1,3 ind (xG 2,0). bet365 uden margin: 73 %. Newcastle har VVTVVUUT i de seneste 8 (13-7 i mål), Man City har VVUTUVUU (18-11). Indbyrdes: Newcastle 2 sejre, 1 uafgjorte, Man City 7 sejre. Mangler: Newcastle: Y. Wissa, E. Jaouen, T. Livramento, A. Dedić (tvivl); Man City: M. Kovačić.",
+"why": "Newcastle scorer 1,6 og lukker 1,3 ind pr. ligakamp (xG 1,3), Man City scorer 2,0 og lukker 1,3 ind (xG 2,0). bet365 uden margin, justeret: 69 %. Newcastle mangler faste spillere, der står for 19 % af holdets xG, og hold i den situation har historisk fået færre mål, så modellen er justeret ned. Newcastle har VVTVVUUT i de seneste 8 (13-7 i mål), Man City har VVUTUVUU (18-11). Indbyrdes: Newcastle 2 sejre, 1 uafgjorte, Man City 7 sejre. Mangler: Newcastle: Y. Wissa, E. Jaouen, T. Livramento, A. Dedić (tvivl); Man City: M. Kovačić.",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226g039",
+"id": "p20261226g034",
 "date": "2026-12-26",
 "time": "21:00",
 "league": "Premier League",
@@ -11717,15 +11317,15 @@
 "prob": 60.8,
 "stake": 1,
 "bot": "mal",
-"why": "Newcastle scorer 1,6 og lukker 1,3 ind pr. ligakamp (xG 1,3), Man City scorer 2,0 og lukker 1,3 ind (xG 2,0). bet365 uden margin: 61 %. Newcastle har VVTVVUUT i de seneste 8 (13-7 i mål), Man City har VVUTUVUU (18-11). Indbyrdes: Newcastle 2 sejre, 1 uafgjorte, Man City 7 sejre. Mangler: Newcastle: Y. Wissa, E. Jaouen, T. Livramento, A. Dedić (tvivl); Man City: M. Kovačić.",
+"why": "Newcastle scorer 1,6 og lukker 1,3 ind pr. ligakamp (xG 1,3), Man City scorer 2,0 og lukker 1,3 ind (xG 2,0). bet365 uden margin, justeret: 61 %. Newcastle mangler faste spillere, der står for 19 % af holdets xG, og hold i den situation har historisk fået færre mål, så modellen er justeret ned. Newcastle har VVTVVUUT i de seneste 8 (13-7 i mål), Man City har VVUTUVUU (18-11). Indbyrdes: Newcastle 2 sejre, 1 uafgjorte, Man City 7 sejre. Mangler: Newcastle: Y. Wissa, E. Jaouen, T. Livramento, A. Dedić (tvivl); Man City: M. Kovačić.",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226g040",
+"id": "p20261226g035",
 "date": "2026-12-26",
 "time": "21:00",
 "league": "Premier League",
@@ -11742,10 +11342,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226g041",
+"id": "p20261226g036",
 "date": "2026-12-26",
 "time": "21:00",
 "league": "Premier League",
@@ -11762,7 +11362,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226h058",
@@ -11782,7 +11382,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 73.3
 },
 {
@@ -11803,7 +11403,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 61.8
 },
 {
@@ -11824,7 +11424,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 72.0
 },
 {
@@ -11845,7 +11445,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 80.5
 },
 {
@@ -11866,7 +11466,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 87.0
 },
 {
@@ -11879,16 +11479,16 @@
 "mkt": "Hjørnespark",
 "sel": "Newcastle over 2,5 hjørnespark",
 "odds": 1.16,
-"prob": 78.9,
+"prob": 77.9,
 "stake": 1,
 "bot": "hjorne",
-"why": "Newcastle tager 5,4 og giver 4,3 hjørnespark væk pr. ligakamp (seneste 5: 7,4 / 2,8; hjemme 5,5 / 4,0). Man City tager 6,2 og giver 4,4 væk (seneste 5: 6,0 / 5,4; ude 5,7 / 4,7). Modellen (testet på 14.075 kampe) forventer 4,6-5,1 hjørnespark. Newcastle forventes at få 4,6. Modellen alene: 79 %, bet365 uden margin: 80 %, samlet 79 % (fair odds 1,27).",
+"why": "Newcastle tager 5,4 og giver 4,3 hjørnespark væk pr. ligakamp (seneste 5: 7,4 / 2,8; hjemme 5,5 / 4,0). Man City tager 6,2 og giver 4,4 væk (seneste 5: 6,0 / 5,4; ude 5,7 / 4,7). Modellen (testet på 14.075 kampe) forventer 4,6-5,1 hjørnespark. Newcastle forventes at få 4,5. Newcastle mangler faste spillere, der står for 9 % af holdets angrebsaktioner (indlæg, driblinger, nøgleafleveringer, skud), og hold i den situation har historisk fået færre hjørnespark, så modellen er justeret ned. Modellen alene: 78 %, bet365 uden margin: 80 %, samlet 78 % (fair odds 1,28).",
 "conf": "Høj",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
-"model": 78.8
+"createdAt": 1798242028262,
+"model": 77.6
 },
 {
 "id": "p20261226h064",
@@ -11900,16 +11500,16 @@
 "mkt": "Hjørnespark",
 "sel": "Newcastle over 3,5 hjørnespark",
 "odds": 1.44,
-"prob": 63.3,
+"prob": 62.0,
 "stake": 1,
 "bot": "hjorne",
-"why": "Newcastle tager 5,4 og giver 4,3 hjørnespark væk pr. ligakamp (seneste 5: 7,4 / 2,8; hjemme 5,5 / 4,0). Man City tager 6,2 og giver 4,4 væk (seneste 5: 6,0 / 5,4; ude 5,7 / 4,7). Modellen (testet på 14.075 kampe) forventer 4,6-5,1 hjørnespark. Newcastle forventes at få 4,6. Modellen alene: 63 %, bet365 uden margin: 65 %, samlet 63 % (fair odds 1,58).",
+"why": "Newcastle tager 5,4 og giver 4,3 hjørnespark væk pr. ligakamp (seneste 5: 7,4 / 2,8; hjemme 5,5 / 4,0). Man City tager 6,2 og giver 4,4 væk (seneste 5: 6,0 / 5,4; ude 5,7 / 4,7). Modellen (testet på 14.075 kampe) forventer 4,6-5,1 hjørnespark. Newcastle forventes at få 4,5. Newcastle mangler faste spillere, der står for 9 % af holdets angrebsaktioner (indlæg, driblinger, nøgleafleveringer, skud), og hold i den situation har historisk fået færre hjørnespark, så modellen er justeret ned. Modellen alene: 62 %, bet365 uden margin: 65 %, samlet 62 % (fair odds 1,61).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
-"model": 63.1
+"createdAt": 1798242028262,
+"model": 61.5
 },
 {
 "id": "p20261226h065",
@@ -11929,7 +11529,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 67.5
 },
 {
@@ -11950,7 +11550,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 78.9
 },
 {
@@ -11971,7 +11571,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 69.9
 },
 {
@@ -11992,7 +11592,7 @@
 "status": "open",
 "pick": false,
 "value": true,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 45.6
 },
 {
@@ -12013,7 +11613,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 72.9
 },
 {
@@ -12034,7 +11634,7 @@
 "status": "open",
 "pick": true,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 82.4
 },
 {
@@ -12055,7 +11655,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 66.1
 },
 {
@@ -12076,7 +11676,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 79.7
 },
 {
@@ -12097,7 +11697,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 88.4
 },
 {
@@ -12118,7 +11718,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 73.8
 },
 {
@@ -12139,7 +11739,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 73.0
 },
 {
@@ -12160,7 +11760,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 60.1
 },
 {
@@ -12181,31 +11781,11 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010,
+"createdAt": 1798242028262,
 "model": 85.2
 },
 {
-"id": "p20261226s030",
-"date": "2026-12-26",
-"time": "21:00",
-"league": "Premier League",
-"book": "bet365",
-"match": "Newcastle – Man City",
-"mkt": "Skud på mål",
-"sel": "Harvey Barnes 1+ skud på mål",
-"odds": 1.28,
-"prob": 69.8,
-"stake": 1,
-"bot": "skud",
-"why": "Harvey Barnes (Newcastle) har ramt 1+ skud på mål i 4 af de seneste 5 kampe hos bet365 (13103). Modstanderen lukker 3,8 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 70 %.",
-"conf": "Mellem",
-"status": "open",
-"pick": false,
-"value": false,
-"createdAt": 1798239499010
-},
-{
-"id": "p20261226s031",
+"id": "p20261226s020",
 "date": "2026-12-26",
 "time": "21:00",
 "league": "Premier League",
@@ -12214,18 +11794,18 @@
 "mkt": "Skud på mål",
 "sel": "Erling Haaland 1+ skud på mål",
 "odds": 1.18,
-"prob": 75.7,
+"prob": 72.2,
 "stake": 1,
 "bot": "skud",
-"why": "Erling Haaland (Man City) har ramt 1+ skud på mål i 5 af de seneste 5 kampe hos bet365 (21132). Modstanderen lukker 4,6 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 76 %.",
-"conf": "Høj",
+"why": "Erling Haaland (Man City) har ramt 1+ skud på mål i 5 af de seneste 5 kampe hos bet365 (21132). Modstanderen lukker 4,6 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 76 %. Hans eget niveau i år (1,8 skud på mål pr. kamp som starter) har i 13.809 PL-spillerkampe givet 1+ i kun 72 % af kampene, så chancen er sat ned til det.",
+"conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226s032",
+"id": "p20261226s021",
 "date": "2026-12-26",
 "time": "21:00",
 "league": "Premier League",
@@ -12242,27 +11822,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
-},
-{
-"id": "p20261226s033",
-"date": "2026-12-26",
-"time": "21:00",
-"league": "Premier League",
-"book": "bet365",
-"match": "Newcastle – Man City",
-"mkt": "Skud på mål",
-"sel": "Rayan Cherki 1+ skud på mål",
-"odds": 1.44,
-"prob": 62.0,
-"stake": 1,
-"bot": "skud",
-"why": "Rayan Cherki (Man City) har ramt 1+ skud på mål i 2 af de seneste 5 kampe hos bet365 (10100). Modstanderen lukker 4,6 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 62 %.",
-"conf": "Mellem",
-"status": "open",
-"pick": false,
-"value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226o019",
@@ -12282,7 +11842,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226o020",
@@ -12302,7 +11862,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226o021",
@@ -12322,7 +11882,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226o022",
@@ -12342,7 +11902,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226o023",
@@ -12362,7 +11922,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226o024",
@@ -12382,7 +11942,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "p20261226o025",
@@ -12402,10 +11962,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t032",
+"id": "p20261226t027",
 "date": "2026-12-26",
 "time": "21:00",
 "league": "Premier League",
@@ -12422,10 +11982,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t033",
+"id": "p20261226t028",
 "date": "2026-12-26",
 "time": "21:00",
 "league": "Premier League",
@@ -12442,10 +12002,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t034",
+"id": "p20261226t029",
 "date": "2026-12-26",
 "time": "21:00",
 "league": "Premier League",
@@ -12462,10 +12022,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t035",
+"id": "p20261226t030",
 "date": "2026-12-26",
 "time": "21:00",
 "league": "Premier League",
@@ -12482,10 +12042,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t036",
+"id": "p20261226t031",
 "date": "2026-12-26",
 "time": "21:00",
 "league": "Premier League",
@@ -12502,10 +12062,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t037",
+"id": "p20261226t032",
 "date": "2026-12-26",
 "time": "21:00",
 "league": "Premier League",
@@ -12522,10 +12082,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t038",
+"id": "p20261226t033",
 "date": "2026-12-26",
 "time": "21:00",
 "league": "Premier League",
@@ -12542,10 +12102,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t039",
+"id": "p20261226t034",
 "date": "2026-12-26",
 "time": "21:00",
 "league": "Premier League",
@@ -12562,10 +12122,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226t040",
+"id": "p20261226t035",
 "date": "2026-12-26",
 "time": "21:00",
 "league": "Premier League",
@@ -12582,10 +12142,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226s034",
+"id": "p20261226s022",
 "date": "2026-12-26",
 "time": "21:00",
 "league": "Premier League",
@@ -12602,10 +12162,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226s035",
+"id": "p20261226s023",
 "date": "2026-12-26",
 "time": "21:00",
 "league": "Premier League",
@@ -12622,10 +12182,10 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
-"id": "p20261226s036",
+"id": "p20261226s024",
 "date": "2026-12-26",
 "time": "21:00",
 "league": "Premier League",
@@ -12642,7 +12202,7 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798239499010
+"createdAt": 1798242028262
 },
 {
 "id": "2026-12-27-covche-42",
