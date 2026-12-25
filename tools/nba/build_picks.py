@@ -1,5 +1,5 @@
 """Byg NBA-spil til Kupon Klubben ud fra bet365's NBA-tabeller (22/12).
-Brug: python3 -I tools/nba/build_picks.py <parquet-mappe> <bet365-mappe> [--injuries fil] [--games fil] [--alt-hc fil] [--alt-tot fil] [--write data/picks.json]
+Brug: python3 -I tools/nba/build_picks.py <parquet-mappe> <bet365-mappe> [--injuries fil] [--games fil] [--alt-hc fil] [--alt-tot fil] [--write data/picks.json] [--lines data/lines/nba-<dato>.json]
 bet365-mappen har én fil pr. marked (point.txt, rebounds.txt, assists.txt, threes.txt, pra.txt, pr.txt, pa.txt, ra.txt (assists & rebounds), steals.txt, blocks.txt, sb.txt (steals & blocks)):
   kamp#kamp...; kamp = "TOR Raptors @ WAS Wizards~Ons 23 dec 01:10~række;række"; række = "Navn|last5 (a.b.c.d.e)|k:odds,k:odds".
 Skadeliste (valgfri): én linje pr. spiller "Navn|status|Hold" (status out/doubtful/questionable). De får ingen spil.
@@ -42,13 +42,14 @@ def game_lines(path, year, inj_team):
         for kind, ((s1, o1), (s2, o2)) in sides.items():
             q1, q2 = 1 / o1, 1 / o2
             for sel, o, p, so, oo in ((s1, o1, q1 / (q1 + q2), s2, o2), (s2, o2, q2 / (q1 + q2), s1, o1)):
-                if not (p >= 0.60 and 1.15 <= o <= 2.20): continue
+                mk, lk = keep(p, o)
+                if not (mk or lk): continue
                 bot, mkt, bname = GL[kind]
                 why = (f"bet365 giver {sel} til {o:.2f} og {so} til {oo:.2f}. Uden bet365's avance svarer det til {100 * p:.0f} % for {sel}. "
                        f"Kamplinjer i NBA er meget præcist prissat, så {bname} bruger bet365's egen chance i stedet for at gætte bedre end markedet. "
                        + (f"Skader: {inj}." if inj else ''))
                 pid = re.sub(r'[^a-z0-9]+', '-', f'{usd}-nba-{away}-{home}-{kind}-{sel}'.lower())
-                picks.append(dict(base, id=pid, bot=bot, mkt=mkt, sel=sel, odds=o, prob=round(100 * p, 1), model=round(100 * p, 1), why=why))
+                picks.append(dict(base, id=pid, bot=bot, mkt=mkt, sel=sel, odds=o, prob=round(100 * p, 1), model=round(100 * p, 1), why=why, _main=mk))
     return picks
 
 
@@ -84,13 +85,20 @@ def alt_lines(path, kind, year, inj_team):
                 sides = ((f'{n1} {ln} point', o, f'{n2} {ln} point', d2[ln]), (f'{n2} {ln} point', d2[ln], f'{n1} {ln} point', o))
             for sel, oo, osel, ooo in sides:
                 q1, q2 = 1 / oo, 1 / ooo; p = q1 / (q1 + q2)
-                if not (p >= 0.60 and 1.15 <= oo <= 2.20): continue
+                mk, lk = keep(p, oo)
+                if not (mk or lk): continue
                 why = (f"bet365 giver {sel} til {oo:.2f} og {osel} til {ooo:.2f}. Uden bet365's avance svarer det til {100 * p:.0f} % for {sel}. "
                        f"Alternative linjer er prissat ud fra samme kampmarked, så {bname} bruger bet365's egen chance i stedet for at gætte bedre end markedet. "
                        + (f"Skader: {inj}." if inj else ''))
                 pid = re.sub(r'[^a-z0-9]+', '-', (f'{usd}-nba-{a}-{h}-alt{kind}-' + sel.replace('+', 'plus').replace('-', 'minus')).lower())
-                picks.append(dict(base, id=pid, bot=bot, mkt=mkt, sel=sel, odds=oo, prob=round(100 * p, 1), model=round(100 * p, 1), why=why))
+                picks.append(dict(base, id=pid, bot=bot, mkt=mkt, sel=sel, odds=oo, prob=round(100 * p, 1), model=round(100 * p, 1), why=why, _main=mk))
     return picks
+
+
+LINES = False   # --lines: gem også ALLE læste linjer (odds 1,15-3,50, chance mindst 10 %) til Lucky Lotte (Frederik 25/12)
+def keep(p, o):
+    """(hovedliste, linjefil): hovedlisten er de sikre spil (mindst 60 %, odds 1,15-2,20); linjefilen tager alt, siden kan bruge."""
+    return (p >= 0.60 and 1.15 <= o <= 2.20), (LINES and p >= 0.10 and 1.15 <= o <= 3.50)
 
 
 W_MODEL = 0.5   # chance = halvt model, halvt bet365 (uden avance), indtil NBA-bottene har vist sig live
@@ -144,7 +152,9 @@ def role_txt(s5, p0, p1):
 
 
 def main(argv):
+    global LINES
     src, b365 = argv[0], argv[1]
+    LINES = '--lines' in argv
     inj = argv[argv.index('--injuries') + 1] if '--injuries' in argv else None
     out = argv[argv.index('--write') + 1] if '--write' in argv else None
     year = int(argv[argv.index('--year') + 1]) if '--year' in argv else dt.date.today().year
@@ -254,7 +264,8 @@ def main(argv):
             if 'cal' in prm: pm = float(M.calibrate([pm], [f.start_l5], prm['cal'])[0])
             pmk = 1 / (l['odds'] * MARGIN)
             prob = W_MODEL * pm + (1 - W_MODEL) * pmk
-            if not (prob >= 0.60 and 1.15 <= l['odds'] <= 2.20): continue
+            mk, lk = keep(prob, l['odds'])
+            if not (mk or lk): continue
             st = l['stat']; base = M.COMBOS.get(st, [st])
             gp = int(f.gp); avg = sum(f[f'{b}_cum'] for b in base) / max(gp, 1); mpg = f.min_cum / max(gp, 1)
             l10 = sum(f[f'{b}_l10'] for b in base) / max(f.gp_l10, 1) if f.gp_l10 == f.gp_l10 else avg
@@ -279,10 +290,10 @@ def main(argv):
             pid = re.sub(r'[^a-z0-9]+', '-', f"{mt['date']}-nba-{mt['away']}-{mt['home']}-{l['file']}-{l['name']}-{l['k']}".lower())
             picks.append(dict(id=pid, date=mt['date'], league='NBA', match=mt['match'], time=mt['time'], night=mt['night'], ts=mt['ts'],
                               bot=l['bot'], mkt=l['mkt'], sel=f"{l['name']} {l['k']}+ {word}", odds=l['odds'], prob=round(100 * prob, 1),
-                              model=round(100 * pm, 1), conf='Mellem', status='open', pick=False, value=False, why=why, nopick=unexplained))
+                              model=round(100 * pm, 1), conf='Mellem', status='open', pick=False, value=False, why=why, nopick=unexplained, _main=mk))
     # pick (Chef-Bent for NBA): det sikreste spil pr. kamp med odds 1,20-1,60, mindst 70 % og fair pris
     for m in {p['match'] for p in picks}:
-        c = [p for p in picks if p['match'] == m and 1.2 <= p['odds'] <= 1.6 and p['prob'] >= 70 and p['prob'] / 100 * p['odds'] >= 0.99 and not p['nopick']]
+        c = [p for p in picks if p['match'] == m and 1.2 <= p['odds'] <= 1.6 and p['prob'] >= 70 and p['prob'] / 100 * p['odds'] >= 0.99 and not p['nopick'] and p['_main']]
         if c: max(c, key=lambda p: p['prob'])['pick'] = True
     for p in picks: p.pop('nopick', None)
     if missmin: print('  nye fravær (min):', {k: round(v) for k, v in missmin.items()})
@@ -291,7 +302,9 @@ def main(argv):
 
 
 if __name__ == '__main__':
-    P = main(sys.argv[1:])
+    ALL = main(sys.argv[1:])
+    P = [dict(p) for p in ALL if p.get('_main')]
+    for p in P: p.pop('_main', None)
     print(len(P), 'spil')
     for p in sorted(P, key=lambda x: -x['prob'])[:25]:
         print(f"{p['prob']:5.1f} (model {p['model']:5.1f}) {p['odds']:.2f} edge {100*(p['prob']/100*p['odds']-1):+5.1f}% | {p['match']} | {p['sel']}{'  <- PICK' if p['pick'] else ''}")
@@ -306,3 +319,14 @@ if __name__ == '__main__':
         new = [x for x in old if not (x.get('league') == 'NBA' and (x['date'], x['match']) in redo and x.get('status') == 'open')] + P
         json.dump(new, open(fpath, 'w'), ensure_ascii=False, indent=0)
         print('skrev', len(P), 'NBA-spil til', fpath)
+    if '--lines' in sys.argv:
+        # alle læste linjer (også under 60 % og op til odds 3,50) til Lucky Lotte; én fil pr. NBA-dato, afregnes af settle.py
+        lpath = sys.argv[sys.argv.index('--lines') + 1]
+        L = [dict(p) for p in ALL]
+        for p in L: p.pop('_main', None); p.update(book='bet365', pick=False, value=False)
+        old = json.load(open(lpath)) if os.path.exists(lpath) else []
+        redo = {(p['date'], p['match']) for p in L}
+        new = [x for x in old if not ((x['date'], x['match']) in redo and x.get('status') == 'open')] + L
+        os.makedirs(os.path.dirname(lpath) or '.', exist_ok=True)
+        json.dump(new, open(lpath, 'w'), ensure_ascii=False, indent=0)
+        print('skrev', len(L), 'linjer til', lpath)

@@ -90,6 +90,7 @@ function compute(all,date,lines){
 
   // ---- Frederik 25/12 00:11: flere kuponer. Gælder fra 25/12; tidligere dage beholder de kuponer, siden viste dengang. ----
   const NEWK=date>='2026-12-25';
+  if(NEWK)big.length=0;  // Frederik 25/12 15:14: "stor sikkerhed skal byttes ud med en lucky lotte kupon"
   const legOK=p=>p.status!='void'&&!/^Starter ikke/.test(p.warn||'')&&p.odds>=1.15&&p.prob>0;
   // Højst ét spil pr. kamp (bet365 tillader ikke to spil fra samme kamp på en almindelig kupon). Vælger de spil, der giver størst
   // samlet chance (chancerne ganget), med samlet odds mellem lo og hi og nmin-nmax spil. Dynamisk programmering over kampene.
@@ -119,7 +120,7 @@ function compute(all,date,lines){
   // aftenkørslen har læst (data/lines/{dato}.json), så der er spil med højere odds at vælge imellem.
   let lucky=[];
   if(NEWK){const seen=new Set(today.map(p=>p.match+'|'+p.sel));
-    const L=(lines||[]).filter(x=>x&&x.match&&x.sel&&x.odds&&x.prob&&!seen.has(x.match+'|'+x.sel)).map((x,i)=>Object.assign({},x,{id:'line-'+date+'-'+i,date,league:x.league||'',status:x.y===1?'won':x.y===0?'lost':'open',
+    const L=(lines||[]).filter(x=>x&&x.match&&x.sel&&x.odds&&x.prob&&!seen.has(x.match+'|'+x.sel)).map((x,i)=>Object.assign({},x,{id:x.id||'line-'+date+'-'+i,date,league:x.league||'',status:x.status&&x.status!='open'?x.status:x.y===1?'won':x.y===0?'lost':'open',
       why:x.why||`${(BOTS[x.bot]||BOTS.chef)[0]} giver ${Math.round(x.prob)} % for dette spil, og bet365 giver odds ${dk(x.odds)}.`}));
     lucky=accaDP([...today,...L].filter(p=>legOK(p)&&LG.includes(p.league||LG[0])),200,300,2,15)}
   // Kamp-kuponer (Frederik 25/12): til dagens største kampe, så man kan se én kamp og følge med. Samlet ca. 3+, spil fra samme kamp,
@@ -172,7 +173,8 @@ async function load(){
   // Frederik 22/12: siden starter altid på i dag (fodbold og NBA); andre dage vælges i dagvælgeren
   const date=q&&/^\d{4}-\d{2}-\d{2}$/.test(q)&&q<=T?q:T;  // ingen dage frem i tiden
   // Lucky Lotte kan også bruge alle de linjer, aftenkørslen har læst for dagen (data/lines/{dato}.json, fodbold fra 25/12)
-  const lines=await fetch(base+'data/lines/'+date+'.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).catch(()=>[]);
+  // NBA har sin egen linjefil (data/lines/nba-{dato}.json, fra 25/12), som NBA-kørslen skriver med build_picks --lines
+  const lines=await fetch(base+'data/lines/'+(SPORT=='nba'?'nba-':'')+date+'.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).catch(()=>[]);
   const days=dates.map(d=>compute(all,d,d==date?lines:null));
   const cur=days.find(d=>d.date==date)||compute(all,date,lines);
   const past=days.filter(d=>d.date<date||d.today.every(settled));

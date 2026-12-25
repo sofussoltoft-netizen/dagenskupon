@@ -2,6 +2,7 @@
 1) python3 -I tools/nba/settle.py --query data/picks.json      -> skriver linjen 'window.KQ=...;' til sofascore_box.js
 2) kør 'window.KQ=...;' + tools/nba/sofascore_box.js i en Sofascore-fane, gem localStorage.kkBox som box.txt (én linje pr. post)
 3) python3 -I tools/nba/settle.py data/picks.json box.txt       -> sætter status won/lost/void og 'actual'
+   Linjefilerne til Lucky Lotte (data/lines/nba-<dato>.json) tages med ved at nævne dem efter picks.json i både 1) og 3).
 Spillerspil er void, hvis spilleren ikke var på banen (bet365's regel). Kamplinjer tæller forlænget spilletid med.
 """
 import sys, json, re, time, unicodedata
@@ -28,8 +29,8 @@ def player_of(p):
     return (m.group(1), int(m.group(2))) if m and p['mkt'] in STAT else (None, None)
 
 
-def query(path):
-    P = json.load(open(path)); now = time.time() * 1000; q = {}
+def query(*paths):
+    P = [x for path in paths for x in json.load(open(path))]; now = time.time() * 1000; q = {}
     for p in P:
         if not due(p, now): continue
         a, h = p['match'].split(' @ ')
@@ -75,5 +76,7 @@ def settle(path, box):
 
 
 if __name__ == '__main__':
-    if sys.argv[1] == '--query': print(query(sys.argv[2]))
-    else: settle(sys.argv[1], sys.argv[2])
+    # flere filer: settle.py --query data/picks.json data/lines/nba-<dato>.json ... og settle.py data/picks.json [linjefiler ...] box.txt
+    if sys.argv[1] == '--query': print(query(*sys.argv[2:]))
+    else:
+        for f in sys.argv[1:-1]: settle(f, sys.argv[-1])
