@@ -46,6 +46,12 @@ function compute(all,date,lines){
   // Fra 25/12 (fodbold og NBA): de 3 spil med højest chance, højst ét pr. kamp (så de kan ligge på samme kupon), uden longshot-/værdispil,
   // annullerede spil, spillere der ikke starter og spil der afhænger af en tvivlsom spiller. Ved lige chance vælges den højeste odds.
   const HC=date>='2026-12-25';
+  // Frederik 26/12 00:16-00:18 (fodbold, fra 26/12): "Er ikke så vild med du næsten kun bruger hjørnespark på fodbold kuponerne" og
+  // "Det skal være mere blandet hvis du kan dog skal du ikke gå på kompromi med sikkerheden ihverfald ikke i dagens sikreste".
+  // Dagens 3 sikreste er uændret de højeste chancer. Tryg og Balance tager en udgave med højst MCAP spil fra samme marked (samme bot),
+  // når den har mindst MIXTOL af den sikreste kupons samlede chance; ellers beholdes den sikreste.
+  const MCAP=SPORT!='nba'&&date>='2026-12-26'?2:0,MIXTOL=0.97;
+  const capOK=(l,p,cap)=>!cap||l.filter(x=>x.bot==p.bot).length<cap;
   if(HC){top=[];const ok=p=>p.bot!='longshot'&&!p.value&&!p.doubt&&!p.lowmin&&p.status!='void'&&!/^Starter ikke/.test(p.warn||'')&&p.odds>=1.15;
     for(const p of today.filter(ok).sort((a,b)=>b.prob-a.prob||b.odds-a.odds)){if(top.length>=3)break;if(!sameMatch(top,p))top.push(p)}}
   const mix=[];for(const p of today.filter(p=>p.prob>=65&&p.odds>=1.2&&p.odds<=2.2&&edge(p)>=-0.01&&!top.some(t=>t.id==p.id)&&!sameMatch(top,p)).sort((a,b)=>safeRank(b)-safeRank(a))){if(mix.length>=6)break;if(!sameMatch(mix,p))mix.push(p)}
@@ -55,23 +61,24 @@ function compute(all,date,lines){
   // Fra 24/12: spillene skal være en bots udvalgte spil for kampen (pick, mindst 72 %) eller have mindst 78 % (NBA: botten selv mindst 80 %),
   // odds 1,15-1,40 (udvalgte op til 1,60), højst ét spil pr. kamp. Af dem vælges de 2-4 spil med størst samlet chance og samlet odds 1,70-2,00
   // (ellers 1,60-2,10). Findes ingen, bruges den gamle regel. Tidligere dage beholder den kupon, siden viste dengang.
-  const strictK1=()=>{
+  const strictK1=(cap)=>{
     const okB=p=>p.bot!='longshot'&&!p.doubt&&!p.lowmin&&!p.value&&p.status!='void'&&!/^Starter ikke/.test(p.warn||'');
     const sure=p=>p.prob>=78&&p.odds<=1.4&&(p.model==null?SPORT!='nba':p.model>=80);
     const c0=today.filter(p=>okB(p)&&p.odds>=1.15&&((p.pick&&!p.fill&&p.prob>=72&&p.odds<=1.6)||sure(p)));
-    const by={};for(const p of c0)(by[p.match]=by[p.match]||[]).push(p);
+    const by={};for(const p of c0){const k=p.match+(cap?'|'+p.bot:'');(by[k]=by[k]||[]).push(p)}
     const c=[];for(const l of Object.values(by)){let b=-1;for(const p of l.sort((a,b)=>b.odds-a.odds||b.prob-a.prob))if(p.prob>b){c.push(p);b=p.prob}}
     c.sort((a,b)=>b.prob-a.prob);
     for(const [lo,hi] of [[1.7,2.0],[1.6,2.1]]){
       let best=null;const l=[];
       const rec=(i,o,ch)=>{if(l.length>=2&&o>=lo-1e-9&&o<=hi+1e-9&&(!best||ch>best.ch+1e-9||(Math.abs(ch-best.ch)<=1e-9&&o>best.o)))best={l:l.slice(),o,ch};
-        if(l.length>=4||o>=lo-1e-9)return;for(let j=i;j<c.length;j++){const p=c[j];if(sameMatch(l,p))continue;l.push(p);rec(j+1,o*p.odds,ch*p.prob/100);l.pop()}};
+        if(l.length>=4||o>=lo-1e-9)return;for(let j=i;j<c.length;j++){const p=c[j];if(sameMatch(l,p)||!capOK(l,p,cap))continue;l.push(p);rec(j+1,o*p.odds,ch*p.prob/100);l.pop()}};
       rec(0,1,1);if(best)return best.l;
     }
     return null};
   // Frederik 25/12 22:10: "så gå tilbage til den gamle. den virkede bedre": Tryg bruger igen reglen fra 24/12 10:30 (samlet odds ca. 1,70-2,00)
   // på alle dage. De 3 sikreste er stadig de 3 spil med højest chance (HC ovenfor), så Tryg er ikke længere bare de 3 lagt sammen.
-  const k1=(date>='2026-12-24'&&strictK1())||add([],safeP,1.8);
+  const mixPick=(a,b)=>a&&b&&b.length&&kProb(b)>=MIXTOL*kProb(a)?b:a;
+  const k1=(date>='2026-12-24'&&(MCAP?mixPick(strictK1(0),strictK1(MCAP)):strictK1(0)))||add([],safeP,1.8);
   let k2=add(add([],safeP.slice(0,1)),[...mix,...safeP.slice(1)],2.5);
   if(k1.length==k2.length&&k1.every(p=>k2.includes(p)))k2=[];
   // stor sikker kupon: de sikreste spil fra alle kampe, ingen vinduer (højst ét spil pr. hold pr. marked)
@@ -104,28 +111,35 @@ function compute(all,date,lines){
   const legOK=p=>p.status!='void'&&!/^Starter ikke/.test(p.warn||'')&&p.odds>=1.15&&p.prob>0;
   // Højst ét spil pr. kamp (bet365 tillader ikke to spil fra samme kamp på en almindelig kupon). Vælger de spil, der giver størst
   // samlet chance (chancerne ganget), med samlet odds mellem lo og hi og nmin-nmax spil. Dynamisk programmering over kampene.
-  const accaDP=(cands,lo,hi,nmin,nmax)=>{
-    const by={};for(const p of cands)(by[p.match]=by[p.match]||[]).push(p);
-    // pr. kamp kun spil, hvor intet andet spil har både højere odds og højere chance
-    // (højst 10 pr. kamp, jævnt fordelt på odds, så siden ikke bliver langsom på NBA-dage med 1.000+ spil)
-    const thin=f=>f.length<=10?f:Array.from({length:10},(_,i)=>f[Math.round(i*(f.length-1)/9)]);
-    const G=Object.values(by).map(l=>{l.sort((a,b)=>b.odds-a.odds||b.prob-a.prob);const f=[];let mp=-1;for(const p of l)if(p.prob>mp){f.push(p);mp=p.prob}return thin(f)});
-    nmax=Math.min(nmax,G.length);if(nmax<nmin)return[];
-    const R=0.004,B=Math.floor(Math.log(hi)/R)+2,NEG=-1e18;let dp=new Float64Array((nmax+1)*B).fill(NEG);dp[0]=0;const back=[];
-    for(const g of G){const nd=dp.slice(),bk=new Int16Array((nmax+1)*B);const lb=g.map(p=>Math.round(Math.log(p.odds)/R)),lp=g.map(p=>Math.log(p.prob/100));
-      for(let n=0;n<nmax;n++)for(let b=0;b<B;b++){const v=dp[n*B+b];if(v<=NEG/2)continue;
-        for(let i=0;i<g.length;i++){const b2=b+lb[i];if(b2>=B)continue;const w=v+lp[i],k=(n+1)*B+b2;if(w>nd[k]){nd[k]=w;bk[k]=i+1}}}
-      back.push(bk);dp=nd}
-    const fin=[],b0=Math.max(0,Math.ceil(Math.log(lo)/R)-3);
-    for(let n=nmin;n<=nmax;n++)for(let b=b0;b<B;b++){const v=dp[n*B+b];if(v>NEG/2)fin.push([v,n,b])}
-    fin.sort((x,y)=>y[0]-x[0]);
-    for(const [,n0,bb0] of fin.slice(0,200)){let n=n0,b=bb0;const l=[];
-      for(let gi=G.length-1;gi>=0;gi--){const i=back[gi][n*B+b];if(i){const p=G[gi][i-1];l.push(p);n--;b-=Math.round(Math.log(p.odds)/R)}}
-      const o=kOdds(l);if(o>=lo-1e-9&&o<=hi+1e-9)return l.reverse()}
-    return[]};
+  const accaDP=(cands,lo,hi,nmin,nmax,cap)=>{
+    const run=trk=>{
+      const by={};for(const p of cands)(by[p.match]=by[p.match]||[]).push(p);
+      // pr. kamp kun spil, hvor intet andet spil har både højere odds og højere chance (med markedsloft: hver for sig for det sporede marked og resten)
+      // (højst 10 pr. kamp, jævnt fordelt på odds, så siden ikke bliver langsom på NBA-dage med 1.000+ spil)
+      const thin=f=>f.length<=10?f:Array.from({length:10},(_,i)=>f[Math.round(i*(f.length-1)/9)]);
+      const front=l=>{l.sort((a,b)=>b.odds-a.odds||b.prob-a.prob);const f=[];let mp=-1;for(const p of l)if(p.prob>mp){f.push(p);mp=p.prob}return thin(f)};
+      const G=Object.values(by).map(l=>trk?[...front(l.filter(p=>p.bot==trk)),...front(l.filter(p=>p.bot!=trk))]:front(l));
+      const nx=Math.min(nmax,G.length);if(nx<nmin)return[];
+      const C=trk?cap+1:1,R=0.004,B=Math.floor(Math.log(hi)/R)+2,NEG=-1e18,S=C*B;let dp=new Float64Array((nx+1)*S).fill(NEG);dp[0]=0;const back=[];
+      for(const g of G){const nd=dp.slice(),bk=new Int16Array((nx+1)*S);const lb=g.map(p=>Math.round(Math.log(p.odds)/R)),lp=g.map(p=>Math.log(p.prob/100)),tc=g.map(p=>trk&&p.bot==trk?1:0);
+        for(let n=0;n<nx;n++)for(let c=0;c<C;c++)for(let b=0;b<B;b++){const v=dp[n*S+c*B+b];if(v<=NEG/2)continue;
+          for(let i=0;i<g.length;i++){const b2=b+lb[i],c2=c+tc[i];if(b2>=B||c2>=C)continue;const w=v+lp[i],k=(n+1)*S+c2*B+b2;if(w>nd[k]){nd[k]=w;bk[k]=i+1}}}
+        back.push(bk);dp=nd}
+      const fin=[],b0=Math.max(0,Math.ceil(Math.log(lo)/R)-3);
+      for(let n=nmin;n<=nx;n++)for(let c=0;c<C;c++)for(let b=b0;b<B;b++){const v=dp[n*S+c*B+b];if(v>NEG/2)fin.push([v,n,c,b])}
+      fin.sort((x,y)=>y[0]-x[0]);
+      for(const [,n0,c0,bb0] of fin.slice(0,200)){let n=n0,c=c0,b=bb0;const l=[];
+        for(let gi=G.length-1;gi>=0;gi--){const i=back[gi][n*S+c*B+b];if(i){const p=G[gi][i-1];l.push(p);n--;if(trk&&p.bot==trk)c--;b-=Math.round(Math.log(p.odds)/R)}}
+        const o=kOdds(l);if(o>=lo-1e-9&&o<=hi+1e-9)return l.reverse()}
+      return[]};
+    // cap: højst cap spil fra samme marked (bot). Bryder den sikreste kupon loftet, regnes den om med et ekstra tal for det marked.
+    const over=l=>{const n={};for(const p of l)n[p.bot]=(n[p.bot]||0)+1;return Object.keys(n).find(k=>n[k]>cap)};
+    let l=run(null);if(!cap)return l;
+    const bad=over(l);if(!bad)return l;l=run(bad);return over(l)?[]:l};
   // Balance (Frederik 25/12): ca. 3 spil, samlet odds 3,50-4,00, så sikker som muligt
   let bal=[];
-  if(NEWK){const c=today.filter(p=>legOK(p)&&p.bot!='longshot'&&!p.doubt&&!p.lowmin);bal=accaDP(c,3.5,4.0,3,4);if(!bal.length)bal=accaDP(c,3.5,4.0,2,5)}
+  if(NEWK){const c=today.filter(p=>legOK(p)&&p.bot!='longshot'&&!p.doubt&&!p.lowmin);bal=accaDP(c,3.5,4.0,3,4);if(!bal.length)bal=accaDP(c,3.5,4.0,2,5);
+    if(MCAP&&bal.length){let mb=accaDP(c,3.5,4.0,3,4,MCAP);if(!mb.length)mb=accaDP(c,3.5,4.0,2,5,MCAP);bal=mixPick(bal,mb)}}
   // Lucky Lotte (Frederik 25/12): samlet odds 200+, "men stadig så sikker som muligt ift til oddset". Bruger også alle de linjer,
   // aftenkørslen har læst (data/lines/{dato}.json), så der er spil med højere odds at vælge imellem.
   let lucky=[];
