@@ -146,7 +146,13 @@ function compute(all,date,lines){
   if(NEWK){const seen=new Set(today.map(p=>p.match+'|'+p.sel));
     const L=(lines||[]).filter(x=>x&&x.match&&x.sel&&x.odds&&x.prob&&!seen.has(x.match+'|'+x.sel)).map((x,i)=>Object.assign({},x,{id:x.id||'line-'+date+'-'+i,date,league:x.league||'',status:x.status&&x.status!='open'?x.status:x.y===1?'won':x.y===0?'lost':'open',
       why:x.why||`${(BOTS[x.bot]||BOTS.chef)[0]} giver ${Math.round(x.prob)} % for dette spil, og bet365 giver odds ${dk(x.odds)}.`}));
-    lucky=accaDP([...today,...L].filter(p=>legOK(p)&&LG.includes(p.league||LG[0])),200,300,2,15)}
+    const LC=[...today,...L].filter(p=>legOK(p)&&LG.includes(p.league||LG[0]));
+    // Frederik 26/12 08:57: "det skal hellere være flere sikre spil" (kuponen var 3 kortspil til 4,50-8,00). Fra 26/12 nås 200+ med
+    // så korte odds pr. spil som muligt: det længste spil skal være så kort som muligt (loftet hæves trinvis, til 200-300 kan nås),
+    // og blandt dem vælges den største samlede chance. Ingen spil med doubt og ingen Lucky Lotte-singler.
+    if(date>='2026-12-26'){const C2=LC.filter(p=>!p.doubt&&p.bot!='longshot');
+      for(const cap of [1.5,1.6,1.7,1.8,1.9,2,2.1,2.2,2.35,2.5,2.65,2.8,3,3.25,3.5,4,5,99]){lucky=accaDP(C2.filter(p=>p.odds<=cap),200,300,2,15);if(lucky.length)break}}
+    else lucky=accaDP(LC,200,300,2,15)}
   // Kamp-kuponer (Frederik 25/12): til dagens største kampe, så man kan se én kamp og følge med. Samlet ca. 3+, spil fra samme kamp,
   // som bygges under "Byg væddemål". Ingen spil der går imod hinanden. Fodbold: højst ét spil pr. marked (bot), NBA: højst to pr. bot og
   // aldrig samme spiller to gange. NBA's Byg væddemål har kun point, rebounds, assists, 3'ere og kamp-/holdspil (tjekket 24/12).

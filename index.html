@@ -133,7 +133,7 @@ footer{margin-top:30px;padding:20px 16px 34px;background:#0a4f31;color:#cdeedb;f
  <section class="sec" id="botSec"><details class="card bt" id="bots"></details></section>
 </div>
 <footer><div class="in"><p><b>18+ · Spil ansvarligt.</b> Vi giver statistik og vurderinger, ikke garantier for gevinst.</p><p>Brug for hjælp? Ring til StopSpillet på 70 22 28 25 (gratis og anonymt), eller luk dig ude af alt spil i <a href="https://www.spillemyndigheden.dk/rofus">ROFUS</a>.</p></div></footer>
-<!-- Skift ?v= hver gang designs/core.js ændres, så browsere ikke bruger en gammel kopi --><script src="designs/core.js?v=20261226-1"></script>
+<!-- Skift ?v= hver gang designs/core.js ændres, så browsere ikke bruger en gammel kopi --><script src="designs/core.js?v=20261226-2"></script>
 <script>
 [...document.querySelectorAll('#sport a')].forEach(a=>{if(a.dataset.s==KK.SPORT){a.classList.add('on');a.setAttribute('aria-current','page')}});
 KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);const nba=d.sport=='nba';
@@ -170,7 +170,7 @@ const NEWK=d.date>='2026-12-25';
 const K=[['Tryg','Kun dagens allersikreste spil, samlet odds ca. 1,70-2,00. Lav gevinst, men den største chance for at gå hjem.',d.k1],
  ['Balance',NEWK?'Ca. 3 spil med samlet odds 3,50-4,00, valgt så kuponen har den størst mulige chance for at gå hjem.':'Det sikreste spil plus de sikre spil, der betaler bedst.',d.k2],
  ['Stor sikker','Op til 8 af dagens sikreste spil fra alle bots, uden spillene fra den trygge kupon. Ingen modstridende spil.',d.big],
- ['Lucky Lotte','Den lange: samlet odds over 200, med de spil der giver den størst mulige chance for så høj en odds. Chancen er lille, så spil kun for sjov og med et lille beløb.',d.lucky]].filter(k=>k[2].length);let cur=0;
+ ['Lucky Lotte','Den lange: samlet odds over 200, bygget af så mange og så sikre spil som muligt, så hvert spil har så kort en odds som muligt. Chancen er stadig lille, så spil kun for sjov og med et lille beløb.',d.lucky]].filter(k=>k[2].length);let cur=0;
 // chance som tekst: små chancer med decimaler (Lucky Lotte)
 const kpct=l=>{const v=KK.kProb(l)*100;return v>=10?Math.round(v)+'':v>=1?dk(v,1):dk(v,2)};
 const drawK=()=>{if(!K.length){$('kupBox').innerHTML='<h2>Dagens kuponer</h2><p class="empty">Ingen kuponer i dag.</p>';return}
