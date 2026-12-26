@@ -168,10 +168,39 @@ function compute(all,date,lines){
   const agM=(a,b)=>a.sd&&b.sd?(a.si!=b.si||a.si=='*'):a.f==b.f&&a.d&&b.d&&a.d!=b.d&&(a.sj==''||b.sj==''||a.sj==b.sj);
   const clash=(l,p)=>{const q=mt(p);let nb=0;for(const x of l){const m=mt(x);if(x.id==p.id||m.k==q.k||agM(m,q)||(m.sd&&q.sd)||(m.sj&&m.sj==q.sj))return true;if(m.b==q.b)nb++}
     return nb>=(SPORT=='nba'?2:1)};
+  // Frederik 26/12 12:28: "villa leeds giver kun 2.10 i byg væddemål" (siden viste ca. 2,55). bet365 prissætter spil fra samme kamp samlet:
+  // hænger spillene sammen (holder Villa mindst uafgjort, scorer de næsten altid), bliver prisen lavere og chancen højere end spillene
+  // ganget sammen. Fra 26/12 (fodbold) regnes det med: hvor ofte spillene gik hjem SAMMEN i 17.111 kampe (football-data 2021-27, 10 ligaer:
+  // mål, hjørnespark, skud på mål og kort, data/corr_hist.txt) i forhold til hver for sig. Samlet chance = chancerne ganget x den faktor,
+  // anslået bet365-pris = odds ganget / samme faktor. Spillerspil (skud på mål/kort for én spiller) findes ikke i data og regnes som uafhængige.
+  const COR=date>='2026-12-26'&&SPORT!='nba'&&HIST;
+  const hv=(v,i)=>{const H=HIST;switch(v){case'tg':return H.hg[i]+H.ag[i];case'gd':return H.hg[i]-H.ag[i];case'bt':return Math.min(H.hg[i],H.ag[i]);
+    case'tc':return H.hc[i]+H.ac[i];case'ts':return H.hs[i]+H.as[i];case'tk':return H.hk[i]+H.ak[i];case'bk':return Math.min(H.hk[i],H.ak[i]);case'ad':return Math.abs(H.hg[i]-H.ag[i]);default:return H[v][i]}};
+  const legEv=p=>{const s=p.sel,[Hn,An]=(p.match||'').split(' – '),ti=t=>t==Hn?0:t==An?1:-1;let m;const BIG=99;
+    if((m=s.match(/^(.+) vinder$/))&&ti(m[1])>=0)return ti(m[1])?{v:'gd',lo:-BIG,hi:-1}:{v:'gd',lo:1,hi:BIG};
+    if(((m=s.match(/^(.+) eller uafgjort$/))||(m=s.match(/^Uafgjort eller (.+)$/)))&&ti(m[1])>=0)return ti(m[1])?{v:'gd',lo:-BIG,hi:0}:{v:'gd',lo:0,hi:BIG};
+    if(s=='Uafgjort')return{v:'gd',lo:0,hi:0};if(s==Hn+' eller '+An||s==An+' eller '+Hn)return{v:'ad',lo:1,hi:BIG};
+    if(s=='Begge hold scorer: ja')return{v:'bt',lo:1,hi:BIG};if(s=='Begge hold scorer: nej')return{v:'bt',lo:0,hi:0};
+    if(s=='Begge hold får et kort: ja')return{v:'bk',lo:1,hi:BIG};if(s=='Begge hold får et kort: nej')return{v:'bk',lo:0,hi:0};
+    const ou=(o,n)=>o.toLowerCase()=='over'?{lo:n+1,hi:BIG}:{lo:0,hi:n};
+    if((m=s.match(/^(Over|Under) (\d+),5 (mål|hjørnespark i kampen|kort|skud på mål i kampen)$/)))return{v:{'mål':'tg','hjørnespark i kampen':'tc','kort':'tk','skud på mål i kampen':'ts'}[m[3]],...ou(m[1],+m[2])};
+    if((m=s.match(/^(.+) (over|under) (\d+),5 (mål|hjørnespark|kort|skud på mål)$/))&&ti(m[1])>=0)
+      return{v:{'mål':['hg','ag'],'hjørnespark':['hc','ac'],'kort':['hk','ak'],'skud på mål':['hs','as']}[m[4]][ti(m[1])],...ou(m[2],+m[3])};
+    return null};
+  const BSC=new Map(),bits=p=>{if(BSC.has(p))return BSC.get(p);const e=COR?legEv(p):null;let r=null;
+    if(e){const n=HIST.n,w=new Uint32Array((n+31)>>5);let k=0;for(let i=0;i<n;i++){const x=hv(e.v,i);if(x>=e.lo&&x<=e.hi){w[i>>5]|=1<<(i&31);k++}}if(k>=50)r={w,k}}
+    BSC.set(p,r);return r};
+  const pc=x=>{x-=(x>>>1)&0x55555555;x=(x&0x33333333)+((x>>>2)&0x33333333);return(((x+(x>>>4))&0x0F0F0F0F)*0x01010101)>>>24};
   const bestIn=(c,mn,mx,lo,hi)=>{let b=null;const l=[];
-    const rec=(i,o,ch)=>{if(l.length>=mn&&o>=lo-1e-9&&o<=hi+1e-9&&(!b||ch>b.ch+1e-9||(Math.abs(ch-b.ch)<=1e-9&&o>b.o)))b={l:l.slice(),o,ch};
-      if(l.length>=mx||o>hi||(b&&ch<=b.ch))return;for(let j=i;j<c.length;j++){const p=c[j];if(clash(l,p))continue;l.push(p);rec(j+1,o*p.odds,ch*p.prob/100);l.pop()}};
-    rec(0,1,1);return b?b.l:[]};
+    // uden COR: chancer og odds ganges som før. Med COR: hvert nyt spil giver chance x (andel af historiske kampe, hvor det også gik hjem,
+    // blandt dem hvor de tidligere spil gik hjem) / (andel hvor det gik hjem i alt); odds ganges med spillets odds x chance / den faktor.
+    const rec=(i,o,ch,w,k)=>{if(l.length>=mn&&o>=lo-1e-9&&o<=hi+1e-9&&(!b||ch>b.ch+1e-9||(Math.abs(ch-b.ch)<=1e-9&&o>b.o)))b={l:l.slice(),o,ch};
+      if(l.length>=mx||o>hi*(COR?1.4:1)||(b&&ch<=b.ch))return;
+      for(let j=i;j<c.length;j++){const p=c[j];if(clash(l,p))continue;const pr=p.prob/100,bt=COR?bits(p):null;let q=pr,w2=w,k2=k;
+        if(bt){if(w){w2=new Uint32Array(w.length);k2=0;for(let t=0;t<w.length;t++){const v=w[t]&bt.w[t];w2[t]=v;if(v)k2+=pc(v)}
+            q=Math.min(1,pr*(k2/k)/(bt.k/HIST.n))}else{w2=bt.w;k2=bt.k}}
+        l.push(p);rec(j+1,o*p.odds*pr/q,ch*q,w2,k2);l.pop()}};
+    rec(0,1,1,null,0);if(b){b.l.o=b.o;b.l.ch=b.ch}return b?b.l:[]};
   const BIG=SPORT=='nba'?['lakers','warriors','celtics','knicks','nuggets','thunder','cavaliers','76ers','bucks','mavericks','spurs','rockets','timberwolves','heat','suns','clippers']
     :['real madrid','barcelona','atlético','atletico','man city','manchester city','arsenal','liverpool','chelsea','man utd','manchester united','tottenham','newcastle','aston villa','bayern','dortmund','leverkusen','inter','milan','juventus','napoli','roma','psg','paris','marseille'];
   const LGW={'Champions League':6,'Premier League':5,'La Liga':4,'Serie A':3,'Bundesliga':3,'Europa League':2,'Ligue 1':2,'Conference League':1,'NBA':3};
@@ -199,8 +228,8 @@ function compute(all,date,lines){
       // når den koster under 1 point chance.
       if(FUN){const w=allB.filter(p=>/ vinder$/.test(p.sel)&&!/ eller /.test(p.sel)).sort((x,y)=>y.prob-x.prob),fav=w.length?w[0].sel.replace(/ vinder$/,''):null;
         const dog=p=>fav&&(p.sel=='Uafgjort'||(/ vinder$/.test(p.sel)&&!/ eller /.test(p.sel)&&p.sel!=fav+' vinder')||(/^Uafgjort eller /.test(p.sel)&&p.sel!='Uafgjort eller '+fav)||(/ eller uafgjort$/.test(p.sel)&&p.sel!=fav+' eller uafgjort'));
-        if(l.some(dog)){const c2=c.filter(p=>!dog(p));let l2=bestIn(c2,KN,4,KLO,4.0);if(!l2.length)l2=bestIn(c2,KN,4,KLO2,4.5);if(l2.length&&kProb(l2)>=kProb(l)-0.01)l=l2}}
-      if(l.length)kamp.push({match:k.match,league:k.league,time:k.time,ts:k.ts,legs:l,score:k.score})}
+        if(l.some(dog)){const c2=c.filter(p=>!dog(p));let l2=bestIn(c2,KN,4,KLO,4.0);if(!l2.length)l2=bestIn(c2,KN,4,KLO2,4.5);if(l2.length&&l2.ch>=l.ch-0.01)l=l2}}
+      if(l.length)kamp.push({match:k.match,league:k.league,time:k.time,ts:k.ts,legs:l,score:k.score,odds:COR?l.o:kOdds(l),prob:COR?l.ch:kProb(l),cor:!!COR})}
     kamp.sort(byTime)}
   const kick=tm(today.slice().sort(byTime)[0]||{});
   const matches=[...new Set(today.map(p=>p.match))].map(m=>{const b=today.filter(p=>p.match==m).sort((a,c)=>c.prob-a.prob);return{match:m,league:b[0].league,time:b[0].time,ts:b[0].ts,bets:b}}).sort(byTime);
@@ -213,6 +242,7 @@ function compute(all,date,lines){
   return{date,today,top,mix,k1,k2,big,rest,others,andre,lucky,kamp,matches,kick,score:sc,scoreLbl,safeN:safe.length,avg};
 }
 function kStatus(l){if(!l.length)return'';if(l.some(p=>p.status=='lost'))return'lost';if(l.every(p=>p.status=='won'||p.status=='void'))return'won';return'open'}
+let HIST=null;
 function kOdds(l){return l.reduce((a,p)=>a*p.odds,1)}
 function kProb(l){return l.reduce((a,p)=>a*p.prob/100,1)}
 function record(list){const s=list.filter(settled);const w=s.filter(p=>p.status=='won').length;const u=s.reduce((a,p)=>a+(p.status=='won'?p.odds-1:-1),0);return{n:s.length,w,u,pct:s.length?Math.round(100*w/s.length):0}}
@@ -227,6 +257,10 @@ async function load(){
   const date=q&&/^\d{4}-\d{2}-\d{2}$/.test(q)&&q<=T?q:T;  // ingen dage frem i tiden
   // Lucky Lotte kan også bruge alle de linjer, aftenkørslen har læst for dagen (data/lines/{dato}.json, fodbold fra 25/12)
   // NBA har sin egen linjefil (data/lines/nba-{dato}.json, fra 25/12), som NBA-kørslen skriver med build_picks --lines
+  // historiske kampstatistikker til kamp-kuponernes samlede pris (fodbold fra 26/12, se bestIn)
+  if(SPORT!='nba'&&!HIST&&date>='2026-12-26'){const t=await fetch(base+'data/corr_hist.txt').then(r=>r.ok?r.text():'').catch(()=>'');const rows=t.split('\n').filter(x=>x.length==8);
+    if(rows.length>1000){const n=rows.length,C=[...Array(8)].map(()=>new Int8Array(n));rows.forEach((x,i)=>{for(let j=0;j<8;j++)C[j][i]=parseInt(x[j],36)});
+      HIST={n,hg:C[0],ag:C[1],hc:C[2],ac:C[3],hs:C[4],as:C[5],hk:C[6],ak:C[7]}}}
   const lines=await fetch(base+'data/lines/'+(SPORT=='nba'?'nba-':'')+date+'.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).catch(()=>[]);
   const days=dates.map(d=>compute(all,d,d==date?lines:null));
   const cur=days.find(d=>d.date==date)||compute(all,date,lines);

@@ -133,7 +133,7 @@ footer{margin-top:30px;padding:20px 16px 34px;background:#0a4f31;color:#cdeedb;f
  <section class="sec" id="botSec"><details class="card bt" id="bots"></details></section>
 </div>
 <footer><div class="in"><p><b>18+ · Spil ansvarligt.</b> Vi giver statistik og vurderinger, ikke garantier for gevinst.</p><p>Brug for hjælp? Ring til StopSpillet på 70 22 28 25 (gratis og anonymt), eller luk dig ude af alt spil i <a href="https://www.spillemyndigheden.dk/rofus">ROFUS</a>.</p></div></footer>
-<!-- Skift ?v= hver gang designs/core.js ændres, så browsere ikke bruger en gammel kopi --><script src="designs/core.js?v=20261226-7"></script>
+<!-- Skift ?v= hver gang designs/core.js ændres, så browsere ikke bruger en gammel kopi --><script src="designs/core.js?v=20261226-8"></script>
 <script>
 [...document.querySelectorAll('#sport a')].forEach(a=>{if(a.dataset.s==KK.SPORT){a.classList.add('on');a.setAttribute('aria-current','page')}});
 KK.load().then(d=>{const{esc,dk}=KK;const $=i=>document.getElementById(i);const nba=d.sport=='nba';
@@ -172,7 +172,7 @@ const K=[['Tryg','Kun dagens allersikreste spil, samlet odds ca. 1,70-2,00. Lav 
  ['Stor sikker','Op til 8 af dagens sikreste spil fra alle bots, uden spillene fra den trygge kupon. Ingen modstridende spil.',d.big],
  ['Lucky Lotte','Den lange: samlet odds over 200, bygget af så mange og så sikre spil som muligt, så hvert spil har så kort en odds som muligt. Chancen er stadig lille, så spil kun for sjov og med et lille beløb.',d.lucky]].filter(k=>k[2].length);let cur=0;
 // chance som tekst: små chancer med decimaler (Lucky Lotte)
-const kpct=l=>{const v=KK.kProb(l)*100;return v>=10?Math.round(v)+'':v>=1?dk(v,1):dk(v,2)};
+const kpct=(l,pr)=>{const v=(pr!=null?pr:KK.kProb(l))*100;return v>=10?Math.round(v)+'':v>=1?dk(v,1):dk(v,2)};
 const drawK=()=>{if(!K.length){$('kupBox').innerHTML='<h2>Dagens kuponer</h2><p class="empty">Ingen kuponer i dag.</p>';return}
  $('tabs').innerHTML=K.map((k,i)=>`<button class="${i==cur?'on':''}" data-i="${i}">${k[0]}</button>`).join('');const[,txt,l]=K[cur];const s=KK.kStatus(l);
  $('kdesc').textContent=txt;
@@ -182,10 +182,11 @@ const drawK=()=>{if(!K.length){$('kupBox').innerHTML='<h2>Dagens kuponer</h2><p 
 $('tabs').onclick=e=>{const b=e.target.closest('button');if(b){cur=+b.dataset.i;drawK()}};drawK();
 // kamp-kuponer til dagens største kampe (Frederik 25/12 00:11): spil fra én kamp, så man kan se kampen og følge med
 if(d.date>='2026-12-26'){const ks=$('kkSub');ks.innerHTML=ks.innerHTML.replace('2-4 spil fra samme kamp, samlet ca. 3 eller mere.','3-4 spil fra samme kamp, samlet ca. 2,5-4.')}
+if(d.kamp.some(k=>k.cor)){const ks=$('kkSub');ks.innerHTML=ks.innerHTML.replace('bet365 sætter selv prisen, og den er tit lidt lavere end vores, fordi spil fra samme kamp hænger sammen.','Odds og chance er regnet med, at spil fra samme kamp hænger sammen (målt på 17.111 kampe), ligesom bet365 gør i Byg væddemål. bet365 sætter selv prisen, så den kan stadig afvige lidt.')}
 if(!d.kamp.length)$('kkSec').hidden=true;
 else{$('kks').innerHTML=d.kamp.map((k,i)=>{const s=KK.kStatus(k.legs);return`<article class="card kkc"><div class="lg">${esc(k.league)} · ${esc(KK.tm(k.legs[0]))}</div><h3>${esc(k.match)}</h3>
  ${k.legs.map(p=>`<div class="leg"><div class="t"><span>${esc(KK.b365(p))}<small style="display:block;color:var(--mute)">${KK.bot(p).e} ${KK.bot(p).name} · ${KK.pct(p)}</small></span><b>${dk(p.odds)} ${p.status=='won'?'✓':p.status=='lost'?'✗':''}</b></div>${why(p)}</div>`).join('')}
- <div class="tot"><div><b>ca. ${dk(KK.kOdds(k.legs))}</b><br><small>ca. ${kpct(k.legs)} % chance</small>${s=='won'||s=='lost'?`<div class="st ${s}">${s=='won'?'✓ Kuponen gik hjem':'✗ Kuponen tabte'}</div>`:''}</div><button class="cp" data-kk="${i}">Kopiér</button></div></article>`}).join('');
+ <div class="tot"><div><b>ca. ${dk(k.odds||KK.kOdds(k.legs))}</b><br><small>ca. ${kpct(k.legs,k.prob)} % chance</small>${s=='won'||s=='lost'?`<div class="st ${s}">${s=='won'?'✓ Kuponen gik hjem':'✗ Kuponen tabte'}</div>`:''}</div><button class="cp" data-kk="${i}">Kopiér</button></div></article>`}).join('');
  $('kks').onclick=e=>{const b=e.target.closest('[data-kk]');if(b)KK.copy(d.kamp[+b.dataset.kk].legs,b)}}
 $('kpi').innerHTML=`<div class="card"><b>${d.safeAll.w}/${d.safeAll.n}</b><span>De 3 sikreste gik hjem (${d.safeAll.pct} %)</span></div><div class="card"><b>${d.trygW}/${d.trygN}</b><span>Dage hvor den trygge kupon gik hjem</span></div>`;
 $('strip').innerHTML=d.hist.slice(-10).map(h=>`<i class="${h.tryg}">${KK.shortDay(h.date)} ${h.tryg=='won'?'✓':h.tryg=='lost'?'✗':'·'}</i>`).join('');
