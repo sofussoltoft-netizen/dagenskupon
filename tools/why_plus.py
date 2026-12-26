@@ -44,7 +44,35 @@ def konklusion(ou, L, unit, E, pr, who):
     return ' Kort sagt: %s. %s, og det sker %s (%d %%).' % (krav, tekst, gange(pr), round(pr * 100))
 
 
-def improve(rows, M):
+def resultat(x, m, R, pr):
+    """Resultat og dobbeltchance (Frederik 26/12 10:18: "Forstår hellere ikke helt noget som det her. Kigger den på alt",
+    om Uafgjort eller Leeds): hvad spillet betyder, alle tre udfald fra bet365, at prisen regner begge hold med, og en konklusion."""
+    sh, sa, H, A = m['h'], m['a'], m['H'], m['A']
+    if not R or len(R) < 3 or not all(R): return None
+    iv = [1 / o for o in R]; s = sum(iv); ph, pd, pa = [v / s for v in iv]
+    sel, w = x['sel'], x.get('why') or ''
+    i = w.find(sh + ' har ')
+    tail = (' ' + w[i:]) if i >= 0 else ''
+    tail = re.sub(r'\b1 sejre\b', '1 sejr', re.sub(r'\b1 uafgjorte\b', '1 uafgjort', tail))
+    if tail: tail = ' Form: V = sejr, U = uafgjort, T = nederlag.' + tail
+    if sel == sh + ' vinder': mean, ks, p0 = 'Du vinder kun, hvis %s vinder. Uafgjort og %s-sejr taber.' % (sh, sa), '%s skal vinde hjemme mod %s' % (sh, sa), ph
+    elif sel == sa + ' vinder': mean, ks, p0 = 'Du vinder kun, hvis %s vinder. Uafgjort og %s-sejr taber.' % (sa, sh), '%s skal vinde ude mod %s' % (sa, sh), pa
+    elif sel == 'Uafgjort': mean, ks, p0 = 'Du vinder kun, hvis kampen ender uafgjort.', 'kampen skal ende uafgjort', pd
+    elif sel == sh + ' eller uafgjort': mean, ks, p0 = 'Du vinder, hvis %s vinder eller kampen ender uafgjort. Du taber kun, hvis %s vinder.' % (sh, sa), '%s må ikke tabe hjemme til %s' % (sh, sa), ph + pd
+    elif sel == 'Uafgjort eller ' + sa: mean, ks, p0 = 'Du vinder, hvis %s vinder eller kampen ender uafgjort. Du taber kun, hvis %s vinder.' % (sa, sh), '%s må ikke tabe ude mod %s' % (sa, sh), pa + pd
+    elif sel == '%s eller %s' % (sh, sa): mean, ks, p0 = 'Du vinder, hvis et af holdene vinder. Du taber kun ved uafgjort.', 'kampen må ikke ende uafgjort', ph + pa
+    else: return None
+    t = mean + ' bet365\'s kampodds uden margin giver %s %d %%, uafgjort %d %% og %s %d %%, så spillet har %d %%.' % (sh, round(ph * 100), round(pd * 100), sa, round(pa * 100), round(p0 * 100))
+    if abs(pr - p0) >= 0.005:
+        t += ' Favoritter i Premier League har i 581 kampe (2021-26) vundet lidt oftere end prisen siger, så chancen er sat til %d %%.' % round(pr * 100)
+    t += ' Vi bruger bet365\'s pris, fordi den allerede regner begge hold med (styrke, hjemmebane, form og skader), og ingen model har slået den på 13.604 kampe.'
+    if H.get('hgf') is not None and A.get('agf') is not None:
+        t += ' %s scorer %s og lukker %s ind pr. ligakamp hjemme, %s scorer %s og lukker %s ind ude.' % (sh, f1(H['hgf']), f1(H['hga']), sa, f1(A['agf']), f1(A['aga']))
+    return t + tail + ' Kort sagt: %s. Det sker %s (%d %%).' % (ks[0].upper() + ks[1:], gange(pr), round(pr * 100))
+
+
+def improve(rows, M, R=None):
+    """R = {kamp: [hjemme, uafgjort, ude]} (bet365's 1X2-odds) til resultat- og dobbeltchance-tekster."""
     by = {('%s – %s' % (m['h'], m['a'])): m for m in M.values()}
     n = 0
     for x in rows:
@@ -54,6 +82,10 @@ def improve(rows, M):
         sh, sa, H, A = m['h'], m['a'], m['H'], m['A']
         w = x.get('why') or ''
         if ' Kort sagt: ' in w: continue
+        if x.get('bot') == 'resultat':
+            t = resultat(x, m, (R or {}).get(x['match']), pr)
+            if t: x['why'] = t; n += 1
+            continue
         t = RX_TEAM.match(x['sel'])
         if t and x.get('bot') in ('offside', 'tackle', 'skud'):
             unit = t['unit']; a, b, a5, b5 = UNITS[unit]
