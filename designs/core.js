@@ -7,7 +7,8 @@ const BOTS={hjorne:['Hjørne-Henning','🚩','#8fd3ff'],resultat:['Resultat-Rikk
   combo:['Combo-Carl','➕','#ffd166','nba'],forsvar:['Forsvars-Frede','🛡️','#9b5de5','nba'],handicap:['Handicap-Hans','⚖️','#00bbf9','nba'],total:['Total-Tine','🔢','#f15bb5','nba'],vinder:['Vinder-Vera','🥇','#fee440','nba']};
 // Sport: ?s=nba / ?s=fodbold (huskes i browseren). Fodbold er standard.
 const SPORT=(()=>{const q=new URLSearchParams(location.search).get('s');try{if(q=='nba'||q=='fodbold'){localStorage.kk_sport=q;return q}return localStorage.kk_sport=='nba'?'nba':'fodbold'}catch(e){return q=='nba'?'nba':'fodbold'}})();;
-const LEAGUES=['Premier League','La Liga','Serie A','Bundesliga','Ligue 1','Champions League','Europa League','Conference League'];
+// Frederik 26/12 12:45: Championship kommer med sammen med top 5-ligaerne
+const LEAGUES=['Premier League','La Liga','Serie A','Bundesliga','Ligue 1','Championship','Champions League','Europa League','Conference League'];
 const LG=SPORT=='nba'?['NBA']:LEAGUES;
 // NBA: date = kampdagen i USA (aftenen), time = dansk tid; ts = kampstart i ms. Kampe efter midnat får night:true.
 const tkey=p=>p.ts||p.time||'';const byTime=(a,b)=>{const x=tkey(a),y=tkey(b);return x<y?-1:x>y?1:0};
@@ -203,7 +204,7 @@ function compute(all,date,lines){
     rec(0,1,1,null,0);if(b){b.l.o=b.o;b.l.ch=b.ch}return b?b.l:[]};
   const BIG=SPORT=='nba'?['lakers','warriors','celtics','knicks','nuggets','thunder','cavaliers','76ers','bucks','mavericks','spurs','rockets','timberwolves','heat','suns','clippers']
     :['real madrid','barcelona','atlético','atletico','man city','manchester city','arsenal','liverpool','chelsea','man utd','manchester united','tottenham','newcastle','aston villa','bayern','dortmund','leverkusen','inter','milan','juventus','napoli','roma','psg','paris','marseille'];
-  const LGW={'Champions League':6,'Premier League':5,'La Liga':4,'Serie A':3,'Bundesliga':3,'Europa League':2,'Ligue 1':2,'Conference League':1,'NBA':3};
+  const LGW={'Champions League':6,'Premier League':5,'La Liga':4,'Serie A':3,'Bundesliga':3,'Europa League':2,'Ligue 1':2,'Championship':2,'Conference League':1,'NBA':3};
   // Frederik 26/12 09:50: "også ift til kamp kuponer på enkelte kampe. De må gerne være sjove og følge med i. og der er under odds
   // bare ikke særlig underholdene". Fra 26/12 bruger kamp-kuponer kun spil, man kan følge og juble over: ingen under- eller nej-spil,
   // ingen tacklinger eller offside og ingen spil med doubt. Ud over dagens spil bruges alle linjer, aftenkørslen har læst for kampen.
@@ -216,7 +217,10 @@ function compute(all,date,lines){
   if(NEWK){const ms=[...new Set(today.map(p=>p.match))].map(m=>{const b=today.filter(p=>p.match==m);const lm=m.toLowerCase();
       return{match:m,league:b[0].league,time:b[0].time,ts:b[0].ts,bets:b,score:2*BIG.filter(t=>lm.includes(t)).length+(LGW[b[0].league]||1)+b.length/100}}).sort((x,y)=>y.score-x.score);
     // de største kampe først; stop ved 3 kamp-kuponer
-    for(const k of ms){if(kamp.length>=3)break;
+    // Frederik 26/12 12:45: forsiden (3 sikreste, Tryg, Balance, Lucky) er på tværs af alle ligaer, men i kamp-kuponerne skal man kunne
+    // vælge liga. Fra 26/12 laves derfor op til 3 kamp-kuponer pr. liga (før: 3 i alt).
+    const PL3=date>='2026-12-26',nL={};
+    for(const k of ms){if(PL3?(nL[k.league]||0)>=3:kamp.length>=3)continue;
       const allB=[...k.bets,...(FUN?L.filter(x=>x.match==k.match):[])];
       const c=allB.filter(p=>bbOK(p)&&funOK(p)&&p.prob>=55&&p.odds<=2.5).sort((x,y)=>y.prob-x.prob).slice(0,FUN?40:24);
       // Frederik 26/12 12:21: "hvad hvis jeg sagde 2.5 -4", 12:22 valgte han "Ja, 2,5-4 med mindst 3 spil". Fra 26/12: 3-4 spil, samlet 2,5-4
@@ -229,7 +233,7 @@ function compute(all,date,lines){
       if(FUN){const w=allB.filter(p=>/ vinder$/.test(p.sel)&&!/ eller /.test(p.sel)).sort((x,y)=>y.prob-x.prob),fav=w.length?w[0].sel.replace(/ vinder$/,''):null;
         const dog=p=>fav&&(p.sel=='Uafgjort'||(/ vinder$/.test(p.sel)&&!/ eller /.test(p.sel)&&p.sel!=fav+' vinder')||(/^Uafgjort eller /.test(p.sel)&&p.sel!='Uafgjort eller '+fav)||(/ eller uafgjort$/.test(p.sel)&&p.sel!=fav+' eller uafgjort'));
         if(l.some(dog)){const c2=c.filter(p=>!dog(p));let l2=bestIn(c2,KN,4,KLO,4.0);if(!l2.length)l2=bestIn(c2,KN,4,KLO2,4.5);if(l2.length&&l2.ch>=l.ch-0.01)l=l2}}
-      if(l.length)kamp.push({match:k.match,league:k.league,time:k.time,ts:k.ts,legs:l,score:k.score,odds:COR?l.o:kOdds(l),prob:COR?l.ch:kProb(l),cor:!!COR})}
+      if(l.length)nL[k.league]=(nL[k.league]||0)+1;if(l.length)kamp.push({match:k.match,league:k.league,time:k.time,ts:k.ts,legs:l,score:k.score,odds:COR?l.o:kOdds(l),prob:COR?l.ch:kProb(l),cor:!!COR})}
     kamp.sort(byTime)}
   const kick=tm(today.slice().sort(byTime)[0]||{});
   const matches=[...new Set(today.map(p=>p.match))].map(m=>{const b=today.filter(p=>p.match==m).sort((a,c)=>c.prob-a.prob);return{match:m,league:b[0].league,time:b[0].time,ts:b[0].ts,bets:b}}).sort(byTime);
