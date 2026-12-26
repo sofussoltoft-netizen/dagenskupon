@@ -62,7 +62,9 @@ function compute(all,date,lines){
   // Frederik 26/12 09:38: "synes bare stadig der rigtig mange med under hjørnespark. er der virkelig ikke andre gode odds fra de andre bots?"
   // 09:44 valgte han "Bland Lucky Lotte og Balance" (fodbold, fra 26/12): XC siger, hvor mange spil fra samme bot hver kupon højst må have. Kuponen med loftet
   // bruges altid, når den findes (uden MIXTOL); findes den ikke, bruges den sikreste. 0 = uændret.
-  const XC=SPORT!='nba'&&date>='2026-12-26'?{top:0,tryg:0,bal:1,lucky:2}:{};
+  // Lucky Lotte 26/12 14:13: "Ift til lucky Lotte så vil jeg hellere køre med flere spil men med højere chance pr spil" (kortet: "Højst 4 pr. marked").
+  // Med højst 2 pr. bot kunne 100-150 kun nås med 7 spil op til 2,00; med 4 kan den tage ca. 10 spil under 2,00.
+  const XC=SPORT!='nba'&&date>='2026-12-26'?{top:0,tryg:0,bal:1,lucky:4}:{};
   if(HC){top=[];const ok=p=>p.bot!='longshot'&&!p.value&&!p.doubt&&!p.lowmin&&p.status!='void'&&!/^Starter ikke/.test(p.warn||'')&&p.odds>=1.15;
     for(const p of today.filter(ok).sort((a,b)=>b.prob-a.prob||b.odds-a.odds)){if(top.length>=3)break;if(!sameMatch(top,p)&&capOK(top,p,XC.top))top.push(p)}}
   const mix=[];for(const p of today.filter(p=>p.prob>=65&&p.odds>=1.2&&p.odds<=2.2&&edge(p)>=-0.01&&!top.some(t=>t.id==p.id)&&!sameMatch(top,p)).sort((a,b)=>safeRank(b)-safeRank(a))){if(mix.length>=6)break;if(!sameMatch(mix,p))mix.push(p)}
