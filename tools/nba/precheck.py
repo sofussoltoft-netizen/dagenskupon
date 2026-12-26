@@ -14,7 +14,8 @@ For hvert åbent NBA-spil, hvis kamp starter inden for --window minutter (og ikk
 - doubt følger den friske beregning (en vigtig holdkammerat meldt tvivlsom giver doubt; er han meldt klar, fjernes det).
 - Spillerspil, som build_picks ikke lavede igen: findes linjen stadig i de friske bet365-filer (--b365), bruges kun oddsbremsen
   (fx hvis oddsen er faldet under 1,15); er spilleren meldt ude: warn + doubt; er linjen helt væk: doubt.
-- Kamplinjer, der mangler i de friske filer, røres ikke (en flyttet hovedlinje er ikke i sig selv et faresignal).
+- Kamplinjer, der mangler i de friske filer, røres ikke (en flyttet hovedlinje er ikke i sig selv et faresignal), og det gør
+  spillerspil i markeder, hvis fane var lukket, heller ikke (rapporten viser dem under mkt_not_read).
 - pick fjernes, hvis spillet ikke længere er sikkert nok (under 70 %, doubt). Der kommer aldrig nye pick til.
 Kampe, der ikke var i de friske filer (fanen lukket), røres ikke og står i rapporten.
 """
@@ -55,6 +56,8 @@ def b365_index(folder):
     for g in B.parse_b365(folder):
         for ln in g['lines']:
             idx[(ln['mkt'], norm(ln['name']), ln['k'])] = ln['odds']
+    # markeder, hvis fane blev læst (en lukket fane siger intet om den enkelte spiller)
+    idx['_read'] = {B.MK[f][2] for f in B.MK if os.path.exists(os.path.join(folder, f + '.txt')) and os.path.getsize(os.path.join(folder, f + '.txt')) > 0}
     return idx
 
 
@@ -92,6 +95,8 @@ def merge(rows, fresh, games, inj, now, window, rep, kind, bidx=None):
             bo = bidx.get((p.get('mkt'), norm(pl), int(km.group(1)))) if (bidx is not None and pl and km) else None
             if not pl:
                 rep['gl_missing'] += 1
+            elif bidx is not None and p.get('mkt') not in bidx['_read']:
+                rep['mkt_not_read'].add(p.get('mkt'))
             elif bo and st != 'out':
                 p['closeOdds'] = bo; p['closeAt'] = now
                 pd_, why_d = brakes.drift_brake(p['prob'], p['odds'], bo)
@@ -132,13 +137,13 @@ def main(argv):
     games = {x['match'] for x in fresh.values() if x.get('ts', 0) > a.now}
     inj = load_inj(a.injuries)
     bidx = b365_index(a.b365)
-    rep = dict(changes=[], not_read=set(), checked_picks=0, checked_lines=0, gl_missing=0)
+    rep = dict(changes=[], not_read=set(), mkt_not_read=set(), checked_picks=0, checked_lines=0, gl_missing=0)
     c1 = merge(P, fresh, games, inj, a.now, a.window, rep, 'picks', bidx)
     c2 = merge(L, fresh, games, inj, a.now, a.window, rep, 'lines', bidx)
     if not a.dry:
         if c1: json.dump(P, open(a.picks, 'w'), ensure_ascii=False, indent=0)
         if c2: json.dump(L, open(a.lines, 'w'), ensure_ascii=False, indent=0)
-    rep['not_read'] = sorted(rep['not_read'])
+    rep['not_read'] = sorted(rep['not_read']); rep['mkt_not_read'] = sorted(rep['mkt_not_read'])
     rep['changed_picks'] = c1; rep['changed_lines'] = c2
     print(json.dumps(rep, ensure_ascii=False, indent=1))
 
