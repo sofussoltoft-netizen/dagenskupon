@@ -147,9 +147,9 @@ function compute(all,date,lines){
     else if(MCAP&&bal.length){let mb=accaDP(c,3.5,4.0,3,4,MCAP);if(!mb.length)mb=accaDP(c,3.5,4.0,2,5,MCAP);bal=mixPick(bal,mb)}}
   // Lucky Lotte (Frederik 25/12): samlet odds 200+, "men stadig så sikker som muligt ift til oddset". Bruger også alle de linjer,
   // aftenkørslen har læst (data/lines/{dato}.json), så der er spil med højere odds at vælge imellem.
-  let lucky=[];
+  let lucky=[],L=[];
   if(NEWK){const seen=new Set(today.map(p=>p.match+'|'+p.sel));
-    const L=(lines||[]).filter(x=>x&&x.match&&x.sel&&x.odds&&x.prob&&!seen.has(x.match+'|'+x.sel)).map((x,i)=>Object.assign({},x,{id:x.id||'line-'+date+'-'+i,date,league:x.league||'',status:x.status&&x.status!='open'?x.status:x.y===1?'won':x.y===0?'lost':'open',
+    L=(lines||[]).filter(x=>x&&x.match&&x.sel&&x.odds&&x.prob&&!seen.has(x.match+'|'+x.sel)).map((x,i)=>Object.assign({},x,{id:x.id||'line-'+date+'-'+i,date,league:x.league||'',status:x.status&&x.status!='open'?x.status:x.y===1?'won':x.y===0?'lost':'open',
       why:x.why||`${(BOTS[x.bot]||BOTS.chef)[0]} giver ${Math.round(x.prob)} % for dette spil, og bet365 giver odds ${dk(x.odds)}.`}));
     const LC=[...today,...L].filter(p=>legOK(p)&&LG.includes(p.league||LG[0]));
     // Frederik 26/12 08:57: "det skal hellere være flere sikre spil" (kuponen var 3 kortspil til 4,50-8,00). Fra 26/12 nås 200+ med
@@ -164,7 +164,7 @@ function compute(all,date,lines){
   const NBA_BB=new Set(['point','rebound','assist','trepoint','vinder','handicap','total']);
   const bbOK=p=>legOK(p)&&p.bot!='longshot'&&(SPORT!='nba'||(NBA_BB.has(p.bot)&&!/^Alternativ/i.test(p.mkt)))&&!(SPORT!='nba'&&p.bot=='offside');
   // samme regler som against()/key()/subj(), men regnet én gang pr. spil (NBA-dage har 100+ spil pr. kamp)
-  const MC=new Map(),mt=p=>{let m=MC.get(p);if(!m){const f=fam(p);m={k:key(p),f,sd:SIDE.test(f),si:side(p.sel),d:dir(p),sj:subj(p),b:p.bot||'chef'};MC.set(p,m)}return m};
+  const MC=new Map(),mt=p=>{let m=MC.get(p);if(!m){const f=fam(p);m={k:key(p),f,sd:SIDE.test(f),si:side(p.sel),d:dir(p),sj:subj(p),b:FUN&&SPORT!='nba'&&/\d\+ skud på mål$/.test(p.sel)?'spiller':p.bot||'chef'};MC.set(p,m)}return m};
   const agM=(a,b)=>a.sd&&b.sd?(a.si!=b.si||a.si=='*'):a.f==b.f&&a.d&&b.d&&a.d!=b.d&&(a.sj==''||b.sj==''||a.sj==b.sj);
   const clash=(l,p)=>{const q=mt(p);let nb=0;for(const x of l){const m=mt(x);if(x.id==p.id||m.k==q.k||agM(m,q)||(m.sd&&q.sd)||(m.sj&&m.sj==q.sj))return true;if(m.b==q.b)nb++}
     return nb>=(SPORT=='nba'?2:1)};
@@ -175,12 +175,17 @@ function compute(all,date,lines){
   const BIG=SPORT=='nba'?['lakers','warriors','celtics','knicks','nuggets','thunder','cavaliers','76ers','bucks','mavericks','spurs','rockets','timberwolves','heat','suns','clippers']
     :['real madrid','barcelona','atlético','atletico','man city','manchester city','arsenal','liverpool','chelsea','man utd','manchester united','tottenham','newcastle','aston villa','bayern','dortmund','leverkusen','inter','milan','juventus','napoli','roma','psg','paris','marseille'];
   const LGW={'Champions League':6,'Premier League':5,'La Liga':4,'Serie A':3,'Bundesliga':3,'Europa League':2,'Ligue 1':2,'Conference League':1,'NBA':3};
+  // Frederik 26/12 09:50: "også ift til kamp kuponer på enkelte kampe. De må gerne være sjove og følge med i. og der er under odds
+  // bare ikke særlig underholdene". Fra 26/12 bruger kamp-kuponer kun spil, man kan følge og juble over: ingen under- eller nej-spil,
+  // ingen tacklinger eller offside og ingen spil med doubt. Ud over dagens spil bruges alle linjer, aftenkørslen har læst for kampen.
+  const FUN=date>='2026-12-26';
+  const funOK=p=>!FUN||(dir(p)!='u'&&p.bot!='tackle'&&p.bot!='offside'&&!p.doubt);
   let kamp=[];
   if(NEWK){const ms=[...new Set(today.map(p=>p.match))].map(m=>{const b=today.filter(p=>p.match==m);const lm=m.toLowerCase();
       return{match:m,league:b[0].league,time:b[0].time,ts:b[0].ts,bets:b,score:2*BIG.filter(t=>lm.includes(t)).length+(LGW[b[0].league]||1)+b.length/100}}).sort((x,y)=>y.score-x.score);
     // de største kampe først; stop ved 3 kamp-kuponer
     for(const k of ms){if(kamp.length>=3)break;
-      const c=k.bets.filter(p=>bbOK(p)&&p.prob>=55&&p.odds<=2.5).sort((x,y)=>y.prob-x.prob).slice(0,24);
+      const c=[...k.bets,...(FUN?L.filter(x=>x.match==k.match):[])].filter(p=>bbOK(p)&&funOK(p)&&p.prob>=55&&p.odds<=2.5).sort((x,y)=>y.prob-x.prob).slice(0,FUN?40:24);
       let l=bestIn(c,2,4,3.0,4.0);if(!l.length)l=bestIn(c,2,4,2.8,4.5);
       if(l.length)kamp.push({match:k.match,league:k.league,time:k.time,ts:k.ts,legs:l,score:k.score})}
     kamp.sort(byTime)}
