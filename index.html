@@ -128,7 +128,7 @@ footer{margin-top:30px;padding:20px 16px 34px;background:#0a4f31;color:#cdeedb;f
  <section class="sec sm" id="restSec"><h2>Andre spil i dag</h2><p class="sub">Resten af dagens spil. Tryk "Hvorfor?" for at se begrundelsen.</p>
   <div class="sort" id="sort"><button data-s="safe" aria-pressed="true">Sikreste</button><button data-s="odds" aria-pressed="false">Højeste odds</button></div>
   <div class="card pad" id="rest"></div><button class="more" id="restMore" hidden></button></section>
- <section class="sec sm" id="ySec"><h2><span class="ycard"></span>Spiller får gult kort</h2><p class="sub">Spillerne med størst chance for et gult kort, ud fra sæsonens kort, dommeren og den forventede startopstilling.</p>
+ <section class="sec sm" id="ySec"><h2><span class="ycard"></span>Spiller får gult kort</h2><p class="sub">De 5 spillere, der er mest tilbøjelige til at få et kort i dag, ud fra bet365's spillerkort-odds. Kun spillere, der har spillet fast og ikke er skadede eller tvivlsomme.</p>
   <div class="card pad" id="yellow"></div><button class="more" id="yMore" hidden></button></section>
  <section class="sec" id="botSec"><details class="card bt" id="bots"></details></section>
 </div>
@@ -196,9 +196,9 @@ const drawR=()=>{const r=d.others.slice().sort(sortBy=='odds'?(a,b)=>b.odds-a.od
  $('restMore').hidden=r.length<=4;$('restMore').textContent=showR?'Vis færre':`Vis flere (${Math.min(20,r.length)-4})`};
 $('sort').onclick=e=>{const b=e.target.closest('button');if(!b)return;sortBy=b.dataset.s;[...$('sort').children].forEach(x=>x.setAttribute('aria-pressed',x==b));drawR()};
 $('restMore').onclick=()=>{showR=!showR;drawR()};drawR();
-const drawY=()=>{const y=d.yellow;if(!y.length){$('ySec').hidden=true;return}const n=showY?10:3;
+const drawY=()=>{const y=d.yellow;if(!y.length){$('ySec').hidden=true;return}const lim=d.date>='2026-12-26'?5:3,n=showY?10:lim;
  $('yellow').innerHTML=y.slice(0,n).map((c,i)=>`<div class="li"><div class="t"><span><b>${i+1}. ${esc(c.player)}</b> ${KK.RES[c.status]?`<span class="st ${c.status}" style="display:inline">${KK.RES[c.status]}</span>`:''}<small>${esc(c.team||'')} · ${esc(c.match)} · ${esc(c.time||'')}</small></span><b>${Math.round(c.prob)} %${c.odds?` · ${dk(c.odds)}`:''}</b></div><details class="why"><summary>Hvorfor?</summary><p>${esc(c.why)}</p><dl><dt>Fair odds</dt><dd>${dk(100/c.prob)}</dd>${c.odds?`<dt>bet365</dt><dd>${dk(c.odds)}</dd>`:''}</dl></details></div>`).join('');
- $('yMore').hidden=y.length<=3;$('yMore').textContent=showY?'Vis færre':`Vis flere (${y.length-3})`};
+ $('yMore').hidden=y.length<=lim;$('yMore').textContent=showY?'Vis færre':`Vis flere (${y.length-lim})`};
 $('yMore').onclick=()=>{showY=!showY;drawY()};drawY();
 // botterne som fold-ud (Frederik 22/12); kun botternes sikre spil tæller (se core.js)
 const MK={hjorne:'Hjørnespark',resultat:'Resultat',mal:'Mål',skud:'Skud på mål',kort:'Kort',tackle:'Tacklinger',offside:'Offside',longshot:'Lange odds',chef:'Vælger de bedste',
