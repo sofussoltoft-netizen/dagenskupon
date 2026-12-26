@@ -2401,7 +2401,7 @@
 "odds": 1.3,
 "odds_mod": null,
 "bot": "skud",
-"prob": 58.2,
+"prob": 56.1,
 "readAt": 1798242028262,
 "y": null
 },
@@ -2415,7 +2415,7 @@
 "odds": 2.37,
 "odds_mod": null,
 "bot": "skud",
-"prob": 21.4,
+"prob": 20.3,
 "readAt": 1798242028262,
 "y": null
 },
@@ -2429,7 +2429,7 @@
 "odds": 1.4,
 "odds_mod": null,
 "bot": "skud",
-"prob": 50.2,
+"prob": 47.7,
 "readAt": 1798242028262,
 "y": null
 },
@@ -2443,7 +2443,7 @@
 "odds": 2.75,
 "odds_mod": null,
 "bot": "skud",
-"prob": 15.7,
+"prob": 15.3,
 "readAt": 1798242028262,
 "y": null
 },
@@ -2597,7 +2597,7 @@
 "odds": 1.8,
 "odds_mod": null,
 "bot": "skud",
-"prob": 47.3,
+"prob": 44.8,
 "readAt": 1798242028262,
 "y": null
 },
@@ -2625,7 +2625,7 @@
 "odds": 1.83,
 "odds_mod": null,
 "bot": "skud",
-"prob": 28.3,
+"prob": 27.0,
 "readAt": 1798242028262,
 "y": null
 },
@@ -2639,7 +2639,7 @@
 "odds": 5.5,
 "odds_mod": null,
 "bot": "skud",
-"prob": 5.6,
+"prob": 5.5,
 "readAt": 1798242028262,
 "y": null
 },
@@ -2653,7 +2653,7 @@
 "odds": 2.2,
 "odds_mod": null,
 "bot": "skud",
-"prob": 30.4,
+"prob": 29.3,
 "readAt": 1798242028262,
 "y": null
 },
@@ -2667,7 +2667,7 @@
 "odds": 8,
 "odds_mod": null,
 "bot": "skud",
-"prob": 6.7,
+"prob": 6.3,
 "readAt": 1798242028262,
 "y": null
 },
@@ -2681,7 +2681,7 @@
 "odds": 1.28,
 "odds_mod": null,
 "bot": "skud",
-"prob": 62.8,
+"prob": 62.3,
 "readAt": 1798242028262,
 "y": null
 },
@@ -2695,7 +2695,7 @@
 "odds": 2.25,
 "odds_mod": null,
 "bot": "skud",
-"prob": 27.0,
+"prob": 26.0,
 "readAt": 1798242028262,
 "y": null
 },
@@ -2737,7 +2737,7 @@
 "odds": 1.8,
 "odds_mod": null,
 "bot": "skud",
-"prob": 8.0,
+"prob": 7.6,
 "readAt": 1798242028262,
 "y": null
 },
@@ -2905,7 +2905,7 @@
 "odds": 1.062,
 "odds_mod": null,
 "bot": "tackle",
-"prob": 84.1,
+"prob": 82.8,
 "readAt": 1798242028262,
 "y": null
 },
@@ -2919,7 +2919,7 @@
 "odds": 1.33,
 "odds_mod": null,
 "bot": "tackle",
-"prob": 58.0,
+"prob": 55.3,
 "readAt": 1798242028262,
 "y": null
 },
@@ -2975,7 +2975,7 @@
 "odds": 1.4,
 "odds_mod": null,
 "bot": "tackle",
-"prob": 57.7,
+"prob": 55.0,
 "readAt": 1798242028262,
 "y": null
 },
@@ -3073,7 +3073,7 @@
 "odds": 1.083,
 "odds_mod": null,
 "bot": "tackle",
-"prob": 81.2,
+"prob": 79.7,
 "readAt": 1798242028262,
 "y": null
 },
@@ -3087,7 +3087,7 @@
 "odds": 1.44,
 "odds_mod": null,
 "bot": "tackle",
-"prob": 54.7,
+"prob": 51.5,
 "readAt": 1798242028262,
 "y": null
 },
@@ -3171,7 +3171,7 @@
 "odds": 1.3,
 "odds_mod": null,
 "bot": "tackle",
-"prob": 67.2,
+"prob": 66.7,
 "readAt": 1798242028262,
 "y": null
 },
@@ -3227,7 +3227,7 @@
 "odds": 4.5,
 "odds_mod": null,
 "bot": "tackle",
-"prob": 19.6,
+"prob": 19.3,
 "readAt": 1798242028262,
 "y": null
 },
@@ -3255,7 +3255,7 @@
 "odds": 2.75,
 "odds_mod": null,
 "bot": "tackle",
-"prob": 14.3,
+"prob": 14.1,
 "readAt": 1798242028262,
 "y": null
 },
@@ -3367,7 +3367,7 @@
 "odds": 4,
 "odds_mod": null,
 "bot": "tackle",
-"prob": 21.3,
+"prob": 21.2,
 "readAt": 1798242028262,
 "y": null
 },
@@ -6741,7 +6741,7 @@
 "odds": 1.4,
 "odds_mod": null,
 "bot": "skud",
-"prob": 57.4,
+"prob": 54.9,
 "readAt": 1798242028262,
 "y": null
 },
@@ -6755,7 +6755,7 @@
 "odds": 3,
 "odds_mod": null,
 "bot": "skud",
-"prob": 20.7,
+"prob": 19.1,
 "readAt": 1798242028262,
 "y": null
 },
@@ -6769,7 +6769,7 @@
 "odds": 1.4,
 "odds_mod": null,
 "bot": "skud",
-"prob": 38.0,
+"prob": 37.0,
 "readAt": 1798242028262,
 "y": null
 },
@@ -6783,7 +6783,7 @@
 "odds": 3,
 "odds_mod": null,
 "bot": "skud",
-"prob": 10.3,
+"prob": 10.2,
 "readAt": 1798242028262,
 "y": null
 },
@@ -6797,7 +6797,7 @@
 "odds": 1.61,
 "odds_mod": null,
 "bot": "skud",
-"prob": 37.0,
+"prob": 36.1,
 "readAt": 1798242028262,
 "y": null
 },
@@ -6811,7 +6811,7 @@
 "odds": 3.75,
 "odds_mod": null,
 "bot": "skud",
-"prob": 9.9,
+"prob": 9.6,
 "readAt": 1798242028262,
 "y": null
 },
@@ -6909,7 +6909,7 @@
 "odds": 1.83,
 "odds_mod": null,
 "bot": "skud",
-"prob": 31.7,
+"prob": 30.8,
 "readAt": 1798242028262,
 "y": null
 },
@@ -6923,7 +6923,7 @@
 "odds": 5.5,
 "odds_mod": null,
 "bot": "skud",
-"prob": 7.4,
+"prob": 6.8,
 "readAt": 1798242028262,
 "y": null
 },
@@ -7007,7 +7007,7 @@
 "odds": 3.25,
 "odds_mod": null,
 "bot": "skud",
-"prob": 26.6,
+"prob": 25.8,
 "readAt": 1798242028262,
 "y": null
 },
@@ -7077,7 +7077,7 @@
 "odds": 1.66,
 "odds_mod": null,
 "bot": "skud",
-"prob": 48.3,
+"prob": 45.8,
 "readAt": 1798242028262,
 "y": null
 },
@@ -7091,7 +7091,7 @@
 "odds": 4.33,
 "odds_mod": null,
 "bot": "skud",
-"prob": 14.7,
+"prob": 14.6,
 "readAt": 1798242028262,
 "y": null
 },
@@ -7105,7 +7105,7 @@
 "odds": 1.66,
 "odds_mod": null,
 "bot": "skud",
-"prob": 53.8,
+"prob": 53.3,
 "readAt": 1798242028262,
 "y": null
 },
@@ -7119,7 +7119,7 @@
 "odds": 4.33,
 "odds_mod": null,
 "bot": "skud",
-"prob": 20.4,
+"prob": 18.6,
 "readAt": 1798242028262,
 "y": null
 },
@@ -7245,7 +7245,7 @@
 "odds": 2.2,
 "odds_mod": null,
 "bot": "skud",
-"prob": 19.6,
+"prob": 19.5,
 "readAt": 1798242028262,
 "y": null
 },
@@ -7259,7 +7259,7 @@
 "odds": 8,
 "odds_mod": null,
 "bot": "skud",
-"prob": 3.0,
+"prob": 2.7,
 "readAt": 1798242028262,
 "y": null
 },
@@ -9875,7 +9875,7 @@
 "odds": 1.83,
 "odds_mod": null,
 "bot": "skud",
-"prob": 35.1,
+"prob": 34.3,
 "readAt": 1798242028262,
 "y": null
 },
@@ -9889,7 +9889,7 @@
 "odds": 5.5,
 "odds_mod": null,
 "bot": "skud",
-"prob": 9.1,
+"prob": 8.5,
 "readAt": 1798242028262,
 "y": null
 },
@@ -9959,7 +9959,7 @@
 "odds": 2,
 "odds_mod": null,
 "bot": "skud",
-"prob": 25.0,
+"prob": 24.0,
 "readAt": 1798242028262,
 "y": null
 },
@@ -10001,7 +10001,7 @@
 "odds": 3.25,
 "odds_mod": null,
 "bot": "skud",
-"prob": 25.1,
+"prob": 24.5,
 "readAt": 1798242028262,
 "y": null
 },
@@ -10015,7 +10015,7 @@
 "odds": 1.5,
 "odds_mod": null,
 "bot": "skud",
-"prob": 59.5,
+"prob": 58.3,
 "readAt": 1798242028262,
 "y": null
 },
@@ -10029,7 +10029,7 @@
 "odds": 3.4,
 "odds_mod": null,
 "bot": "skud",
-"prob": 22.6,
+"prob": 22.3,
 "readAt": 1798242028262,
 "y": null
 },
@@ -10085,7 +10085,7 @@
 "odds": 4,
 "odds_mod": null,
 "bot": "skud",
-"prob": 20.4,
+"prob": 18.7,
 "readAt": 1798242028262,
 "y": null
 },
@@ -10127,7 +10127,7 @@
 "odds": 1.83,
 "odds_mod": null,
 "bot": "skud",
-"prob": 44.9,
+"prob": 42.6,
 "readAt": 1798242028262,
 "y": null
 },
@@ -12813,7 +12813,7 @@
 "odds": 1.53,
 "odds_mod": null,
 "bot": "skud",
-"prob": 52.6,
+"prob": 49.5,
 "readAt": 1798242028262,
 "y": null
 },
@@ -12827,7 +12827,7 @@
 "odds": 3.5,
 "odds_mod": null,
 "bot": "skud",
-"prob": 18.7,
+"prob": 17.1,
 "readAt": 1798242028262,
 "y": null
 },
@@ -12897,7 +12897,7 @@
 "odds": 1.83,
 "odds_mod": null,
 "bot": "skud",
-"prob": 31.7,
+"prob": 30.8,
 "readAt": 1798242028262,
 "y": null
 },
@@ -12911,7 +12911,7 @@
 "odds": 5.5,
 "odds_mod": null,
 "bot": "skud",
-"prob": 7.4,
+"prob": 6.8,
 "readAt": 1798242028262,
 "y": null
 },
@@ -12925,7 +12925,7 @@
 "odds": 1.83,
 "odds_mod": null,
 "bot": "skud",
-"prob": 27.0,
+"prob": 25.5,
 "readAt": 1798242028262,
 "y": null
 },
@@ -12953,7 +12953,7 @@
 "odds": 1.83,
 "odds_mod": null,
 "bot": "skud",
-"prob": 30.4,
+"prob": 29.3,
 "readAt": 1798242028262,
 "y": null
 },
@@ -12967,7 +12967,7 @@
 "odds": 5.5,
 "odds_mod": null,
 "bot": "skud",
-"prob": 6.7,
+"prob": 6.3,
 "readAt": 1798242028262,
 "y": null
 },
@@ -13009,7 +13009,7 @@
 "odds": 1.9,
 "odds_mod": null,
 "bot": "skud",
-"prob": 17.1,
+"prob": 16.1,
 "readAt": 1798242028262,
 "y": null
 },
@@ -13065,7 +13065,7 @@
 "odds": 1.36,
 "odds_mod": null,
 "bot": "skud",
-"prob": 38.0,
+"prob": 37.0,
 "readAt": 1798242028262,
 "y": null
 },
@@ -13079,7 +13079,7 @@
 "odds": 2.62,
 "odds_mod": null,
 "bot": "skud",
-"prob": 10.3,
+"prob": 10.2,
 "readAt": 1798242028262,
 "y": null
 },
@@ -13093,7 +13093,7 @@
 "odds": 1.44,
 "odds_mod": null,
 "bot": "skud",
-"prob": 52.8,
+"prob": 49.6,
 "readAt": 1798242028262,
 "y": null
 },
@@ -13107,7 +13107,7 @@
 "odds": 3,
 "odds_mod": null,
 "bot": "skud",
-"prob": 19.1,
+"prob": 17.4,
 "readAt": 1798242028262,
 "y": null
 },
@@ -13121,7 +13121,7 @@
 "odds": 1.61,
 "odds_mod": null,
 "bot": "skud",
-"prob": 23.6,
+"prob": 22.9,
 "readAt": 1798242028262,
 "y": null
 },
@@ -13135,7 +13135,7 @@
 "odds": 4,
 "odds_mod": null,
 "bot": "skud",
-"prob": 4.1,
+"prob": 4.0,
 "readAt": 1798242028262,
 "y": null
 },
@@ -13205,7 +13205,7 @@
 "odds": 1.66,
 "odds_mod": null,
 "bot": "skud",
-"prob": 45.6,
+"prob": 43.3,
 "readAt": 1798242028262,
 "y": null
 },
@@ -13233,7 +13233,7 @@
 "odds": 1.9,
 "odds_mod": null,
 "bot": "skud",
-"prob": 36.1,
+"prob": 35.2,
 "readAt": 1798242028262,
 "y": null
 },
@@ -13247,7 +13247,7 @@
 "odds": 6,
 "odds_mod": null,
 "bot": "skud",
-"prob": 9.5,
+"prob": 9.0,
 "readAt": 1798242028262,
 "y": null
 },
@@ -13261,7 +13261,7 @@
 "odds": 2,
 "odds_mod": null,
 "bot": "skud",
-"prob": 17.1,
+"prob": 16.1,
 "readAt": 1798242028262,
 "y": null
 },
@@ -16065,7 +16065,7 @@
 "odds": 1.83,
 "odds_mod": null,
 "bot": "skud",
-"prob": 37.5,
+"prob": 36.6,
 "readAt": 1798242028262,
 "y": null
 },
@@ -16079,7 +16079,7 @@
 "odds": 5.5,
 "odds_mod": null,
 "bot": "skud",
-"prob": 10.1,
+"prob": 9.9,
 "readAt": 1798242028262,
 "y": null
 },
@@ -16121,7 +16121,7 @@
 "odds": 1.3,
 "odds_mod": null,
 "bot": "skud",
-"prob": 54.7,
+"prob": 51.5,
 "readAt": 1798242028262,
 "y": null
 },
@@ -16135,7 +16135,7 @@
 "odds": 2.37,
 "odds_mod": null,
 "bot": "skud",
-"prob": 20.4,
+"prob": 18.3,
 "readAt": 1798242028262,
 "y": null
 },
@@ -16163,7 +16163,7 @@
 "odds": 2.5,
 "odds_mod": null,
 "bot": "skud",
-"prob": 23.9,
+"prob": 23.5,
 "readAt": 1798242028262,
 "y": null
 },
@@ -16205,7 +16205,7 @@
 "odds": 1.4,
 "odds_mod": null,
 "bot": "skud",
-"prob": 17.7,
+"prob": 17.0,
 "readAt": 1798242028262,
 "y": null
 },
@@ -16219,7 +16219,7 @@
 "odds": 3,
 "odds_mod": null,
 "bot": "skud",
-"prob": 2.0,
+"prob": 1.9,
 "readAt": 1798242028262,
 "y": null
 },
@@ -16261,7 +16261,7 @@
 "odds": 1.44,
 "odds_mod": null,
 "bot": "skud",
-"prob": 22.9,
+"prob": 22.4,
 "readAt": 1798242028262,
 "y": null
 },
@@ -16275,7 +16275,7 @@
 "odds": 3.25,
 "odds_mod": null,
 "bot": "skud",
-"prob": 3.9,
+"prob": 3.7,
 "readAt": 1798242028262,
 "y": null
 },
@@ -16317,7 +16317,7 @@
 "odds": 1.5,
 "odds_mod": null,
 "bot": "skud",
-"prob": 50.2,
+"prob": 47.7,
 "readAt": 1798242028262,
 "y": null
 },
@@ -16331,7 +16331,7 @@
 "odds": 3.4,
 "odds_mod": null,
 "bot": "skud",
-"prob": 15.7,
+"prob": 15.3,
 "readAt": 1798242028262,
 "y": null
 },
@@ -16345,7 +16345,7 @@
 "odds": 1.57,
 "odds_mod": null,
 "bot": "skud",
-"prob": 37.5,
+"prob": 36.6,
 "readAt": 1798242028262,
 "y": null
 },
@@ -16359,7 +16359,7 @@
 "odds": 3.75,
 "odds_mod": null,
 "bot": "skud",
-"prob": 10.1,
+"prob": 9.9,
 "readAt": 1798242028262,
 "y": null
 },
@@ -16373,7 +16373,7 @@
 "odds": 1.57,
 "odds_mod": null,
 "bot": "skud",
-"prob": 55.5,
+"prob": 52.4,
 "readAt": 1798242028262,
 "y": null
 },
@@ -16387,7 +16387,7 @@
 "odds": 3.75,
 "odds_mod": null,
 "bot": "skud",
-"prob": 20.4,
+"prob": 18.4,
 "readAt": 1798242028262,
 "y": null
 },
@@ -16401,7 +16401,7 @@
 "odds": 2,
 "odds_mod": null,
 "bot": "skud",
-"prob": 38.0,
+"prob": 37.0,
 "readAt": 1798242028262,
 "y": null
 },
@@ -16415,7 +16415,7 @@
 "odds": 6.5,
 "odds_mod": null,
 "bot": "skud",
-"prob": 10.3,
+"prob": 10.2,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20135,7 +20135,7 @@
 "odds": 1.28,
 "odds_mod": null,
 "bot": "skud",
-"prob": 59.3,
+"prob": 58.0,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20149,7 +20149,7 @@
 "odds": 2.25,
 "odds_mod": null,
 "bot": "skud",
-"prob": 22.4,
+"prob": 22.0,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20163,7 +20163,7 @@
 "odds": 1.66,
 "odds_mod": null,
 "bot": "skud",
-"prob": 41.8,
+"prob": 40.1,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20191,7 +20191,7 @@
 "odds": 1.72,
 "odds_mod": null,
 "bot": "skud",
-"prob": 14.3,
+"prob": 13.5,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20219,7 +20219,7 @@
 "odds": 1.9,
 "odds_mod": null,
 "bot": "skud",
-"prob": 44.1,
+"prob": 42.0,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20275,7 +20275,7 @@
 "odds": 2.1,
 "odds_mod": null,
 "bot": "skud",
-"prob": 34.7,
+"prob": 33.9,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20289,7 +20289,7 @@
 "odds": 7,
 "odds_mod": null,
 "bot": "skud",
-"prob": 8.9,
+"prob": 8.2,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20303,7 +20303,7 @@
 "odds": 2.25,
 "odds_mod": null,
 "bot": "skud",
-"prob": 25.0,
+"prob": 24.0,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20359,7 +20359,7 @@
 "odds": 2.75,
 "odds_mod": null,
 "bot": "skud",
-"prob": 22.9,
+"prob": 22.4,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20373,7 +20373,7 @@
 "odds": 13,
 "odds_mod": null,
 "bot": "skud",
-"prob": 3.9,
+"prob": 3.7,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20415,7 +20415,7 @@
 "odds": 3.75,
 "odds_mod": null,
 "bot": "skud",
-"prob": 23.8,
+"prob": 23.5,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20429,7 +20429,7 @@
 "odds": 21,
 "odds_mod": null,
 "bot": "skud",
-"prob": 4.3,
+"prob": 4.2,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20471,7 +20471,7 @@
 "odds": 4,
 "odds_mod": null,
 "bot": "skud",
-"prob": 17.1,
+"prob": 16.1,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20499,7 +20499,7 @@
 "odds": 4,
 "odds_mod": null,
 "bot": "skud",
-"prob": 16.4,
+"prob": 15.4,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20527,7 +20527,7 @@
 "odds": 5,
 "odds_mod": null,
 "bot": "skud",
-"prob": 8.0,
+"prob": 7.6,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20541,7 +20541,7 @@
 "odds": 5,
 "odds_mod": null,
 "bot": "skud",
-"prob": 8.0,
+"prob": 7.6,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20555,7 +20555,7 @@
 "odds": 5.5,
 "odds_mod": null,
 "bot": "skud",
-"prob": 8.0,
+"prob": 7.6,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20653,7 +20653,7 @@
 "odds": 1.44,
 "odds_mod": null,
 "bot": "skud",
-"prob": 53.6,
+"prob": 50.1,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20667,7 +20667,7 @@
 "odds": 3,
 "odds_mod": null,
 "bot": "skud",
-"prob": 20.4,
+"prob": 18.1,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20709,7 +20709,7 @@
 "odds": 1.53,
 "odds_mod": null,
 "bot": "skud",
-"prob": 21.6,
+"prob": 21.4,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20723,7 +20723,7 @@
 "odds": 3.5,
 "odds_mod": null,
 "bot": "skud",
-"prob": 3.6,
+"prob": 3.3,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20737,7 +20737,7 @@
 "odds": 1.66,
 "odds_mod": null,
 "bot": "skud",
-"prob": 47.8,
+"prob": 45.3,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20751,7 +20751,7 @@
 "odds": 4.33,
 "odds_mod": null,
 "bot": "skud",
-"prob": 14.5,
+"prob": 14.4,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20793,7 +20793,7 @@
 "odds": 1.83,
 "odds_mod": null,
 "bot": "skud",
-"prob": 35.1,
+"prob": 34.3,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20807,7 +20807,7 @@
 "odds": 5.5,
 "odds_mod": null,
 "bot": "skud",
-"prob": 9.1,
+"prob": 8.5,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20821,7 +20821,7 @@
 "odds": 1.83,
 "odds_mod": null,
 "bot": "skud",
-"prob": 36.6,
+"prob": 35.7,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20835,7 +20835,7 @@
 "odds": 5.5,
 "odds_mod": null,
 "bot": "skud",
-"prob": 9.7,
+"prob": 9.3,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20849,7 +20849,7 @@
 "odds": 2.62,
 "odds_mod": null,
 "bot": "skud",
-"prob": 15.7,
+"prob": 14.8,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20877,7 +20877,7 @@
 "odds": 3,
 "odds_mod": null,
 "bot": "skud",
-"prob": 24.3,
+"prob": 23.5,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20891,7 +20891,7 @@
 "odds": 15,
 "odds_mod": null,
 "bot": "skud",
-"prob": 4.3,
+"prob": 4.2,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20905,7 +20905,7 @@
 "odds": 4,
 "odds_mod": null,
 "bot": "skud",
-"prob": 16.4,
+"prob": 15.4,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20961,7 +20961,7 @@
 "odds": 4.33,
 "odds_mod": null,
 "bot": "skud",
-"prob": 18.7,
+"prob": 18.2,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20975,7 +20975,7 @@
 "odds": 21,
 "odds_mod": null,
 "bot": "skud",
-"prob": 2.5,
+"prob": 2.3,
 "readAt": 1798242028262,
 "y": null
 },
@@ -20989,7 +20989,7 @@
 "odds": 5,
 "odds_mod": null,
 "bot": "skud",
-"prob": 11.5,
+"prob": 10.9,
 "readAt": 1798242028262,
 "y": null
 },
