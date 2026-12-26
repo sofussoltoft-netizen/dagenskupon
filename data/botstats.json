@@ -63,84 +63,84 @@
   "weight": 0.67
  },
  "point": {
-  "n": 175,
-  "won": 113,
-  "expected": 123.3,
-  "brier": 0.235,
-  "roi": -14.5,
-  "clv": null,
-  "weight": 0.92
+  "n": 208,
+  "won": 137,
+  "expected": 146.6,
+  "brier": 0.23,
+  "roi": -13.5,
+  "clv": -2.3,
+  "weight": 0.89
  },
  "rebound": {
-  "n": 154,
-  "won": 103,
-  "expected": 110.6,
-  "brier": 0.213,
-  "roi": -14.5,
-  "clv": null,
+  "n": 183,
+  "won": 122,
+  "expected": 130.8,
+  "brier": 0.211,
+  "roi": -14.7,
+  "clv": -0.2,
   "weight": 0.93
  },
  "assist": {
-  "n": 79,
-  "won": 53,
-  "expected": 54.7,
-  "brier": 0.213,
-  "roi": -11.2,
-  "clv": null,
-  "weight": 0.97
+  "n": 95,
+  "won": 64,
+  "expected": 65.7,
+  "brier": 0.211,
+  "roi": -11.4,
+  "clv": -1.0,
+  "weight": 0.96
  },
  "trepoint": {
-  "n": 163,
-  "won": 116,
-  "expected": 115.7,
-  "brier": 0.199,
-  "roi": -7.0,
-  "clv": null,
-  "weight": 1.0
- },
- "combo": {
-  "n": 740,
-  "won": 498,
-  "expected": 526.2,
-  "brier": 0.218,
-  "roi": -12.5,
-  "clv": null,
-  "weight": 0.95
- },
- "forsvar": {
-  "n": 307,
-  "won": 207,
-  "expected": 213.3,
-  "brier": 0.219,
-  "roi": -9.6,
-  "clv": null,
-  "weight": 0.97
- },
- "vinder": {
-  "n": 11,
-  "won": 8,
-  "expected": 7.9,
-  "brier": 0.184,
-  "roi": -3.6,
-  "clv": null,
-  "weight": 1.01
- },
- "handicap": {
-  "n": 129,
-  "won": 85,
-  "expected": 86.1,
-  "brier": 0.22,
-  "roi": -8.6,
-  "clv": null,
+  "n": 199,
+  "won": 142,
+  "expected": 141.1,
+  "brier": 0.2,
+  "roi": -6.9,
+  "clv": -0.8,
   "weight": 0.99
  },
- "total": {
-  "n": 7,
-  "won": 4,
-  "expected": 4.5,
-  "brier": 0.243,
-  "roi": -18.3,
+ "combo": {
+  "n": 883,
+  "won": 600,
+  "expected": 626.1,
+  "brier": 0.218,
+  "roi": -11.7,
+  "clv": -1.9,
+  "weight": 0.92
+ },
+ "forsvar": {
+  "n": 368,
+  "won": 252,
+  "expected": 255.0,
+  "brier": 0.213,
+  "roi": -8.7,
+  "clv": -1.5,
+  "weight": 0.96
+ },
+ "vinder": {
+  "n": 14,
+  "won": 10,
+  "expected": 9.7,
+  "brier": 0.193,
+  "roi": -2.9,
+  "clv": -4.9,
+  "weight": 0.92
+ },
+ "handicap": {
+  "n": 154,
+  "won": 101,
+  "expected": 102.7,
+  "brier": 0.223,
+  "roi": -8.7,
   "clv": null,
-  "weight": 0.95
+  "weight": 0.98
+ },
+ "total": {
+  "n": 31,
+  "won": 17,
+  "expected": 19.9,
+  "brier": 0.256,
+  "roi": -20.5,
+  "clv": null,
+  "weight": 0.88
  }
 }
