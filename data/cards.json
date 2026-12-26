@@ -712,8 +712,9 @@
   "prob": 31.4,
   "ref": "",
   "why": "bet365 giver 2,5 for, at Martin Payero får et kort i Portsmouth – Watford. Uden bookmakerens margin svarer det til ca. 36 %. Han har fået kort i 2 af sine seneste 5 kampe hos bet365 (01100). I sine seneste 16 ligakampe (Premier League og Championship siden august 2024) har han fået kort i 5 og begået 2,2 frispark pr. 90 minutter, og han har startet 3 af de seneste 5. Vores kortmodel (2.298 kampe: hans egne kort og frispark, hjemme/ude, favorit eller ej og modstanderens stil) siger 31 %. Portsmouth får 1,73 gule pr. kamp (seneste 5: 2,6), Watford får 2,95 (seneste 5: 2,8). Vi bruger den laveste af de to (31 %), fordi bet365's kortpriser tit lover mere, end spillernes historik siger.",
-  "status": "open",
-  "id": "y2026122602"
+  "status": "void",
+  "id": "y2026122602",
+  "warn": "Starter ikke i dag"
  },
  {
   "date": "2026-12-26",
@@ -757,7 +758,8 @@
   "prob": 28.4,
   "ref": "",
   "why": "bet365 giver 2,75 for, at Pelle Mattsson får et kort i West Ham – Norwich. Uden bookmakerens margin svarer det til ca. 32 %. Han har fået kort i 0 af sine seneste 5 kampe hos bet365 (00000). I sine seneste 47 ligakampe (Premier League og Championship siden august 2024) har han fået kort i 11 og begået 1,9 frispark pr. 90 minutter, og han har startet 3 af de seneste 5. Vores kortmodel (2.298 kampe: hans egne kort og frispark, hjemme/ude, favorit eller ej og modstanderens stil) siger 28 %. West Ham får 1,86 gule pr. kamp (seneste 5: 1,4), Norwich får 2,00 (seneste 5: 2,8). Vi bruger den laveste af de to (28 %), fordi bet365's kortpriser tit lover mere, end spillernes historik siger.",
-  "status": "open",
-  "id": "y2026122605"
+  "status": "void",
+  "id": "y2026122605",
+  "warn": "Starter ikke i dag"
  }
 ]

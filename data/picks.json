@@ -8490,7 +8490,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226g009",
@@ -8510,7 +8512,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226g010",
@@ -8530,7 +8534,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226g011",
@@ -8550,7 +8556,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226g012",
@@ -8570,7 +8578,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226g013",
@@ -8590,7 +8600,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.3,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226g014",
@@ -8610,7 +8622,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.5,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h011",
@@ -8631,7 +8645,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 73.6
+"model": 73.6,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h012",
@@ -8652,7 +8668,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 62.2
+"model": 62.2,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h013",
@@ -8673,7 +8691,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 71.7
+"model": 71.7,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h014",
@@ -8694,7 +8714,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 80.2
+"model": 80.2,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h015",
@@ -8715,7 +8737,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 86.7
+"model": 86.7,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h016",
@@ -8736,7 +8760,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 74.7
+"model": 74.7,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h017",
@@ -8757,7 +8783,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 60.2
+"model": 60.2,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h018",
@@ -8769,16 +8797,18 @@
 "mkt": "Hjørnespark",
 "sel": "Tottenham under 7,5 hjørnespark",
 "odds": 1.22,
-"prob": 77.8,
+"prob": 71.4,
 "stake": 1,
 "bot": "hjorne",
-"why": "Tottenham tager 7,1 og giver 4,0 hjørnespark væk pr. ligakamp (seneste 5: 6,0 / 3,4; hjemme 8,0 / 3,5). Bournemouth tager 5,6 og giver 3,9 væk (seneste 5: 7,2 / 4,0; ude 4,6 / 4,0). Modellen (testet på 14.075 kampe) forventer 5,5-4,2 hjørnespark. Tottenham forventes at få 5,5. Modellen alene: 78 %, bet365 uden margin: 75 %, samlet 78 % (fair odds 1,29). Kort sagt: Under 7,5 kræver højst 7 hjørnespark til Tottenham. Vi forventer ca. 5,5, altså 1,5 under grænsen, og det sker cirka 8 af 10 gange (78 %).",
+"why": "Tottenham tager 7,1 og giver 4,0 hjørnespark væk pr. ligakamp (seneste 5: 6,0 / 3,4; hjemme 8,0 / 3,5). Bournemouth tager 5,6 og giver 3,9 væk (seneste 5: 7,2 / 4,0; ude 4,6 / 4,0). Modellen (testet på 14.075 kampe) forventer 5,5-4,2 hjørnespark. Tottenham forventes at få 5,5. Modellen alene: 78 %, bet365 uden margin: 75 %, samlet 78 % (fair odds 1,29). Oddsen er steget fra 1,22 til 1,33 (+9 %) siden kl. 00:40 i dag. Det betyder ofte nyt om holdet, så chancen er sat ned til 71,4 % (testet på 81.803 bet365-spil). Kort sagt: Under 7,5 kræver højst 7 hjørnespark til Tottenham. Vi forventer ca. 5,5, altså 1,5 under grænsen, og det sker cirka 7 af 10 gange (71 %).",
 "conf": "Høj",
 "status": "open",
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 78.2
+"model": 78.2,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h019",
@@ -8790,16 +8820,18 @@
 "mkt": "Hjørnespark",
 "sel": "Bournemouth over 2,5 hjørnespark",
 "odds": 1.16,
-"prob": 75.1,
+"prob": 69.7,
 "stake": 1,
 "bot": "hjorne",
-"why": "Tottenham tager 7,1 og giver 4,0 hjørnespark væk pr. ligakamp (seneste 5: 6,0 / 3,4; hjemme 8,0 / 3,5). Bournemouth tager 5,6 og giver 3,9 væk (seneste 5: 7,2 / 4,0; ude 4,6 / 4,0). Modellen (testet på 14.075 kampe) forventer 5,5-4,2 hjørnespark. Bournemouth forventes at få 4,2. Modellen alene: 74 %, bet365 uden margin: 80 %, samlet 75 % (fair odds 1,33). Kort sagt: Over 2,5 kræver 3 eller flere hjørnespark til Bournemouth. Vi forventer ca. 4,2, altså 1,2 mere end der skal til, og det sker cirka 8 af 10 gange (75 %).",
+"why": "Tottenham tager 7,1 og giver 4,0 hjørnespark væk pr. ligakamp (seneste 5: 6,0 / 3,4; hjemme 8,0 / 3,5). Bournemouth tager 5,6 og giver 3,9 væk (seneste 5: 7,2 / 4,0; ude 4,6 / 4,0). Modellen (testet på 14.075 kampe) forventer 5,5-4,2 hjørnespark. Bournemouth forventes at få 4,2. Modellen alene: 74 %, bet365 uden margin: 80 %, samlet 75 % (fair odds 1,33). Oddsen er steget fra 1,16 til 1,25 (+8 %) siden kl. 00:40 i dag. Det betyder ofte nyt om holdet, så chancen er sat ned til 69,7 % (testet på 81.803 bet365-spil). Kort sagt: Over 2,5 kræver 3 eller flere hjørnespark til Bournemouth. Vi forventer ca. 4,2, altså 1,2 mere end der skal til, og det sker cirka 7 af 10 gange (70 %).",
 "conf": "Høj",
 "status": "open",
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 74.4
+"model": 74.4,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h020",
@@ -8820,7 +8852,9 @@
 "pick": false,
 "value": true,
 "createdAt": 1798242028262,
-"model": 59.1
+"model": 59.1,
+"closeOdds": 1.61,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h021",
@@ -8841,7 +8875,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 72.8
+"model": 72.8,
+"closeOdds": 1.3,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h022",
@@ -8862,7 +8898,9 @@
 "pick": true,
 "value": false,
 "createdAt": 1798242028262,
-"model": 83.0
+"model": 83.0,
+"closeOdds": 1.14,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k007",
@@ -8883,7 +8921,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 82.6
+"model": 82.6,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k008",
@@ -8904,7 +8944,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 66.3
+"model": 66.3,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k009",
@@ -8925,7 +8967,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 64.6
+"model": 64.6,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k010",
@@ -8946,7 +8990,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 73.2
+"model": 73.2,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k011",
@@ -8967,7 +9013,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 73.6
+"model": 73.6,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k012",
@@ -8988,7 +9036,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 81.4
+"model": 81.4,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226s003",
@@ -9009,7 +9059,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"lowmin": true
+"lowmin": true,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226s004",
@@ -9029,7 +9081,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226s005",
@@ -9049,7 +9103,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226s006",
@@ -9069,7 +9125,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226s007",
@@ -9089,7 +9147,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226g015",
@@ -9109,7 +9169,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226g016",
@@ -9129,7 +9191,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226g017",
@@ -9149,7 +9213,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226g018",
@@ -9169,7 +9235,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226g019",
@@ -9189,7 +9257,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h023",
@@ -9210,7 +9280,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 71.7
+"model": 71.7,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h024",
@@ -9231,7 +9303,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 60.0
+"model": 60.0,
+"closeOdds": 1.5,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h025",
@@ -9252,7 +9326,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 63.7
+"model": 63.7,
+"closeOdds": 1.53,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h026",
@@ -9273,7 +9349,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 73.7
+"model": 73.7,
+"closeOdds": 1.3,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h027",
@@ -9294,7 +9372,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 81.8
+"model": 81.8,
+"closeOdds": 1.18,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h028",
@@ -9315,7 +9395,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 69.7
+"model": 69.7,
+"closeOdds": 1.18,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h029",
@@ -9336,7 +9418,9 @@
 "pick": true,
 "value": false,
 "createdAt": 1798242028262,
-"model": 71.9
+"model": 71.9,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h030",
@@ -9357,7 +9441,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 82.3
+"model": 82.3,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h031",
@@ -9378,7 +9464,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 71.6
+"model": 71.6,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h032",
@@ -9399,7 +9487,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 71.1
+"model": 71.1,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k013",
@@ -9420,7 +9510,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 75.3
+"model": 75.3,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k014",
@@ -9441,7 +9533,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 75.7
+"model": 75.7,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k015",
@@ -9462,7 +9556,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 65.8
+"model": 65.8,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k016",
@@ -9483,7 +9579,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 60.5
+"model": 60.5,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k017",
@@ -9504,7 +9602,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 85.0
+"model": 85.0,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k018",
@@ -9525,7 +9625,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 76.0
+"model": 76.0,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226s008",
@@ -9537,15 +9639,18 @@
 "mkt": "Skud på mål",
 "sel": "Georginio Rutter 1+ skud på mål",
 "odds": 1.44,
-"prob": 60.6,
+"prob": 57.0,
 "stake": 1,
 "bot": "skud",
-"why": "Georginio Rutter (Brighton) har ramt 1+ skud på mål i 1 af de seneste 5 kampe hos bet365 (40000). Modstanderen lukker 4,1 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 62 %. Hans eget niveau i år (1,2 skud på mål pr. kamp som starter) har i 13.809 PL-spillerkampe givet 1+ i kun 61 % af kampene, så chancen er sat ned til det.",
+"why": "Georginio Rutter (Brighton) har ramt 1+ skud på mål i 1 af de seneste 5 kampe hos bet365 (40000). Modstanderen lukker 4,1 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 62 %. Hans eget niveau i år (1,2 skud på mål pr. kamp som starter) har i 13.809 PL-spillerkampe givet 1+ i kun 61 % af kampene, så chancen er sat ned til det. Oddsen er steget fra 1,44 til 1,53 (+6 %) siden kl. 00:40 i dag. Det betyder ofte nyt om holdet, så chancen er sat ned til 57,0 % (testet på 81.803 bet365-spil).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.53,
+"closeAt": 1798295447761,
+"warn": "Starter ikke i dag"
 },
 {
 "id": "p20261226s009",
@@ -9557,15 +9662,17 @@
 "mkt": "Skud på mål",
 "sel": "Over 6,5 skud på mål i kampen",
 "odds": 1.2,
-"prob": 78.3,
+"prob": 69.1,
 "stake": 1,
 "bot": "skud",
-"why": "Fulham laver 4,5 og giver 4,1 skud på mål pr. ligakamp, Brighton laver 5,4 og giver 3,3. Ud fra det forventer vi ca. 8,7 i kampen (Fulham ca. 3,9, Brighton ca. 4,8). bet365 uden margin: 78 %. Vi har endnu ingen afgjorte holdspil på skud på mål, så chancen er bet365's pris og ikke vores egen. Kort sagt: Over 6,5 kræver 7 eller flere skud på mål. Vi forventer ca. 8,7, altså 1,7 mere end der skal til, og det sker cirka 8 af 10 gange (78 %).",
+"why": "Fulham laver 4,5 og giver 4,1 skud på mål pr. ligakamp, Brighton laver 5,4 og giver 3,3. Ud fra det forventer vi ca. 8,7 i kampen (Fulham ca. 3,9, Brighton ca. 4,8). bet365 uden margin: 78 %. Vi har endnu ingen afgjorte holdspil på skud på mål, så chancen er bet365's pris og ikke vores egen. Oddsen er steget fra 1,20 til 1,36 (+13 %) siden kl. 00:40 i dag. Det betyder ofte nyt om holdet, så chancen er sat ned til 69,1 % (testet på 81.803 bet365-spil). Kort sagt: Over 6,5 kræver 7 eller flere skud på mål. Vi forventer ca. 8,7, altså 1,7 mere end der skal til, og det sker cirka 7 af 10 gange (69 %).",
 "conf": "Høj",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226s010",
@@ -9577,15 +9684,17 @@
 "mkt": "Skud på mål",
 "sel": "Over 7,5 skud på mål i kampen",
 "odds": 1.36,
-"prob": 68.8,
+"prob": 56.4,
 "stake": 1,
 "bot": "skud",
-"why": "Fulham laver 4,5 og giver 4,1 skud på mål pr. ligakamp, Brighton laver 5,4 og giver 3,3. Ud fra det forventer vi ca. 8,7 i kampen (Fulham ca. 3,9, Brighton ca. 4,8). bet365 uden margin: 69 %. Vi har endnu ingen afgjorte holdspil på skud på mål, så chancen er bet365's pris og ikke vores egen. Kort sagt: Over 7,5 kræver 8 eller flere skud på mål. Vi forventer ca. 8,7, altså 0,7 mere end der skal til, og det sker cirka 7 af 10 gange (69 %).",
+"why": "Fulham laver 4,5 og giver 4,1 skud på mål pr. ligakamp, Brighton laver 5,4 og giver 3,3. Ud fra det forventer vi ca. 8,7 i kampen (Fulham ca. 3,9, Brighton ca. 4,8). bet365 uden margin: 69 %. Vi har endnu ingen afgjorte holdspil på skud på mål, så chancen er bet365's pris og ikke vores egen. Oddsen er steget fra 1,36 til 1,66 (+22 %) siden kl. 00:40 i dag. Det betyder ofte nyt om holdet, så chancen er sat ned til 56,4 % (testet på 81.803 bet365-spil). Kort sagt: Over 7,5 kræver 8 eller flere skud på mål. Vi forventer ca. 8,7, altså 0,7 mere end der skal til, og det sker cirka 6 af 10 gange (56 %).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.66,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226s011",
@@ -9625,7 +9734,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226g021",
@@ -9645,7 +9756,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.61,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226g022",
@@ -9665,7 +9778,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226g023",
@@ -9686,7 +9801,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"doubt": "Leif Davis"
+"doubt": "Leif Davis",
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226g024",
@@ -9706,7 +9823,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226g025",
@@ -9726,7 +9845,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h033",
@@ -9747,7 +9868,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 81.8
+"model": 81.8,
+"closeOdds": 1.14,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h034",
@@ -9768,7 +9891,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 71.6
+"model": 71.6,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h035",
@@ -9789,7 +9914,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 59.9
+"model": 59.9,
+"closeOdds": 1.5,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h036",
@@ -9810,7 +9937,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 63.7
+"model": 63.7,
+"closeOdds": 1.53,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h037",
@@ -9831,7 +9960,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 73.7
+"model": 73.7,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h038",
@@ -9852,7 +9983,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 81.8
+"model": 81.8,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h039",
@@ -9874,7 +10007,9 @@
 "value": false,
 "createdAt": 1798242028262,
 "model": 70.7,
-"doubt": "Leif Davis"
+"doubt": "Leif Davis",
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h040",
@@ -9895,7 +10030,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 62.1
+"model": 62.1,
+"closeOdds": 1.61,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h041",
@@ -9916,7 +10053,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 75.4
+"model": 75.4,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h042",
@@ -9937,7 +10076,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 74.6
+"model": 74.6,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h043",
@@ -9958,7 +10099,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 67.8
+"model": 67.8,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h044",
@@ -9979,7 +10122,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 78.3
+"model": 78.3,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k019",
@@ -9991,16 +10136,18 @@
 "mkt": "Kort",
 "sel": "Over 2,5 kort",
 "odds": 1.16,
-"prob": 75.2,
+"prob": 71.5,
 "stake": 1,
 "bot": "kort",
-"why": "Ipswich får 2,19 gule pr. kamp (seneste 5: 2,6) og begår 11,6 frispark, Brentford får 1,75 (seneste 5: 0,8) og begår 12,2. Premier League giver 4,5 kort pr. kamp i år (flere end de seneste sæsoner). Dommer Craig Pawson: 3,65 gule pr. kamp i 543 kampe (vægtes lavt, testet). Modellen forventer 2,1-1,9 kort. bet365 uden margin: 81 %; modellen: 75 %. Kortspil har ramt sjældnere end lovet hos os (96 spil: 45 % mod 60 %), så chancen er sat ned til 75 %. Kort sagt: Over 2,5 kræver 3 eller flere kort. Vi forventer ca. 4,0, altså 1,0 mere end der skal til, og det sker cirka 8 af 10 gange (75 %).",
+"why": "Ipswich får 2,19 gule pr. kamp (seneste 5: 2,6) og begår 11,6 frispark, Brentford får 1,75 (seneste 5: 0,8) og begår 12,2. Premier League giver 4,5 kort pr. kamp i år (flere end de seneste sæsoner). Dommer Craig Pawson: 3,65 gule pr. kamp i 543 kampe (vægtes lavt, testet). Modellen forventer 2,1-1,9 kort. bet365 uden margin: 81 %; modellen: 75 %. Kortspil har ramt sjældnere end lovet hos os (96 spil: 45 % mod 60 %), så chancen er sat ned til 75 %. Oddsen er steget fra 1,16 til 1,22 (+5 %) siden kl. 00:40 i dag. Det betyder ofte nyt om holdet, så chancen er sat ned til 71,5 % (testet på 81.803 bet365-spil). Kort sagt: Over 2,5 kræver 3 eller flere kort. Vi forventer ca. 4,0, altså 1,0 mere end der skal til, og det sker cirka 7 af 10 gange (72 %).",
 "conf": "Høj",
 "status": "open",
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 74.6
+"model": 74.6,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k020",
@@ -10012,16 +10159,18 @@
 "mkt": "Kort",
 "sel": "Over 3,5 kort",
 "odds": 1.4,
-"prob": 62.4,
+"prob": 57.1,
 "stake": 1,
 "bot": "kort",
-"why": "Ipswich får 2,19 gule pr. kamp (seneste 5: 2,6) og begår 11,6 frispark, Brentford får 1,75 (seneste 5: 0,8) og begår 12,2. Premier League giver 4,5 kort pr. kamp i år (flere end de seneste sæsoner). Dommer Craig Pawson: 3,65 gule pr. kamp i 543 kampe (vægtes lavt, testet). Modellen forventer 2,1-1,9 kort. bet365 uden margin: 66 %; modellen: 56 %. Kortspil har ramt sjældnere end lovet hos os (96 spil: 45 % mod 60 %), så chancen er sat ned til 62 %. Kort sagt: Over 3,5 kræver 4 eller flere kort. Vi forventer ca. 4,0, altså lige omkring grænsen, og det sker cirka 6 af 10 gange (62 %).",
+"why": "Ipswich får 2,19 gule pr. kamp (seneste 5: 2,6) og begår 11,6 frispark, Brentford får 1,75 (seneste 5: 0,8) og begår 12,2. Premier League giver 4,5 kort pr. kamp i år (flere end de seneste sæsoner). Dommer Craig Pawson: 3,65 gule pr. kamp i 543 kampe (vægtes lavt, testet). Modellen forventer 2,1-1,9 kort. bet365 uden margin: 66 %; modellen: 56 %. Kortspil har ramt sjældnere end lovet hos os (96 spil: 45 % mod 60 %), så chancen er sat ned til 62 %. Oddsen er steget fra 1,40 til 1,53 (+9 %) siden kl. 00:40 i dag. Det betyder ofte nyt om holdet, så chancen er sat ned til 57,1 % (testet på 81.803 bet365-spil). Kort sagt: Over 3,5 kræver 4 eller flere kort. Vi forventer ca. 4,0, altså lige omkring grænsen, og det sker cirka 6 af 10 gange (57 %).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 56.1
+"model": 56.1,
+"closeOdds": 1.53,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k021",
@@ -10042,7 +10191,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 76.5
+"model": 76.5,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k022",
@@ -10063,7 +10214,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 86.7
+"model": 86.7,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k023",
@@ -10075,16 +10228,18 @@
 "mkt": "Kort",
 "sel": "Ipswich over 1,5 kort",
 "odds": 1.36,
-"prob": 64.4,
+"prob": 60.8,
 "stake": 1,
 "bot": "kort",
-"why": "Ipswich får 2,19 gule pr. kamp (seneste 5: 2,6) og begår 11,6 frispark, Brentford får 1,75 (seneste 5: 0,8) og begår 12,2. Premier League giver 4,5 kort pr. kamp i år (flere end de seneste sæsoner). Dommer Craig Pawson: 3,65 gule pr. kamp i 543 kampe (vægtes lavt, testet). Modellen forventer 2,1-1,9 kort. bet365 uden margin: 69 %; modellen: 63 %. Kortspil har ramt sjældnere end lovet hos os (96 spil: 45 % mod 60 %), så chancen er sat ned til 64 %. Kort sagt: Over 1,5 kræver 2 eller flere kort til Ipswich. Vi forventer ca. 2,1, altså lige omkring grænsen, og det sker cirka 6 af 10 gange (64 %).",
+"why": "Ipswich får 2,19 gule pr. kamp (seneste 5: 2,6) og begår 11,6 frispark, Brentford får 1,75 (seneste 5: 0,8) og begår 12,2. Premier League giver 4,5 kort pr. kamp i år (flere end de seneste sæsoner). Dommer Craig Pawson: 3,65 gule pr. kamp i 543 kampe (vægtes lavt, testet). Modellen forventer 2,1-1,9 kort. bet365 uden margin: 69 %; modellen: 63 %. Kortspil har ramt sjældnere end lovet hos os (96 spil: 45 % mod 60 %), så chancen er sat ned til 64 %. Oddsen er steget fra 1,36 til 1,44 (+6 %) siden kl. 00:40 i dag. Det betyder ofte nyt om holdet, så chancen er sat ned til 60,8 % (testet på 81.803 bet365-spil). Kort sagt: Over 1,5 kræver 2 eller flere kort til Ipswich. Vi forventer ca. 2,1, altså lige omkring grænsen, og det sker cirka 6 af 10 gange (61 %).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 62.9
+"model": 62.9,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k024",
@@ -10105,7 +10260,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 83.2
+"model": 83.2,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k025",
@@ -10126,7 +10283,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 57.3
+"model": 57.3,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k026",
@@ -10147,7 +10306,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 87.1
+"model": 87.1,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k027",
@@ -10168,7 +10329,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 75.3
+"model": 75.3,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226s012",
@@ -10188,7 +10351,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226s013",
@@ -10208,7 +10373,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.5,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226s014",
@@ -10228,7 +10395,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"closeOdds": 1.53,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226r003",
@@ -12211,7 +12380,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798274059421
+"createdAt": 1798274059421,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226g002es",
@@ -12231,7 +12402,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798274059421
+"createdAt": 1798274059421,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226g003es",
@@ -12251,7 +12424,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798274059421
+"createdAt": 1798274059421,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226g004es",
@@ -12271,7 +12446,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798274059421
+"createdAt": 1798274059421,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h001es",
@@ -12292,7 +12469,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798274059421,
-"model": 73.9
+"model": 73.9,
+"closeOdds": 1.3,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h002es",
@@ -12313,7 +12492,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798274059421,
-"model": 62.6
+"model": 62.6,
+"closeOdds": 1.53,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h003es",
@@ -12334,7 +12515,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798274059421,
-"model": 61.0
+"model": 61.0,
+"closeOdds": 1.5,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h004es",
@@ -12355,7 +12538,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798274059421,
-"model": 71.3
+"model": 71.3,
+"closeOdds": 1.3,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h005es",
@@ -12376,7 +12561,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798274059421,
-"model": 79.9
+"model": 79.9,
+"closeOdds": 1.18,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h006es",
@@ -12397,7 +12584,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798274059421,
-"model": 76.7
+"model": 76.7,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h007es",
@@ -12418,7 +12607,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798274059421,
-"model": 62.7
+"model": 62.7,
+"closeOdds": 1.5,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h008es",
@@ -12439,7 +12630,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798274059421,
-"model": 63.3
+"model": 63.3,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h009es",
@@ -12460,7 +12653,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798274059421,
-"model": 74.5
+"model": 74.5,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h010es",
@@ -12482,7 +12677,9 @@
 "value": false,
 "createdAt": 1798274059421,
 "model": 66.5,
-"doubt": "Wilson Isidor og Enzo Le Fée er meldt tvivlsomme"
+"doubt": "Wilson Isidor og Enzo Le Fée er meldt tvivlsomme",
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h011es",
@@ -12503,7 +12700,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798274059421,
-"model": 63.9
+"model": 63.9,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226h012es",
@@ -12524,7 +12723,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798274059421,
-"model": 76.9
+"model": 76.9,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k001es",
@@ -12545,7 +12746,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798274059421,
-"model": 75.2
+"model": 75.2,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k002es",
@@ -12566,7 +12769,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798274059421,
-"model": 75.8
+"model": 75.8,
+"closeOdds": 1.3,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k003es",
@@ -12587,7 +12792,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798274059421,
-"model": 72.0
+"model": 72.0,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k004es",
@@ -12608,7 +12815,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798274059421,
-"model": 66.0
+"model": 66.0,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k005es",
@@ -12629,7 +12838,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798274059421,
-"model": 80.7
+"model": 80.7,
+"closeOdds": 1.18,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226k006es",
@@ -12650,7 +12861,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798274059421,
-"model": 75.3
+"model": 75.3,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226s001es",
@@ -12670,7 +12883,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798274059421
+"createdAt": 1798274059421,
+"closeOdds": 1.3,
+"closeAt": 1798295447761
 },
 {
 "id": "p20261226s002es",
@@ -12690,7 +12905,9 @@
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798274059421
+"createdAt": 1798274059421,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g001",
@@ -12711,7 +12928,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g002",
@@ -12732,7 +12951,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.5,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g003",
@@ -12753,7 +12974,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g004",
@@ -12774,7 +12997,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g005",
@@ -12795,7 +13020,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g006",
@@ -12816,7 +13043,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h001",
@@ -12838,7 +13067,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 74.5,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h002",
@@ -12860,7 +13091,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 63.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h003",
@@ -12882,7 +13115,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 70.6,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h004",
@@ -12904,7 +13139,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 79.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h005",
@@ -12926,7 +13163,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 81.2,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h006",
@@ -12948,7 +13187,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 68.4,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h007",
@@ -12970,7 +13211,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 70.9,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h008",
@@ -12992,7 +13235,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 80.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.18,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h009",
@@ -13014,7 +13259,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 66.6,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h010",
@@ -13036,7 +13283,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 67.8,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h011",
@@ -13058,7 +13307,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 80.0,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k001",
@@ -13080,7 +13331,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 72.6,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k002",
@@ -13102,7 +13355,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 78.5,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k003",
@@ -13124,7 +13379,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 88.1,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k004",
@@ -13146,7 +13403,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 73.4,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k005",
@@ -13168,7 +13427,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 62.9,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k006",
@@ -13190,7 +13451,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 83.2,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k007",
@@ -13212,7 +13475,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 73.4,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s001",
@@ -13234,7 +13499,10 @@
 "value": false,
 "createdAt": 1798287370273,
 "lowmin": true,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761,
+"warn": "Starter ikke i dag"
 },
 {
 "id": "c20261226s002",
@@ -13255,7 +13523,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.3,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s003",
@@ -13276,7 +13546,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.53,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s004",
@@ -13297,7 +13569,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.5,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226r001",
@@ -13318,7 +13592,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.49,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g007",
@@ -13339,7 +13615,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g008",
@@ -13360,7 +13638,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.53,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g009",
@@ -13381,7 +13661,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g010",
@@ -13402,7 +13684,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.53,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g011",
@@ -13423,7 +13707,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g012",
@@ -13444,7 +13730,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.5,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g013",
@@ -13465,7 +13753,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h012",
@@ -13487,7 +13777,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 78.1,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h013",
@@ -13509,7 +13801,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 67.6,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h014",
@@ -13531,7 +13825,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 66.4,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h015",
@@ -13553,7 +13849,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 75.6,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h016",
@@ -13575,7 +13873,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 83.1,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h017",
@@ -13587,17 +13887,19 @@
 "mkt": "Hjørnespark",
 "sel": "Wolverhampton over 4,5 hjørnespark",
 "odds": 1.25,
-"prob": 73.6,
+"prob": 69.2,
 "stake": 1,
 "bot": "hjorne",
-"why": "Wolverhampton tager 7,0 og giver 3,9 hjørnespark væk pr. ligakamp (seneste 5: 7,0 / 4,6; hjemme 7,5 / 3,8). Swansea tager 5,0 og giver 4,7 væk (seneste 5: 9,0 / 4,4; ude 4,5 / 5,7). Modellen (testet på 14.075 kampe) forventer 6,6-3,7 hjørnespark. Wolverhampton forventes at få 6,6. Modellen alene: 73 %, bet365 uden margin: 75 %, samlet 74 % (fair odds 1,36). Kort sagt: Over 4,5 kræver 5 eller flere hjørnespark til Wolverhampton. Vi forventer ca. 6,6, altså 1,6 mere end der skal til, og det sker cirka 7 af 10 gange (74 %).",
+"why": "Wolverhampton tager 7,0 og giver 3,9 hjørnespark væk pr. ligakamp (seneste 5: 7,0 / 4,6; hjemme 7,5 / 3,8). Swansea tager 5,0 og giver 4,7 væk (seneste 5: 9,0 / 4,4; ude 4,5 / 5,7). Modellen (testet på 14.075 kampe) forventer 6,6-3,7 hjørnespark. Wolverhampton forventes at få 6,6. Modellen alene: 73 %, bet365 uden margin: 75 %, samlet 74 % (fair odds 1,36). Oddsen er steget fra 1,25 til 1,33 (+6 %) siden kl. 13:16 i dag. Det betyder ofte nyt om holdet, så chancen er sat ned til 69,2 % (testet på 81.803 bet365-spil). Kort sagt: Over 4,5 kræver 5 eller flere hjørnespark til Wolverhampton. Vi forventer ca. 6,6, altså 1,6 mere end der skal til, og det sker cirka 7 af 10 gange (69 %).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
 "model": 73.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h018",
@@ -13609,17 +13911,19 @@
 "mkt": "Hjørnespark",
 "sel": "Wolverhampton over 5,5 hjørnespark",
 "odds": 1.5,
-"prob": 60.5,
+"prob": 56.4,
 "stake": 1,
 "bot": "hjorne",
-"why": "Wolverhampton tager 7,0 og giver 3,9 hjørnespark væk pr. ligakamp (seneste 5: 7,0 / 4,6; hjemme 7,5 / 3,8). Swansea tager 5,0 og giver 4,7 væk (seneste 5: 9,0 / 4,4; ude 4,5 / 5,7). Modellen (testet på 14.075 kampe) forventer 6,6-3,7 hjørnespark. Wolverhampton forventes at få 6,6. Modellen alene: 60 %, bet365 uden margin: 62 %, samlet 60 % (fair odds 1,65). Kort sagt: Over 5,5 kræver 6 eller flere hjørnespark til Wolverhampton. Vi forventer ca. 6,6, altså 0,6 mere end der skal til, og det sker cirka 6 af 10 gange (60 %).",
+"why": "Wolverhampton tager 7,0 og giver 3,9 hjørnespark væk pr. ligakamp (seneste 5: 7,0 / 4,6; hjemme 7,5 / 3,8). Swansea tager 5,0 og giver 4,7 væk (seneste 5: 9,0 / 4,4; ude 4,5 / 5,7). Modellen (testet på 14.075 kampe) forventer 6,6-3,7 hjørnespark. Wolverhampton forventes at få 6,6. Modellen alene: 60 %, bet365 uden margin: 62 %, samlet 60 % (fair odds 1,65). Oddsen er steget fra 1,50 til 1,61 (+7 %) siden kl. 13:16 i dag. Det betyder ofte nyt om holdet, så chancen er sat ned til 56,4 % (testet på 81.803 bet365-spil). Kort sagt: Over 5,5 kræver 6 eller flere hjørnespark til Wolverhampton. Vi forventer ca. 6,6, altså 0,6 mere end der skal til, og det sker cirka 6 af 10 gange (56 %).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
 "model": 60.1,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.61,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h019",
@@ -13641,7 +13945,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 65.6,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h020",
@@ -13663,7 +13969,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 75.9,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h021",
@@ -13685,7 +13993,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 66.2,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.3,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h022",
@@ -13707,7 +14017,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 68.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.5,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h023",
@@ -13729,7 +14041,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 80.4,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k008",
@@ -13751,7 +14065,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 74.7,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k009",
@@ -13773,7 +14089,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 61.7,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k010",
@@ -13795,7 +14113,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 76.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k011",
@@ -13817,7 +14137,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 83.7,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.18,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k012",
@@ -13839,7 +14161,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 72.8,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k013",
@@ -13861,7 +14185,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 60.8,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k014",
@@ -13883,7 +14209,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 74.9,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k015",
@@ -13905,7 +14233,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 64.4,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s005",
@@ -13927,7 +14257,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "lowmin": true,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s006",
@@ -13949,7 +14281,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "lowmin": true,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.3,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s007",
@@ -13971,7 +14305,10 @@
 "value": false,
 "createdAt": 1798287370273,
 "lowmin": true,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761,
+"warn": "Starter ikke i dag"
 },
 {
 "id": "c20261226s008",
@@ -13993,7 +14330,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "lowmin": true,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s009",
@@ -14077,7 +14416,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.5,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g015",
@@ -14098,7 +14439,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.53,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g016",
@@ -14119,7 +14462,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g017",
@@ -14140,7 +14485,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g018",
@@ -14161,7 +14508,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.5,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g019",
@@ -14182,7 +14531,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h024",
@@ -14204,7 +14555,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 71.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h025",
@@ -14226,7 +14579,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 59.5,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.5,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h026",
@@ -14248,7 +14603,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 64.1,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.53,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h027",
@@ -14270,7 +14627,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 74.1,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h028",
@@ -14292,7 +14651,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 82.1,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.18,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h029",
@@ -14314,7 +14675,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 70.9,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.3,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h030",
@@ -14336,7 +14699,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 71.8,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h031",
@@ -14358,7 +14723,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 81.6,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h032",
@@ -14380,7 +14747,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 75.5,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h033",
@@ -14402,7 +14771,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 71.6,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h034",
@@ -14424,7 +14795,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 82.1,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k016",
@@ -14446,7 +14819,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 90.5,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.18,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k017",
@@ -14468,7 +14843,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 59.2,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k018",
@@ -14490,7 +14867,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 86.8,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.18,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k019",
@@ -14512,7 +14891,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 67.1,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k020",
@@ -14534,7 +14915,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 88.7,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k021",
@@ -14556,7 +14939,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 62.7,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.18,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k022",
@@ -14578,7 +14963,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 61.5,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.3,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s012",
@@ -14683,7 +15070,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g021",
@@ -14704,7 +15093,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.57,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g022",
@@ -14725,7 +15116,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g023",
@@ -14746,7 +15139,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.3,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g024",
@@ -14767,7 +15162,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.5,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g025",
@@ -14788,7 +15185,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h035",
@@ -14810,7 +15209,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 67.9,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h036",
@@ -14832,7 +15233,9 @@
 "value": true,
 "createdAt": 1798287370273,
 "model": 55.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 2,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h037",
@@ -14854,7 +15257,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 66.1,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.61,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h038",
@@ -14876,7 +15281,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 75.4,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h039",
@@ -14898,7 +15305,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 82.9,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h040",
@@ -14920,7 +15329,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 88.7,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.14,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h041",
@@ -14942,7 +15353,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 61.0,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h042",
@@ -14964,7 +15377,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 69.6,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.5,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h043",
@@ -14986,7 +15401,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 80.5,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h044",
@@ -15008,7 +15425,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 64.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h045",
@@ -15030,7 +15449,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 63.6,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.57,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h046",
@@ -15052,7 +15473,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 74.8,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h047",
@@ -15074,7 +15497,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 83.4,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.18,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k023",
@@ -15096,7 +15521,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 79.1,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k024",
@@ -15118,7 +15545,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 62.0,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k025",
@@ -15140,7 +15569,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 71.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k026",
@@ -15162,7 +15593,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 82.9,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k027",
@@ -15184,7 +15617,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 71.7,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k028",
@@ -15206,7 +15641,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 75.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.3,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k029",
@@ -15228,7 +15665,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 77.9,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.18,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s016",
@@ -15250,7 +15689,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "lowmin": true,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s017",
@@ -15272,7 +15713,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "lowmin": true,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s018",
@@ -15294,7 +15737,10 @@
 "value": false,
 "createdAt": 1798287370273,
 "lowmin": true,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.28,
+"closeAt": 1798295447761,
+"warn": "Starter ikke i dag"
 },
 {
 "id": "c20261226s019",
@@ -15316,7 +15762,10 @@
 "value": false,
 "createdAt": 1798287370273,
 "lowmin": true,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761,
+"warn": "Starter ikke i dag"
 },
 {
 "id": "c20261226s020",
@@ -15338,7 +15787,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "lowmin": true,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s021",
@@ -15360,7 +15811,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "lowmin": true,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.5,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s022",
@@ -15444,7 +15897,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g027",
@@ -15465,7 +15920,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g028",
@@ -15486,7 +15943,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g029",
@@ -15507,7 +15966,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g030",
@@ -15528,7 +15989,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h048",
@@ -15550,7 +16013,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 78.6,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h049",
@@ -15572,7 +16037,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 68.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h050",
@@ -15594,7 +16061,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 65.6,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h051",
@@ -15616,7 +16085,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 75.0,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h052",
@@ -15638,7 +16109,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 76.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h053",
@@ -15660,7 +16133,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 70.6,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h054",
@@ -15682,7 +16157,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 81.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h055",
@@ -15704,7 +16181,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 79.1,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h056",
@@ -15726,7 +16205,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 65.8,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h057",
@@ -15748,7 +16229,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 62.0,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.5,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h058",
@@ -15770,7 +16253,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 73.4,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k030",
@@ -15782,17 +16267,19 @@
 "mkt": "Kort",
 "sel": "Over 2,5 kort",
 "odds": 1.25,
-"prob": 69.5,
+"prob": 63.9,
 "stake": 1,
 "bot": "kort",
-"why": "Lincoln City får 2,05 gule pr. kamp (seneste 5: 1,8) og begår 12,1 frispark, West Brom får 1,77 (seneste 5: 1,0) og begår 10,6. Championship giver 4,0 kort pr. kamp i år. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,4-2,1 kort. bet365 uden margin: 75 %; modellen: 80 %. Kortspil har ramt sjældnere end lovet hos os (96 spil: 45 % mod 60 %), så chancen er sat ned til 70 %. Kort sagt: Over 2,5 kræver 3 eller flere kort. Vi forventer ca. 4,5, altså 1,5 mere end der skal til, og det sker cirka 7 af 10 gange (70 %).",
+"why": "Lincoln City får 2,05 gule pr. kamp (seneste 5: 1,8) og begår 12,1 frispark, West Brom får 1,77 (seneste 5: 1,0) og begår 10,6. Championship giver 4,0 kort pr. kamp i år. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,4-2,1 kort. bet365 uden margin: 75 %; modellen: 80 %. Kortspil har ramt sjældnere end lovet hos os (96 spil: 45 % mod 60 %), så chancen er sat ned til 70 %. Oddsen er steget fra 1,25 til 1,36 (+9 %) siden kl. 13:16 i dag. Det betyder ofte nyt om holdet, så chancen er sat ned til 63,9 % (testet på 81.803 bet365-spil). Kort sagt: Over 2,5 kræver 3 eller flere kort. Vi forventer ca. 4,5, altså 1,5 mere end der skal til, og det sker cirka 6 af 10 gange (64 %).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
 "model": 79.8,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k031",
@@ -15814,7 +16301,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 70.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k032",
@@ -15836,7 +16325,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 58.1,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k033",
@@ -15858,7 +16349,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 64.9,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k034",
@@ -15870,17 +16363,19 @@
 "mkt": "Kort",
 "sel": "Begge hold får et kort: ja",
 "odds": 1.25,
-"prob": 69.5,
+"prob": 65.3,
 "stake": 1,
 "bot": "kort",
-"why": "Lincoln City får 2,05 gule pr. kamp (seneste 5: 1,8) og begår 12,1 frispark, West Brom får 1,77 (seneste 5: 1,0) og begår 10,6. Championship giver 4,0 kort pr. kamp i år. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,4-2,1 kort. bet365 uden margin: 75 %; modellen: 79 %. Kortspil har ramt sjældnere end lovet hos os (96 spil: 45 % mod 60 %), så chancen er sat ned til 70 %.",
+"why": "Lincoln City får 2,05 gule pr. kamp (seneste 5: 1,8) og begår 12,1 frispark, West Brom får 1,77 (seneste 5: 1,0) og begår 10,6. Championship giver 4,0 kort pr. kamp i år. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,4-2,1 kort. bet365 uden margin: 75 %; modellen: 79 %. Kortspil har ramt sjældnere end lovet hos os (96 spil: 45 % mod 60 %), så chancen er sat ned til 70 %. Oddsen er steget fra 1,25 til 1,33 (+6 %) siden kl. 13:16 i dag. Det betyder ofte nyt om holdet, så chancen er sat ned til 65,3 % (testet på 81.803 bet365-spil).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
 "model": 79.5,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s025",
@@ -15902,7 +16397,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "lowmin": true,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s026",
@@ -15924,7 +16421,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "lowmin": true,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s027",
@@ -15987,7 +16486,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g032",
@@ -16008,7 +16509,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g033",
@@ -16029,7 +16532,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g034",
@@ -16050,7 +16555,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g035",
@@ -16071,7 +16578,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.5,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g036",
@@ -16092,7 +16601,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h059",
@@ -16114,7 +16625,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 77.2,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.18,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h060",
@@ -16136,7 +16649,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 66.6,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h061",
@@ -16158,7 +16673,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 67.4,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.5,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h062",
@@ -16180,7 +16697,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 76.5,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.3,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h063",
@@ -16202,7 +16721,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 83.9,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.18,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h064",
@@ -16224,7 +16745,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 74.0,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.3,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h065",
@@ -16246,7 +16769,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 60.9,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.57,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h066",
@@ -16268,7 +16793,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 64.8,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h067",
@@ -16290,7 +16817,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 75.2,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h068",
@@ -16312,7 +16841,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 63.6,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.3,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h069",
@@ -16334,7 +16865,9 @@
 "value": true,
 "createdAt": 1798287370273,
 "model": 55.1,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 2,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h070",
@@ -16356,7 +16889,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 70.9,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.5,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h071",
@@ -16378,7 +16913,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 82.4,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k035",
@@ -16400,7 +16937,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 86.0,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k036",
@@ -16412,17 +16951,19 @@
 "mkt": "Kort",
 "sel": "Under 4,5 kort",
 "odds": 1.22,
-"prob": 70.9,
+"prob": 66.5,
 "stake": 1,
 "bot": "kort",
-"why": "QPR får 1,77 gule pr. kamp (seneste 5: 1,0) og begår 8,8 frispark, Bristol City får 1,64 (seneste 5: 2,0) og begår 10,1. Championship giver 4,0 kort pr. kamp i år. Dommeren er ikke offentliggjort endnu. Modellen forventer 1,5-2,1 kort. bet365 uden margin: 77 %; modellen: 69 %. Kortspil har ramt sjældnere end lovet hos os (96 spil: 45 % mod 60 %), så chancen er sat ned til 71 %. Kort sagt: Under 4,5 kræver højst 4 kort. Vi forventer ca. 3,6, altså lige omkring grænsen, og det sker cirka 7 af 10 gange (71 %).",
+"why": "QPR får 1,77 gule pr. kamp (seneste 5: 1,0) og begår 8,8 frispark, Bristol City får 1,64 (seneste 5: 2,0) og begår 10,1. Championship giver 4,0 kort pr. kamp i år. Dommeren er ikke offentliggjort endnu. Modellen forventer 1,5-2,1 kort. bet365 uden margin: 77 %; modellen: 69 %. Kortspil har ramt sjældnere end lovet hos os (96 spil: 45 % mod 60 %), så chancen er sat ned til 71 %. Oddsen er steget fra 1,22 til 1,30 (+7 %) siden kl. 13:16 i dag. Det betyder ofte nyt om holdet, så chancen er sat ned til 66,5 % (testet på 81.803 bet365-spil). Kort sagt: Under 4,5 kræver højst 4 kort. Vi forventer ca. 3,6, altså lige omkring grænsen, og det sker cirka 7 af 10 gange (66 %).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
 "model": 68.9,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.3,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k037",
@@ -16444,7 +16985,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 78.5,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k038",
@@ -16466,7 +17009,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 79.9,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k039",
@@ -16488,7 +17033,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 88.1,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k040",
@@ -16500,17 +17047,19 @@
 "mkt": "Kort",
 "sel": "Bristol City under 2,5 kort",
 "odds": 1.22,
-"prob": 70.9,
+"prob": 66.5,
 "stake": 1,
 "bot": "kort",
-"why": "QPR får 1,77 gule pr. kamp (seneste 5: 1,0) og begår 8,8 frispark, Bristol City får 1,64 (seneste 5: 2,0) og begår 10,1. Championship giver 4,0 kort pr. kamp i år. Dommeren er ikke offentliggjort endnu. Modellen forventer 1,5-2,1 kort. bet365 uden margin: 77 %; modellen: 64 %. Kortspil har ramt sjældnere end lovet hos os (96 spil: 45 % mod 60 %), så chancen er sat ned til 71 %. Kort sagt: Under 2,5 kræver højst 2 kort til Bristol City. Vi forventer ca. 2,1, altså lige omkring grænsen, og det sker cirka 7 af 10 gange (71 %).",
+"why": "QPR får 1,77 gule pr. kamp (seneste 5: 1,0) og begår 8,8 frispark, Bristol City får 1,64 (seneste 5: 2,0) og begår 10,1. Championship giver 4,0 kort pr. kamp i år. Dommeren er ikke offentliggjort endnu. Modellen forventer 1,5-2,1 kort. bet365 uden margin: 77 %; modellen: 64 %. Kortspil har ramt sjældnere end lovet hos os (96 spil: 45 % mod 60 %), så chancen er sat ned til 71 %. Oddsen er steget fra 1,22 til 1,30 (+7 %) siden kl. 13:16 i dag. Det betyder ofte nyt om holdet, så chancen er sat ned til 66,5 % (testet på 81.803 bet365-spil). Kort sagt: Under 2,5 kræver højst 2 kort til Bristol City. Vi forventer ca. 2,1, altså lige omkring grænsen, og det sker cirka 7 af 10 gange (66 %).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
 "model": 64.1,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.3,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k041",
@@ -16532,7 +17081,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 71.4,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s029",
@@ -16554,7 +17105,10 @@
 "value": false,
 "createdAt": 1798287370273,
 "lowmin": true,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761,
+"warn": "Starter ikke i dag"
 },
 {
 "id": "c20261226s030",
@@ -16576,7 +17130,10 @@
 "value": false,
 "createdAt": 1798287370273,
 "lowmin": true,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761,
+"warn": "Starter ikke i dag"
 },
 {
 "id": "c20261226s031",
@@ -16598,7 +17155,10 @@
 "value": false,
 "createdAt": 1798287370273,
 "lowmin": true,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761,
+"warn": "Starter ikke i dag"
 },
 {
 "id": "c20261226s032",
@@ -16620,7 +17180,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "lowmin": true,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s033",
@@ -16642,7 +17204,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "lowmin": true,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s034",
@@ -16664,7 +17228,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "lowmin": true,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.5,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s035",
@@ -16748,7 +17314,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g038",
@@ -16769,7 +17337,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g039",
@@ -16790,7 +17360,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g040",
@@ -16811,7 +17383,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g041",
@@ -16832,7 +17406,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g042",
@@ -16853,7 +17429,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h072",
@@ -16875,7 +17453,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 71.4,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h073",
@@ -16897,7 +17477,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 60.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h074",
@@ -16919,7 +17501,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 62.2,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.66,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h075",
@@ -16941,7 +17525,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 72.0,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h076",
@@ -16963,7 +17549,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 80.1,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h077",
@@ -16985,7 +17573,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 86.5,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h078",
@@ -17007,7 +17597,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 68.5,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h079",
@@ -17029,7 +17621,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 70.9,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h080",
@@ -17051,7 +17645,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 80.2,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h081",
@@ -17073,7 +17669,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 77.5,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h082",
@@ -17095,7 +17693,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 61.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h083",
@@ -17117,7 +17717,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 69.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h084",
@@ -17139,7 +17741,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 80.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k042",
@@ -17161,7 +17765,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 79.5,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k043",
@@ -17183,7 +17789,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 70.7,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k044",
@@ -17205,7 +17813,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 82.4,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k045",
@@ -17227,7 +17837,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 70.1,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k046",
@@ -17249,7 +17861,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 71.8,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k047",
@@ -17271,7 +17885,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 75.2,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k048",
@@ -17293,7 +17909,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 78.4,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s038",
@@ -17315,7 +17933,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "lowmin": true,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s039",
@@ -17337,7 +17957,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "lowmin": true,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.3,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s040",
@@ -17359,7 +17981,10 @@
 "value": false,
 "createdAt": 1798287370273,
 "lowmin": true,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761,
+"warn": "Starter ikke i dag"
 },
 {
 "id": "c20261226s041",
@@ -17422,7 +18047,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g044",
@@ -17443,7 +18070,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.3,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g045",
@@ -17464,7 +18093,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g046",
@@ -17485,7 +18116,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g047",
@@ -17506,7 +18139,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.53,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g048",
@@ -17527,7 +18162,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h085",
@@ -17549,7 +18186,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 74.4,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h086",
@@ -17571,7 +18210,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 63.2,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.5,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h087",
@@ -17593,7 +18234,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 60.4,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.53,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h088",
@@ -17615,7 +18258,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 70.8,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h089",
@@ -17637,7 +18282,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 79.4,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h090",
@@ -17659,7 +18306,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 79.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h091",
@@ -17681,7 +18330,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 66.0,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h092",
@@ -17703,7 +18354,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 61.8,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.5,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h093",
@@ -17725,7 +18378,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 73.2,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h094",
@@ -17747,7 +18402,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 69.5,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h095",
@@ -17769,7 +18426,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 64.8,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h096",
@@ -17791,7 +18450,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 77.6,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k049",
@@ -17813,7 +18474,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 62.4,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k050",
@@ -17835,7 +18498,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 82.6,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k051",
@@ -17857,7 +18522,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 70.0,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k052",
@@ -17879,7 +18546,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 71.4,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.18,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k053",
@@ -17901,7 +18570,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 75.6,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k054",
@@ -17923,7 +18594,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 89.0,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k055",
@@ -17945,7 +18618,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 78.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s043",
@@ -18008,7 +18683,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g050",
@@ -18029,7 +18706,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g051",
@@ -18050,7 +18729,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g052",
@@ -18062,16 +18743,18 @@
 "mkt": "Mål",
 "sel": "Preston under 1,5 mål",
 "odds": 1.44,
-"prob": 64.5,
+"prob": 60.7,
 "stake": 1,
 "bot": "mal",
-"why": "Preston scorer 1,0 og lukker 1,7 ind pr. ligakamp (xG 1,2), Derby scorer 0,9 og lukker 1,7 ind (xG 1,1). bet365 uden margin: 65 %. Preston har VUVUUTTU i de seneste 8 (10-8 i mål), Derby har VTTUUVVU (9-8). Indbyrdes: Preston 1 sejre, 2 uafgjorte, Derby 3 sejre. Tallene er fra Championship i år (football-data); skadelisterne er ikke med i dag, opstillingerne tjekkes før kampstart.",
+"why": "Preston scorer 1,0 og lukker 1,7 ind pr. ligakamp (xG 1,2), Derby scorer 0,9 og lukker 1,7 ind (xG 1,1). bet365 uden margin: 65 %. Preston har VUVUUTTU i de seneste 8 (10-8 i mål), Derby har VTTUUVVU (9-8). Indbyrdes: Preston 1 sejre, 2 uafgjorte, Derby 3 sejre. Tallene er fra Championship i år (football-data); skadelisterne er ikke med i dag, opstillingerne tjekkes før kampstart. Oddsen er steget fra 1,44 til 1,53 (+6 %) siden kl. 13:16 i dag. Det betyder ofte nyt om holdet, så chancen er sat ned til 60,7 % (testet på 81.803 bet365-spil).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.53,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g053",
@@ -18092,7 +18775,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g054",
@@ -18113,7 +18798,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h097",
@@ -18135,7 +18822,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 67.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h098",
@@ -18157,7 +18846,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 66.7,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.57,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h099",
@@ -18179,7 +18870,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 75.9,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h100",
@@ -18201,7 +18894,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 83.4,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h101",
@@ -18223,7 +18918,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 71.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h102",
@@ -18245,7 +18942,9 @@
 "value": true,
 "createdAt": 1798287370273,
 "model": 58.7,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.83,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h103",
@@ -18267,7 +18966,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 71.4,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.5,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h104",
@@ -18289,7 +18990,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 81.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h105",
@@ -18311,7 +19014,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 68.6,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h106",
@@ -18333,7 +19038,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 61.8,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.53,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h107",
@@ -18355,7 +19062,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 74.1,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.28,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k056",
@@ -18377,7 +19086,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 79.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k057",
@@ -18399,7 +19110,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 55.5,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k058",
@@ -18421,7 +19134,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 71.0,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k059",
@@ -18443,7 +19158,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 88.9,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k060",
@@ -18465,7 +19182,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 62.4,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.3,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k061",
@@ -18487,7 +19206,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 89.2,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.16,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k062",
@@ -18509,7 +19230,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 61.7,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.3,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k063",
@@ -18531,7 +19254,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 79.2,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k064",
@@ -18553,7 +19278,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 58.1,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s045",
@@ -18575,7 +19302,8 @@
 "value": false,
 "createdAt": 1798287370273,
 "lowmin": true,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"warn": "Starter ikke i dag"
 },
 {
 "id": "c20261226s046",
@@ -18597,7 +19325,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "lowmin": true,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s047",
@@ -18681,7 +19411,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g056",
@@ -18702,7 +19434,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g057",
@@ -18723,7 +19457,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g058",
@@ -18744,7 +19480,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g059",
@@ -18765,7 +19503,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226g060",
@@ -18786,7 +19526,9 @@
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h108",
@@ -18808,7 +19550,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 73.7,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h109",
@@ -18830,7 +19574,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 62.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.44,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h110",
@@ -18852,7 +19598,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 61.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.61,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h111",
@@ -18874,7 +19622,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 71.6,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h112",
@@ -18896,7 +19646,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 80.1,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h113",
@@ -18918,7 +19670,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 63.8,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h114",
@@ -18940,7 +19694,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 66.9,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.5,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h115",
@@ -18962,7 +19718,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 78.3,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h116",
@@ -18984,7 +19742,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 69.9,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h117",
@@ -19006,7 +19766,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 60.4,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.57,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226h118",
@@ -19028,7 +19790,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 72.9,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.3,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k065",
@@ -19050,7 +19814,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 78.7,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.2,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k066",
@@ -19072,7 +19838,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 71.8,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.36,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k067",
@@ -19094,7 +19862,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 64.6,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.33,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k068",
@@ -19116,7 +19886,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 81.9,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.25,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k069",
@@ -19138,7 +19910,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 88.5,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.12,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k070",
@@ -19150,17 +19924,19 @@
 "mkt": "Kort",
 "sel": "Birmingham under 2,5 kort",
 "odds": 1.33,
-"prob": 66.2,
+"prob": 62.9,
 "stake": 1,
 "bot": "kort",
-"why": "Blackburn får 2,36 gule pr. kamp (seneste 5: 2,0) og begår 11,3 frispark, Birmingham får 1,77 (seneste 5: 1,0) og begår 11,8. Championship giver 4,0 kort pr. kamp i år. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,2-2,2 kort. bet365 uden margin: 71 %; modellen: 63 %. Kortspil har ramt sjældnere end lovet hos os (96 spil: 45 % mod 60 %), så chancen er sat ned til 66 %. Kort sagt: Under 2,5 kræver højst 2 kort til Birmingham. Vi forventer ca. 2,2, altså lige omkring grænsen, og det sker cirka 7 af 10 gange (66 %).",
+"why": "Blackburn får 2,36 gule pr. kamp (seneste 5: 2,0) og begår 11,3 frispark, Birmingham får 1,77 (seneste 5: 1,0) og begår 11,8. Championship giver 4,0 kort pr. kamp i år. Dommeren er ikke offentliggjort endnu. Modellen forventer 2,2-2,2 kort. bet365 uden margin: 71 %; modellen: 63 %. Kortspil har ramt sjældnere end lovet hos os (96 spil: 45 % mod 60 %), så chancen er sat ned til 66 %. Oddsen er steget fra 1,33 til 1,40 (+5 %) siden kl. 13:16 i dag. Det betyder ofte nyt om holdet, så chancen er sat ned til 62,9 % (testet på 81.803 bet365-spil). Kort sagt: Under 2,5 kræver højst 2 kort til Birmingham. Vi forventer ca. 2,2, altså lige omkring grænsen, og det sker cirka 6 af 10 gange (63 %).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
 "createdAt": 1798287370273,
 "model": 63.2,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226k071",
@@ -19182,7 +19958,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "model": 78.7,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.22,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s050",
@@ -19204,7 +19982,9 @@
 "value": false,
 "createdAt": 1798287370273,
 "lowmin": true,
-"addedAt": 1798288260000
+"addedAt": 1798288260000,
+"closeOdds": 1.4,
+"closeAt": 1798295447761
 },
 {
 "id": "c20261226s051",
