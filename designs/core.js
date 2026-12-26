@@ -52,8 +52,12 @@ function compute(all,date,lines){
   // når den har mindst MIXTOL af den sikreste kupons samlede chance; ellers beholdes den sikreste.
   const MCAP=SPORT!='nba'&&date>='2026-12-26'?2:0,MIXTOL=0.97;
   const capOK=(l,p,cap)=>!cap||l.filter(x=>x.bot==p.bot).length<cap;
+  // Frederik 26/12 09:38: "synes bare stadig der rigtig mange med under hjørnespark. er der virkelig ikke andre gode odds fra de andre bots?"
+  // 09:44 valgte han "Bland Lucky Lotte og Balance" (fodbold, fra 26/12): XC siger, hvor mange spil fra samme bot hver kupon højst må have. Kuponen med loftet
+  // bruges altid, når den findes (uden MIXTOL); findes den ikke, bruges den sikreste. 0 = uændret.
+  const XC=SPORT!='nba'&&date>='2026-12-26'?{top:0,tryg:0,bal:1,lucky:2}:{};
   if(HC){top=[];const ok=p=>p.bot!='longshot'&&!p.value&&!p.doubt&&!p.lowmin&&p.status!='void'&&!/^Starter ikke/.test(p.warn||'')&&p.odds>=1.15;
-    for(const p of today.filter(ok).sort((a,b)=>b.prob-a.prob||b.odds-a.odds)){if(top.length>=3)break;if(!sameMatch(top,p))top.push(p)}}
+    for(const p of today.filter(ok).sort((a,b)=>b.prob-a.prob||b.odds-a.odds)){if(top.length>=3)break;if(!sameMatch(top,p)&&capOK(top,p,XC.top))top.push(p)}}
   const mix=[];for(const p of today.filter(p=>p.prob>=65&&p.odds>=1.2&&p.odds<=2.2&&edge(p)>=-0.01&&!top.some(t=>t.id==p.id)&&!sameMatch(top,p)).sort((a,b)=>safeRank(b)-safeRank(a))){if(mix.length>=6)break;if(!sameMatch(mix,p))mix.push(p)}
   const add=(l,arr,maxO)=>{for(const p of arr){if(l.length>=3)break;if(sameMatch(l,p)||l.includes(p))continue;if(maxO&&l.reduce((a,x)=>a*x.odds,1)>=maxO)break;l.push(p)}return l};
   const safeP=top.slice().sort((a,b)=>b.prob-a.prob);
@@ -78,7 +82,7 @@ function compute(all,date,lines){
   // Frederik 25/12 22:10: "så gå tilbage til den gamle. den virkede bedre": Tryg bruger igen reglen fra 24/12 10:30 (samlet odds ca. 1,70-2,00)
   // på alle dage. De 3 sikreste er stadig de 3 spil med højest chance (HC ovenfor), så Tryg er ikke længere bare de 3 lagt sammen.
   const mixPick=(a,b)=>a&&b&&b.length&&kProb(b)>=MIXTOL*kProb(a)?b:a;
-  const k1=(date>='2026-12-24'&&(MCAP?mixPick(strictK1(0),strictK1(MCAP)):strictK1(0)))||add([],safeP,1.8);
+  const k1=(date>='2026-12-24'&&(XC.tryg&&strictK1(XC.tryg)||(MCAP?mixPick(strictK1(0),strictK1(MCAP)):strictK1(0))))||add([],safeP,1.8);
   let k2=add(add([],safeP.slice(0,1)),[...mix,...safeP.slice(1)],2.5);
   if(k1.length==k2.length&&k1.every(p=>k2.includes(p)))k2=[];
   // stor sikker kupon: de sikreste spil fra alle kampe, ingen vinduer (højst ét spil pr. hold pr. marked)
@@ -139,7 +143,8 @@ function compute(all,date,lines){
   // Balance (Frederik 25/12): ca. 3 spil, samlet odds 3,50-4,00, så sikker som muligt
   let bal=[];
   if(NEWK){const c=today.filter(p=>legOK(p)&&p.bot!='longshot'&&!p.doubt&&!p.lowmin);bal=accaDP(c,3.5,4.0,3,4);if(!bal.length)bal=accaDP(c,3.5,4.0,2,5);
-    if(MCAP&&bal.length){let mb=accaDP(c,3.5,4.0,3,4,MCAP);if(!mb.length)mb=accaDP(c,3.5,4.0,2,5,MCAP);bal=mixPick(bal,mb)}}
+    if(XC.bal&&bal.length){let mb=accaDP(c,3.5,4.0,3,4,XC.bal);if(!mb.length)mb=accaDP(c,3.5,4.0,2,5,XC.bal);if(mb.length)bal=mb}
+    else if(MCAP&&bal.length){let mb=accaDP(c,3.5,4.0,3,4,MCAP);if(!mb.length)mb=accaDP(c,3.5,4.0,2,5,MCAP);bal=mixPick(bal,mb)}}
   // Lucky Lotte (Frederik 25/12): samlet odds 200+, "men stadig så sikker som muligt ift til oddset". Bruger også alle de linjer,
   // aftenkørslen har læst (data/lines/{dato}.json), så der er spil med højere odds at vælge imellem.
   let lucky=[];
@@ -151,7 +156,7 @@ function compute(all,date,lines){
     // så korte odds pr. spil som muligt: det længste spil skal være så kort som muligt (loftet hæves trinvis, til 200-300 kan nås),
     // og blandt dem vælges den største samlede chance. Ingen spil med doubt og ingen Lucky Lotte-singler.
     if(date>='2026-12-26'){const C2=LC.filter(p=>!p.doubt&&p.bot!='longshot');
-      for(const cap of [1.5,1.6,1.7,1.8,1.9,2,2.1,2.2,2.35,2.5,2.65,2.8,3,3.25,3.5,4,5,99]){lucky=accaDP(C2.filter(p=>p.odds<=cap),200,300,2,15);if(lucky.length)break}}
+      for(const cap of [1.5,1.6,1.7,1.8,1.9,2,2.1,2.2,2.35,2.5,2.65,2.8,3,3.25,3.5,4,5,99]){lucky=accaDP(C2.filter(p=>p.odds<=cap),200,300,2,15,XC.lucky);if(lucky.length)break}}
     else lucky=accaDP(LC,200,300,2,15)}
   // Kamp-kuponer (Frederik 25/12): til dagens største kampe, så man kan se én kamp og følge med. Samlet ca. 3+, spil fra samme kamp,
   // som bygges under "Byg væddemål". Ingen spil der går imod hinanden. Fodbold: højst ét spil pr. marked (bot), NBA: højst to pr. bot og
