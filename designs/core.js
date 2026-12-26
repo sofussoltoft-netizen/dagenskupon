@@ -37,7 +37,13 @@ function b365(p){
   return s;
 }
 function compute(all,date,lines){
-  const today=all.filter(p=>p.date==date&&LG.includes(p.league));
+  const todayAll=all.filter(p=>p.date==date&&LG.includes(p.league));
+  // Frederik 26/12 12:45 (Championship lagt på samme dag kl. ca. 13:40): når spil tilføjes midt på dagen (p.addedAt, ms), bruger
+  // de 3 sikreste, Tryg, Balance og Lucky Lotte ikke kampe, der allerede var gået i gang. Andre spil og kamp-kuponer viser stadig alt.
+  const ADD=SPORT!='nba'?Math.max(0,...todayAll.map(p=>p.addedAt||0)):0;
+  const cph=ms=>new Date(ms).toLocaleString('sv-SE',{timeZone:'Europe/Copenhagen'}).slice(0,16);
+  const STARTED=new Set(ADD?todayAll.filter(p=>p.time&&`${p.date} ${p.time}`<=cph(ADD)).map(p=>p.match):[]);
+  const today=STARTED.size?todayAll.filter(p=>!STARTED.has(p.match)):todayAll;
   // Frederik 25/12 15:46: spil der afhænger af en tvivlsom spiller (p.doubt, NBA fra 25/12) er ikke sikre: ikke i de 3 sikreste, Tryg eller Balance
   // 25/12 23:00 (hans "gøre dem endnu sikrere"): heller ikke bænkspillere med under 20 forventede minutter (p.lowmin, NBA), som ramte 53 % mod 69 % sagt
   let top=today.filter(p=>p.pick&&!p.doubt&&!p.lowmin).sort((a,b)=>b.prob-a.prob).slice(0,3);
@@ -102,7 +108,7 @@ function compute(all,date,lines){
   const against=(a,b)=>a.match==b.match&&(SIDE.test(fam(a))&&SIDE.test(fam(b))?(side(a.sel)!=side(b.sel)||side(a.sel)=='*'):fam(a)==fam(b)&&dir(a)&&dir(b)&&dir(a)!=dir(b)&&(subj(a)==''||subj(b)==''||subj(a)==subj(b)));
   for(const p of today.filter(p=>p.prob>=70&&p.odds>=1.15&&p.odds<=1.7).sort((a,b)=>b.prob-a.prob)){if(big.length>=8)break;if((date>='2026-12-23'?sameMatch(big,p):big.some(x=>key(x)==key(p)))||k1.some(x=>x.id==p.id||key(x)==key(p)))continue;big.push(p)}
   if(big.length<3)big.length=0;  // under 3 spil er det ikke en stor kupon
-  const rest=today.filter(p=>!top.some(t=>t.id==p.id)&&!mix.includes(p)).sort((a,b)=>b.prob-a.prob);
+  const rest=todayAll.filter(p=>!top.some(t=>t.id==p.id)&&!mix.includes(p)).sort((a,b)=>b.prob-a.prob);
   // Frederik 25/12 00:11: "Andre spil i dag" må ikke have spil, der går imod hinanden (fx både Aston Villa vinder og Chelsea vinder,
   // det viser bare at vi ingen ide har om hvem der vinder). Det sikreste af to modstridende spil bliver stående, det andet fjernes.
   // Samme regel som against(): resultat-/handicapspil i samme kamp skal holde med samme hold, og over og under i samme marked må ikke blandes.
@@ -141,6 +147,30 @@ function compute(all,date,lines){
     const over=l=>{const n={};for(const p of l)n[p.bot]=(n[p.bot]||0)+1;return Object.keys(n).find(k=>n[k]>cap)};
     let l=run(null);if(!cap)return l;
     const bad=over(l);if(!bad)return l;l=run(bad);return over(l)?[]:l};
+  // Frederik 26/12 13:17 (Lucky Lotte ca. 100-150, "større chance for hver"): accaDP kan kun holde loftet for ét marked ad gangen, så med 16 kampe
+  // fandt den først en kupon ved loft 2,80 pr. spil (kun hjørnespark var billigst). accaPen giver de markeder, der har for mange spil, et lille
+  // strafpoint og regner om, til højst cap spil pr. marked (bot) holder. Bruges kun til Lucky Lotte fra 26/12, når accaDP ikke finder noget.
+  const accaPen=(cands,lo,hi,nmin,nmax,cap)=>{
+    const by={};for(const p of cands)(by[p.match]=by[p.match]||[]).push(p);
+    const front=l=>{l.sort((a,b)=>b.odds-a.odds||b.prob-a.prob);const f=[];let mp=-1;for(const p of l)if(p.prob>mp){f.push(p);mp=p.prob}return f.length<=4?f:Array.from({length:4},(_,i)=>f[Math.round(i*(f.length-1)/3)])};
+    const G=Object.values(by).map(l=>{const bb={};for(const p of l)(bb[p.bot]=bb[p.bot]||[]).push(p);return Object.values(bb).flatMap(front)});
+    const nx=Math.min(nmax,G.length);if(nx<nmin)return[];
+    const R=0.01,B=Math.floor(Math.log(hi)/R)+2,NEG=-1e18,pen={},LB=G.map(g=>g.map(p=>Math.round(Math.log(p.odds)/R)));
+    let best=null;for(let it=0;it<40;it++){
+      let dp=new Float64Array((nx+1)*B).fill(NEG);dp[0]=0;const back=[];
+      for(let gi=0;gi<G.length;gi++){const g=G[gi],lb=LB[gi],lp=g.map(p=>Math.log(p.prob/100)-(pen[p.bot]||0)),nd=dp.slice(),bk=new Int16Array((nx+1)*B);
+        for(let n=0;n<nx;n++)for(let b=0;b<B;b++){const v=dp[n*B+b];if(v<=NEG/2)continue;for(let i=0;i<g.length;i++){const b2=b+lb[i];if(b2>=B)continue;const w=v+lp[i],k=(n+1)*B+b2;if(w>nd[k]){nd[k]=w;bk[k]=i+1}}}
+        back.push(bk);dp=nd}
+      const b0=Math.max(0,Math.ceil(Math.log(lo)/R)-2),fin=[];
+      for(let n=nmin;n<=nx;n++)for(let b=b0;b<B;b++){const v=dp[n*B+b];if(v>NEG/2)fin.push([v,n,b])}
+      fin.sort((x,y)=>y[0]-x[0]);let got=null;
+      for(const [,n0,bb0] of fin.slice(0,100)){let n=n0,b=bb0;const l=[];for(let gi=G.length-1;gi>=0;gi--){const i=back[gi][n*B+b];if(i){l.push(G[gi][i-1]);n--;b-=LB[gi][i-1]}}
+        const o=kOdds(l);if(o>=lo-1e-9&&o<=hi+1e-9){got=l.reverse();break}}
+      if(!got)return best||[];
+      const cnt={};for(const p of got)cnt[p.bot]=(cnt[p.bot]||0)+1;const ov=Object.keys(cnt).filter(k=>cnt[k]>cap);
+      if(!ov.length){const sc=got.reduce((a,p)=>a+Math.log(p.prob/100),0);if(!best||sc>best.sc){best=got;best.sc=sc}}
+      const st=0.3/(1+it/4);for(const k of new Set([...Object.keys(pen),...Object.keys(cnt)]))pen[k]=Math.max(0,(pen[k]||0)+st*((cnt[k]||0)-cap))}
+    return best||[]};
   // Balance (Frederik 25/12): ca. 3 spil, samlet odds 3,50-4,00, så sikker som muligt
   let bal=[];
   if(NEWK){const c=today.filter(p=>legOK(p)&&p.bot!='longshot'&&!p.doubt&&!p.lowmin);bal=accaDP(c,3.5,4.0,3,4);if(!bal.length)bal=accaDP(c,3.5,4.0,2,5);
@@ -152,12 +182,15 @@ function compute(all,date,lines){
   if(NEWK){const seen=new Set(today.map(p=>p.match+'|'+p.sel));
     L=(lines||[]).filter(x=>x&&x.match&&x.sel&&x.odds&&x.prob&&!seen.has(x.match+'|'+x.sel)).map((x,i)=>Object.assign({},x,{id:x.id||'line-'+date+'-'+i,date,league:x.league||'',status:x.status&&x.status!='open'?x.status:x.y===1?'won':x.y===0?'lost':'open',
       why:x.why||`${(BOTS[x.bot]||BOTS.chef)[0]} giver ${Math.round(x.prob)} % for dette spil, og bet365 giver odds ${dk(x.odds)}.`}));
-    const LC=[...today,...L].filter(p=>legOK(p)&&LG.includes(p.league||LG[0]));
+    const LC=[...today,...L].filter(p=>legOK(p)&&LG.includes(p.league||LG[0])&&!STARTED.has(p.match));
     // Frederik 26/12 08:57: "det skal hellere være flere sikre spil" (kuponen var 3 kortspil til 4,50-8,00). Fra 26/12 nås 200+ med
     // så korte odds pr. spil som muligt: det længste spil skal være så kort som muligt (loftet hæves trinvis, til 200-300 kan nås),
     // og blandt dem vælges den største samlede chance. Ingen spil med doubt og ingen Lucky Lotte-singler.
     if(date>='2026-12-26'){const C2=LC.filter(p=>!p.doubt&&!p.lowmin&&p.bot!='longshot');
-      for(const cap of [1.5,1.6,1.7,1.8,1.9,2,2.1,2.2,2.35,2.5,2.65,2.8,3,3.25,3.5,4,5,99]){lucky=accaDP(C2.filter(p=>p.odds<=cap),200,300,2,15,XC.lucky);if(lucky.length)break}}
+      // Frederik 26/12 13:16: "giver det så ikke bedre at have 100 ods men med større chance for hver", 13:17 valgte han ca. 100-150 (fra 26/12).
+      const CAPS=[1.5,1.6,1.7,1.8,1.9,2,2.1,2.2,2.35,2.5,2.65,2.8,3,3.25,3.5,4,5,99];
+      const tryCap=cap=>{const c=C2.filter(p=>p.odds<=cap);let l=accaDP(c,100,150,2,15,XC.lucky);if(!l.length&&XC.lucky)l=accaPen(c,100,150,2,15,XC.lucky);return l};
+      let a=0,b=CAPS.length-1;while(a<=b){const m=(a+b)>>1,l=tryCap(CAPS[m]);if(l.length){lucky=l;b=m-1}else a=m+1}}
     else lucky=accaDP(LC,200,300,2,15)}
   // Kamp-kuponer (Frederik 25/12): til dagens største kampe, så man kan se én kamp og følge med. Samlet ca. 3+, spil fra samme kamp,
   // som bygges under "Byg væddemål". Ingen spil der går imod hinanden. Fodbold: højst ét spil pr. marked (bot), NBA: højst to pr. bot og
@@ -214,7 +247,7 @@ function compute(all,date,lines){
   // eller "Andre spil i dag". Fx stod Floyd Samba (0 PL-minutter i år) i Newcastle-City-kuponen til 66 %, fordi vores loft kun virker på faste spillere.
   const funOK=p=>!FUN||(dir(p)!='u'&&p.bot!='tackle'&&p.bot!='offside'&&!p.doubt&&!p.lowmin);
   let kamp=[];
-  if(NEWK){const ms=[...new Set(today.map(p=>p.match))].map(m=>{const b=today.filter(p=>p.match==m);const lm=m.toLowerCase();
+  if(NEWK){const ms=[...new Set(todayAll.map(p=>p.match))].map(m=>{const b=todayAll.filter(p=>p.match==m);const lm=m.toLowerCase();
       return{match:m,league:b[0].league,time:b[0].time,ts:b[0].ts,bets:b,score:2*BIG.filter(t=>lm.includes(t)).length+(LGW[b[0].league]||1)+b.length/100}}).sort((x,y)=>y.score-x.score);
     // de største kampe først; stop ved 3 kamp-kuponer
     // Frederik 26/12 12:45: forsiden (3 sikreste, Tryg, Balance, Lucky) er på tværs af alle ligaer, men i kamp-kuponerne skal man kunne
@@ -235,15 +268,15 @@ function compute(all,date,lines){
         if(l.some(dog)){const c2=c.filter(p=>!dog(p));let l2=bestIn(c2,KN,4,KLO,4.0);if(!l2.length)l2=bestIn(c2,KN,4,KLO2,4.5);if(l2.length&&l2.ch>=l.ch-0.01)l=l2}}
       if(l.length)nL[k.league]=(nL[k.league]||0)+1;if(l.length)kamp.push({match:k.match,league:k.league,time:k.time,ts:k.ts,legs:l,score:k.score,odds:COR?l.o:kOdds(l),prob:COR?l.ch:kProb(l),cor:!!COR})}
     kamp.sort(byTime)}
-  const kick=tm(today.slice().sort(byTime)[0]||{});
-  const matches=[...new Set(today.map(p=>p.match))].map(m=>{const b=today.filter(p=>p.match==m).sort((a,c)=>c.prob-a.prob);return{match:m,league:b[0].league,time:b[0].time,ts:b[0].ts,bets:b}}).sort(byTime);
+  const kick=tm(todayAll.slice().sort(byTime)[0]||{});
+  const matches=[...new Set(todayAll.map(p=>p.match))].map(m=>{const b=todayAll.filter(p=>p.match==m).sort((a,c)=>c.prob-a.prob);return{match:m,league:b[0].league,time:b[0].time,ts:b[0].ts,bets:b}}).sort(byTime);
   // score 1-10 (samme som forsiden)
-  const safe=today.filter(p=>p.prob>=65&&p.odds>=1.2&&p.odds<=2.2&&edge(p)>=-0.01);const best=safe.slice().sort((a,b)=>b.prob-a.prob).slice(0,6);const avg=best.length?best.reduce((a,p)=>a+p.prob,0)/best.length:0;
+  const safe=todayAll.filter(p=>p.prob>=65&&p.odds>=1.2&&p.odds<=2.2&&edge(p)>=-0.01);const best=safe.slice().sort((a,b)=>b.prob-a.prob).slice(0,6);const avg=best.length?best.reduce((a,p)=>a+p.prob,0)/best.length:0;
   let sc=1+9*Math.max(0,Math.min(1,(avg-60)/30))*Math.min(1,best.length/6);sc=Math.max(1,Math.min(10,Math.round(sc)));
   const scoreLbl=sc<=3?'Svag dag':sc<=6?'Middel dag':sc<=8?'God dag':'Topdag';
   // fra 25/12 er Balance den nye 3,50-4,00-kupon
   if(NEWK){k2=bal;if(k1.length==k2.length&&k1.every(p=>k2.includes(p)))k2=[]}
-  return{date,today,top,mix,k1,k2,big,rest,others,andre,lucky,kamp,matches,kick,score:sc,scoreLbl,safeN:safe.length,avg};
+  return{date,today:todayAll,top,mix,k1,k2,big,rest,others,andre,lucky,kamp,matches,kick,score:sc,scoreLbl,safeN:safe.length,avg};
 }
 function kStatus(l){if(!l.length)return'';if(l.some(p=>p.status=='lost'))return'lost';if(l.every(p=>p.status=='won'||p.status=='void'))return'won';return'open'}
 let HIST=null;
