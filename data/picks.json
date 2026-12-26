@@ -7960,12 +7960,13 @@
 "prob": 62.0,
 "stake": 1,
 "bot": "skud",
-"why": "Lukas Nmecha (Leeds) har ramt 1+ skud på mål i 0 af de seneste 5 kampe hos bet365 (00000). Modstanderen lukker 4,4 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 62 %.",
+"why": "Lukas Nmecha (Leeds) har ramt 1+ skud på mål i 0 af de seneste 5 kampe hos bet365 (00000). Modstanderen lukker 4,4 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 62 %. Han har kun spillet 258 minutter (1 start) i Premier League i år, så det er usikkert, om han starter og spiller længe nok. Vores loft for spillerspil kræver mindst 450 minutter og 3 starter, så chancen her er kun bet365's pris, og spillet er holdt ude af forsidens spil og kuponer.",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"lowmin": true
 },
 {
 "id": "p20261226t001",
@@ -7980,12 +7981,13 @@
 "prob": 65.7,
 "stake": 1,
 "bot": "tackle",
-"why": "Alejandro Garnacho (Aston Villa) har lavet 1+ tacklinger i 0 af de seneste 4 kampe hos bet365 (0000). Tackle-Tage er på prøve (bet365 ser ud til at tælle tacklinger anderledes end Sofascore), så chancen er bet365's pris uden avance: 66 %.",
+"why": "Alejandro Garnacho (Aston Villa) har lavet 1+ tacklinger i 0 af de seneste 4 kampe hos bet365 (0000). Tackle-Tage er på prøve (bet365 ser ud til at tælle tacklinger anderledes end Sofascore), så chancen er bet365's pris uden avance: 66 %. Han har kun spillet 34 minutter (ingen starter) i Premier League i år, så det er usikkert, om han starter og spiller længe nok. Vores loft for spillerspil kræver mindst 450 minutter og 3 starter, så chancen her er kun bet365's pris, og spillet er holdt ude af forsidens spil og kuponer.",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"lowmin": true
 },
 {
 "id": "p20261226t002",
@@ -8000,12 +8002,13 @@
 "prob": 69.8,
 "stake": 1,
 "bot": "tackle",
-"why": "Brian Madjo (Aston Villa) har lavet 1+ tacklinger i 0 af de seneste 5 kampe hos bet365 (00000). Tackle-Tage er på prøve (bet365 ser ud til at tælle tacklinger anderledes end Sofascore), så chancen er bet365's pris uden avance: 70 %.",
+"why": "Brian Madjo (Aston Villa) har lavet 1+ tacklinger i 0 af de seneste 5 kampe hos bet365 (00000). Tackle-Tage er på prøve (bet365 ser ud til at tælle tacklinger anderledes end Sofascore), så chancen er bet365's pris uden avance: 70 %. Han har kun spillet 82 minutter (ingen starter) i Premier League i år, så det er usikkert, om han starter og spiller længe nok. Vores loft for spillerspil kræver mindst 450 minutter og 3 starter, så chancen her er kun bet365's pris, og spillet er holdt ude af forsidens spil og kuponer.",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"lowmin": true
 },
 {
 "id": "p20261226t003",
@@ -8040,12 +8043,13 @@
 "prob": 73.2,
 "stake": 1,
 "bot": "tackle",
-"why": "Ibrahim Mbaye (Aston Villa) har lavet 1+ tacklinger i 3 af de seneste 5 kampe hos bet365 (00221). Tackle-Tage er på prøve (bet365 ser ud til at tælle tacklinger anderledes end Sofascore), så chancen er bet365's pris uden avance: 73 %.",
+"why": "Ibrahim Mbaye (Aston Villa) har lavet 1+ tacklinger i 3 af de seneste 5 kampe hos bet365 (00221). Tackle-Tage er på prøve (bet365 ser ud til at tælle tacklinger anderledes end Sofascore), så chancen er bet365's pris uden avance: 73 %. Han har kun spillet 337 minutter (1 start) i Premier League i år, så det er usikkert, om han starter og spiller længe nok. Vores loft for spillerspil kræver mindst 450 minutter og 3 starter, så chancen her er kun bet365's pris, og spillet er holdt ude af forsidens spil og kuponer.",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"lowmin": true
 },
 {
 "id": "p20261226t005",
@@ -8080,12 +8084,13 @@
 "prob": 73.2,
 "stake": 1,
 "bot": "tackle",
-"why": "Modou Cisse (Aston Villa) har lavet 1+ tacklinger i 0 af de seneste 0 kampe hos bet365 (N/A). Tackle-Tage er på prøve (bet365 ser ud til at tælle tacklinger anderledes end Sofascore), så chancen er bet365's pris uden avance: 73 %.",
+"why": "Modou Cisse (Aston Villa) har lavet 1+ tacklinger i 0 af de seneste 0 kampe hos bet365 (N/A). Tackle-Tage er på prøve (bet365 ser ud til at tælle tacklinger anderledes end Sofascore), så chancen er bet365's pris uden avance: 73 %. Han har ikke spillet i Premier League i år, så det er usikkert, om han overhovedet kommer på banen. Vores loft for spillerspil kræver mindst 450 minutter og 3 starter, så chancen her er kun bet365's pris, og spillet er holdt ude af forsidens spil og kuponer.",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"lowmin": true
 },
 {
 "id": "p20261226t007",
@@ -9018,12 +9023,13 @@
 "prob": 62.0,
 "stake": 1,
 "bot": "skud",
-"why": "Eli Junior Kroupi (Bournemouth) har ramt 1+ skud på mål i 3 af de seneste 5 kampe hos bet365 (12002). Modstanderen lukker 3,7 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 62 %.",
+"why": "Eli Junior Kroupi (Bournemouth) har ramt 1+ skud på mål i 3 af de seneste 5 kampe hos bet365 (12002). Modstanderen lukker 3,7 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 62 %. Han har kun spillet 266 minutter (2 starter) i Premier League i år, så det er usikkert, om han starter og spiller længe nok. Vores loft for spillerspil kræver mindst 450 minutter og 3 starter, så chancen her er kun bet365's pris, og spillet er holdt ude af forsidens spil og kuponer.",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"lowmin": true
 },
 {
 "id": "p20261226s004",
@@ -10797,12 +10803,13 @@
 "prob": 65.7,
 "stake": 1,
 "bot": "skud",
-"why": "Lewis Koumas (Liverpool) har ramt 1+ skud på mål i 2 af de seneste 5 kampe hos bet365 (00101). Modstanderen lukker 5,5 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 66 %.",
+"why": "Lewis Koumas (Liverpool) har ramt 1+ skud på mål i 2 af de seneste 5 kampe hos bet365 (00101). Modstanderen lukker 5,5 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 66 %. Han har kun spillet 184 minutter (1 start) i Premier League i år, så det er usikkert, om han starter og spiller længe nok. Vores loft for spillerspil kræver mindst 450 minutter og 3 starter, så chancen her er kun bet365's pris, og spillet er holdt ude af forsidens spil og kuponer.",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"lowmin": true
 },
 {
 "id": "p20261226s016",
@@ -10817,12 +10824,13 @@
 "prob": 63.8,
 "stake": 1,
 "bot": "skud",
-"why": "Federico Chiesa (Liverpool) har ramt 1+ skud på mål i 0 af de seneste 1 kampe hos bet365 (0). Modstanderen lukker 5,5 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 64 %.",
+"why": "Federico Chiesa (Liverpool) har ramt 1+ skud på mål i 0 af de seneste 1 kampe hos bet365 (0). Modstanderen lukker 5,5 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 64 %. Han har kun spillet 2 minutter (ingen starter) i Premier League i år, så det er usikkert, om han starter og spiller længe nok. Vores loft for spillerspil kræver mindst 450 minutter og 3 starter, så chancen her er kun bet365's pris, og spillet er holdt ude af forsidens spil og kuponer.",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"lowmin": true
 },
 {
 "id": "p20261226o010",
@@ -11817,12 +11825,13 @@
 "prob": 65.7,
 "stake": 1,
 "bot": "skud",
-"why": "Floyd Samba (Man City) har ramt 1+ skud på mål i 0 af de seneste 0 kampe hos bet365 (N/A). Modstanderen lukker 4,6 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 66 %.",
+"why": "Floyd Samba (Man City) har ramt 1+ skud på mål i 0 af de seneste 0 kampe hos bet365 (N/A). Modstanderen lukker 4,6 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 66 %. Han har ikke spillet i Premier League i år, så det er usikkert, om han overhovedet kommer på banen. Vores loft for spillerspil kræver mindst 450 minutter og 3 starter, så chancen her er kun bet365's pris, og spillet er holdt ude af forsidens spil og kuponer.",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"lowmin": true
 },
 {
 "id": "p20261226o019",

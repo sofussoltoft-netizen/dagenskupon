@@ -105,7 +105,7 @@ function compute(all,date,lines){
   // Frederik 25/12 00:11: "Andre spil i dag" må ikke have spil, der går imod hinanden (fx både Aston Villa vinder og Chelsea vinder,
   // det viser bare at vi ingen ide har om hvem der vinder). Det sikreste af to modstridende spil bliver stående, det andet fjernes.
   // Samme regel som against(): resultat-/handicapspil i samme kamp skal holde med samme hold, og over og under i samme marked må ikke blandes.
-  const others=[];for(const p of [...mix,...rest].sort((a,b)=>b.prob-a.prob))if(!others.some(x=>against(x,p)))others.push(p);
+  const others=[];for(const p of [...mix,...rest].sort((a,b)=>b.prob-a.prob))if(!(date>='2026-12-26'&&p.lowmin)&&!others.some(x=>against(x,p)))others.push(p);
   // "Andre spil i dag" viser højst 20 spil; med standardsorteringen (sikreste) er det disse 20
   const andre=others.slice(0,20);
 
@@ -155,7 +155,7 @@ function compute(all,date,lines){
     // Frederik 26/12 08:57: "det skal hellere være flere sikre spil" (kuponen var 3 kortspil til 4,50-8,00). Fra 26/12 nås 200+ med
     // så korte odds pr. spil som muligt: det længste spil skal være så kort som muligt (loftet hæves trinvis, til 200-300 kan nås),
     // og blandt dem vælges den største samlede chance. Ingen spil med doubt og ingen Lucky Lotte-singler.
-    if(date>='2026-12-26'){const C2=LC.filter(p=>!p.doubt&&p.bot!='longshot');
+    if(date>='2026-12-26'){const C2=LC.filter(p=>!p.doubt&&!p.lowmin&&p.bot!='longshot');
       for(const cap of [1.5,1.6,1.7,1.8,1.9,2,2.1,2.2,2.35,2.5,2.65,2.8,3,3.25,3.5,4,5,99]){lucky=accaDP(C2.filter(p=>p.odds<=cap),200,300,2,15,XC.lucky);if(lucky.length)break}}
     else lucky=accaDP(LC,200,300,2,15)}
   // Kamp-kuponer (Frederik 25/12): til dagens største kampe, så man kan se én kamp og følge med. Samlet ca. 3+, spil fra samme kamp,
@@ -179,7 +179,10 @@ function compute(all,date,lines){
   // bare ikke særlig underholdene". Fra 26/12 bruger kamp-kuponer kun spil, man kan følge og juble over: ingen under- eller nej-spil,
   // ingen tacklinger eller offside og ingen spil med doubt. Ud over dagens spil bruges alle linjer, aftenkørslen har læst for kampen.
   const FUN=date>='2026-12-26';
-  const funOK=p=>!FUN||(dir(p)!='u'&&p.bot!='tackle'&&p.bot!='offside'&&!p.doubt);
+  // Frederik 26/12 10:30 ("Kig på alt og se om vi kan lave forbedringer til i dag"): spillerspil på spillere uden faste minutter (p.lowmin:
+  // fodbold under 450 PL-minutter eller 3 starter i år, NBA under 20 forventede minutter) kommer heller ikke i Lucky Lotte, kamp-kuponerne
+  // eller "Andre spil i dag". Fx stod Floyd Samba (0 PL-minutter i år) i Newcastle-City-kuponen til 66 %, fordi vores loft kun virker på faste spillere.
+  const funOK=p=>!FUN||(dir(p)!='u'&&p.bot!='tackle'&&p.bot!='offside'&&!p.doubt&&!p.lowmin);
   let kamp=[];
   if(NEWK){const ms=[...new Set(today.map(p=>p.match))].map(m=>{const b=today.filter(p=>p.match==m);const lm=m.toLowerCase();
       return{match:m,league:b[0].league,time:b[0].time,ts:b[0].ts,bets:b,score:2*BIG.filter(t=>lm.includes(t)).length+(LGW[b[0].league]||1)+b.length/100}}).sort((x,y)=>y.score-x.score);
