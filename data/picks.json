@@ -11081,15 +11081,16 @@
 "mkt": "Offside",
 "sel": "Over 2,5 offside i kampen",
 "odds": 1.2,
-"prob": 78.3,
+"prob": 74.0,
 "stake": 1,
 "bot": "offside",
-"why": "Hull laver 1,5 og giver 2,3 offside pr. ligakamp (seneste 5: 1,2 / 1,8), Liverpool laver 1,9 og giver 2,4 (seneste 5: 1,8 / 2,6). Ud fra det forventer vi ca. 4,1 i kampen (Hull ca. 2,0, Liverpool ca. 2,1). bet365 uden margin: 78 %. Vi har endnu ingen afgjorte holdspil på offside, så chancen er bet365's pris og ikke vores egen. Kort sagt: Over 2,5 kræver 3 eller flere offside. Vi forventer ca. 4,1, altså 1,1 mere end der skal til, og det sker cirka 8 af 10 gange (78 %).",
+"why": "Hull laver 1,5 og giver 2,3 offside pr. ligakamp (seneste 5: 1,2 / 1,8), Liverpool laver 1,9 og giver 2,4 (seneste 5: 1,8 / 2,6). Ud fra det forventer vi ca. 4,1 i kampen (Hull ca. 2,0, Liverpool ca. 2,1). bet365 uden margin: 78 %. Vi har endnu ingen afgjorte holdspil på offside, så chancen er bet365's pris og ikke vores egen. ESPN-tal for holdene i denne sæson giver ca. 3,9 offside i kampen og 74,0 % for spillet, mens bet365 siger 78,3 %. Vi bruger det laveste. Den beregning ramte inden for 1-3 point på 1.757 kampe fra Premier League og Championship 2024-27. Kort sagt: Over 2,5 kræver 3 eller flere offside. Vi forventer ca. 4,1, altså 1,1 mere end der skal til, og det sker cirka 7 af 10 gange (74 %).",
 "conf": "Høj",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"offtkFrom": 78.3
 },
 {
 "id": "p20261226o011",
@@ -11101,15 +11102,16 @@
 "mkt": "Offside",
 "sel": "Over 3,5 offside i kampen",
 "odds": 1.5,
-"prob": 62.5,
+"prob": 54.6,
 "stake": 1,
 "bot": "offside",
-"why": "Hull laver 1,5 og giver 2,3 offside pr. ligakamp (seneste 5: 1,2 / 1,8), Liverpool laver 1,9 og giver 2,4 (seneste 5: 1,8 / 2,6). Ud fra det forventer vi ca. 4,1 i kampen (Hull ca. 2,0, Liverpool ca. 2,1). bet365 uden margin: 62 %. Vi har endnu ingen afgjorte holdspil på offside, så chancen er bet365's pris og ikke vores egen. Kort sagt: Over 3,5 kræver 4 eller flere offside. Vi forventer ca. 4,1, altså lige omkring grænsen, og det sker cirka 6 af 10 gange (62 %).",
+"why": "Hull laver 1,5 og giver 2,3 offside pr. ligakamp (seneste 5: 1,2 / 1,8), Liverpool laver 1,9 og giver 2,4 (seneste 5: 1,8 / 2,6). Ud fra det forventer vi ca. 4,1 i kampen (Hull ca. 2,0, Liverpool ca. 2,1). bet365 uden margin: 62 %. Vi har endnu ingen afgjorte holdspil på offside, så chancen er bet365's pris og ikke vores egen. ESPN-tal for holdene i denne sæson giver ca. 3,9 offside i kampen og 54,6 % for spillet, mens bet365 siger 62,5 %. Vi bruger det laveste. Den beregning ramte inden for 1-3 point på 1.757 kampe fra Premier League og Championship 2024-27. Kort sagt: Over 3,5 kræver 4 eller flere offside. Vi forventer ca. 4,1, altså lige omkring grænsen, og det sker cirka 5 af 10 gange (55 %).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"offtkFrom": 62.5
 },
 {
 "id": "p20261226o012",
@@ -11161,15 +11163,16 @@
 "mkt": "Offside",
 "sel": "Hull over 1,5 offside",
 "odds": 1.44,
-"prob": 64.5,
+"prob": 55.6,
 "stake": 1,
 "bot": "offside",
-"why": "Hull laver 1,5 og giver 2,3 offside pr. ligakamp (seneste 5: 1,2 / 1,8), Liverpool laver 1,9 og giver 2,4 (seneste 5: 1,8 / 2,6). Ud fra det forventer vi, at Hull laver ca. 2,0. bet365 uden margin: 64 %. Vi har endnu ingen afgjorte holdspil på offside, så chancen er bet365's pris og ikke vores egen. Kort sagt: Over 1,5 kræver 2 eller flere offside til Hull. Vi forventer ca. 2,0, altså lige omkring grænsen, og det sker cirka 6 af 10 gange (64 %).",
+"why": "Hull laver 1,5 og giver 2,3 offside pr. ligakamp (seneste 5: 1,2 / 1,8), Liverpool laver 1,9 og giver 2,4 (seneste 5: 1,8 / 2,6). Ud fra det forventer vi, at Hull laver ca. 2,0. bet365 uden margin: 64 %. Vi har endnu ingen afgjorte holdspil på offside, så chancen er bet365's pris og ikke vores egen. ESPN-tal for holdene i denne sæson giver ca. 1,9 offside for Hull og 55,6 % for spillet, mens bet365 siger 64,5 %. Vi bruger det laveste. Den beregning ramte inden for 1-3 point på 1.757 kampe fra Premier League og Championship 2024-27. Kort sagt: Over 1,5 kræver 2 eller flere offside til Hull. Vi forventer ca. 2,0, altså lige omkring grænsen, og det sker cirka 6 af 10 gange (56 %).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"offtkFrom": 64.5
 },
 {
 "id": "p20261226o015",
@@ -11201,15 +11204,16 @@
 "mkt": "Offside",
 "sel": "Liverpool over 1,5 offside",
 "odds": 1.53,
-"prob": 60.8,
+"prob": 58.9,
 "stake": 1,
 "bot": "offside",
-"why": "Hull laver 1,5 og giver 2,3 offside pr. ligakamp (seneste 5: 1,2 / 1,8), Liverpool laver 1,9 og giver 2,4 (seneste 5: 1,8 / 2,6). Ud fra det forventer vi, at Liverpool laver ca. 2,1. bet365 uden margin: 61 %. Vi har endnu ingen afgjorte holdspil på offside, så chancen er bet365's pris og ikke vores egen. Kort sagt: Over 1,5 kræver 2 eller flere offside til Liverpool. Vi forventer ca. 2,1, altså lige omkring grænsen, og det sker cirka 6 af 10 gange (61 %).",
+"why": "Hull laver 1,5 og giver 2,3 offside pr. ligakamp (seneste 5: 1,2 / 1,8), Liverpool laver 1,9 og giver 2,4 (seneste 5: 1,8 / 2,6). Ud fra det forventer vi, at Liverpool laver ca. 2,1. bet365 uden margin: 61 %. Vi har endnu ingen afgjorte holdspil på offside, så chancen er bet365's pris og ikke vores egen. ESPN-tal for holdene i denne sæson giver ca. 2,0 offside for Liverpool og 58,9 % for spillet, mens bet365 siger 60,8 %. Vi bruger det laveste. Den beregning ramte inden for 1-3 point på 1.757 kampe fra Premier League og Championship 2024-27. Kort sagt: Over 1,5 kræver 2 eller flere offside til Liverpool. Vi forventer ca. 2,1, altså lige omkring grænsen, og det sker cirka 6 af 10 gange (59 %).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"offtkFrom": 60.8
 },
 {
 "id": "p20261226o017",
@@ -11261,15 +11265,16 @@
 "mkt": "Tacklinger",
 "sel": "Over 28,5 tacklinger i kampen",
 "odds": 1.36,
-"prob": 68.8,
+"prob": 63.4,
 "stake": 1,
 "bot": "tackle",
-"why": "Hull laver 18,3 og giver 11,8 tacklinger pr. ligakamp (seneste 5: 19,2 / 13,0), Liverpool laver 15,1 og giver 17,6 (seneste 5: 14,6 / 18,6). Ud fra det forventer vi ca. 31,4 i kampen (Hull ca. 17,9, Liverpool ca. 13,4). bet365 uden margin: 69 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. Kort sagt: Over 28,5 kræver 29 eller flere tacklinger. Vi forventer ca. 31,4, altså 2,4 mere end der skal til, og det sker cirka 7 af 10 gange (69 %).",
+"why": "Hull laver 18,3 og giver 11,8 tacklinger pr. ligakamp (seneste 5: 19,2 / 13,0), Liverpool laver 15,1 og giver 17,6 (seneste 5: 14,6 / 18,6). Ud fra det forventer vi ca. 31,4 i kampen (Hull ca. 17,9, Liverpool ca. 13,4). bet365 uden margin: 69 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. ESPN-tal for holdene i denne sæson giver ca. 31,2 tacklinger i kampen og 63,4 % for spillet, mens bet365 siger 68,8 %. Vi bruger det laveste. Den beregning ramte inden for 1-3 point på 1.757 kampe fra Premier League og Championship 2024-27. Kort sagt: Over 28,5 kræver 29 eller flere tacklinger. Vi forventer ca. 31,4, altså 2,4 mere end der skal til, og det sker cirka 6 af 10 gange (63 %).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"offtkFrom": 68.8
 },
 {
 "id": "p20261226t019",
@@ -11301,15 +11306,16 @@
 "mkt": "Tacklinger",
 "sel": "Hull over 15,5 tacklinger",
 "odds": 1.2,
-"prob": 78.3,
+"prob": 66.0,
 "stake": 1,
 "bot": "tackle",
-"why": "Hull laver 18,3 og giver 11,8 tacklinger pr. ligakamp (seneste 5: 19,2 / 13,0), Liverpool laver 15,1 og giver 17,6 (seneste 5: 14,6 / 18,6). Ud fra det forventer vi, at Hull laver ca. 17,9. bet365 uden margin: 78 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. Kort sagt: Over 15,5 kræver 16 eller flere tacklinger til Hull. Vi forventer ca. 17,9, altså 1,9 mere end der skal til, og det sker cirka 8 af 10 gange (78 %).",
+"why": "Hull laver 18,3 og giver 11,8 tacklinger pr. ligakamp (seneste 5: 19,2 / 13,0), Liverpool laver 15,1 og giver 17,6 (seneste 5: 14,6 / 18,6). Ud fra det forventer vi, at Hull laver ca. 17,9. bet365 uden margin: 78 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. ESPN-tal for holdene i denne sæson giver ca. 17,8 tacklinger for Hull og 66,0 % for spillet, mens bet365 siger 78,3 %. Vi bruger det laveste. Den beregning ramte inden for 1-3 point på 1.757 kampe fra Premier League og Championship 2024-27. Kort sagt: Over 15,5 kræver 16 eller flere tacklinger til Hull. Vi forventer ca. 17,9, altså 1,9 mere end der skal til, og det sker cirka 7 af 10 gange (66 %).",
 "conf": "Høj",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"offtkFrom": 78.3
 },
 {
 "id": "p20261226t021",
@@ -11321,15 +11327,16 @@
 "mkt": "Tacklinger",
 "sel": "Hull over 17,5 tacklinger",
 "odds": 1.44,
-"prob": 64.5,
+"prob": 50.0,
 "stake": 1,
 "bot": "tackle",
-"why": "Hull laver 18,3 og giver 11,8 tacklinger pr. ligakamp (seneste 5: 19,2 / 13,0), Liverpool laver 15,1 og giver 17,6 (seneste 5: 14,6 / 18,6). Ud fra det forventer vi, at Hull laver ca. 17,9. bet365 uden margin: 64 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. Kort sagt: Over 17,5 kræver 18 eller flere tacklinger til Hull. Vi forventer ca. 17,9, altså lige omkring grænsen, og det sker cirka 6 af 10 gange (64 %).",
+"why": "Hull laver 18,3 og giver 11,8 tacklinger pr. ligakamp (seneste 5: 19,2 / 13,0), Liverpool laver 15,1 og giver 17,6 (seneste 5: 14,6 / 18,6). Ud fra det forventer vi, at Hull laver ca. 17,9. bet365 uden margin: 64 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. ESPN-tal for holdene i denne sæson giver ca. 17,8 tacklinger for Hull og 50,0 % for spillet, mens bet365 siger 64,5 %. Vi bruger det laveste. Den beregning ramte inden for 1-3 point på 1.757 kampe fra Premier League og Championship 2024-27. Kort sagt: Over 17,5 kræver 18 eller flere tacklinger til Hull. Vi forventer ca. 17,9, altså lige omkring grænsen, og det sker cirka 5 af 10 gange (50 %).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"offtkFrom": 64.5
 },
 {
 "id": "p20261226t022",
@@ -12082,15 +12089,16 @@
 "mkt": "Offside",
 "sel": "Over 2,5 offside i kampen",
 "odds": 1.28,
-"prob": 73.2,
+"prob": 70.0,
 "stake": 1,
 "bot": "offside",
-"why": "Newcastle laver 2,6 og giver 1,4 offside pr. ligakamp (seneste 5: 3,4 / 0,4), Man City laver 1,5 og giver 2,1 (seneste 5: 0,8 / 1,6). Ud fra det forventer vi ca. 3,8 i kampen (Newcastle ca. 2,3, Man City ca. 1,5). bet365 uden margin: 73 %. Vi har endnu ingen afgjorte holdspil på offside, så chancen er bet365's pris og ikke vores egen. Kort sagt: Over 2,5 kræver 3 eller flere offside. Vi forventer ca. 3,8, altså 0,8 mere end der skal til, og det sker cirka 7 af 10 gange (73 %).",
+"why": "Newcastle laver 2,6 og giver 1,4 offside pr. ligakamp (seneste 5: 3,4 / 0,4), Man City laver 1,5 og giver 2,1 (seneste 5: 0,8 / 1,6). Ud fra det forventer vi ca. 3,8 i kampen (Newcastle ca. 2,3, Man City ca. 1,5). bet365 uden margin: 73 %. Vi har endnu ingen afgjorte holdspil på offside, så chancen er bet365's pris og ikke vores egen. ESPN-tal for holdene i denne sæson giver ca. 3,7 offside i kampen og 70,0 % for spillet, mens bet365 siger 73,2 %. Vi bruger det laveste. Den beregning ramte inden for 1-3 point på 1.757 kampe fra Premier League og Championship 2024-27. Kort sagt: Over 2,5 kræver 3 eller flere offside. Vi forventer ca. 3,8, altså 0,8 mere end der skal til, og det sker cirka 7 af 10 gange (70 %).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"offtkFrom": 73.2
 },
 {
 "id": "p20261226o020",
@@ -12142,15 +12150,16 @@
 "mkt": "Offside",
 "sel": "Newcastle over 1,5 offside",
 "odds": 1.3,
-"prob": 72.3,
+"prob": 65.1,
 "stake": 1,
 "bot": "offside",
-"why": "Newcastle laver 2,6 og giver 1,4 offside pr. ligakamp (seneste 5: 3,4 / 0,4), Man City laver 1,5 og giver 2,1 (seneste 5: 0,8 / 1,6). Ud fra det forventer vi, at Newcastle laver ca. 2,3. bet365 uden margin: 72 %. Vi har endnu ingen afgjorte holdspil på offside, så chancen er bet365's pris og ikke vores egen. Kort sagt: Over 1,5 kræver 2 eller flere offside til Newcastle. Vi forventer ca. 2,3, altså lige omkring grænsen, og det sker cirka 7 af 10 gange (72 %).",
+"why": "Newcastle laver 2,6 og giver 1,4 offside pr. ligakamp (seneste 5: 3,4 / 0,4), Man City laver 1,5 og giver 2,1 (seneste 5: 0,8 / 1,6). Ud fra det forventer vi, at Newcastle laver ca. 2,3. bet365 uden margin: 72 %. Vi har endnu ingen afgjorte holdspil på offside, så chancen er bet365's pris og ikke vores egen. ESPN-tal for holdene i denne sæson giver ca. 2,3 offside for Newcastle og 65,1 % for spillet, mens bet365 siger 72,3 %. Vi bruger det laveste. Den beregning ramte inden for 1-3 point på 1.757 kampe fra Premier League og Championship 2024-27. Kort sagt: Over 1,5 kræver 2 eller flere offside til Newcastle. Vi forventer ca. 2,3, altså lige omkring grænsen, og det sker cirka 7 af 10 gange (65 %).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"offtkFrom": 72.3
 },
 {
 "id": "p20261226o023",
@@ -12202,15 +12211,16 @@
 "mkt": "Offside",
 "sel": "Man City under 1,5 offside",
 "odds": 1.5,
-"prob": 62.5,
+"prob": 59.6,
 "stake": 1,
 "bot": "offside",
-"why": "Newcastle laver 2,6 og giver 1,4 offside pr. ligakamp (seneste 5: 3,4 / 0,4), Man City laver 1,5 og giver 2,1 (seneste 5: 0,8 / 1,6). Ud fra det forventer vi, at Man City laver ca. 1,5. bet365 uden margin: 62 %. Vi har endnu ingen afgjorte holdspil på offside, så chancen er bet365's pris og ikke vores egen. Kort sagt: Under 1,5 kræver højst 1 offside til Man City. Vi forventer ca. 1,5, altså lige omkring grænsen, og det sker cirka 6 af 10 gange (62 %).",
+"why": "Newcastle laver 2,6 og giver 1,4 offside pr. ligakamp (seneste 5: 3,4 / 0,4), Man City laver 1,5 og giver 2,1 (seneste 5: 0,8 / 1,6). Ud fra det forventer vi, at Man City laver ca. 1,5. bet365 uden margin: 62 %. Vi har endnu ingen afgjorte holdspil på offside, så chancen er bet365's pris og ikke vores egen. ESPN-tal for holdene i denne sæson giver ca. 1,4 offside for Man City og 59,6 % for spillet, mens bet365 siger 62,5 %. Vi bruger det laveste. Den beregning ramte inden for 1-3 point på 1.757 kampe fra Premier League og Championship 2024-27. Kort sagt: Under 1,5 kræver højst 1 offside til Man City. Vi forventer ca. 1,5, altså lige omkring grænsen, og det sker cirka 6 af 10 gange (60 %).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"offtkFrom": 62.5
 },
 {
 "id": "p20261226t027",
@@ -12222,15 +12232,16 @@
 "mkt": "Tacklinger",
 "sel": "Over 28,5 tacklinger i kampen",
 "odds": 1.36,
-"prob": 68.8,
+"prob": 67.4,
 "stake": 1,
 "bot": "tackle",
-"why": "Newcastle laver 14,3 og giver 15,3 tacklinger pr. ligakamp (seneste 5: 16,8 / 15,4), Man City laver 13,6 og giver 21,4 (seneste 5: 13,4 / 18,6). Ud fra det forventer vi ca. 32,3 i kampen (Newcastle ca. 17,8, Man City ca. 14,5). bet365 uden margin: 69 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. Kort sagt: Over 28,5 kræver 29 eller flere tacklinger. Vi forventer ca. 32,3, altså 3,3 mere end der skal til, og det sker cirka 7 af 10 gange (69 %).",
+"why": "Newcastle laver 14,3 og giver 15,3 tacklinger pr. ligakamp (seneste 5: 16,8 / 15,4), Man City laver 13,6 og giver 21,4 (seneste 5: 13,4 / 18,6). Ud fra det forventer vi ca. 32,3 i kampen (Newcastle ca. 17,8, Man City ca. 14,5). bet365 uden margin: 69 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. ESPN-tal for holdene i denne sæson giver ca. 32,0 tacklinger i kampen og 67,4 % for spillet, mens bet365 siger 68,8 %. Vi bruger det laveste. Den beregning ramte inden for 1-3 point på 1.757 kampe fra Premier League og Championship 2024-27. Kort sagt: Over 28,5 kræver 29 eller flere tacklinger. Vi forventer ca. 32,3, altså 3,3 mere end der skal til, og det sker cirka 7 af 10 gange (67 %).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"offtkFrom": 68.8
 },
 {
 "id": "p20261226t028",
@@ -12242,15 +12253,16 @@
 "mkt": "Tacklinger",
 "sel": "Under 34,5 tacklinger i kampen",
 "odds": 1.4,
-"prob": 66.3,
+"prob": 65.4,
 "stake": 1,
 "bot": "tackle",
-"why": "Newcastle laver 14,3 og giver 15,3 tacklinger pr. ligakamp (seneste 5: 16,8 / 15,4), Man City laver 13,6 og giver 21,4 (seneste 5: 13,4 / 18,6). Ud fra det forventer vi ca. 32,3 i kampen (Newcastle ca. 17,8, Man City ca. 14,5). bet365 uden margin: 66 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. Kort sagt: Under 34,5 kræver højst 34 tacklinger. Vi forventer ca. 32,3, altså 1,7 under grænsen, og det sker cirka 7 af 10 gange (66 %).",
+"why": "Newcastle laver 14,3 og giver 15,3 tacklinger pr. ligakamp (seneste 5: 16,8 / 15,4), Man City laver 13,6 og giver 21,4 (seneste 5: 13,4 / 18,6). Ud fra det forventer vi ca. 32,3 i kampen (Newcastle ca. 17,8, Man City ca. 14,5). bet365 uden margin: 66 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. ESPN-tal for holdene i denne sæson giver ca. 32,0 tacklinger i kampen og 65,4 % for spillet, mens bet365 siger 66,3 %. Vi bruger det laveste. Den beregning ramte inden for 1-3 point på 1.757 kampe fra Premier League og Championship 2024-27. Kort sagt: Under 34,5 kræver højst 34 tacklinger. Vi forventer ca. 32,3, altså 1,7 under grænsen, og det sker cirka 7 af 10 gange (65 %).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"offtkFrom": 66.3
 },
 {
 "id": "p20261226t029",
@@ -12262,15 +12274,16 @@
 "mkt": "Tacklinger",
 "sel": "Under 37,5 tacklinger i kampen",
 "odds": 1.16,
-"prob": 79.5,
+"prob": 78.6,
 "stake": 1,
 "bot": "tackle",
-"why": "Newcastle laver 14,3 og giver 15,3 tacklinger pr. ligakamp (seneste 5: 16,8 / 15,4), Man City laver 13,6 og giver 21,4 (seneste 5: 13,4 / 18,6). Ud fra det forventer vi ca. 32,3 i kampen (Newcastle ca. 17,8, Man City ca. 14,5). bet365 uden margin: 80 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. Kort sagt: Under 37,5 kræver højst 37 tacklinger. Vi forventer ca. 32,3, altså 4,7 under grænsen, og det sker cirka 8 af 10 gange (80 %).",
+"why": "Newcastle laver 14,3 og giver 15,3 tacklinger pr. ligakamp (seneste 5: 16,8 / 15,4), Man City laver 13,6 og giver 21,4 (seneste 5: 13,4 / 18,6). Ud fra det forventer vi ca. 32,3 i kampen (Newcastle ca. 17,8, Man City ca. 14,5). bet365 uden margin: 80 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. ESPN-tal for holdene i denne sæson giver ca. 32,0 tacklinger i kampen og 78,6 % for spillet, mens bet365 siger 79,5 %. Vi bruger det laveste. Den beregning ramte inden for 1-3 point på 1.757 kampe fra Premier League og Championship 2024-27. Kort sagt: Under 37,5 kræver højst 37 tacklinger. Vi forventer ca. 32,3, altså 4,7 under grænsen, og det sker cirka 8 af 10 gange (79 %).",
 "conf": "Høj",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"offtkFrom": 79.5
 },
 {
 "id": "p20261226t030",
@@ -12322,15 +12335,16 @@
 "mkt": "Tacklinger",
 "sel": "Newcastle under 19,5 tacklinger",
 "odds": 1.36,
-"prob": 68.8,
+"prob": 66.3,
 "stake": 1,
 "bot": "tackle",
-"why": "Newcastle laver 14,3 og giver 15,3 tacklinger pr. ligakamp (seneste 5: 16,8 / 15,4), Man City laver 13,6 og giver 21,4 (seneste 5: 13,4 / 18,6). Ud fra det forventer vi, at Newcastle laver ca. 17,8. bet365 uden margin: 69 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. Kort sagt: Under 19,5 kræver højst 19 tacklinger til Newcastle. Vi forventer ca. 17,8, altså 1,2 under grænsen, og det sker cirka 7 af 10 gange (69 %).",
+"why": "Newcastle laver 14,3 og giver 15,3 tacklinger pr. ligakamp (seneste 5: 16,8 / 15,4), Man City laver 13,6 og giver 21,4 (seneste 5: 13,4 / 18,6). Ud fra det forventer vi, at Newcastle laver ca. 17,8. bet365 uden margin: 69 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. ESPN-tal for holdene i denne sæson giver ca. 17,7 tacklinger for Newcastle og 66,3 % for spillet, mens bet365 siger 68,8 %. Vi bruger det laveste. Den beregning ramte inden for 1-3 point på 1.757 kampe fra Premier League og Championship 2024-27. Kort sagt: Under 19,5 kræver højst 19 tacklinger til Newcastle. Vi forventer ca. 17,8, altså 1,2 under grænsen, og det sker cirka 7 af 10 gange (66 %).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"offtkFrom": 68.8
 },
 {
 "id": "p20261226t033",
@@ -12342,15 +12356,16 @@
 "mkt": "Tacklinger",
 "sel": "Newcastle under 21,5 tacklinger",
 "odds": 1.16,
-"prob": 79.5,
+"prob": 78.7,
 "stake": 1,
 "bot": "tackle",
-"why": "Newcastle laver 14,3 og giver 15,3 tacklinger pr. ligakamp (seneste 5: 16,8 / 15,4), Man City laver 13,6 og giver 21,4 (seneste 5: 13,4 / 18,6). Ud fra det forventer vi, at Newcastle laver ca. 17,8. bet365 uden margin: 80 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. Kort sagt: Under 21,5 kræver højst 21 tacklinger til Newcastle. Vi forventer ca. 17,8, altså 3,2 under grænsen, og det sker cirka 8 af 10 gange (80 %).",
+"why": "Newcastle laver 14,3 og giver 15,3 tacklinger pr. ligakamp (seneste 5: 16,8 / 15,4), Man City laver 13,6 og giver 21,4 (seneste 5: 13,4 / 18,6). Ud fra det forventer vi, at Newcastle laver ca. 17,8. bet365 uden margin: 80 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. ESPN-tal for holdene i denne sæson giver ca. 17,7 tacklinger for Newcastle og 78,7 % for spillet, mens bet365 siger 79,5 %. Vi bruger det laveste. Den beregning ramte inden for 1-3 point på 1.757 kampe fra Premier League og Championship 2024-27. Kort sagt: Under 21,5 kræver højst 21 tacklinger til Newcastle. Vi forventer ca. 17,8, altså 3,2 under grænsen, og det sker cirka 8 af 10 gange (79 %).",
 "conf": "Høj",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"offtkFrom": 79.5
 },
 {
 "id": "p20261226t034",
@@ -12362,15 +12377,16 @@
 "mkt": "Tacklinger",
 "sel": "Man City over 11,5 tacklinger",
 "odds": 1.25,
-"prob": 75.0,
+"prob": 72.2,
 "stake": 1,
 "bot": "tackle",
-"why": "Newcastle laver 14,3 og giver 15,3 tacklinger pr. ligakamp (seneste 5: 16,8 / 15,4), Man City laver 13,6 og giver 21,4 (seneste 5: 13,4 / 18,6). Ud fra det forventer vi, at Man City laver ca. 14,5. bet365 uden margin: 75 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. Kort sagt: Over 11,5 kræver 12 eller flere tacklinger til Man City. Vi forventer ca. 14,5, altså 2,5 mere end der skal til, og det sker cirka 8 af 10 gange (75 %).",
+"why": "Newcastle laver 14,3 og giver 15,3 tacklinger pr. ligakamp (seneste 5: 16,8 / 15,4), Man City laver 13,6 og giver 21,4 (seneste 5: 13,4 / 18,6). Ud fra det forventer vi, at Man City laver ca. 14,5. bet365 uden margin: 75 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. ESPN-tal for holdene i denne sæson giver ca. 14,3 tacklinger for Man City og 72,2 % for spillet, mens bet365 siger 75,0 %. Vi bruger det laveste. Den beregning ramte inden for 1-3 point på 1.757 kampe fra Premier League og Championship 2024-27. Kort sagt: Over 11,5 kræver 12 eller flere tacklinger til Man City. Vi forventer ca. 14,5, altså 2,5 mere end der skal til, og det sker cirka 7 af 10 gange (72 %).",
 "conf": "Høj",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"offtkFrom": 75.0
 },
 {
 "id": "p20261226t035",
@@ -12382,15 +12398,16 @@
 "mkt": "Tacklinger",
 "sel": "Man City over 12,5 tacklinger",
 "odds": 1.4,
-"prob": 66.3,
+"prob": 63.7,
 "stake": 1,
 "bot": "tackle",
-"why": "Newcastle laver 14,3 og giver 15,3 tacklinger pr. ligakamp (seneste 5: 16,8 / 15,4), Man City laver 13,6 og giver 21,4 (seneste 5: 13,4 / 18,6). Ud fra det forventer vi, at Man City laver ca. 14,5. bet365 uden margin: 66 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. Kort sagt: Over 12,5 kræver 13 eller flere tacklinger til Man City. Vi forventer ca. 14,5, altså 1,5 mere end der skal til, og det sker cirka 7 af 10 gange (66 %).",
+"why": "Newcastle laver 14,3 og giver 15,3 tacklinger pr. ligakamp (seneste 5: 16,8 / 15,4), Man City laver 13,6 og giver 21,4 (seneste 5: 13,4 / 18,6). Ud fra det forventer vi, at Man City laver ca. 14,5. bet365 uden margin: 66 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. ESPN-tal for holdene i denne sæson giver ca. 14,3 tacklinger for Man City og 63,7 % for spillet, mens bet365 siger 66,3 %. Vi bruger det laveste. Den beregning ramte inden for 1-3 point på 1.757 kampe fra Premier League og Championship 2024-27. Kort sagt: Over 12,5 kræver 13 eller flere tacklinger til Man City. Vi forventer ca. 14,5, altså 1,5 mere end der skal til, og det sker cirka 6 af 10 gange (64 %).",
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"offtkFrom": 66.3
 },
 {
 "id": "p20261226s022",
