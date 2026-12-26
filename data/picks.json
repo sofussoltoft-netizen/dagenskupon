@@ -63963,19 +63963,19 @@
 "mkt": "Point",
 "sel": "Nikola Jokic 20+ point",
 "odds": 1.2,
-"prob": 65.3,
+"prob": 61.2,
 "model": 65.0,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Nikola Jokic har snittet 23,3 point på 36 minutter i 28 kampe i år og 21,7 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 30, 29, 18, 13, 14. Sidste kamp gav kun 14 point på 30 minutter (normalt 36). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 35 minutter og 22,8 point i nat. Warriors giver +1 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. Modellen giver 65 % for 20+, bet365's pris svarer til 74 %. Oddsen er steget fra 1,20 til 1,28 (+7 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 65,3 % (testet på 81.803 bet365-spil).",
+"why": "Nikola Jokic har snittet 23,3 point på 36 minutter i 28 kampe i år og 21,7 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 30, 29, 18, 13, 14. Sidste kamp gav kun 14 point på 30 minutter (normalt 36). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 35 minutter og 22,8 point i nat. Warriors giver +1 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. Modellen giver 65 % for 20+, bet365's pris svarer til 74 %. Oddsen er steget fra 1,20 til 1,28 (+7 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 65,3 % (testet på 81.803 bet365-spil). Oddsen er steget fra 1,20 til 1,28 (+7 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 61,2 % (testet på 81.803 bet365-spil).",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.28,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-point-jamal-murray-20",
@@ -64001,7 +64001,7 @@
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.26,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-point-yaxel-lendeborg-15",
@@ -64015,20 +64015,19 @@
 "mkt": "Point",
 "sel": "Yaxel Lendeborg 15+ point",
 "odds": 1.28,
-"prob": 64.9,
+"prob": 61.5,
 "model": 67.0,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Yaxel Lendeborg har snittet 18,3 point på 32 minutter i 30 kampe i år og 16,3 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 15, 6, 26, 13, 9. Sidste kamp gav kun 9 point på 34 minutter (normalt 32). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 32 minutter og 17,8 point i nat. Nuggets giver +2 % i forhold til ligasnittet. Modellen giver 67 % for 15+, bet365's pris svarer til 70 %. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Oddsen er steget fra 1,28 til 1,35 (+5 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 64,9 % (testet på 81.803 bet365-spil).",
-"doubt": "Draymond Green, Stephen Curry",
+"why": "Yaxel Lendeborg har snittet 18,3 point på 32 minutter i 30 kampe i år og 16,3 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 15, 6, 26, 13, 9. Sidste kamp gav kun 9 point på 34 minutter (normalt 32). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 32 minutter og 17,8 point i nat. Nuggets giver +2 % i forhold til ligasnittet. Modellen giver 67 % for 15+, bet365's pris svarer til 70 %. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Oddsen er steget fra 1,28 til 1,35 (+5 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 64,9 % (testet på 81.803 bet365-spil). Oddsen er steget fra 1,28 til 1,35 (+5 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 61,5 % (testet på 81.803 bet365-spil). Før kampstart: den tvivlsomme spiller er meldt klar, så spillet er ikke længere usikkert.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.35,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-point-brandin-podziemski-10",
@@ -64048,14 +64047,13 @@
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Brandin Podziemski har snittet 17,3 point på 33 minutter i 28 kampe i år og 19,2 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 26, 14, 15, 29, 24. Vi forventer ca. 34 minutter og 18,7 point i nat. Nuggets giver +2 % i forhold til ligasnittet. Modellen giver 90 % for 10+, bet365's pris svarer til 76 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance.",
-"doubt": "Draymond Green, Stephen Curry",
+"why": "Brandin Podziemski har snittet 17,3 point på 33 minutter i 28 kampe i år og 19,2 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 26, 14, 15, 29, 24. Vi forventer ca. 34 minutter og 18,7 point i nat. Nuggets giver +2 % i forhold til ligasnittet. Modellen giver 90 % for 10+, bet365's pris svarer til 76 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før kampstart: den tvivlsomme spiller er meldt klar, så spillet er ikke længere usikkert.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.18,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-point-cameron-johnson-10",
@@ -64081,7 +64079,7 @@
 "stake": 1,
 "createdAt": 1798233706947,
 "closeOdds": 1.35,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-point-gui-santos-5",
@@ -64101,14 +64099,13 @@
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Gui Santos har snittet 8,4 point på 21 minutter i 27 kampe i år og 10,0 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 16, 12, 2, 18, 2. Sidste kamp gav kun 2 point på 23 minutter (normalt 21). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 24 minutter og 10,0 point i nat. Nuggets giver +2 % i forhold til ligasnittet. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe får bænkspillerne færre minutter, så modellens chance er sat ned fra 82 % til 81 %. Modellen giver 82 % for 5+, bet365's pris svarer til 77 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance.",
-"doubt": "Draymond Green, Stephen Curry",
+"why": "Gui Santos har snittet 8,4 point på 21 minutter i 27 kampe i år og 10,0 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 16, 12, 2, 18, 2. Sidste kamp gav kun 2 point på 23 minutter (normalt 21). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 24 minutter og 10,0 point i nat. Nuggets giver +2 % i forhold til ligasnittet. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe får bænkspillerne færre minutter, så modellens chance er sat ned fra 82 % til 81 %. Modellen giver 82 % for 5+, bet365's pris svarer til 77 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før kampstart: den tvivlsomme spiller er meldt klar, så spillet er ikke længere usikkert.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.16,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-point-charles-bassey-5",
@@ -64128,14 +64125,13 @@
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Charles Bassey har snittet 9,7 point på 19 minutter i 28 kampe i år og 10,2 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 4, 8, 13, 13, 12. Vi forventer ca. 22 minutter og 11,0 point i nat. Nuggets giver +2 % i forhold til ligasnittet. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe får bænkspillerne færre minutter, så modellens chance er sat ned fra 86 % til 84 %. Han er startet i 4 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 84 % til 82 %. Modellen giver 82 % for 5+, bet365's pris svarer til 70 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før-kamp-tjekket (bet365 1,33 og nye skadesmeldinger) gav 70,9 %, så chancen er sat ned fra 72,9 %.",
-"doubt": "Draymond Green, Stephen Curry",
+"why": "Charles Bassey har snittet 9,7 point på 19 minutter i 28 kampe i år og 10,2 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 4, 8, 13, 13, 12. Vi forventer ca. 22 minutter og 11,0 point i nat. Nuggets giver +2 % i forhold til ligasnittet. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe får bænkspillerne færre minutter, så modellens chance er sat ned fra 86 % til 84 %. Han er startet i 4 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 84 % til 82 %. Modellen giver 82 % for 5+, bet365's pris svarer til 70 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før-kamp-tjekket (bet365 1,33 og nye skadesmeldinger) gav 70,9 %, så chancen er sat ned fra 72,9 %. Før kampstart: den tvivlsomme spiller er meldt klar, så spillet er ikke længere usikkert.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798233706947,
 "closeOdds": 1.33,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-rebounds-yaxel-lendeborg-5",
@@ -64155,14 +64151,13 @@
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Yaxel Lendeborg har snittet 7,2 rebounds på 32 minutter i 30 kampe i år og 6,8 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 5, 2, 6, 4, 10. Vi forventer ca. 32 minutter og 7,1 rebounds i nat. Nuggets giver +2 % i forhold til ligasnittet. Modellen giver 77 % for 5+, bet365's pris svarer til 76 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance.",
-"doubt": "Draymond Green, Stephen Curry",
+"why": "Yaxel Lendeborg har snittet 7,2 rebounds på 32 minutter i 30 kampe i år og 6,8 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 5, 2, 6, 4, 10. Vi forventer ca. 32 minutter og 7,1 rebounds i nat. Nuggets giver +2 % i forhold til ligasnittet. Modellen giver 77 % for 5+, bet365's pris svarer til 76 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før kampstart: den tvivlsomme spiller er meldt klar, så spillet er ikke længere usikkert.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.18,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-rebounds-charles-bassey-5",
@@ -64176,20 +64171,19 @@
 "mkt": "Rebounds",
 "sel": "Charles Bassey 5+ rebounds",
 "odds": 1.36,
-"prob": 63.8,
+"prob": 59.0,
 "model": 79.2,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Charles Bassey har snittet 6,9 rebounds på 19 minutter i 28 kampe i år og 7,7 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 6, 4, 13, 13, 5. Vi forventer ca. 22 minutter og 7,8 rebounds i nat. Nuggets giver +2 % i forhold til ligasnittet. Han er startet i 4 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 82 % til 79 %. Modellen giver 79 % for 5+, bet365's pris svarer til 66 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Oddsen er steget fra 1,36 til 1,47 (+8 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 63,8 % (testet på 81.803 bet365-spil).",
-"doubt": "Draymond Green, Stephen Curry",
+"why": "Charles Bassey har snittet 6,9 rebounds på 19 minutter i 28 kampe i år og 7,7 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 6, 4, 13, 13, 5. Vi forventer ca. 22 minutter og 7,8 rebounds i nat. Nuggets giver +2 % i forhold til ligasnittet. Han er startet i 4 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 82 % til 79 %. Modellen giver 79 % for 5+, bet365's pris svarer til 66 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Oddsen er steget fra 1,36 til 1,47 (+8 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 63,8 % (testet på 81.803 bet365-spil). Oddsen er steget fra 1,36 til 1,47 (+8 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 59,0 % (testet på 81.803 bet365-spil). Før kampstart: den tvivlsomme spiller er meldt klar, så spillet er ikke længere usikkert.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798233706947,
 "closeOdds": 1.47,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-rebounds-christian-braun-3",
@@ -64215,7 +64209,7 @@
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.25,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-rebounds-gui-santos-3",
@@ -64235,14 +64229,13 @@
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Gui Santos har snittet 3,6 rebounds på 21 minutter i 27 kampe i år og 3,2 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 2, 4, 5, 3, 1. Sidste kamp gav kun 1 rebounds på 23 minutter (normalt 21). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 24 minutter og 4,1 rebounds i nat. Nuggets giver +2 % i forhold til ligasnittet. Modellen giver 74 % for 3+, bet365's pris svarer til 69 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance.",
-"doubt": "Draymond Green, Stephen Curry",
+"why": "Gui Santos har snittet 3,6 rebounds på 21 minutter i 27 kampe i år og 3,2 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 2, 4, 5, 3, 1. Sidste kamp gav kun 1 rebounds på 23 minutter (normalt 21). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 24 minutter og 4,1 rebounds i nat. Nuggets giver +2 % i forhold til ligasnittet. Modellen giver 74 % for 3+, bet365's pris svarer til 69 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før kampstart: den tvivlsomme spiller er meldt klar, så spillet er ikke længere usikkert.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.3,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-rebounds-jamal-murray-3",
@@ -64267,8 +64260,8 @@
 "n": 1,
 "stake": 1,
 "createdAt": 1798205259216,
-"closeOdds": 1.22,
-"closeAt": 1798250339627
+"closeOdds": 1.2,
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-rebounds-cameron-johnson-3",
@@ -64294,7 +64287,7 @@
 "stake": 1,
 "createdAt": 1798233706947,
 "closeOdds": 1.38,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-assists-nikola-jokic-7",
@@ -64320,7 +64313,7 @@
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.2,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-assists-yaxel-lendeborg-3",
@@ -64340,14 +64333,13 @@
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Yaxel Lendeborg har snittet 4,2 assists på 32 minutter i 30 kampe i år og 5,5 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 4, 6, 4, 6, 8. Vi forventer ca. 32 minutter og 4,9 assists i nat. Nuggets giver +7 % i forhold til ligasnittet. Modellen giver 84 % for 3+, bet365's pris svarer til 71 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før-kamp-tjekket (bet365 1,28 og nye skadesmeldinger) gav 73,3 %, så chancen er sat ned fra 74,5 %.",
-"doubt": "Draymond Green, Stephen Curry",
+"why": "Yaxel Lendeborg har snittet 4,2 assists på 32 minutter i 30 kampe i år og 5,5 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 4, 6, 4, 6, 8. Vi forventer ca. 32 minutter og 4,9 assists i nat. Nuggets giver +7 % i forhold til ligasnittet. Modellen giver 84 % for 3+, bet365's pris svarer til 71 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før-kamp-tjekket (bet365 1,28 og nye skadesmeldinger) gav 73,3 %, så chancen er sat ned fra 74,5 %. Før kampstart: den tvivlsomme spiller er meldt klar, så spillet er ikke længere usikkert.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.28,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-assists-kris-dunn-3",
@@ -64373,7 +64365,7 @@
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.36,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-assists-brandin-podziemski-3",
@@ -64393,14 +64385,13 @@
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Brandin Podziemski har snittet 4,0 assists på 33 minutter i 28 kampe i år og 4,7 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 4, 4, 3, 11, 1. Sidste kamp gav kun 1 assists på 37 minutter (normalt 33). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 34 minutter og 4,7 assists i nat. Nuggets giver +7 % i forhold til ligasnittet. Modellen giver 82 % for 3+, bet365's pris svarer til 70 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance.",
-"doubt": "Draymond Green, Stephen Curry",
+"why": "Brandin Podziemski har snittet 4,0 assists på 33 minutter i 28 kampe i år og 4,7 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 4, 4, 3, 11, 1. Sidste kamp gav kun 1 assists på 37 minutter (normalt 33). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 34 minutter og 4,7 assists i nat. Nuggets giver +7 % i forhold til ligasnittet. Modellen giver 82 % for 3+, bet365's pris svarer til 70 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før kampstart: den tvivlsomme spiller er meldt klar, så spillet er ikke længere usikkert.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.27,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-threes-jamal-murray-2",
@@ -64426,7 +64417,7 @@
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.23,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-threes-brandin-podziemski-2",
@@ -64446,14 +64437,13 @@
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Brandin Podziemski har snittet 2,9 trepoint på 33 minutter i 28 kampe i år og 3,3 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 2, 2, 3, 7, 5. Vi forventer ca. 34 minutter og 3,1 trepoint i nat. Nuggets giver +6 % i forhold til ligasnittet. Modellen giver 77 % for 2+, bet365's pris svarer til 68 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance.",
-"doubt": "Draymond Green, Stephen Curry",
+"why": "Brandin Podziemski har snittet 2,9 trepoint på 33 minutter i 28 kampe i år og 3,3 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 2, 2, 3, 7, 5. Vi forventer ca. 34 minutter og 3,1 trepoint i nat. Nuggets giver +6 % i forhold til ligasnittet. Modellen giver 77 % for 2+, bet365's pris svarer til 68 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før kampstart: den tvivlsomme spiller er meldt klar, så spillet er ikke længere usikkert.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.32,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-threes-yaxel-lendeborg-1",
@@ -64473,14 +64463,13 @@
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Yaxel Lendeborg har snittet 1,7 trepoint på 32 minutter i 30 kampe i år og 1,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 1, 0, 2, 1, 1. Vi forventer ca. 32 minutter og 1,6 trepoint i nat. Nuggets giver +6 % i forhold til ligasnittet. Modellen giver 78 % for 1+, bet365's pris svarer til 77 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før-kamp-tjekket (bet365 1,20 og nye skadesmeldinger) gav 75,3 %, så chancen er sat ned fra 77,2 %.",
-"doubt": "Draymond Green, Stephen Curry",
+"why": "Yaxel Lendeborg har snittet 1,7 trepoint på 32 minutter i 30 kampe i år og 1,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 1, 0, 2, 1, 1. Vi forventer ca. 32 minutter og 1,6 trepoint i nat. Nuggets giver +6 % i forhold til ligasnittet. Modellen giver 78 % for 1+, bet365's pris svarer til 77 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før-kamp-tjekket (bet365 1,20 og nye skadesmeldinger) gav 75,3 %, så chancen er sat ned fra 77,2 %. Før kampstart: den tvivlsomme spiller er meldt klar, så spillet er ikke længere usikkert.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798205259216,
-"closeOdds": 1.2,
-"closeAt": 1798250339627
+"closeOdds": 1.18,
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-threes-christian-braun-1",
@@ -64505,8 +64494,8 @@
 "n": 1,
 "stake": 1,
 "createdAt": 1798205259216,
-"closeOdds": 1.25,
-"closeAt": 1798250339627
+"closeOdds": 1.23,
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-threes-nikola-jokic-1",
@@ -64532,7 +64521,7 @@
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.25,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-threes-derrick-jones-jr-1",
@@ -64558,7 +64547,7 @@
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.27,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-threes-gui-santos-1",
@@ -64578,14 +64567,13 @@
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Gui Santos har snittet 0,9 trepoint på 21 minutter i 27 kampe i år og 1,3 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 2, 0, 0, 4, 0. Sidste kamp gav kun 0 trepoint på 23 minutter (normalt 21). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 24 minutter og 1,2 trepoint i nat. Nuggets giver +6 % i forhold til ligasnittet. Modellen giver 68 % for 1+, bet365's pris svarer til 63 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før-kamp-tjekket (bet365 1,47 og nye skadesmeldinger) gav 62,5 %, så chancen er sat ned fra 64,1 %.",
-"doubt": "Draymond Green, Stephen Curry",
+"why": "Gui Santos har snittet 0,9 trepoint på 21 minutter i 27 kampe i år og 1,3 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 2, 0, 0, 4, 0. Sidste kamp gav kun 0 trepoint på 23 minutter (normalt 21). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 24 minutter og 1,2 trepoint i nat. Nuggets giver +6 % i forhold til ligasnittet. Modellen giver 68 % for 1+, bet365's pris svarer til 63 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før-kamp-tjekket (bet365 1,47 og nye skadesmeldinger) gav 62,5 %, så chancen er sat ned fra 64,1 %. Før kampstart: den tvivlsomme spiller er meldt klar, så spillet er ikke længere usikkert.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798205259216,
-"closeOdds": 1.47,
-"closeAt": 1798250339627
+"closeOdds": 1.42,
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-pra-jamal-murray-30",
@@ -64599,19 +64587,19 @@
 "mkt": "Point, assists & rebounds",
 "sel": "Jamal Murray 30+ point, assists & rebounds",
 "odds": 1.25,
-"prob": 68.6,
+"prob": 65.0,
 "model": 75.5,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Jamal Murray har snittet 36,2 point, assists & rebounds på 36 minutter i 27 kampe i år og 35,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 24, 48, 46, 23, 53. Vi forventer ca. 34 minutter og 36,3 point, assists & rebounds i nat. Warriors giver +2 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. Modellen giver 75 % for 30+, bet365's pris svarer til 71 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Oddsen er steget fra 1,25 til 1,32 (+6 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 68,6 % (testet på 81.803 bet365-spil).",
+"why": "Jamal Murray har snittet 36,2 point, assists & rebounds på 36 minutter i 27 kampe i år og 35,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 24, 48, 46, 23, 53. Vi forventer ca. 34 minutter og 36,3 point, assists & rebounds i nat. Warriors giver +2 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. Modellen giver 75 % for 30+, bet365's pris svarer til 71 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Oddsen er steget fra 1,25 til 1,32 (+6 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 68,6 % (testet på 81.803 bet365-spil). Oddsen er steget fra 1,25 til 1,32 (+6 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 65,0 % (testet på 81.803 bet365-spil).",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.32,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-pra-yaxel-lendeborg-25",
@@ -64631,14 +64619,13 @@
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Yaxel Lendeborg har snittet 29,7 point, assists & rebounds på 32 minutter i 30 kampe i år og 28,6 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 24, 14, 36, 23, 27. Vi forventer ca. 32 minutter og 29,9 point, assists & rebounds i nat. Nuggets giver +4 % i forhold til ligasnittet. Modellen giver 72 % for 25+, bet365's pris svarer til 71 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før-kamp-tjekket (bet365 1,32 og nye skadesmeldinger) gav 68,7 %, så chancen er sat ned fra 71,0 %.",
-"doubt": "Draymond Green, Stephen Curry",
+"why": "Yaxel Lendeborg har snittet 29,7 point, assists & rebounds på 32 minutter i 30 kampe i år og 28,6 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 24, 14, 36, 23, 27. Vi forventer ca. 32 minutter og 29,9 point, assists & rebounds i nat. Nuggets giver +4 % i forhold til ligasnittet. Modellen giver 72 % for 25+, bet365's pris svarer til 71 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før-kamp-tjekket (bet365 1,32 og nye skadesmeldinger) gav 68,7 %, så chancen er sat ned fra 71,0 %. Før kampstart: den tvivlsomme spiller er meldt klar, så spillet er ikke længere usikkert.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.32,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-pra-brandin-podziemski-20",
@@ -64658,14 +64645,13 @@
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Brandin Podziemski har snittet 26,1 point, assists & rebounds på 33 minutter i 28 kampe i år og 29,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 34, 24, 23, 44, 30. Vi forventer ca. 34 minutter og 28,8 point, assists & rebounds i nat. Nuggets giver +4 % i forhold til ligasnittet. Modellen giver 85 % for 20+, bet365's pris svarer til 73 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før-kamp-tjekket (bet365 1,29 og nye skadesmeldinger) gav 73,2 %, så chancen er sat ned fra 75,8 %.",
-"doubt": "Draymond Green, Stephen Curry",
+"why": "Brandin Podziemski har snittet 26,1 point, assists & rebounds på 33 minutter i 28 kampe i år og 29,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 34, 24, 23, 44, 30. Vi forventer ca. 34 minutter og 28,8 point, assists & rebounds i nat. Nuggets giver +4 % i forhold til ligasnittet. Modellen giver 85 % for 20+, bet365's pris svarer til 73 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før-kamp-tjekket (bet365 1,29 og nye skadesmeldinger) gav 73,2 %, så chancen er sat ned fra 75,8 %. Før kampstart: den tvivlsomme spiller er meldt klar, så spillet er ikke længere usikkert.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.29,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-pra-cameron-johnson-15",
@@ -64691,7 +64677,7 @@
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.3,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-pra-christian-braun-15",
@@ -64717,7 +64703,7 @@
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.3,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-pra-gui-santos-10",
@@ -64731,20 +64717,19 @@
 "mkt": "Point, assists & rebounds",
 "sel": "Gui Santos 10+ point, assists & rebounds",
 "odds": 1.18,
-"prob": 73.3,
+"prob": 69.2,
 "model": 83.3,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Gui Santos har snittet 14,1 point, assists & rebounds på 21 minutter i 27 kampe i år og 16,1 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 20, 18, 10, 24, 5. Sidste kamp gav kun 5 point, assists & rebounds på 23 minutter (normalt 21). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 24 minutter og 16,9 point, assists & rebounds i nat. Nuggets giver +4 % i forhold til ligasnittet. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe får bænkspillerne færre minutter, så modellens chance er sat ned fra 84 % til 82 %. Modellen giver 83 % for 10+, bet365's pris svarer til 76 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Oddsen er steget fra 1,18 til 1,25 (+6 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 73,3 % (testet på 81.803 bet365-spil).",
-"doubt": "Draymond Green, Stephen Curry",
+"why": "Gui Santos har snittet 14,1 point, assists & rebounds på 21 minutter i 27 kampe i år og 16,1 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 20, 18, 10, 24, 5. Sidste kamp gav kun 5 point, assists & rebounds på 23 minutter (normalt 21). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 24 minutter og 16,9 point, assists & rebounds i nat. Nuggets giver +4 % i forhold til ligasnittet. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe får bænkspillerne færre minutter, så modellens chance er sat ned fra 84 % til 82 %. Modellen giver 83 % for 10+, bet365's pris svarer til 76 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Oddsen er steget fra 1,18 til 1,25 (+6 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 73,3 % (testet på 81.803 bet365-spil). Oddsen er steget fra 1,18 til 1,25 (+6 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 69,2 % (testet på 81.803 bet365-spil). Før kampstart: den tvivlsomme spiller er meldt klar, så spillet er ikke længere usikkert.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.25,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-pra-charles-bassey-10",
@@ -64764,14 +64749,13 @@
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Charles Bassey har snittet 17,8 point, assists & rebounds på 19 minutter i 28 kampe i år og 19,8 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 12, 16, 29, 28, 17. Vi forventer ca. 22 minutter og 20,5 point, assists & rebounds i nat. Nuggets giver +4 % i forhold til ligasnittet. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe får bænkspillerne færre minutter, så modellens chance er sat ned fra 92 % til 91 %. Han er startet i 4 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 91 % til 90 %. Modellen giver 90 % for 10+, bet365's pris svarer til 73 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før-kamp-tjekket (bet365 1,26 og nye skadesmeldinger) gav 75,6 %, så chancen er sat ned fra 77,3 %.",
-"doubt": "Draymond Green, Stephen Curry",
+"why": "Charles Bassey har snittet 17,8 point, assists & rebounds på 19 minutter i 28 kampe i år og 19,8 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 12, 16, 29, 28, 17. Vi forventer ca. 22 minutter og 20,5 point, assists & rebounds i nat. Nuggets giver +4 % i forhold til ligasnittet. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe får bænkspillerne færre minutter, så modellens chance er sat ned fra 92 % til 91 %. Han er startet i 4 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 91 % til 90 %. Modellen giver 90 % for 10+, bet365's pris svarer til 73 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før-kamp-tjekket (bet365 1,26 og nye skadesmeldinger) gav 75,6 %, så chancen er sat ned fra 77,3 %. Før kampstart: den tvivlsomme spiller er meldt klar, så spillet er ikke længere usikkert.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798233706947,
 "closeOdds": 1.26,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-pra-kris-dunn-10",
@@ -64797,7 +64781,7 @@
 "stake": 1,
 "createdAt": 1798233706947,
 "closeOdds": 1.27,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-pra-nikola-jokic-40",
@@ -64811,19 +64795,19 @@
 "mkt": "Point, assists & rebounds",
 "sel": "Nikola Jokic 40+ point, assists & rebounds",
 "odds": 1.25,
-"prob": 59.9,
+"prob": 55.5,
 "model": 58.1,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Nikola Jokic har snittet 42,1 point, assists & rebounds på 36 minutter i 28 kampe i år og 39,1 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 41, 49, 29, 33, 30. Sidste kamp gav kun 30 point, assists & rebounds på 30 minutter (normalt 36). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 35 minutter og 42,0 point, assists & rebounds i nat. Warriors giver +2 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. Modellen giver 58 % for 40+, bet365's pris svarer til 71 %. Oddsen er steget fra 1,25 til 1,35 (+8 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 59,9 % (testet på 81.803 bet365-spil).",
+"why": "Nikola Jokic har snittet 42,1 point, assists & rebounds på 36 minutter i 28 kampe i år og 39,1 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 41, 49, 29, 33, 30. Sidste kamp gav kun 30 point, assists & rebounds på 30 minutter (normalt 36). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 35 minutter og 42,0 point, assists & rebounds i nat. Warriors giver +2 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. Modellen giver 58 % for 40+, bet365's pris svarer til 71 %. Oddsen er steget fra 1,25 til 1,35 (+8 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 59,9 % (testet på 81.803 bet365-spil). Oddsen er steget fra 1,25 til 1,35 (+8 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 55,5 % (testet på 81.803 bet365-spil).",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.35,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-pr-nikola-jokic-30",
@@ -64837,17 +64821,19 @@
 "mkt": "Point & rebounds",
 "sel": "Nikola Jokic 30+ point & rebounds",
 "odds": 1.18,
-"prob": 67.6,
+"prob": 67.1,
 "model": 59.6,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Nikola Jokic har snittet 33,2 point & rebounds på 36 minutter i 28 kampe i år og 30,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 35, 40, 22, 21, 20. Sidste kamp gav kun 20 point & rebounds på 30 minutter (normalt 36). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 35 minutter og 32,4 point & rebounds i nat. Warriors giver -1 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. Modellen giver 60 % for 30+, bet365's pris svarer til 76 %.",
+"why": "Nikola Jokic har snittet 33,2 point & rebounds på 36 minutter i 28 kampe i år og 30,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 35, 40, 22, 21, 20. Sidste kamp gav kun 20 point & rebounds på 30 minutter (normalt 36). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 35 minutter og 32,4 point & rebounds i nat. Warriors giver -1 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. Modellen giver 60 % for 30+, bet365's pris svarer til 76 %. Før-kamp-tjekket (bet365 1,20 og nye skadesmeldinger) gav 67,1 %, så chancen er sat ned fra 67,6 %.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"closeOdds": 1.2,
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-pr-jamal-murray-25",
@@ -64871,7 +64857,9 @@
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"closeOdds": 1.33,
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-pr-yaxel-lendeborg-20",
@@ -64885,18 +64873,19 @@
 "mkt": "Point & rebounds",
 "sel": "Yaxel Lendeborg 20+ point & rebounds",
 "odds": 1.2,
-"prob": 73.8,
+"prob": 71.9,
 "model": 73.1,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Yaxel Lendeborg har snittet 25,5 point & rebounds på 32 minutter i 30 kampe i år og 23,1 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 20, 8, 32, 17, 19. Sidste kamp gav kun 19 point & rebounds på 34 minutter (normalt 32). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 32 minutter og 24,9 point & rebounds i nat. Nuggets giver +2 % i forhold til ligasnittet. Modellen giver 73 % for 20+, bet365's pris svarer til 74 %. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance.",
-"doubt": "Draymond Green, Stephen Curry",
+"why": "Yaxel Lendeborg har snittet 25,5 point & rebounds på 32 minutter i 30 kampe i år og 23,1 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 20, 8, 32, 17, 19. Sidste kamp gav kun 19 point & rebounds på 34 minutter (normalt 32). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 32 minutter og 24,9 point & rebounds i nat. Nuggets giver +2 % i forhold til ligasnittet. Modellen giver 73 % for 20+, bet365's pris svarer til 74 %. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før-kamp-tjekket (bet365 1,25 og nye skadesmeldinger) gav 71,9 %, så chancen er sat ned fra 73,8 %. Før kampstart: den tvivlsomme spiller er meldt klar, så spillet er ikke længere usikkert.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"closeOdds": 1.25,
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-pr-brandin-podziemski-15",
@@ -64916,12 +64905,13 @@
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Brandin Podziemski har snittet 22,1 point & rebounds på 33 minutter i 28 kampe i år og 24,7 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 30, 20, 20, 33, 29. Vi forventer ca. 34 minutter og 24,1 point & rebounds i nat. Nuggets giver +2 % i forhold til ligasnittet. Modellen giver 88 % for 15+, bet365's pris svarer til 76 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance.",
-"doubt": "Draymond Green, Stephen Curry",
+"why": "Brandin Podziemski har snittet 22,1 point & rebounds på 33 minutter i 28 kampe i år og 24,7 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 30, 20, 20, 33, 29. Vi forventer ca. 34 minutter og 24,1 point & rebounds i nat. Nuggets giver +2 % i forhold til ligasnittet. Modellen giver 88 % for 15+, bet365's pris svarer til 76 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før kampstart: den tvivlsomme spiller er meldt klar, så spillet er ikke længere usikkert.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"closeOdds": 1.18,
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-pr-christian-braun-10",
@@ -64945,7 +64935,9 @@
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798233706947
+"createdAt": 1798233706947,
+"closeOdds": 1.18,
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-pr-charles-bassey-10",
@@ -64959,18 +64951,19 @@
 "mkt": "Point & rebounds",
 "sel": "Charles Bassey 10+ point & rebounds",
 "odds": 1.27,
-"prob": 74.4,
+"prob": 70.0,
 "model": 86.6,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Charles Bassey har snittet 16,6 point & rebounds på 19 minutter i 28 kampe i år og 17,9 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 10, 12, 26, 26, 17. Vi forventer ca. 22 minutter og 18,8 point & rebounds i nat. Nuggets giver +2 % i forhold til ligasnittet. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe får bænkspillerne færre minutter, så modellens chance er sat ned fra 90 % til 88 %. Han er startet i 4 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 88 % til 87 %. Modellen giver 87 % for 10+, bet365's pris svarer til 70 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance.",
-"doubt": "Draymond Green, Stephen Curry",
+"why": "Charles Bassey har snittet 16,6 point & rebounds på 19 minutter i 28 kampe i år og 17,9 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 10, 12, 26, 26, 17. Vi forventer ca. 22 minutter og 18,8 point & rebounds i nat. Nuggets giver +2 % i forhold til ligasnittet. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe får bænkspillerne færre minutter, så modellens chance er sat ned fra 90 % til 88 %. Han er startet i 4 af sine sidste 5 kampe, og spillere med skiftende rolle rammer i vores test lidt sjældnere end den rå model, så modellens chance er sat ned fra 88 % til 87 %. Modellen giver 87 % for 10+, bet365's pris svarer til 70 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Oddsen er steget fra 1,27 til 1,35 (+6 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 70,0 % (testet på 81.803 bet365-spil). Før kampstart: den tvivlsomme spiller er meldt klar, så spillet er ikke længere usikkert.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798233706947
+"createdAt": 1798233706947,
+"closeOdds": 1.35,
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-pr-gui-santos-10",
@@ -64990,12 +64983,13 @@
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Gui Santos har snittet 12,0 point & rebounds på 21 minutter i 27 kampe i år og 13,2 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 18, 16, 7, 21, 3. Sidste kamp gav kun 3 point & rebounds på 23 minutter (normalt 21). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 24 minutter og 14,1 point & rebounds i nat. Nuggets giver +2 % i forhold til ligasnittet. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe får bænkspillerne færre minutter, så modellens chance er sat ned fra 74 % til 72 %. Modellen giver 73 % for 10+, bet365's pris svarer til 66 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance.",
-"doubt": "Draymond Green, Stephen Curry",
+"why": "Gui Santos har snittet 12,0 point & rebounds på 21 minutter i 27 kampe i år og 13,2 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 18, 16, 7, 21, 3. Sidste kamp gav kun 3 point & rebounds på 23 minutter (normalt 21). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 24 minutter og 14,1 point & rebounds i nat. Nuggets giver +2 % i forhold til ligasnittet. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe får bænkspillerne færre minutter, så modellens chance er sat ned fra 74 % til 72 %. Modellen giver 73 % for 10+, bet365's pris svarer til 66 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før kampstart: den tvivlsomme spiller er meldt klar, så spillet er ikke længere usikkert.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
-"createdAt": 1798205259216
+"createdAt": 1798205259216,
+"closeOdds": 1.33,
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-pa-nikola-jokic-30",
@@ -65021,7 +65015,7 @@
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.32,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-pa-jamal-murray-25",
@@ -65035,19 +65029,19 @@
 "mkt": "Point & assists",
 "sel": "Jamal Murray 25+ point & assists",
 "odds": 1.18,
-"prob": 72.6,
+"prob": 68.5,
 "model": 80.5,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Jamal Murray har snittet 31,7 point & assists på 36 minutter i 27 kampe i år og 31,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 22, 43, 39, 20, 46. Vi forventer ca. 34 minutter og 32,0 point & assists i nat. Warriors giver +5 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. Modellen giver 81 % for 25+, bet365's pris svarer til 76 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Oddsen er steget fra 1,18 til 1,25 (+6 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 72,6 % (testet på 81.803 bet365-spil).",
+"why": "Jamal Murray har snittet 31,7 point & assists på 36 minutter i 27 kampe i år og 31,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 22, 43, 39, 20, 46. Vi forventer ca. 34 minutter og 32,0 point & assists i nat. Warriors giver +5 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. Modellen giver 81 % for 25+, bet365's pris svarer til 76 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Oddsen er steget fra 1,18 til 1,25 (+6 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 72,6 % (testet på 81.803 bet365-spil). Oddsen er steget fra 1,18 til 1,25 (+6 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 68,5 % (testet på 81.803 bet365-spil).",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.25,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-pa-yaxel-lendeborg-20",
@@ -65061,20 +65055,19 @@
 "mkt": "Point & assists",
 "sel": "Yaxel Lendeborg 20+ point & assists",
 "odds": 1.36,
-"prob": 60.7,
+"prob": 56.2,
 "model": 65.5,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Yaxel Lendeborg har snittet 22,5 point & assists på 32 minutter i 30 kampe i år og 21,8 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 19, 12, 30, 19, 17. Sidste kamp gav kun 17 point & assists på 34 minutter (normalt 32). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 32 minutter og 22,7 point & assists i nat. Nuggets giver +5 % i forhold til ligasnittet. Modellen giver 65 % for 20+, bet365's pris svarer til 66 %. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Oddsen er steget fra 1,36 til 1,47 (+8 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 60,7 % (testet på 81.803 bet365-spil).",
-"doubt": "Draymond Green, Stephen Curry",
+"why": "Yaxel Lendeborg har snittet 22,5 point & assists på 32 minutter i 30 kampe i år og 21,8 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 19, 12, 30, 19, 17. Sidste kamp gav kun 17 point & assists på 34 minutter (normalt 32). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 32 minutter og 22,7 point & assists i nat. Nuggets giver +5 % i forhold til ligasnittet. Modellen giver 65 % for 20+, bet365's pris svarer til 66 %. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Oddsen er steget fra 1,36 til 1,47 (+8 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 60,7 % (testet på 81.803 bet365-spil). Oddsen er steget fra 1,36 til 1,47 (+8 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 56,2 % (testet på 81.803 bet365-spil). Før kampstart: den tvivlsomme spiller er meldt klar, så spillet er ikke længere usikkert.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.47,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-pa-brandin-podziemski-15",
@@ -65094,14 +65087,13 @@
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Brandin Podziemski har snittet 21,3 point & assists på 33 minutter i 28 kampe i år og 23,9 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 30, 18, 18, 40, 25. Vi forventer ca. 34 minutter og 23,4 point & assists i nat. Nuggets giver +5 % i forhold til ligasnittet. Modellen giver 88 % for 15+, bet365's pris svarer til 71 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance.",
-"doubt": "Draymond Green, Stephen Curry",
+"why": "Brandin Podziemski har snittet 21,3 point & assists på 33 minutter i 28 kampe i år og 23,9 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 30, 18, 18, 40, 25. Vi forventer ca. 34 minutter og 23,4 point & assists i nat. Nuggets giver +5 % i forhold til ligasnittet. Modellen giver 88 % for 15+, bet365's pris svarer til 71 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før kampstart: den tvivlsomme spiller er meldt klar, så spillet er ikke længere usikkert.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.25,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-pa-cameron-johnson-10",
@@ -65127,7 +65119,7 @@
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.16,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-pa-christian-braun-10",
@@ -65153,7 +65145,7 @@
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.27,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-pa-gui-santos-10",
@@ -65173,14 +65165,13 @@
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Gui Santos har snittet 10,5 point & assists på 21 minutter i 27 kampe i år og 12,9 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 18, 14, 5, 21, 4. Sidste kamp gav kun 4 point & assists på 23 minutter (normalt 21). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 24 minutter og 12,8 point & assists i nat. Nuggets giver +5 % i forhold til ligasnittet. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe får bænkspillerne færre minutter, så modellens chance er sat ned fra 68 % til 64 %. Modellen giver 65 % for 10+, bet365's pris svarer til 62 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance.",
-"doubt": "Draymond Green, Stephen Curry",
+"why": "Gui Santos har snittet 10,5 point & assists på 21 minutter i 27 kampe i år og 12,9 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 18, 14, 5, 21, 4. Sidste kamp gav kun 4 point & assists på 23 minutter (normalt 21). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 24 minutter og 12,8 point & assists i nat. Nuggets giver +5 % i forhold til ligasnittet. bet365 venter en tæt kamp (ca. 4,5 point), og i tætte kampe får bænkspillerne færre minutter, så modellens chance er sat ned fra 68 % til 64 %. Modellen giver 65 % for 10+, bet365's pris svarer til 62 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før kampstart: den tvivlsomme spiller er meldt klar, så spillet er ikke længere usikkert.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.44,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-ra-jamal-murray-8",
@@ -65378,7 +65369,7 @@
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.22,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-steals-nikola-jokic-1",
@@ -65404,7 +65395,7 @@
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.22,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-steals-christian-braun-1",
@@ -65430,7 +65421,7 @@
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.27,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-steals-jamal-murray-1",
@@ -65456,7 +65447,7 @@
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.3,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-steals-cameron-johnson-1",
@@ -65470,19 +65461,19 @@
 "mkt": "Steals",
 "sel": "Cameron Johnson 1+ steals",
 "odds": 1.38,
-"prob": 56.5,
+"prob": 51.3,
 "model": 59.7,
 "conf": "Mellem",
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Cameron Johnson har snittet 1,3 steals på 28 minutter i 25 kampe i år og 1,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 2, 3, 1, 0, 1. Vi forventer ca. 25 minutter og 0,9 steals i nat. Warriors giver +11 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. Modellen giver 60 % for 1+, bet365's pris svarer til 65 %. Oddsen er steget fra 1,38 til 1,52 (+10 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 56,5 % (testet på 81.803 bet365-spil).",
+"why": "Cameron Johnson har snittet 1,3 steals på 28 minutter i 25 kampe i år og 1,4 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 2, 3, 1, 0, 1. Vi forventer ca. 25 minutter og 0,9 steals i nat. Warriors giver +11 % i forhold til ligasnittet. Holdet mangler i nat spillere, der stod for 30 minutter i sidste kamp, så der er mere spilletid at hente. Modellen giver 60 % for 1+, bet365's pris svarer til 65 %. Oddsen er steget fra 1,38 til 1,52 (+10 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 56,5 % (testet på 81.803 bet365-spil). Oddsen er steget fra 1,38 til 1,52 (+10 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 51,3 % (testet på 81.803 bet365-spil).",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.52,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-steals-derrick-jones-jr-1",
@@ -65508,7 +65499,7 @@
 "stake": 1,
 "createdAt": 1798233706947,
 "closeOdds": 1.4,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-steals-brandin-podziemski-1",
@@ -65528,14 +65519,13 @@
 "status": "open",
 "pick": false,
 "value": false,
-"why": "Brandin Podziemski har snittet 1,0 steals på 33 minutter i 28 kampe i år og 1,1 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 3, 1, 1, 1, 0. Sidste kamp gav kun 0 steals på 37 minutter (normalt 33). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 34 minutter og 1,1 steals i nat. Nuggets giver -3 % i forhold til ligasnittet. Modellen giver 66 % for 1+, bet365's pris svarer til 59 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance.",
-"doubt": "Draymond Green, Stephen Curry",
+"why": "Brandin Podziemski har snittet 1,0 steals på 33 minutter i 28 kampe i år og 1,1 i de sidste 10. Sidste 5 hos bet365 (nyeste sidst): 3, 1, 1, 1, 0. Sidste kamp gav kun 0 steals på 37 minutter (normalt 33). Han spillede normal tid, så det var bare en svag aften og ikke en skade eller mindre rolle. Den slags kan få bet365's pris til at overreagere. Vi forventer ca. 34 minutter og 1,1 steals i nat. Nuggets giver -3 % i forhold til ligasnittet. Modellen giver 66 % for 1+, bet365's pris svarer til 59 %. Modellen er mere optimistisk end bet365, og dér har bet365 ramt bedst hos os, så chancen vægter bet365 tungest. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før kampstart: den tvivlsomme spiller er meldt klar, så spillet er ikke længere usikkert.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798205259216,
 "closeOdds": 1.52,
-"closeAt": 1798250339627
+"closeAt": 1798253865063
 },
 {
 "id": "2026-12-25-nba-nuggets-warriors-sb-nikola-jokic-2",
@@ -65773,16 +65763,15 @@
 "mkt": "Vinder (inkl. forlænget spilletid)",
 "sel": "Nuggets vinder",
 "odds": 1.54,
-"prob": 60.0,
+"prob": 57.0,
 "model": 62.3,
-"why": "bet365 giver Nuggets vinder til 1.54 og Warriors vinder til 2.55. Uden bet365's avance svarer det til 62 % for Nuggets vinder. Kamplinjer i NBA er meget præcist prissat, så Vinder-Vera bruger bet365's egen chance i stedet for at gætte bedre end markedet. Skader: Nuggets mangler DeMar DeRozan, Spencer Jones, Trevon Brazile, Rui Hachimura; Warriors mangler De'Anthony Melton, Jimmy Butler, Kristaps Porziņģis, Moses Moody. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før-kamp-tjekket (bet365 1,60 og nye skadesmeldinger) gav 60,0 %, så chancen er sat ned fra 62,3 %.",
-"doubt": "Draymond Green, Stephen Curry",
+"why": "bet365 giver Nuggets vinder til 1.54 og Warriors vinder til 2.55. Uden bet365's avance svarer det til 62 % for Nuggets vinder. Kamplinjer i NBA er meget præcist prissat, så Vinder-Vera bruger bet365's egen chance i stedet for at gætte bedre end markedet. Skader: Nuggets mangler DeMar DeRozan, Spencer Jones, Trevon Brazile, Rui Hachimura; Warriors mangler De'Anthony Melton, Jimmy Butler, Kristaps Porziņģis, Moses Moody. Usikkert: Draymond Green og Stephen Curry er meldt tvivlsomme, og spillet afhænger af, om de spiller. Derfor kommer det ikke med blandt de 3 sikreste, på Tryg eller på Balance. Før-kamp-tjekket (bet365 1,60 og nye skadesmeldinger) gav 60,0 %, så chancen er sat ned fra 62,3 %. Oddsen er steget fra 1,54 til 1,62 (+5 %) siden i går aftes. Det betyder ofte nyt om holdet, så chancen er sat ned til 57,0 % (testet på 81.803 bet365-spil). Før kampstart: den tvivlsomme spiller er meldt klar, så spillet er ikke længere usikkert.",
 "book": "bet365",
 "n": 1,
 "stake": 1,
 "createdAt": 1798205259216,
-"closeOdds": 1.6,
-"closeAt": 1798250339627
+"closeOdds": 1.62,
+"closeAt": 1798253865063
 },
 {
 "date": "2026-12-25",
