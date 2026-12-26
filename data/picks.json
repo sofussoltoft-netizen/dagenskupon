@@ -7426,10 +7426,12 @@
 "bot": "resultat",
 "why": "Du vinder, hvis Aston Villa vinder eller kampen ender uafgjort. Du taber kun, hvis Leeds vinder. bet365's kampodds uden margin giver Aston Villa 44 %, uafgjort 27 % og Leeds 29 %, så spillet har 71 %. Vi bruger bet365's pris, fordi den allerede regner begge hold med (styrke, hjemmebane, form og skader), og ingen model har slået den på 13.604 kampe. Aston Villa scorer 1,4 og lukker 1,4 ind pr. ligakamp hjemme, Leeds scorer 0,9 og lukker 1,0 ind ude. Form: V = sejr, U = uafgjort, T = nederlag. Aston Villa har VVUUVUTU i de seneste 8 (16-8 i mål), Leeds har VUVTVVVT (13-6). Indbyrdes: Aston Villa 5 sejre, 4 uafgjorte, Leeds 1 sejr. Mangler: Aston Villa: J. Gomes, A. Onana, L. Goretzka, V. Lindelöf; Leeds: E. Ampadu, A. Stach, B. Aaronson, G. Gudmundsson. Kort sagt: Aston Villa må ikke tabe hjemme til Leeds. Det sker cirka 7 af 10 gange (71 %).",
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226r002",
@@ -7446,10 +7448,12 @@
 "bot": "resultat",
 "why": "Du vinder, hvis et af holdene vinder. Du taber kun ved uafgjort. bet365's kampodds uden margin giver Aston Villa 44 %, uafgjort 27 % og Leeds 29 %, så spillet har 73 %. Vi bruger bet365's pris, fordi den allerede regner begge hold med (styrke, hjemmebane, form og skader), og ingen model har slået den på 13.604 kampe. Aston Villa scorer 1,4 og lukker 1,4 ind pr. ligakamp hjemme, Leeds scorer 0,9 og lukker 1,0 ind ude. Form: V = sejr, U = uafgjort, T = nederlag. Aston Villa har VVUUVUTU i de seneste 8 (16-8 i mål), Leeds har VUVTVVVT (13-6). Indbyrdes: Aston Villa 5 sejre, 4 uafgjorte, Leeds 1 sejr. Mangler: Aston Villa: J. Gomes, A. Onana, L. Goretzka, V. Lindelöf; Leeds: E. Ampadu, A. Stach, B. Aaronson, G. Gudmundsson. Kort sagt: Kampen må ikke ende uafgjort. Det sker cirka 7 af 10 gange (73 %).",
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226g001",
@@ -7466,10 +7470,12 @@
 "bot": "mal",
 "why": "Aston Villa scorer 1,8 og lukker 1,4 ind pr. ligakamp (xG 1,6), Leeds scorer 1,4 og lukker 0,8 ind (xG 1,6). bet365 uden margin, justeret: 73 %. Der mangler faste spillere, der står for 15 % af de to holds samlede xG, og i den situation er der historisk scoret færre mål end markedet regner med, så chancen for over er sat ned. Aston Villa har VVUUVUTU i de seneste 8 (16-8 i mål), Leeds har VUVTVVVT (13-6). Indbyrdes: Aston Villa 5 sejre, 4 uafgjorte, Leeds 1 sejre. Mangler: Aston Villa: J. Gomes, A. Onana, L. Goretzka, V. Lindelöf; Leeds: E. Ampadu, A. Stach, B. Aaronson, G. Gudmundsson.",
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226g002",
@@ -7486,10 +7492,12 @@
 "bot": "mal",
 "why": "Aston Villa scorer 1,8 og lukker 1,4 ind pr. ligakamp (xG 1,6), Leeds scorer 1,4 og lukker 0,8 ind (xG 1,6). bet365 uden margin, justeret: 70 %. Der mangler faste spillere, der står for 15 % af de to holds samlede xG, og i den situation er der historisk scoret færre mål end markedet regner med, så chancen for over er sat ned. Aston Villa har VVUUVUTU i de seneste 8 (16-8 i mål), Leeds har VUVTVVVT (13-6). Indbyrdes: Aston Villa 5 sejre, 4 uafgjorte, Leeds 1 sejre. Mangler: Aston Villa: J. Gomes, A. Onana, L. Goretzka, V. Lindelöf; Leeds: E. Ampadu, A. Stach, B. Aaronson, G. Gudmundsson.",
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226g003",
@@ -7506,10 +7514,12 @@
 "bot": "mal",
 "why": "Aston Villa scorer 1,8 og lukker 1,4 ind pr. ligakamp (xG 1,6), Leeds scorer 1,4 og lukker 0,8 ind (xG 1,6). bet365 uden margin, justeret: 76 %. Aston Villa mangler faste spillere, der står for 5 % af holdets xG, og hold i den situation har historisk fået færre mål, så modellen er justeret ned. Aston Villa har VVUUVUTU i de seneste 8 (16-8 i mål), Leeds har VUVTVVVT (13-6). Indbyrdes: Aston Villa 5 sejre, 4 uafgjorte, Leeds 1 sejre. Mangler: Aston Villa: J. Gomes, A. Onana, L. Goretzka, V. Lindelöf; Leeds: E. Ampadu, A. Stach, B. Aaronson, G. Gudmundsson.",
 "conf": "Høj",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226g004",
@@ -7526,10 +7536,12 @@
 "bot": "mal",
 "why": "Aston Villa scorer 1,8 og lukker 1,4 ind pr. ligakamp (xG 1,6), Leeds scorer 1,4 og lukker 0,8 ind (xG 1,6). bet365 uden margin, justeret: 78 %. Aston Villa mangler faste spillere, der står for 5 % af holdets xG, og hold i den situation har historisk fået færre mål, så modellen er justeret ned. Aston Villa har VVUUVUTU i de seneste 8 (16-8 i mål), Leeds har VUVTVVVT (13-6). Indbyrdes: Aston Villa 5 sejre, 4 uafgjorte, Leeds 1 sejre. Mangler: Aston Villa: J. Gomes, A. Onana, L. Goretzka, V. Lindelöf; Leeds: E. Ampadu, A. Stach, B. Aaronson, G. Gudmundsson.",
 "conf": "Høj",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226g005",
@@ -7546,10 +7558,12 @@
 "bot": "mal",
 "why": "Aston Villa scorer 1,8 og lukker 1,4 ind pr. ligakamp (xG 1,6), Leeds scorer 1,4 og lukker 0,8 ind (xG 1,6). bet365 uden margin, justeret: 67 %. Leeds mangler faste spillere, der står for 10 % af holdets xG, og hold i den situation har historisk fået færre mål, så modellen er justeret ned. Aston Villa har VVUUVUTU i de seneste 8 (16-8 i mål), Leeds har VUVTVVVT (13-6). Indbyrdes: Aston Villa 5 sejre, 4 uafgjorte, Leeds 1 sejre. Mangler: Aston Villa: J. Gomes, A. Onana, L. Goretzka, V. Lindelöf; Leeds: E. Ampadu, A. Stach, B. Aaronson, G. Gudmundsson.",
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226g006",
@@ -7566,10 +7580,12 @@
 "bot": "mal",
 "why": "Aston Villa scorer 1,8 og lukker 1,4 ind pr. ligakamp (xG 1,6), Leeds scorer 1,4 og lukker 0,8 ind (xG 1,6). bet365 uden margin, justeret: 65 %. Leeds mangler faste spillere, der står for 10 % af holdets xG, og hold i den situation har historisk fået færre mål, så modellen er justeret ned. Aston Villa har VVUUVUTU i de seneste 8 (16-8 i mål), Leeds har VUVTVVVT (13-6). Indbyrdes: Aston Villa 5 sejre, 4 uafgjorte, Leeds 1 sejre. Mangler: Aston Villa: J. Gomes, A. Onana, L. Goretzka, V. Lindelöf; Leeds: E. Ampadu, A. Stach, B. Aaronson, G. Gudmundsson.",
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226h001",
@@ -7586,11 +7602,13 @@
 "bot": "hjorne",
 "why": "Aston Villa tager 4,7 og giver 4,8 hjørnespark væk pr. ligakamp (seneste 5: 6,8 / 4,4; hjemme 6,1 / 3,6). Leeds tager 4,4 og giver 4,0 væk (seneste 5: 5,0 / 4,0; ude 3,9 / 4,6). Modellen (testet på 14.075 kampe) forventer 5,2-4,2 hjørnespark. Modellen alene: 81 %, bet365 uden margin: 81 %, samlet 81 % (fair odds 1,24). Kort sagt: Over 6,5 kræver 7 eller flere hjørnespark. Vi forventer ca. 9,4, altså 2,4 mere end der skal til, og det sker cirka 8 af 10 gange (81 %).",
 "conf": "Høj",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 80.8
+"model": 80.8,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226h002",
@@ -7607,11 +7625,13 @@
 "bot": "hjorne",
 "why": "Aston Villa tager 4,7 og giver 4,8 hjørnespark væk pr. ligakamp (seneste 5: 6,8 / 4,4; hjemme 6,1 / 3,6). Leeds tager 4,4 og giver 4,0 væk (seneste 5: 5,0 / 4,0; ude 3,9 / 4,6). Modellen (testet på 14.075 kampe) forventer 5,2-4,2 hjørnespark. Modellen alene: 70 %, bet365 uden margin: 71 %, samlet 70 % (fair odds 1,42). Kort sagt: Over 7,5 kræver 8 eller flere hjørnespark. Vi forventer ca. 9,4, altså 1,4 mere end der skal til, og det sker cirka 7 af 10 gange (70 %).",
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 70.3
+"model": 70.3,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226h003",
@@ -7628,11 +7648,13 @@
 "bot": "hjorne",
 "why": "Aston Villa tager 4,7 og giver 4,8 hjørnespark væk pr. ligakamp (seneste 5: 6,8 / 4,4; hjemme 6,1 / 3,6). Leeds tager 4,4 og giver 4,0 væk (seneste 5: 5,0 / 4,0; ude 3,9 / 4,6). Modellen (testet på 14.075 kampe) forventer 5,2-4,2 hjørnespark. Modellen alene: 65 %, bet365 uden margin: 65 %, samlet 65 % (fair odds 1,54). Kort sagt: Under 10,5 kræver højst 10 hjørnespark. Vi forventer ca. 9,4, altså 0,6 under grænsen, og det sker cirka 6 af 10 gange (65 %).",
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 65.2
+"model": 65.2,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226h004",
@@ -7649,11 +7671,13 @@
 "bot": "hjorne",
 "why": "Aston Villa tager 4,7 og giver 4,8 hjørnespark væk pr. ligakamp (seneste 5: 6,8 / 4,4; hjemme 6,1 / 3,6). Leeds tager 4,4 og giver 4,0 væk (seneste 5: 5,0 / 4,0; ude 3,9 / 4,6). Modellen (testet på 14.075 kampe) forventer 5,2-4,2 hjørnespark. Modellen alene: 75 %, bet365 uden margin: 73 %, samlet 75 % (fair odds 1,34). Kort sagt: Under 11,5 kræver højst 11 hjørnespark. Vi forventer ca. 9,4, altså 1,6 under grænsen, og det sker cirka 7 af 10 gange (75 %).",
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 75.0
+"model": 75.0,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226h005",
@@ -7670,11 +7694,13 @@
 "bot": "hjorne",
 "why": "Aston Villa tager 4,7 og giver 4,8 hjørnespark væk pr. ligakamp (seneste 5: 6,8 / 4,4; hjemme 6,1 / 3,6). Leeds tager 4,4 og giver 4,0 væk (seneste 5: 5,0 / 4,0; ude 3,9 / 4,6). Modellen (testet på 14.075 kampe) forventer 5,2-4,2 hjørnespark. Modellen alene: 83 %, bet365 uden margin: 81 %, samlet 82 % (fair odds 1,21). Kort sagt: Under 12,5 kræver højst 12 hjørnespark. Vi forventer ca. 9,4, altså 2,6 under grænsen, og det sker cirka 8 af 10 gange (82 %).",
 "conf": "Høj",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 82.9
+"model": 82.9,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226h006",
@@ -7691,11 +7717,13 @@
 "bot": "hjorne",
 "why": "Aston Villa tager 4,7 og giver 4,8 hjørnespark væk pr. ligakamp (seneste 5: 6,8 / 4,4; hjemme 6,1 / 3,6). Leeds tager 4,4 og giver 4,0 væk (seneste 5: 5,0 / 4,0; ude 3,9 / 4,6). Modellen (testet på 14.075 kampe) forventer 5,2-4,2 hjørnespark. Aston Villa forventes at få 5,2. Modellen alene: 72 %, bet365 uden margin: 71 %, samlet 72 % (fair odds 1,4). Kort sagt: Over 3,5 kræver 4 eller flere hjørnespark til Aston Villa. Vi forventer ca. 5,2, altså 1,2 mere end der skal til, og det sker cirka 7 af 10 gange (72 %).",
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 71.7
+"model": 71.7,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226h007",
@@ -7712,11 +7740,13 @@
 "bot": "hjorne",
 "why": "Aston Villa tager 4,7 og giver 4,8 hjørnespark væk pr. ligakamp (seneste 5: 6,8 / 4,4; hjemme 6,1 / 3,6). Leeds tager 4,4 og giver 4,0 væk (seneste 5: 5,0 / 4,0; ude 3,9 / 4,6). Modellen (testet på 14.075 kampe) forventer 5,2-4,2 hjørnespark. Aston Villa forventes at få 5,2. Modellen alene: 71 %, bet365 uden margin: 71 %, samlet 71 % (fair odds 1,41). Kort sagt: Under 6,5 kræver højst 6 hjørnespark til Aston Villa. Vi forventer ca. 5,2, altså 0,8 under grænsen, og det sker cirka 7 af 10 gange (71 %).",
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 71.0
+"model": 71.0,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226h008",
@@ -7733,11 +7763,13 @@
 "bot": "hjorne",
 "why": "Aston Villa tager 4,7 og giver 4,8 hjørnespark væk pr. ligakamp (seneste 5: 6,8 / 4,4; hjemme 6,1 / 3,6). Leeds tager 4,4 og giver 4,0 væk (seneste 5: 5,0 / 4,0; ude 3,9 / 4,6). Modellen (testet på 14.075 kampe) forventer 5,2-4,2 hjørnespark. Aston Villa forventes at få 5,2. Modellen alene: 81 %, bet365 uden margin: 80 %, samlet 81 % (fair odds 1,24). Kort sagt: Under 7,5 kræver højst 7 hjørnespark til Aston Villa. Vi forventer ca. 5,2, altså 1,8 under grænsen, og det sker cirka 8 af 10 gange (81 %).",
 "conf": "Høj",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 80.9
+"model": 80.9,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226h009",
@@ -7754,11 +7786,13 @@
 "bot": "hjorne",
 "why": "Aston Villa tager 4,7 og giver 4,8 hjørnespark væk pr. ligakamp (seneste 5: 6,8 / 4,4; hjemme 6,1 / 3,6). Leeds tager 4,4 og giver 4,0 væk (seneste 5: 5,0 / 4,0; ude 3,9 / 4,6). Modellen (testet på 14.075 kampe) forventer 5,2-4,2 hjørnespark. Leeds forventes at få 3,9. Leeds mangler faste spillere, der står for 26 % af holdets angrebsaktioner (indlæg, driblinger, nøgleafleveringer, skud), og hold i den situation har historisk fået færre hjørnespark, så modellen er justeret ned. Modellen alene: 70 %, bet365 uden margin: 75 %, samlet 70 % (fair odds 1,42). Kort sagt: Over 2,5 kræver 3 eller flere hjørnespark til Leeds. Vi forventer ca. 4,2, altså 1,2 mere end der skal til, og det sker cirka 7 af 10 gange (70 %).",
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 69.6
+"model": 69.6,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226h010",
@@ -7775,11 +7809,13 @@
 "bot": "hjorne",
 "why": "Aston Villa tager 4,7 og giver 4,8 hjørnespark væk pr. ligakamp (seneste 5: 6,8 / 4,4; hjemme 6,1 / 3,6). Leeds tager 4,4 og giver 4,0 væk (seneste 5: 5,0 / 4,0; ude 3,9 / 4,6). Modellen (testet på 14.075 kampe) forventer 5,2-4,2 hjørnespark. Leeds forventes at få 4,2. Modellen alene: 74 %, bet365 uden margin: 71 %, samlet 73 % (fair odds 1,36). Kort sagt: Under 5,5 kræver højst 5 hjørnespark til Leeds. Vi forventer ca. 4,2, altså 0,8 under grænsen, og det sker cirka 7 af 10 gange (74 %).",
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 73.8
+"model": 73.8,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226k001",
@@ -7796,11 +7832,13 @@
 "bot": "kort",
 "why": "Aston Villa får 2,38 gule pr. kamp (seneste 5: 3,2) og begår 11,9 frispark, Leeds får 1,93 (seneste 5: 1,8) og begår 12,5. Premier League giver 4,5 kort pr. kamp i år (flere end de seneste sæsoner). Dommer Robert Jones: 3,61 gule pr. kamp i 331 kampe (vægtes lavt, testet). Modellen forventer 2,2-2,7 kort. bet365 uden margin: 77 %; modellen: 84 %. Kortspil har ramt sjældnere end lovet hos os (96 spil: 45 % mod 60 %), så chancen er sat ned til 71 %. Kort sagt: Over 2,5 kræver 3 eller flere kort. Vi forventer ca. 4,9, altså 1,9 mere end der skal til, og det sker cirka 7 af 10 gange (71 %).",
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 84.3
+"model": 84.3,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226k002",
@@ -7817,11 +7855,13 @@
 "bot": "kort",
 "why": "Aston Villa får 2,38 gule pr. kamp (seneste 5: 3,2) og begår 11,9 frispark, Leeds får 1,93 (seneste 5: 1,8) og begår 12,5. Premier League giver 4,5 kort pr. kamp i år (flere end de seneste sæsoner). Dommer Robert Jones: 3,61 gule pr. kamp i 331 kampe (vægtes lavt, testet). Modellen forventer 2,2-2,7 kort. bet365 uden margin: 72 %; modellen: 63 %. Kortspil har ramt sjældnere end lovet hos os (96 spil: 45 % mod 60 %), så chancen er sat ned til 67 %. Kort sagt: Under 5,5 kræver højst 5 kort. Vi forventer ca. 4,9, altså lige omkring grænsen, og det sker cirka 7 af 10 gange (67 %).",
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 63.5
+"model": 63.5,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226k003",
@@ -7838,11 +7878,13 @@
 "bot": "kort",
 "why": "Aston Villa får 2,38 gule pr. kamp (seneste 5: 3,2) og begår 11,9 frispark, Leeds får 1,93 (seneste 5: 1,8) og begår 12,5. Premier League giver 4,5 kort pr. kamp i år (flere end de seneste sæsoner). Dommer Robert Jones: 3,61 gule pr. kamp i 331 kampe (vægtes lavt, testet). Modellen forventer 2,2-2,7 kort. bet365 uden margin: 71 %; modellen: 63 %. Kortspil har ramt sjældnere end lovet hos os (96 spil: 45 % mod 60 %), så chancen er sat ned til 66 %. Kort sagt: Under 2,5 kræver højst 2 kort til Aston Villa. Vi forventer ca. 2,2, altså lige omkring grænsen, og det sker cirka 7 af 10 gange (66 %).",
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 62.9
+"model": 62.9,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226k004",
@@ -7859,11 +7901,13 @@
 "bot": "kort",
 "why": "Aston Villa får 2,38 gule pr. kamp (seneste 5: 3,2) og begår 11,9 frispark, Leeds får 1,93 (seneste 5: 1,8) og begår 12,5. Premier League giver 4,5 kort pr. kamp i år (flere end de seneste sæsoner). Dommer Robert Jones: 3,61 gule pr. kamp i 331 kampe (vægtes lavt, testet). Modellen forventer 2,2-2,7 kort. bet365 uden margin: 71 %; modellen: 75 %. Kortspil har ramt sjældnere end lovet hos os (96 spil: 45 % mod 60 %), så chancen er sat ned til 66 %. Kort sagt: Over 1,5 kræver 2 eller flere kort til Leeds. Vi forventer ca. 2,7, altså 0,7 mere end der skal til, og det sker cirka 7 af 10 gange (66 %).",
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 75.3
+"model": 75.3,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226k005",
@@ -7880,11 +7924,13 @@
 "bot": "kort",
 "why": "Aston Villa får 2,38 gule pr. kamp (seneste 5: 3,2) og begår 11,9 frispark, Leeds får 1,93 (seneste 5: 1,8) og begår 12,5. Premier League giver 4,5 kort pr. kamp i år (flere end de seneste sæsoner). Dommer Robert Jones: 3,61 gule pr. kamp i 331 kampe (vægtes lavt, testet). Modellen forventer 2,2-2,7 kort. bet365 uden margin: 77 %; modellen: 71 %. Kortspil har ramt sjældnere end lovet hos os (96 spil: 45 % mod 60 %), så chancen er sat ned til 71 %. Kort sagt: Under 3,5 kræver højst 3 kort til Leeds. Vi forventer ca. 2,7, altså lige omkring grænsen, og det sker cirka 7 af 10 gange (71 %).",
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 71.2
+"model": 71.2,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226k006",
@@ -7901,11 +7947,13 @@
 "bot": "kort",
 "why": "Aston Villa får 2,38 gule pr. kamp (seneste 5: 3,2) og begår 11,9 frispark, Leeds får 1,93 (seneste 5: 1,8) og begår 12,5. Premier League giver 4,5 kort pr. kamp i år (flere end de seneste sæsoner). Dommer Robert Jones: 3,61 gule pr. kamp i 331 kampe (vægtes lavt, testet). Modellen forventer 2,2-2,7 kort. bet365 uden margin: 77 %; modellen: 83 %. Kortspil har ramt sjældnere end lovet hos os (96 spil: 45 % mod 60 %), så chancen er sat ned til 71 %.",
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"model": 82.7
+"model": 82.7,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226s001",
@@ -7922,10 +7970,12 @@
 "bot": "skud",
 "why": "Dominic Calvert-Lewin (Leeds) har ramt 1+ skud på mål i 3 af de seneste 5 kampe hos bet365 (20204). Modstanderen lukker 4,4 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 70 %. Hans eget niveau i år (1,3 skud på mål pr. kamp som starter) har i 13.809 PL-spillerkampe givet 1+ i kun 62 % af kampene, så chancen er sat ned til det.",
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226s002",
@@ -7942,11 +7992,13 @@
 "bot": "skud",
 "why": "Lukas Nmecha (Leeds) har ramt 1+ skud på mål i 0 af de seneste 5 kampe hos bet365 (00000). Modstanderen lukker 4,4 skud på mål ind pr. kamp. Skarpe Søren er på prøve, så chancen er bet365's pris uden ca. 12 % avance: 62 %. Han har kun spillet 258 minutter (1 start) i Premier League i år, så det er usikkert, om han starter og spiller længe nok. Vores loft for spillerspil kræver mindst 450 minutter og 3 starter, så chancen her er kun bet365's pris, og spillet er holdt ude af forsidens spil og kuponer.",
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
 "createdAt": 1798242028262,
-"lowmin": true
+"lowmin": true,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226t001",
@@ -8107,10 +8159,12 @@
 "bot": "offside",
 "why": "Aston Villa laver 1,1 og giver 3,6 offside pr. ligakamp (seneste 5: 1,6 / 2,8), Leeds laver 2,5 og giver 2,2 (seneste 5: 2,6 / 1,6). Ud fra det forventer vi ca. 4,8 i kampen (Aston Villa ca. 1,7, Leeds ca. 3,1). bet365 uden margin: 78 %. Vi har endnu ingen afgjorte holdspil på offside, så chancen er bet365's pris og ikke vores egen. Kort sagt: Over 3,5 kræver 4 eller flere offside. Vi forventer ca. 4,8, altså 0,8 mere end der skal til, og det sker cirka 8 af 10 gange (78 %).",
 "conf": "Høj",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226o002",
@@ -8127,10 +8181,12 @@
 "bot": "offside",
 "why": "Aston Villa laver 1,1 og giver 3,6 offside pr. ligakamp (seneste 5: 1,6 / 2,8), Leeds laver 2,5 og giver 2,2 (seneste 5: 2,6 / 1,6). Ud fra det forventer vi ca. 4,8 i kampen (Aston Villa ca. 1,7, Leeds ca. 3,1). bet365 uden margin: 64 %. Vi har endnu ingen afgjorte holdspil på offside, så chancen er bet365's pris og ikke vores egen. Kort sagt: Over 4,5 kræver 5 eller flere offside. Vi forventer ca. 4,8, altså lige omkring grænsen, og det sker cirka 6 af 10 gange (64 %).",
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226o003",
@@ -8147,10 +8203,12 @@
 "bot": "offside",
 "why": "Aston Villa laver 1,1 og giver 3,6 offside pr. ligakamp (seneste 5: 1,6 / 2,8), Leeds laver 2,5 og giver 2,2 (seneste 5: 2,6 / 1,6). Ud fra det forventer vi ca. 4,8 i kampen (Aston Villa ca. 1,7, Leeds ca. 3,1). bet365 uden margin: 64 %. Vi har endnu ingen afgjorte holdspil på offside, så chancen er bet365's pris og ikke vores egen. Kort sagt: Under 6,5 kræver højst 6 offside. Vi forventer ca. 4,8, altså 1,2 under grænsen, og det sker cirka 6 af 10 gange (64 %).",
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226o004",
@@ -8167,10 +8225,12 @@
 "bot": "offside",
 "why": "Aston Villa laver 1,1 og giver 3,6 offside pr. ligakamp (seneste 5: 1,6 / 2,8), Leeds laver 2,5 og giver 2,2 (seneste 5: 2,6 / 1,6). Ud fra det forventer vi ca. 4,8 i kampen (Aston Villa ca. 1,7, Leeds ca. 3,1). bet365 uden margin: 77 %. Vi har endnu ingen afgjorte holdspil på offside, så chancen er bet365's pris og ikke vores egen. Kort sagt: Under 7,5 kræver højst 7 offside. Vi forventer ca. 4,8, altså 2,2 under grænsen, og det sker cirka 8 af 10 gange (77 %).",
 "conf": "Høj",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226o005",
@@ -8187,10 +8247,12 @@
 "bot": "offside",
 "why": "Aston Villa laver 1,1 og giver 3,6 offside pr. ligakamp (seneste 5: 1,6 / 2,8), Leeds laver 2,5 og giver 2,2 (seneste 5: 2,6 / 1,6). Ud fra det forventer vi, at Aston Villa laver ca. 1,7. bet365 uden margin: 75 %. Vi har endnu ingen afgjorte holdspil på offside, så chancen er bet365's pris og ikke vores egen. Kort sagt: Over 0,5 kræver 1 eller flere offside til Aston Villa. Vi forventer ca. 1,7, altså 0,7 mere end der skal til, og det sker cirka 8 af 10 gange (75 %).",
 "conf": "Høj",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226o006",
@@ -8207,10 +8269,12 @@
 "bot": "offside",
 "why": "Aston Villa laver 1,1 og giver 3,6 offside pr. ligakamp (seneste 5: 1,6 / 2,8), Leeds laver 2,5 og giver 2,2 (seneste 5: 2,6 / 1,6). Ud fra det forventer vi, at Aston Villa laver ca. 1,7. bet365 uden margin: 77 %. Vi har endnu ingen afgjorte holdspil på offside, så chancen er bet365's pris og ikke vores egen. Kort sagt: Under 2,5 kræver højst 2 offside til Aston Villa. Vi forventer ca. 1,7, altså lige omkring grænsen, og det sker cirka 8 af 10 gange (77 %).",
 "conf": "Høj",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226o007",
@@ -8227,10 +8291,12 @@
 "bot": "offside",
 "why": "Aston Villa laver 1,1 og giver 3,6 offside pr. ligakamp (seneste 5: 1,6 / 2,8), Leeds laver 2,5 og giver 2,2 (seneste 5: 2,6 / 1,6). Ud fra det forventer vi, at Leeds laver ca. 3,1. bet365 uden margin: 73 %. Vi har endnu ingen afgjorte holdspil på offside, så chancen er bet365's pris og ikke vores egen. Kort sagt: Over 2,5 kræver 3 eller flere offside til Leeds. Vi forventer ca. 3,1, altså lige omkring grænsen, og det sker cirka 7 af 10 gange (73 %).",
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226o008",
@@ -8247,10 +8313,12 @@
 "bot": "offside",
 "why": "Aston Villa laver 1,1 og giver 3,6 offside pr. ligakamp (seneste 5: 1,6 / 2,8), Leeds laver 2,5 og giver 2,2 (seneste 5: 2,6 / 1,6). Ud fra det forventer vi, at Leeds laver ca. 3,1. bet365 uden margin: 61 %. Vi har endnu ingen afgjorte holdspil på offside, så chancen er bet365's pris og ikke vores egen. Kort sagt: Under 4,5 kræver højst 4 offside til Leeds. Vi forventer ca. 3,1, altså 0,9 under grænsen, og det sker cirka 6 af 10 gange (61 %).",
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226o009",
@@ -8267,10 +8335,12 @@
 "bot": "offside",
 "why": "Aston Villa laver 1,1 og giver 3,6 offside pr. ligakamp (seneste 5: 1,6 / 2,8), Leeds laver 2,5 og giver 2,2 (seneste 5: 2,6 / 1,6). Ud fra det forventer vi, at Leeds laver ca. 3,1. bet365 uden margin: 75 %. Vi har endnu ingen afgjorte holdspil på offside, så chancen er bet365's pris og ikke vores egen. Kort sagt: Under 5,5 kræver højst 5 offside til Leeds. Vi forventer ca. 3,1, altså 1,9 under grænsen, og det sker cirka 8 af 10 gange (75 %).",
 "conf": "Høj",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226t008",
@@ -8287,10 +8357,12 @@
 "bot": "tackle",
 "why": "Aston Villa laver 18,6 og giver 18,9 tacklinger pr. ligakamp (seneste 5: 21,4 / 18,4), Leeds laver 17,4 og giver 13,8 (seneste 5: 19,2 / 13,4). Ud fra det forventer vi ca. 34,3 i kampen (Aston Villa ca. 16,2, Leeds ca. 18,1). bet365 uden margin: 69 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. Kort sagt: Over 31,5 kræver 32 eller flere tacklinger. Vi forventer ca. 34,3, altså 2,3 mere end der skal til, og det sker cirka 7 af 10 gange (69 %).",
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226t009",
@@ -8307,10 +8379,12 @@
 "bot": "tackle",
 "why": "Aston Villa laver 18,6 og giver 18,9 tacklinger pr. ligakamp (seneste 5: 21,4 / 18,4), Leeds laver 17,4 og giver 13,8 (seneste 5: 19,2 / 13,4). Ud fra det forventer vi ca. 34,3 i kampen (Aston Villa ca. 16,2, Leeds ca. 18,1). bet365 uden margin: 64 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. Kort sagt: Under 37,5 kræver højst 37 tacklinger. Vi forventer ca. 34,3, altså 2,7 under grænsen, og det sker cirka 6 af 10 gange (64 %).",
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226t010",
@@ -8327,10 +8401,12 @@
 "bot": "tackle",
 "why": "Aston Villa laver 18,6 og giver 18,9 tacklinger pr. ligakamp (seneste 5: 21,4 / 18,4), Leeds laver 17,4 og giver 13,8 (seneste 5: 19,2 / 13,4). Ud fra det forventer vi ca. 34,3 i kampen (Aston Villa ca. 16,2, Leeds ca. 18,1). bet365 uden margin: 78 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. Kort sagt: Under 40,5 kræver højst 40 tacklinger. Vi forventer ca. 34,3, altså 5,7 under grænsen, og det sker cirka 8 af 10 gange (78 %).",
 "conf": "Høj",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226t011",
@@ -8347,10 +8423,12 @@
 "bot": "tackle",
 "why": "Aston Villa laver 18,6 og giver 18,9 tacklinger pr. ligakamp (seneste 5: 21,4 / 18,4), Leeds laver 17,4 og giver 13,8 (seneste 5: 19,2 / 13,4). Ud fra det forventer vi, at Aston Villa laver ca. 16,2. bet365 uden margin: 66 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. Kort sagt: Over 13,5 kræver 14 eller flere tacklinger til Aston Villa. Vi forventer ca. 16,2, altså 2,2 mere end der skal til, og det sker cirka 7 af 10 gange (66 %).",
 "conf": "Mellem",
-"status": "open",
+"status": "lost",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226t012",
@@ -8367,10 +8445,12 @@
 "bot": "tackle",
 "why": "Aston Villa laver 18,6 og giver 18,9 tacklinger pr. ligakamp (seneste 5: 21,4 / 18,4), Leeds laver 17,4 og giver 13,8 (seneste 5: 19,2 / 13,4). Ud fra det forventer vi, at Aston Villa laver ca. 16,2. bet365 uden margin: 66 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. Kort sagt: Under 17,5 kræver højst 17 tacklinger til Aston Villa. Vi forventer ca. 16,2, altså 0,8 under grænsen, og det sker cirka 7 af 10 gange (66 %).",
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226t013",
@@ -8387,10 +8467,12 @@
 "bot": "tackle",
 "why": "Aston Villa laver 18,6 og giver 18,9 tacklinger pr. ligakamp (seneste 5: 21,4 / 18,4), Leeds laver 17,4 og giver 13,8 (seneste 5: 19,2 / 13,4). Ud fra det forventer vi, at Aston Villa laver ca. 16,2. bet365 uden margin: 80 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. Kort sagt: Under 19,5 kræver højst 19 tacklinger til Aston Villa. Vi forventer ca. 16,2, altså 2,8 under grænsen, og det sker cirka 8 af 10 gange (80 %).",
 "conf": "Høj",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226t014",
@@ -8407,10 +8489,12 @@
 "bot": "tackle",
 "why": "Aston Villa laver 18,6 og giver 18,9 tacklinger pr. ligakamp (seneste 5: 21,4 / 18,4), Leeds laver 17,4 og giver 13,8 (seneste 5: 19,2 / 13,4). Ud fra det forventer vi, at Leeds laver ca. 18,1. bet365 uden margin: 77 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. Kort sagt: Over 15,5 kræver 16 eller flere tacklinger til Leeds. Vi forventer ca. 18,1, altså 2,1 mere end der skal til, og det sker cirka 8 af 10 gange (77 %).",
 "conf": "Høj",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226t015",
@@ -8427,10 +8511,12 @@
 "bot": "tackle",
 "why": "Aston Villa laver 18,6 og giver 18,9 tacklinger pr. ligakamp (seneste 5: 21,4 / 18,4), Leeds laver 17,4 og giver 13,8 (seneste 5: 19,2 / 13,4). Ud fra det forventer vi, at Leeds laver ca. 18,1. bet365 uden margin: 62 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. Kort sagt: Over 17,5 kræver 18 eller flere tacklinger til Leeds. Vi forventer ca. 18,1, altså lige omkring grænsen, og det sker cirka 6 af 10 gange (62 %).",
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226t016",
@@ -8447,10 +8533,12 @@
 "bot": "tackle",
 "why": "Aston Villa laver 18,6 og giver 18,9 tacklinger pr. ligakamp (seneste 5: 21,4 / 18,4), Leeds laver 17,4 og giver 13,8 (seneste 5: 19,2 / 13,4). Ud fra det forventer vi, at Leeds laver ca. 18,1. bet365 uden margin: 69 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. Kort sagt: Under 21,5 kræver højst 21 tacklinger til Leeds. Vi forventer ca. 18,1, altså 2,9 under grænsen, og det sker cirka 7 af 10 gange (69 %).",
 "conf": "Mellem",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226t017",
@@ -8467,10 +8555,12 @@
 "bot": "tackle",
 "why": "Aston Villa laver 18,6 og giver 18,9 tacklinger pr. ligakamp (seneste 5: 21,4 / 18,4), Leeds laver 17,4 og giver 13,8 (seneste 5: 19,2 / 13,4). Ud fra det forventer vi, at Leeds laver ca. 18,1. bet365 uden margin: 80 %. Vi har endnu ingen afgjorte holdspil på tacklinger, så chancen er bet365's pris og ikke vores egen. Kort sagt: Under 23,5 kræver højst 23 tacklinger til Leeds. Vi forventer ca. 18,1, altså 4,9 under grænsen, og det sker cirka 8 af 10 gange (80 %).",
 "conf": "Høj",
-"status": "open",
+"status": "won",
 "pick": false,
 "value": false,
-"createdAt": 1798242028262
+"createdAt": 1798242028262,
+"settledAt": 1798295726551,
+"actual": "Aston Villa 2-0 Leeds"
 },
 {
 "id": "p20261226g008",

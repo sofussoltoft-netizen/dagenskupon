@@ -1,46 +1,46 @@
 {
  "skud": {
-  "n": 24,
+  "n": 26,
   "won": 9,
-  "expected": 11.9,
-  "brier": 0.266,
-  "roi": -10.8,
+  "expected": 13.2,
+  "brier": 0.275,
+  "roi": -17.7,
   "clv": null,
-  "weight": 0.83
+  "weight": 0.77
  },
  "hjorne": {
-  "n": 113,
-  "won": 81,
-  "expected": 71.9,
-  "brier": 0.179,
-  "roi": 11.7,
+  "n": 123,
+  "won": 91,
+  "expected": 79.3,
+  "brier": 0.17,
+  "roi": 13.0,
   "clv": 6.0,
-  "weight": 1.25
+  "weight": 1.28
  },
  "kort": {
-  "n": 117,
-  "won": 48,
-  "expected": 62.3,
-  "brier": 0.197,
-  "roi": -25.9,
+  "n": 123,
+  "won": 53,
+  "expected": 66.5,
+  "brier": 0.195,
+  "roi": -24.4,
   "clv": 0.0,
-  "weight": 0.79
+  "weight": 0.81
  },
  "resultat": {
-  "n": 44,
-  "won": 29,
-  "expected": 22.8,
-  "brier": 0.212,
-  "roi": 19.6,
+  "n": 46,
+  "won": 31,
+  "expected": 24.2,
+  "brier": 0.206,
+  "roi": 20.0,
   "clv": 6.9,
   "weight": 1.4
  },
  "mal": {
-  "n": 31,
-  "won": 22,
-  "expected": 18.7,
-  "brier": 0.195,
-  "roi": 12.0,
+  "n": 37,
+  "won": 27,
+  "expected": 23.0,
+  "brier": 0.186,
+  "roi": 11.4,
   "clv": 3.5,
   "weight": 1.22
  },
@@ -54,13 +54,22 @@
   "weight": 0.96
  },
  "tackle": {
-  "n": 18,
-  "won": 3,
-  "expected": 7.0,
-  "brier": 0.229,
-  "roi": -44.7,
+  "n": 28,
+  "won": 11,
+  "expected": 14.1,
+  "brier": 0.203,
+  "roi": -27.2,
   "clv": null,
-  "weight": 0.67
+  "weight": 0.84
+ },
+ "offside": {
+  "n": 9,
+  "won": 6,
+  "expected": 6.4,
+  "brier": 0.231,
+  "roi": -12.1,
+  "clv": null,
+  "weight": 0.96
  },
  "point": {
   "n": 208,
