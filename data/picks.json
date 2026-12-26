@@ -7572,26 +7572,6 @@
 "createdAt": 1798242028262
 },
 {
-"id": "p20261226g007",
-"date": "2026-12-26",
-"time": "13:30",
-"league": "Premier League",
-"book": "bet365",
-"match": "Aston Villa – Leeds",
-"mkt": "Mål",
-"sel": "Begge hold scorer: ja",
-"odds": 1.22,
-"prob": 76.6,
-"stake": 1,
-"bot": "mal",
-"why": "Aston Villa scorer 1,8 og lukker 1,4 ind pr. ligakamp (xG 1,6), Leeds scorer 1,4 og lukker 0,8 ind (xG 1,6). bet365 uden margin: 77 %. Aston Villa har VVUUVUTU i de seneste 8 (16-8 i mål), Leeds har VUVTVVVT (13-6). Indbyrdes: Aston Villa 5 sejre, 4 uafgjorte, Leeds 1 sejre. Mangler: Aston Villa: J. Gomes, A. Onana, L. Goretzka, V. Lindelöf; Leeds: E. Ampadu, A. Stach, B. Aaronson, G. Gudmundsson.",
-"conf": "Høj",
-"status": "open",
-"pick": false,
-"value": false,
-"createdAt": 1798242028262
-},
-{
 "id": "p20261226h001",
 "date": "2026-12-26",
 "time": "13:30",
