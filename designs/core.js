@@ -185,8 +185,15 @@ function compute(all,date,lines){
       return{match:m,league:b[0].league,time:b[0].time,ts:b[0].ts,bets:b,score:2*BIG.filter(t=>lm.includes(t)).length+(LGW[b[0].league]||1)+b.length/100}}).sort((x,y)=>y.score-x.score);
     // de største kampe først; stop ved 3 kamp-kuponer
     for(const k of ms){if(kamp.length>=3)break;
-      const c=[...k.bets,...(FUN?L.filter(x=>x.match==k.match):[])].filter(p=>bbOK(p)&&funOK(p)&&p.prob>=55&&p.odds<=2.5).sort((x,y)=>y.prob-x.prob).slice(0,FUN?40:24);
+      const allB=[...k.bets,...(FUN?L.filter(x=>x.match==k.match):[])];
+      const c=allB.filter(p=>bbOK(p)&&funOK(p)&&p.prob>=55&&p.odds<=2.5).sort((x,y)=>y.prob-x.prob).slice(0,FUN?40:24);
       let l=bestIn(c,2,4,3.0,4.0);if(!l.length)l=bestIn(c,2,4,2.8,4.5);
+      // Frederik 26/12 10:22: "Er den ikke dårlig hvis der størst chance for de andre Aston villa vinder" (kuponen havde Uafgjort eller Leeds).
+      // 10:23 valgte han "Ja, hold med favoritten". Fra 26/12: holder kuponen med underdog (eller uafgjort), bruges den bedste udgave uden det,
+      // når den koster under 1 point chance.
+      if(FUN){const w=allB.filter(p=>/ vinder$/.test(p.sel)&&!/ eller /.test(p.sel)).sort((x,y)=>y.prob-x.prob),fav=w.length?w[0].sel.replace(/ vinder$/,''):null;
+        const dog=p=>fav&&(p.sel=='Uafgjort'||(/ vinder$/.test(p.sel)&&!/ eller /.test(p.sel)&&p.sel!=fav+' vinder')||(/^Uafgjort eller /.test(p.sel)&&p.sel!='Uafgjort eller '+fav)||(/ eller uafgjort$/.test(p.sel)&&p.sel!=fav+' eller uafgjort'));
+        if(l.some(dog)){const c2=c.filter(p=>!dog(p));let l2=bestIn(c2,2,4,3.0,4.0);if(!l2.length)l2=bestIn(c2,2,4,2.8,4.5);if(l2.length&&kProb(l2)>=kProb(l)-0.01)l=l2}}
       if(l.length)kamp.push({match:k.match,league:k.league,time:k.time,ts:k.ts,legs:l,score:k.score})}
     kamp.sort(byTime)}
   const kick=tm(today.slice().sort(byTime)[0]||{});
