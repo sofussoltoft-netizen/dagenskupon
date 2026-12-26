@@ -190,13 +190,16 @@ function compute(all,date,lines){
     for(const k of ms){if(kamp.length>=3)break;
       const allB=[...k.bets,...(FUN?L.filter(x=>x.match==k.match):[])];
       const c=allB.filter(p=>bbOK(p)&&funOK(p)&&p.prob>=55&&p.odds<=2.5).sort((x,y)=>y.prob-x.prob).slice(0,FUN?40:24);
-      let l=bestIn(c,2,4,3.0,4.0);if(!l.length)l=bestIn(c,2,4,2.8,4.5);
+      // Frederik 26/12 12:21: "hvad hvis jeg sagde 2.5 -4", 12:22 valgte han "Ja, 2,5-4 med mindst 3 spil". Fra 26/12: 3-4 spil, samlet 2,5-4
+      // (ellers 2,5-4,5). Lavere odds giver højere chance, så kuponerne lander typisk omkring 2,5 (26/12: ca. 31 % mod ca. 26 % ved 3-4).
+      const K26=date>='2026-12-26',KN=K26?3:2,KLO=K26?2.5:3.0,KLO2=K26?2.5:2.8;
+      let l=bestIn(c,KN,4,KLO,4.0);if(!l.length)l=bestIn(c,KN,4,KLO2,4.5);
       // Frederik 26/12 10:22: "Er den ikke dårlig hvis der størst chance for de andre Aston villa vinder" (kuponen havde Uafgjort eller Leeds).
       // 10:23 valgte han "Ja, hold med favoritten". Fra 26/12: holder kuponen med underdog (eller uafgjort), bruges den bedste udgave uden det,
       // når den koster under 1 point chance.
       if(FUN){const w=allB.filter(p=>/ vinder$/.test(p.sel)&&!/ eller /.test(p.sel)).sort((x,y)=>y.prob-x.prob),fav=w.length?w[0].sel.replace(/ vinder$/,''):null;
         const dog=p=>fav&&(p.sel=='Uafgjort'||(/ vinder$/.test(p.sel)&&!/ eller /.test(p.sel)&&p.sel!=fav+' vinder')||(/^Uafgjort eller /.test(p.sel)&&p.sel!='Uafgjort eller '+fav)||(/ eller uafgjort$/.test(p.sel)&&p.sel!=fav+' eller uafgjort'));
-        if(l.some(dog)){const c2=c.filter(p=>!dog(p));let l2=bestIn(c2,2,4,3.0,4.0);if(!l2.length)l2=bestIn(c2,2,4,2.8,4.5);if(l2.length&&kProb(l2)>=kProb(l)-0.01)l=l2}}
+        if(l.some(dog)){const c2=c.filter(p=>!dog(p));let l2=bestIn(c2,KN,4,KLO,4.0);if(!l2.length)l2=bestIn(c2,KN,4,KLO2,4.5);if(l2.length&&kProb(l2)>=kProb(l)-0.01)l=l2}}
       if(l.length)kamp.push({match:k.match,league:k.league,time:k.time,ts:k.ts,legs:l,score:k.score})}
     kamp.sort(byTime)}
   const kick=tm(today.slice().sort(byTime)[0]||{});
